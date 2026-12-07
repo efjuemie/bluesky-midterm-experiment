@@ -1,0 +1,40 @@
+{
+  "parts": [
+    {
+      "path": "score_near_duplicate_1990567_000000_014.parquet",
+      "bucket": 14,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "a5c281c9bf2c198fa914ca9323faf63e469d3627c14ed40530a442bbb06d5e1b"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1990567_000000_026.parquet",
+      "bucket": 26,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "25b18b133c8e2b61714666f3333b72f852e021976c9078d25365f8ab738c268e"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1990567_000000_042.parquet",
+      "bucket": 42,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "04c99e56d906fbd30113f99c56428946691a55ff2ce4b68a441646063b3d96bd"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1990567_000000_046.parquet",
+      "bucket": 46,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "9eab839c61e0d37122df8971d56f3a246e38263965dbaf734195e73ea5c53463"
+      }
+    }
+  ]
+}

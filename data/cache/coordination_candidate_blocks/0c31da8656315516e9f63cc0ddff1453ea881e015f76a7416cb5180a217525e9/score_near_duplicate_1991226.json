@@ -1,0 +1,22 @@
+{
+  "parts": [
+    {
+      "path": "score_near_duplicate_1991226_000000_009.parquet",
+      "bucket": 9,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "6d1c95e2da5a67a42597b0c1e4abc61fe79ea138459b71b8ed2ba332a80d01d7"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1991226_000000_040.parquet",
+      "bucket": 40,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "1c8261c7daadb506fd62f048c158bf102f254f4b1b9fa2df4bf1d8c8b5410c72"
+      }
+    }
+  ]
+}
