@@ -1,0 +1,49 @@
+{
+  "parts": [
+    {
+      "path": "score_near_duplicate_1992888_000000_005.parquet",
+      "bucket": 5,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "04867fb274165476f221e9e2e1852aae1705485d5af3844ff95d028d605cbea3"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1992888_000000_013.parquet",
+      "bucket": 13,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "0bad8f2c5b4975a79b2c303ac30fbd93f1bd757488f0d60a9e7b9c2cab0fd0c0"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1992888_000000_017.parquet",
+      "bucket": 17,
+      "rows": 2,
+      "fingerprint": {
+        "bytes": 11806,
+        "sha256": "06fc5e7c27da8f6e77b1bdf8a95a8585e2fb430a5d306e6be4e4bedbf8909854"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1992888_000000_055.parquet",
+      "bucket": 55,
+      "rows": 4,
+      "fingerprint": {
+        "bytes": 11756,
+        "sha256": "69130d12bc2f903f30b6661c7cb66ee12cdf73eeeb50336185ef8cbe21c21c0b"
+      }
+    },
+    {
+      "path": "score_near_duplicate_1992888_000000_060.parquet",
+      "bucket": 60,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11584,
+        "sha256": "05b1f9b54ff806e0f6f4d40c205562efdf0d00cde3a4792524d31f2867655526"
+      }
+    }
+  ]
+}
