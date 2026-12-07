@@ -1,0 +1,41 @@
+{
+  "model_id": "facebook/bart-large-mnli",
+  "model_revision": "d7645e127eaf1aefc7862fd59a17a5aa8558b8ce",
+  "labels": {
+    "0": "contradiction",
+    "1": "neutral",
+    "2": "entailment"
+  },
+  "inputs": 384,
+  "input_sha256": "594f587079881b7193e436198a4f8e96d47b4148f579aa361dc441905e72a1a8",
+  "truncation": "only_first",
+  "max_length": 512,
+  "cache_version": 2,
+  "precision": "float32",
+  "transformers": "5.26.0",
+  "id2label": {
+    "0": "contradiction",
+    "1": "neutral",
+    "2": "entailment"
+  },
+  "requested_device": "auto",
+  "completed": 384,
+  "actual_devices": [
+    "mps"
+  ],
+  "partitions": [
+    {
+      "file": "000000000_000000384.parquet",
+      "start": 0,
+      "end": 384,
+      "identity": "7bef036ade2238ee03b7f67740d984ef35a0bfd355f128afd98f12fc5d9b4272",
+      "input_sha256": "594f587079881b7193e436198a4f8e96d47b4148f579aa361dc441905e72a1a8",
+      "device": "mps",
+      "artifact": {
+        "bytes": 46073,
+        "sha256": "a5de724316f02804635a93dd697a9872930f754b77a811505b1cb2654f0191f9"
+      }
+    }
+  ],
+  "status": "complete"
+}
