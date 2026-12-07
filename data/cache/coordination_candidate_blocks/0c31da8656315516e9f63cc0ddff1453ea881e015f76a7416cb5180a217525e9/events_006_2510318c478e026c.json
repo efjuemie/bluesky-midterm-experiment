@@ -1,0 +1,481 @@
+{
+  "parts": [
+    {
+      "table": "coordination_candidate_inputs",
+      "path": "events_006_2510318c478e026c_coordination_candidate_inputs.parquet",
+      "rows": 8140,
+      "fingerprint": {
+        "bytes": 887787,
+        "sha256": "e715d89f4b2334b55da79f75e2503a029ea58e84c5f0f0822bd86a102ad418b2"
+      }
+    },
+    {
+      "table": "coordination_candidate_pool",
+      "path": "events_006_2510318c478e026c_coordination_candidate_pool.parquet",
+      "rows": 3625,
+      "fingerprint": {
+        "bytes": 541949,
+        "sha256": "4c338e019cb42b08ed72d14b3ad80fe10bc4a049c9bc0b0cab2b0914cbadcb9c"
+      }
+    },
+    {
+      "table": "coordination_events",
+      "path": "events_006_2510318c478e026c_0010_coordination_events.parquet",
+      "rows": 908,
+      "fingerprint": {
+        "bytes": 108195,
+        "sha256": "893e8a981d84a09d65dc5ae2992de97c301098f6af15f10d0e91e9dcbf86fea5"
+      }
+    },
+    {
+      "table": "coordination_events",
+      "path": "events_006_2510318c478e026c_0030_coordination_events.parquet",
+      "rows": 1737,
+      "fingerprint": {
+        "bytes": 220513,
+        "sha256": "43381502da3fbfaccc70ab868ef90bb9a8a325c7cdce42fb3b040c74e1a02a04"
+      }
+    },
+    {
+      "table": "coordination_events",
+      "path": "events_006_2510318c478e026c_0060_coordination_events.parquet",
+      "rows": 2547,
+      "fingerprint": {
+        "bytes": 279891,
+        "sha256": "9e66a9410f2acd6eb8e1700fbe7da69c1cf74aba6d9c127a2a7647c1b844abe3"
+      }
+    },
+    {
+      "table": "coordination_events",
+      "path": "events_006_2510318c478e026c_0300_coordination_events.parquet",
+      "rows": 4939,
+      "fingerprint": {
+        "bytes": 534277,
+        "sha256": "6e26b7ec151e924695af2f4aca66023d92cb774e05873b743c4225718e258ebf"
+      }
+    },
+    {
+      "table": "coordination_events",
+      "path": "events_006_2510318c478e026c_0900_coordination_events.parquet",
+      "rows": 7908,
+      "fingerprint": {
+        "bytes": 825669,
+        "sha256": "ae79308d4cdb1bd3618aea8887c582e7d11135cc4843b8efd1b718f2f1267dea"
+      }
+    },
+    {
+      "table": "coordination_event_posts",
+      "path": "events_006_2510318c478e026c_0010_coordination_event_posts.parquet",
+      "rows": 1816,
+      "fingerprint": {
+        "bytes": 44680,
+        "sha256": "4dc9991f0722a3990216a7cca8ec664e58f2fc841edb3e954dc954e2579bd7dc"
+      }
+    },
+    {
+      "table": "coordination_event_posts",
+      "path": "events_006_2510318c478e026c_0030_coordination_event_posts.parquet",
+      "rows": 3474,
+      "fingerprint": {
+        "bytes": 84449,
+        "sha256": "3f7f8d457a17891e7385b9f229e5b5135567cb8106aa1316298c58cbaa0d21e6"
+      }
+    },
+    {
+      "table": "coordination_event_posts",
+      "path": "events_006_2510318c478e026c_0060_coordination_event_posts.parquet",
+      "rows": 5095,
+      "fingerprint": {
+        "bytes": 126358,
+        "sha256": "94f59067cce6beaae05c7c66a0efe25c4128e8bf130e8da0536d585d7325f594"
+      }
+    },
+    {
+      "table": "coordination_event_posts",
+      "path": "events_006_2510318c478e026c_0300_coordination_event_posts.parquet",
+      "rows": 9947,
+      "fingerprint": {
+        "bytes": 270753,
+        "sha256": "ffb544c783592718146231d7dbde2eaa57fa312c4df8cf1c391410e378623e34"
+      }
+    },
+    {
+      "table": "coordination_event_posts",
+      "path": "events_006_2510318c478e026c_0900_coordination_event_posts.parquet",
+      "rows": 16046,
+      "fingerprint": {
+        "bytes": 466967,
+        "sha256": "11ae281ad30fd27ed586c0f3cfbfae1561b498c20e48de80cc46811e83ffa041"
+      }
+    },
+    {
+      "table": "coordination_event_evidence",
+      "path": "events_006_2510318c478e026c_0010_coordination_event_evidence.parquet",
+      "rows": 908,
+      "fingerprint": {
+        "bytes": 97702,
+        "sha256": "943ab373ff8dea5a6e140acfcf819b50ecc74313b54a92ec2f219a7d10b2e09e"
+      }
+    },
+    {
+      "table": "coordination_event_evidence",
+      "path": "events_006_2510318c478e026c_0030_coordination_event_evidence.parquet",
+      "rows": 1737,
+      "fingerprint": {
+        "bytes": 203172,
+        "sha256": "9162ce6e16f5b1c4113b3627b2cc6ae39a4684156a660bd00b95730d83998faf"
+      }
+    },
+    {
+      "table": "coordination_event_evidence",
+      "path": "events_006_2510318c478e026c_0060_coordination_event_evidence.parquet",
+      "rows": 2548,
+      "fingerprint": {
+        "bytes": 257852,
+        "sha256": "c69946ab2a6e212a6de7d546e8855b133264d69a106e3e7adaf9b658141d3239"
+      }
+    },
+    {
+      "table": "coordination_event_evidence",
+      "path": "events_006_2510318c478e026c_0300_coordination_event_evidence.parquet",
+      "rows": 5009,
+      "fingerprint": {
+        "bytes": 486755,
+        "sha256": "900fb1db6924757d1250848a9e1dd6382e10460beec4fe226d19f230dec6c361"
+      }
+    },
+    {
+      "table": "coordination_event_evidence",
+      "path": "events_006_2510318c478e026c_0900_coordination_event_evidence.parquet",
+      "rows": 8140,
+      "fingerprint": {
+        "bytes": 750052,
+        "sha256": "7e534192c6f48c2f6391a3509352995826810b3748630ae96f71eb3a5cae787e"
+      }
+    },
+    {
+      "table": "coordination_edges",
+      "path": "events_006_2510318c478e026c_0010_coordination_edges.parquet",
+      "rows": 98,
+      "fingerprint": {
+        "bytes": 9927,
+        "sha256": "98e49641dc26cad0e4fd83239cd73e663b257159ec58fe97ccc749e697115c51"
+      }
+    },
+    {
+      "table": "coordination_edges",
+      "path": "events_006_2510318c478e026c_0030_coordination_edges.parquet",
+      "rows": 261,
+      "fingerprint": {
+        "bytes": 14881,
+        "sha256": "b4d5b4754894fe034930c4783ee7cb0c09e360da4634b9793f9c0d24bb9c34e4"
+      }
+    },
+    {
+      "table": "coordination_edges",
+      "path": "events_006_2510318c478e026c_0060_coordination_edges.parquet",
+      "rows": 411,
+      "fingerprint": {
+        "bytes": 19374,
+        "sha256": "a5ebfc90dc220b6f75dad1cac168daafa6e6fe23eafb9c9eb4e18d8512626df7"
+      }
+    },
+    {
+      "table": "coordination_edges",
+      "path": "events_006_2510318c478e026c_0300_coordination_edges.parquet",
+      "rows": 1680,
+      "fingerprint": {
+        "bytes": 56103,
+        "sha256": "d10f161b9d891bc917254aa8e9606aabd3b2d69dbc66a28ec424bd60f07aeb4b"
+      }
+    },
+    {
+      "table": "coordination_edges",
+      "path": "events_006_2510318c478e026c_0900_coordination_edges.parquet",
+      "rows": 4267,
+      "fingerprint": {
+        "bytes": 122684,
+        "sha256": "083b3c58ba94a16683ba7b0079d280f5a7d4cfb451d8a0cc00a12cb89b85e8db"
+      }
+    },
+    {
+      "table": "coordination_family_edges",
+      "path": "events_006_2510318c478e026c_0010_coordination_family_edges.parquet",
+      "rows": 66,
+      "fingerprint": {
+        "bytes": 9698,
+        "sha256": "278b676ff6673acfd221b15c4ebef8dbb59ac11c85fabb306e7e747e0c7bd664"
+      }
+    },
+    {
+      "table": "coordination_family_edges",
+      "path": "events_006_2510318c478e026c_0030_coordination_family_edges.parquet",
+      "rows": 174,
+      "fingerprint": {
+        "bytes": 14435,
+        "sha256": "94b01bf32d1546816bea4540f96f167d5cd795f0eeaf97c1a1c1444a73bd0d13"
+      }
+    },
+    {
+      "table": "coordination_family_edges",
+      "path": "events_006_2510318c478e026c_0060_coordination_family_edges.parquet",
+      "rows": 279,
+      "fingerprint": {
+        "bytes": 19196,
+        "sha256": "4f08d53c47332a0dbfb6a40152839851058b188b23f34de19ac65ae636e5fa39"
+      }
+    },
+    {
+      "table": "coordination_family_edges",
+      "path": "events_006_2510318c478e026c_0300_coordination_family_edges.parquet",
+      "rows": 1126,
+      "fingerprint": {
+        "bytes": 54371,
+        "sha256": "9a683cb751e66c7f19c4410770ce3439cc03590665a4d6281c88001a4d1a7966"
+      }
+    },
+    {
+      "table": "coordination_family_edges",
+      "path": "events_006_2510318c478e026c_0900_coordination_family_edges.parquet",
+      "rows": 2813,
+      "fingerprint": {
+        "bytes": 116272,
+        "sha256": "31f6c9a844d5f01351a2092838460c8c76f778b08a6e8d5fbc7f8b26a85faa6e"
+      }
+    },
+    {
+      "table": "coordination_focus_edges",
+      "path": "events_006_2510318c478e026c_0010_coordination_focus_edges.parquet",
+      "rows": 10,
+      "fingerprint": {
+        "bytes": 7407,
+        "sha256": "33f302263fdab5d2b4f7b39cf3e912e96829f519122b3511a3a1b965737067ab"
+      }
+    },
+    {
+      "table": "coordination_focus_edges",
+      "path": "events_006_2510318c478e026c_0030_coordination_focus_edges.parquet",
+      "rows": 16,
+      "fingerprint": {
+        "bytes": 7654,
+        "sha256": "276baf5f9345e4a1febf1a9be987bc1ce6ad7eb37fd8de64e590beecda765454"
+      }
+    },
+    {
+      "table": "coordination_focus_edges",
+      "path": "events_006_2510318c478e026c_0060_coordination_focus_edges.parquet",
+      "rows": 16,
+      "fingerprint": {
+        "bytes": 7642,
+        "sha256": "6fd5c4807bc7ea8b0e0fc84a97fb8ed116816d1ff793301ed7a24aa6416d43e5"
+      }
+    },
+    {
+      "table": "coordination_focus_edges",
+      "path": "events_006_2510318c478e026c_0300_coordination_focus_edges.parquet",
+      "rows": 41,
+      "fingerprint": {
+        "bytes": 8489,
+        "sha256": "94b4509e867832da8942ffc1fd802dbb813343e629fc737c84acd5e89579c6ef"
+      }
+    },
+    {
+      "table": "coordination_focus_edges",
+      "path": "events_006_2510318c478e026c_0900_coordination_focus_edges.parquet",
+      "rows": 75,
+      "fingerprint": {
+        "bytes": 9711,
+        "sha256": "5cad16eb27f29c4830956084775f09ebc062b8885f41d3267bc2850958a00487"
+      }
+    },
+    {
+      "table": "coordination_combined_events",
+      "path": "events_006_2510318c478e026c_0010_coordination_combined_events.parquet",
+      "rows": 197,
+      "fingerprint": {
+        "bytes": 38359,
+        "sha256": "ca6b643954008f651618da4a8be86af6be26e74c099f96df972eb5eecc3b5620"
+      }
+    },
+    {
+      "table": "coordination_combined_events",
+      "path": "events_006_2510318c478e026c_0030_coordination_combined_events.parquet",
+      "rows": 406,
+      "fingerprint": {
+        "bytes": 65642,
+        "sha256": "d65c30fdb751b3d606b9627781e7e3569e7a072d5507fd2b655c18b9396ceed6"
+      }
+    },
+    {
+      "table": "coordination_combined_events",
+      "path": "events_006_2510318c478e026c_0060_coordination_combined_events.parquet",
+      "rows": 616,
+      "fingerprint": {
+        "bytes": 92906,
+        "sha256": "d64b875884bd59d0ba896c50996aff4eba1580d6cc8501ee8b2168c1911c2003"
+      }
+    },
+    {
+      "table": "coordination_combined_events",
+      "path": "events_006_2510318c478e026c_0300_coordination_combined_events.parquet",
+      "rows": 1474,
+      "fingerprint": {
+        "bytes": 212247,
+        "sha256": "36a2427c75ff4aece2dd1822aaf01e8b8ae2ef6dca63052a32eba9fbfa199fb5"
+      }
+    },
+    {
+      "table": "coordination_combined_events",
+      "path": "events_006_2510318c478e026c_0900_coordination_combined_events.parquet",
+      "rows": 2833,
+      "fingerprint": {
+        "bytes": 396215,
+        "sha256": "787b92a36d4114a54d75b9387e39b3bc0e45a05f0db58fcb04494f378d4f4649"
+      }
+    },
+    {
+      "table": "coordination_combined_event_posts",
+      "path": "events_006_2510318c478e026c_0010_coordination_combined_event_posts.parquet",
+      "rows": 394,
+      "fingerprint": {
+        "bytes": 18076,
+        "sha256": "ee142159e99555fcf3406e730ef00509308ca3e234077198b5ee2b834d9d8c45"
+      }
+    },
+    {
+      "table": "coordination_combined_event_posts",
+      "path": "events_006_2510318c478e026c_0030_coordination_combined_event_posts.parquet",
+      "rows": 812,
+      "fingerprint": {
+        "bytes": 35129,
+        "sha256": "61db90a630479768b65b402c9fa230a40d3f8bc30a9c203aabffa81a699b69e0"
+      }
+    },
+    {
+      "table": "coordination_combined_event_posts",
+      "path": "events_006_2510318c478e026c_0060_coordination_combined_event_posts.parquet",
+      "rows": 1233,
+      "fingerprint": {
+        "bytes": 52655,
+        "sha256": "3722e51118a432ac0eb755a4c5b85d6bf10e79bde2fcb84f072333c62bcb0721"
+      }
+    },
+    {
+      "table": "coordination_combined_event_posts",
+      "path": "events_006_2510318c478e026c_0300_coordination_combined_event_posts.parquet",
+      "rows": 2999,
+      "fingerprint": {
+        "bytes": 134941,
+        "sha256": "fd197767a35ee7db308b13b3636a8563f503dd47fe07e632c6f966b8d516a3df"
+      }
+    },
+    {
+      "table": "coordination_combined_event_posts",
+      "path": "events_006_2510318c478e026c_0900_coordination_combined_event_posts.parquet",
+      "rows": 5804,
+      "fingerprint": {
+        "bytes": 266474,
+        "sha256": "9eb4303e90f83dd5645b3c36c466f8fea3b0333ed352820e02adf49f7728f5aa"
+      }
+    },
+    {
+      "table": "coordination_combined_evidence",
+      "path": "events_006_2510318c478e026c_0010_coordination_combined_evidence.parquet",
+      "rows": 908,
+      "fingerprint": {
+        "bytes": 105684,
+        "sha256": "562af6e205448a729aa2f1dce38fdc51ead62e016b142a69babc2eb7a7423d74"
+      }
+    },
+    {
+      "table": "coordination_combined_evidence",
+      "path": "events_006_2510318c478e026c_0030_coordination_combined_evidence.parquet",
+      "rows": 1737,
+      "fingerprint": {
+        "bytes": 219271,
+        "sha256": "9ce3898e4cd165923b738d866e4c242d483d2396bf71b9fa2ba7cdc625c4988c"
+      }
+    },
+    {
+      "table": "coordination_combined_evidence",
+      "path": "events_006_2510318c478e026c_0060_coordination_combined_evidence.parquet",
+      "rows": 2548,
+      "fingerprint": {
+        "bytes": 281452,
+        "sha256": "b6448e3266eb7fb41b1e88cf8036bf2b339091ec4a06e01c7c7f2324a39cdc39"
+      }
+    },
+    {
+      "table": "coordination_combined_evidence",
+      "path": "events_006_2510318c478e026c_0300_coordination_combined_evidence.parquet",
+      "rows": 5009,
+      "fingerprint": {
+        "bytes": 542107,
+        "sha256": "f47ad91454662ac515a86f21b673dca9d09c60154d0fb18ed7f37b4bc9920586"
+      }
+    },
+    {
+      "table": "coordination_combined_evidence",
+      "path": "events_006_2510318c478e026c_0900_coordination_combined_evidence.parquet",
+      "rows": 8140,
+      "fingerprint": {
+        "bytes": 853895,
+        "sha256": "56a1c8b0ee63da24c3ebe9ae378bde22e08124fbbb9c4d15635631ade0112531"
+      }
+    },
+    {
+      "table": "coordination_combined_edges",
+      "path": "events_006_2510318c478e026c_0010_coordination_combined_edges.parquet",
+      "rows": 35,
+      "fingerprint": {
+        "bytes": 9439,
+        "sha256": "718025edd38b62cf43dd6acb1ef0ced0d37e4a966e52a422039290a9e50592d8"
+      }
+    },
+    {
+      "table": "coordination_combined_edges",
+      "path": "events_006_2510318c478e026c_0030_coordination_combined_edges.parquet",
+      "rows": 106,
+      "fingerprint": {
+        "bytes": 14019,
+        "sha256": "c4c6c1a5c4abe5f3cdb3257489bf44d06f5ebd58a09746256382468457ae4c89"
+      }
+    },
+    {
+      "table": "coordination_combined_edges",
+      "path": "events_006_2510318c478e026c_0060_coordination_combined_edges.parquet",
+      "rows": 179,
+      "fingerprint": {
+        "bytes": 18535,
+        "sha256": "c25feb069351d255bd355459f42178297fcfea47f35f58be88b9915d44ddc0d3"
+      }
+    },
+    {
+      "table": "coordination_combined_edges",
+      "path": "events_006_2510318c478e026c_0300_coordination_combined_edges.parquet",
+      "rows": 776,
+      "fingerprint": {
+        "bytes": 52541,
+        "sha256": "12c3ea161f507b67120769b81f6f14a9cff1c894c0bcc5d4004b4e6b91c81279"
+      }
+    },
+    {
+      "table": "coordination_combined_edges",
+      "path": "events_006_2510318c478e026c_0900_coordination_combined_edges.parquet",
+      "rows": 1953,
+      "fingerprint": {
+        "bytes": 112055,
+        "sha256": "1c02535965327eb9ebb37b7dceeab20c48a82c1b86fe943e5af1f3a0eb317540"
+      }
+    },
+    {
+      "table": "similarity",
+      "path": "events_006_2510318c478e026c_similarity.parquet",
+      "rows": 30,
+      "fingerprint": {
+        "bytes": 3910,
+        "sha256": "9de6fdbd1717e4aea153ec4ed5dd76e803ad92043f98d57677426a925f50a9d6"
+      }
+    }
+  ]
+}
