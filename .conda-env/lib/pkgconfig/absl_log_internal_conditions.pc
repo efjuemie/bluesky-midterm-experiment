@@ -1,0 +1,12 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=${prefix}
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: absl_log_internal_conditions
+Description: Abseil log_internal_conditions library
+URL: https://abseil.io/
+Version: 20260817
+Requires: absl_base = 20260817, absl_config = 20260817, absl_core_headers = 20260817, absl_log_internal_voidify = 20260817
+Libs: -L${libdir}  -labsl_log_internal_conditions 
+Cflags: -I${includedir} -Wno-float-conversion -Wno-implicit-float-conversion -Wno-implicit-int-float-conversion -Wno-unknown-warning-option -Wno-unused-command-line-argument -DNOMINMAX

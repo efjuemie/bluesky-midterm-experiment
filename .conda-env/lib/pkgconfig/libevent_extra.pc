@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: libevent_extra
+Description: libevent_extra
+Version: 2.1.13
+Requires:
+Conflicts:
+Libs: -L${libdir} -levent_extra
+Libs.private: 
+Cflags: -I${includedir}
+

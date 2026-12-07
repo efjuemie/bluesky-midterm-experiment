@@ -1,0 +1,11 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: UTF8 Range
+Description: Google's UTF8 Library
+Version: 1.0
+Requires: absl_strings
+Libs: -L${libdir} -lutf8_validity -lutf8_range 
+Cflags: -I${includedir}

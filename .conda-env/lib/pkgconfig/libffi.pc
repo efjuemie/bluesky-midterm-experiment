@@ -1,0 +1,11 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+toolexeclibdir=${libdir}
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: libffi
+Description: Library supporting Foreign Function Interfaces
+Version: 3.7.0
+Libs: -L${toolexeclibdir} -lffi
+Cflags: -I${includedir}

@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: libevent_openssl
+Description: libevent_openssl adds openssl-based TLS support to libevent
+Version: 2.1.13
+Requires: libevent
+Conflicts:
+Libs: -L${libdir} -levent_openssl
+Libs.private:   -L/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib/libssl.dylib -L/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib/libcrypto.dylib
+Cflags: -I${includedir} 
+

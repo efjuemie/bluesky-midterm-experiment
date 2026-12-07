@@ -1,0 +1,12 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=${prefix}
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: absl_random_internal_nonsecure_base
+Description: Abseil random_internal_nonsecure_base library
+URL: https://abseil.io/
+Version: 20260817
+Requires: absl_config = 20260817, absl_inlined_vector = 20260817, absl_random_internal_entropy_pool = 20260817, absl_random_internal_salted_seed_seq = 20260817, absl_random_internal_seed_material = 20260817, absl_type_traits = 20260817
+Libs: -L${libdir}  
+Cflags: -I${includedir} -Wno-float-conversion -Wno-implicit-float-conversion -Wno-implicit-int-float-conversion -Wno-unknown-warning-option -Wno-unused-command-line-argument -DNOMINMAX

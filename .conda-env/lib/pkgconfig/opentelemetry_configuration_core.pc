@@ -1,0 +1,15 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenTelemetry SDK - Configuration Core
+Description: Programmatic configuration model, registry, and SDK builder.
+Requires: opentelemetry_api opentelemetry_common opentelemetry_resources
+Version: 1.30.0
+
+Libs: -L${libdir} -lopentelemetry_configuration_core
+Cflags: -I${includedir} 

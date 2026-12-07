@@ -1,0 +1,9 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: SLEEF
+Description: SIMD Library for Evaluating Elementary Functions, vectorized libm and DFT
+Version: 3.9.0
+Cflags: -I${includedir}
+Libs: -L${libdir} -lsleef

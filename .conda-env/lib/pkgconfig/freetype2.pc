@@ -1,0 +1,13 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib
+includedir=/Users/efjuemie/Documents/mid-term experiment/.conda-env/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.7.20
+Requires: 
+Libs: -L/Users/efjuemie/Documents/mid-term experiment/.conda-env/lib -lfreetype
+Libs.private: 
+Cflags: -I${includedir}/freetype2

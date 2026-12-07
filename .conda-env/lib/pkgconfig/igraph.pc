@@ -1,0 +1,13 @@
+prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+exec_prefix=/Users/efjuemie/Documents/mid-term experiment/.conda-env
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libigraph
+Description: A library for creating and manipulating graphs
+Version: 1.0.1
+URL: https://igraph.org
+Libs: -L${libdir} -ligraph
+Libs.private:  -lc++ -lgmp -lblas -lglpk -llapack -larpack -lomp
+Requires.private:  libxml-2.0
+Cflags: -I${includedir}/igraph

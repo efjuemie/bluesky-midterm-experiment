@@ -1,0 +1,15 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenTelemetry SDK - Configuration Logs Builders
+Description: Default logs SDK component builders for programmatic configuration.
+Requires: opentelemetry_logs opentelemetry_configuration_core
+Version: 1.30.0
+
+Libs: -L${libdir} -lopentelemetry_configuration_logs_builders
+Cflags: -I${includedir} 

@@ -1,0 +1,15 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenTelemetry SDK - Instrumentation Scope
+Description: Instrumentation Scope components for the OpenTelemetry SDK, a library for exporting telemetry.
+Requires: opentelemetry_common
+Version: 1.30.0
+
+Libs: -L${libdir} -lopentelemetry_instrumentation_scope
+Cflags: -I${includedir} 

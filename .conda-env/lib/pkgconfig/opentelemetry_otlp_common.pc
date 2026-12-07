@@ -1,0 +1,15 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenTelemetry OTLP - Common
+Description: Common environment variable reading for OTLP exporters.
+Requires: opentelemetry_common
+Version: 1.30.0
+
+Libs: -L${libdir} -lopentelemetry_otlp_common
+Cflags: -I${includedir} 

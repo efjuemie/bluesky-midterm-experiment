@@ -1,0 +1,15 @@
+# Copyright The OpenTelemetry Authors
+# SPDX-License-Identifier: Apache-2.0
+
+prefix=${pcfiledir}/../..
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: OpenTelemetry Extension - HTTP Client CURL
+Description: CURL-based HTTP client used by OTLP HTTP, Zipkin, and Elasticsearch.
+Requires: opentelemetry_common libcurl
+Version: 1.30.0
+
+Libs: -L${libdir} -lopentelemetry_http_client_curl
+Cflags: -I${includedir}  -DENABLE_HTTP_CLIENT_CURL
