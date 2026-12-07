@@ -1,0 +1,17 @@
+# PyTorch 单独按平台安装。此文件不安装 torchvision 或 torchaudio。
+requests==2.34.2
+httpx==0.29.0
+beautifulsoup4==4.15.0
+lxml==6.2.1
+trafilatura==2.4.0
+feedparser==6.0.14
+playwright==1.65.3
+jieba==0.42.1
+regex==2026.12.2
+emoji==2.16.0
+opencc-python-reimplemented==0.1.7
+transformers==5.26.0
+datasets==5.2.0
+accelerate==1.16.0
+sentence-transformers==6.3.0
+bertopic==0.17.4

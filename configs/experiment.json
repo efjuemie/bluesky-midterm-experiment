@@ -1,0 +1,260 @@
+{
+  "seed": 42,
+  "sensitivity_seeds": [
+    7,
+    2026
+  ],
+  "run_mode": "full",
+  "debug_max_rows": 5000,
+  "force_recompute": false,
+  "study_timezone": "America/New_York",
+  "study_start_utc": "2026-10-01T04:00:00Z",
+  "study_end_utc": "2026-11-16T05:00:00Z",
+  "phases": {
+    "选前常态期": [
+      "2026-10-01",
+      "2026-10-24"
+    ],
+    "选前冲刺期": [
+      "2026-10-25",
+      "2026-11-02"
+    ],
+    "选举核心期": [
+      "2026-11-03",
+      "2026-11-05"
+    ],
+    "选后讨论期": [
+      "2026-11-06",
+      "2026-11-15"
+    ]
+  },
+  "raw_posts_path": "data/raw/posts.csv",
+  "post_fields": [
+    "post_uri",
+    "post_cid",
+    "post_url",
+    "text",
+    "created_at_raw",
+    "created_at_utc",
+    "created_at_local",
+    "indexed_at",
+    "time_quality",
+    "query_time_quality",
+    "indexed_delta_seconds",
+    "minute_bucket_utc",
+    "author_did",
+    "author_handle",
+    "author_display_name",
+    "author_created_at",
+    "author_labels_json",
+    "like_count",
+    "reply_count",
+    "repost_count",
+    "quote_count",
+    "langs_json",
+    "hashtags_json",
+    "urls_json",
+    "mentions_json",
+    "alt_texts_json",
+    "is_reply",
+    "reply_parent_uri",
+    "reply_root_uri",
+    "reply_parent_cid",
+    "reply_root_cid",
+    "reply_parent_did",
+    "is_quote",
+    "quote_uri",
+    "quote_author_did",
+    "has_media",
+    "embed_type",
+    "valid",
+    "text_valid",
+    "topic_review_status",
+    "keyword_ids_json",
+    "matched_keywords_json",
+    "keyword_count",
+    "source_count"
+  ],
+  "analysis_scope": "all_study_valid",
+  "text_view_version": "bluesky-v1",
+  "relevance_method": "rules",
+  "relevance_model": "facebook/bart-large-mnli",
+  "relevance_revision": "main",
+  "relevance_min_score": 0.7,
+  "relevance_min_margin": 0.15,
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_revision": "main",
+  "device": "auto",
+  "allow_model_download": true,
+  "embedding_batch_size": 64,
+  "embedding_shard_size": 4096,
+  "inference_batch_size": 32,
+  "inference_shard_size": 2048,
+  "time_windows_seconds": [
+    10,
+    30,
+    60,
+    300,
+    900
+  ],
+  "main_window_seconds": 60,
+  "min_repeat_events": 3,
+  "repeat_sensitivity": [
+    2,
+    5
+  ],
+  "lexical_similarity": 0.85,
+  "lexical_sensitivity": [
+    0.8,
+    0.9
+  ],
+  "semantic_similarity": 0.9,
+  "semantic_sensitivity": [
+    0.85,
+    0.95
+  ],
+  "hashtag_jaccard": 0.8,
+  "hashtag_use_jaccard": false,
+  "account_min_posts": 10,
+  "account_min_posts_sensitivity": [
+    5,
+    20
+  ],
+  "anomaly_top_fraction": 0.05,
+  "anomaly_fraction_sensitivity": [
+    0.01,
+    0.1
+  ],
+  "permutation_n": 999,
+  "permutation_run_mode": "full",
+  "permutation_debug_n": 199,
+  "coordination_min_words": 4,
+  "coordination_min_chars": 20,
+  "coordination_block_size": 512,
+  "community_resolution": 1.0,
+  "community_resolution_sensitivity": [
+    0.5,
+    1.5
+  ],
+  "topic_fit_unique_texts": 50000,
+  "topic_min_cluster_size": 100,
+  "topic_min_samples": 5,
+  "topic_min_df": 2,
+  "topic_use_custom_stopwords": true,
+  "topic_use_technical_stopwords": true,
+  "topic_drop_amp": false,
+  "topic_parameter_sensitivity": false,
+  "topic_coherence": false,
+  "topic_target_nr_topics": null,
+  "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "sentiment_revision": "main",
+  "sentiment_languages": [
+    "en"
+  ],
+  "sentiment_use_vader": true,
+  "sentiment_use_distilbert": false,
+  "sentiment_use_textblob": false,
+  "sentiment_min_confidence": 0.0,
+  "stance_model": "facebook/bart-large-mnli",
+  "stance_revision": "main",
+  "stance_languages": [
+    "en"
+  ],
+  "stance_use_nli_relevance": false,
+  "stance_targets": [
+    "Democratic Party",
+    "Republican Party"
+  ],
+  "stance_aliases": {
+    "Democratic Party": [
+      "Democratic Party",
+      "Democrat",
+      "Democrats"
+    ],
+    "Republican Party": [
+      "Republican Party",
+      "Republican",
+      "Republicans",
+      "GOP"
+    ]
+  },
+  "stance_min_score": 0.7,
+  "stance_min_margin": 0.15,
+  "peak_rolling_minutes": 60,
+  "peak_sensitivity_minutes": 120,
+  "peak_threshold": 3.5,
+  "peak_min_posts": 20,
+  "peak_min_events": 3,
+  "transition_jaccard": 0.3,
+  "transition_sensitivity": [
+    0.2,
+    0.5
+  ],
+  "engagement_bootstrap_n": 499,
+  "stopwords": {
+    "english": "resources/stopwords/english_nltk.txt",
+    "technical": "resources/stopwords/custom_technical.txt",
+    "topic": "resources/stopwords/custom_topic.txt",
+    "protected": "resources/stopwords/protected_terms.txt",
+    "source": "resources/stopwords/source.json"
+  },
+  "coordination_memory_fraction": 0.25,
+  "stance_relevance_min_score": 0.7,
+  "network_top_n": 20,
+  "network_centrality_cap": 3000,
+  "betweenness_sample": 256,
+  "pagerank_alpha": 0.85,
+  "schema_version": 2,
+  "algorithm_version": {
+    "preprocessing": "2",
+    "coordination": "4",
+    "randomization": "2"
+  },
+  "cache_version": 2,
+  "inference_max_tokens": 512,
+  "force_recompute_module": null,
+  "language_detection_enabled": false,
+  "language_model_path": null,
+  "language_min_chars": 24,
+  "language_min_confidence": 0.7,
+  "time_scope_sensitivity": true,
+  "permutation_composite_enabled": false,
+  "independent_holdout_enabled": false,
+  "holdout_discovery_start_local": "2026-10-01",
+  "holdout_discovery_end_local": "2026-11-02",
+  "holdout_validation_start_local": "2026-11-03",
+  "holdout_validation_end_local": "2026-11-15",
+  "coordination_partition_size": 50000,
+  "sentiment_benchmark_path": null,
+  "sentiment_benchmark_label_map": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive",
+    "negative": "negative",
+    "neutral": "neutral",
+    "positive": "positive"
+  },
+  "stance_benchmark_path": null,
+  "stance_benchmark_label_map": {
+    "FAVOR": "support",
+    "AGAINST": "oppose",
+    "NONE": "unclear",
+    "support": "support",
+    "oppose": "oppose",
+    "unclear": "unclear"
+  },
+  "stance_hypotheses": {
+    "support": "The author expresses support for {target}.",
+    "oppose": "The author expresses opposition to {target}.",
+    "unclear": "The text discusses {target} without expressing a clear position."
+  },
+  "peak_zero_mad_min_increase": 10.0,
+  "community_transition_min_overlap": 2,
+  "coordination_pair_buckets": 64,
+  "memory_min_intervals": 20,
+  "account_entropy_min_posts": 5,
+  "feature_missing_limit": 0.95,
+  "feature_correlation_limit": 0.98,
+  "sentiment_benchmark_run": false,
+  "stance_benchmark_run": false
+}

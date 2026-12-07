@@ -1,0 +1,31 @@
+name: bluesky-opinionlab
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - ipykernel
+  - tqdm
+  - openpyxl
+  - pyarrow
+  - gensim
+  - umap-learn
+  - hdbscan
+  - networkx
+  - python-igraph
+  - leidenalg
+  - pyvis
+  - polars
+  - duckdb
+  - statsmodels
+  - seaborn
+  - nbformat
+  - nbconvert
+  - ipywidgets

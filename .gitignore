@@ -1,0 +1,23 @@
+# 本机环境与临时文件
+.conda-env/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+# 原始与中间数据、模型及可能含原始数据的输出
+data/raw/
+data/processed/
+data/cache/
+outputs/models/
+outputs/raw/
+outputs/**/*raw*
+
+# 可追溯案例证据仅留本地
+outputs/**/case_evidence.csv
+outputs/debug/
+
+# 本地实验结果与系统文件
+.DS_Store
+outputs/
+report/results_index.md
