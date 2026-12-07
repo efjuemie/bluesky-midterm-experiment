@@ -1,0 +1,36 @@
+{
+    "arch": null,
+    "build": "py311hd8ed1ab_0",
+    "build_number": 0,
+    "build_string": "py311hd8ed1ab_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11,<3.12.0a0",
+        "python_abi * *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/cpython-3.11.18-py311hd8ed1ab_0",
+    "files": [],
+    "fn": "cpython-3.11.18-py311hd8ed1ab_0.conda",
+    "license": "Python-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/cpython-3.11.18-py311hd8ed1ab_0",
+        "type": 1
+    },
+    "md5": "d85bc1f0651fab6fb5f288b14731f954",
+    "name": "cpython",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/cpython-3.11.18-py311hd8ed1ab_0.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "4078e79458e5098a46c7472505ab6d5eea047613046710930c518ce693b91212",
+    "size": 49161,
+    "subdir": "noarch",
+    "timestamp": 1793014358,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/cpython-3.11.18-py311hd8ed1ab_0.conda",
+    "version": "3.11.18"
+}

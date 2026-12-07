@@ -1,0 +1,1058 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/mistune-3.4.0-pyh5ded981_0",
+    "files": [
+        "etc/conda/test-files/mistune/1/pyproject.toml",
+        "etc/conda/test-files/mistune/1/tests/__init__.py",
+        "etc/conda/test-files/mistune/1/tests/fixtures/__init__.py",
+        "etc/conda/test-files/mistune/1/tests/fixtures/abbr.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/cli.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/commonmark.json",
+        "etc/conda/test-files/mistune/1/tests/fixtures/def_list.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/fenced_admonition.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/fenced_figure.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/fenced_image.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/fenced_toc.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/fix-commonmark.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/footnotes.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/hook_toc.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/include/hello.md",
+        "etc/conda/test-files/mistune/1/tests/fixtures/include/hello.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/include/text.html",
+        "etc/conda/test-files/mistune/1/tests/fixtures/include/text.md",
+        "etc/conda/test-files/mistune/1/tests/fixtures/insert.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/mark.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/math.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/renderer_markdown.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/renderer_rst.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/rst_admonition.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/rst_toc.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/ruby.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/spoiler.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/strikethrough.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/subscript.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/superscript.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/table.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/task_lists.txt",
+        "etc/conda/test-files/mistune/1/tests/fixtures/url.txt",
+        "etc/conda/test-files/mistune/1/tests/perf_utils.py",
+        "etc/conda/test-files/mistune/1/tests/test_cli.py",
+        "etc/conda/test-files/mistune/1/tests/test_commonmark.py",
+        "etc/conda/test-files/mistune/1/tests/test_def_list.py",
+        "etc/conda/test-files/mistune/1/tests/test_directives.py",
+        "etc/conda/test-files/mistune/1/tests/test_hooks.py",
+        "etc/conda/test-files/mistune/1/tests/test_inline_limits.py",
+        "etc/conda/test-files/mistune/1/tests/test_misc.py",
+        "etc/conda/test-files/mistune/1/tests/test_plugins.py",
+        "etc/conda/test-files/mistune/1/tests/test_renderers.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_edge_cases.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_footnotes.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_formatting.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_image.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_include.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_inline.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_math.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_ref_links.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_toc.py",
+        "etc/conda/test-files/mistune/1/tests/test_security_urls.py",
+        "etc/conda/test-files/mistune/1/tests/test_syntax.py",
+        "lib/python3.11/site-packages/mistune/__init__.py",
+        "lib/python3.11/site-packages/mistune/__main__.py",
+        "lib/python3.11/site-packages/mistune/_inline/__init__.py",
+        "lib/python3.11/site-packages/mistune/_inline/delimiters.py",
+        "lib/python3.11/site-packages/mistune/_inline/emphasis.py",
+        "lib/python3.11/site-packages/mistune/_inline/links.py",
+        "lib/python3.11/site-packages/mistune/block_parser.py",
+        "lib/python3.11/site-packages/mistune/core.py",
+        "lib/python3.11/site-packages/mistune/directives/__init__.py",
+        "lib/python3.11/site-packages/mistune/directives/_base.py",
+        "lib/python3.11/site-packages/mistune/directives/_fenced.py",
+        "lib/python3.11/site-packages/mistune/directives/_rst.py",
+        "lib/python3.11/site-packages/mistune/directives/admonition.py",
+        "lib/python3.11/site-packages/mistune/directives/image.py",
+        "lib/python3.11/site-packages/mistune/directives/include.py",
+        "lib/python3.11/site-packages/mistune/directives/toc.py",
+        "lib/python3.11/site-packages/mistune/helpers.py",
+        "lib/python3.11/site-packages/mistune/inline_parser.py",
+        "lib/python3.11/site-packages/mistune/list_parser.py",
+        "lib/python3.11/site-packages/mistune/markdown.py",
+        "lib/python3.11/site-packages/mistune/plugins/__init__.py",
+        "lib/python3.11/site-packages/mistune/plugins/abbr.py",
+        "lib/python3.11/site-packages/mistune/plugins/def_list.py",
+        "lib/python3.11/site-packages/mistune/plugins/footnotes.py",
+        "lib/python3.11/site-packages/mistune/plugins/formatting.py",
+        "lib/python3.11/site-packages/mistune/plugins/math.py",
+        "lib/python3.11/site-packages/mistune/plugins/ruby.py",
+        "lib/python3.11/site-packages/mistune/plugins/speedup.py",
+        "lib/python3.11/site-packages/mistune/plugins/spoiler.py",
+        "lib/python3.11/site-packages/mistune/plugins/table.py",
+        "lib/python3.11/site-packages/mistune/plugins/task_lists.py",
+        "lib/python3.11/site-packages/mistune/plugins/url.py",
+        "lib/python3.11/site-packages/mistune/py.typed",
+        "lib/python3.11/site-packages/mistune/renderers/__init__.py",
+        "lib/python3.11/site-packages/mistune/renderers/_list.py",
+        "lib/python3.11/site-packages/mistune/renderers/html.py",
+        "lib/python3.11/site-packages/mistune/renderers/markdown.py",
+        "lib/python3.11/site-packages/mistune/renderers/rst.py",
+        "lib/python3.11/site-packages/mistune/toc.py",
+        "lib/python3.11/site-packages/mistune/util.py",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/mistune-3.4.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/mistune/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/_inline/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/_inline/__pycache__/delimiters.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/_inline/__pycache__/emphasis.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/_inline/__pycache__/links.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/block_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/core.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/_base.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/_fenced.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/_rst.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/admonition.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/image.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/include.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/directives/__pycache__/toc.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/helpers.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/inline_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/list_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/markdown.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/abbr.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/def_list.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/footnotes.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/formatting.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/math.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/ruby.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/speedup.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/spoiler.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/table.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/task_lists.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/plugins/__pycache__/url.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/renderers/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/renderers/__pycache__/_list.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/renderers/__pycache__/html.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/renderers/__pycache__/markdown.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/renderers/__pycache__/rst.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/toc.cpython-311.pyc",
+        "lib/python3.11/site-packages/mistune/__pycache__/util.cpython-311.pyc",
+        "bin/mistune"
+    ],
+    "fn": "mistune-3.4.0-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/mistune-3.4.0-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "9f6bfe0b839624745c75bd2b01b2f8b1",
+    "name": "mistune",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/mistune-3.4.0-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/mistune/1/pyproject.toml",
+                "path_type": "hardlink",
+                "sha256": "2385bd4218e4de9f9056fc601ee3c8a97faf0e5e1285a697f1af1d0bcca81e99",
+                "sha256_in_prefix": "2385bd4218e4de9f9056fc601ee3c8a97faf0e5e1285a697f1af1d0bcca81e99",
+                "size_in_bytes": 2461
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "2bac4a6e1571f59237d4ce7949223ce7eb94e72781c39bbd655222e918fb54b1",
+                "sha256_in_prefix": "2bac4a6e1571f59237d4ce7949223ce7eb94e72781c39bbd655222e918fb54b1",
+                "size_in_bytes": 1145
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "04b050212aaedb75c58a4515684106d4a881561c7a42d81fb79cac3d18319765",
+                "sha256_in_prefix": "04b050212aaedb75c58a4515684106d4a881561c7a42d81fb79cac3d18319765",
+                "size_in_bytes": 1536
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/abbr.txt",
+                "path_type": "hardlink",
+                "sha256": "0d5f9c949708db1c383fdfba5a8151b51dbe33018df929cede11b62af2524839",
+                "sha256_in_prefix": "0d5f9c949708db1c383fdfba5a8151b51dbe33018df929cede11b62af2524839",
+                "size_in_bytes": 3913
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/cli.txt",
+                "path_type": "hardlink",
+                "sha256": "57252b7670f118fb1c8c8b0c5025f6e47e56cd88c2f337153cb45c8046f46085",
+                "sha256_in_prefix": "57252b7670f118fb1c8c8b0c5025f6e47e56cd88c2f337153cb45c8046f46085",
+                "size_in_bytes": 376
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/commonmark.json",
+                "path_type": "hardlink",
+                "sha256": "c4d08b845e375a4fa1ec476ffd4336a6b3a8e2c7b8b590a5722fc8af2c8b1874",
+                "sha256_in_prefix": "c4d08b845e375a4fa1ec476ffd4336a6b3a8e2c7b8b590a5722fc8af2c8b1874",
+                "size_in_bytes": 140406
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/def_list.txt",
+                "path_type": "hardlink",
+                "sha256": "29da5efb2d7f87b13b2e638e8085c6eb513645b6981e19ea7dd94e6db66c65e3",
+                "sha256_in_prefix": "29da5efb2d7f87b13b2e638e8085c6eb513645b6981e19ea7dd94e6db66c65e3",
+                "size_in_bytes": 3591
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/fenced_admonition.txt",
+                "path_type": "hardlink",
+                "sha256": "7f88ba78709b589ddaac2f85da0f1902b7e3955f0eac5f6045bd27643657ea56",
+                "sha256_in_prefix": "7f88ba78709b589ddaac2f85da0f1902b7e3955f0eac5f6045bd27643657ea56",
+                "size_in_bytes": 2522
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/fenced_figure.txt",
+                "path_type": "hardlink",
+                "sha256": "83c3d636e8d4f0dd5a767045cf38877fd3c6c03a20c351f06c50e30ae7f30cda",
+                "sha256_in_prefix": "83c3d636e8d4f0dd5a767045cf38877fd3c6c03a20c351f06c50e30ae7f30cda",
+                "size_in_bytes": 3481
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/fenced_image.txt",
+                "path_type": "hardlink",
+                "sha256": "fa7ede5a90b718aaeb46af7f5a4d98a0e17cec0411355f460a166356020e6780",
+                "sha256_in_prefix": "fa7ede5a90b718aaeb46af7f5a4d98a0e17cec0411355f460a166356020e6780",
+                "size_in_bytes": 2343
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/fenced_toc.txt",
+                "path_type": "hardlink",
+                "sha256": "6e5c2e722090cfa411a7f690a2f2322d0126baee8d804dd374a6c3738e9131f1",
+                "sha256_in_prefix": "6e5c2e722090cfa411a7f690a2f2322d0126baee8d804dd374a6c3738e9131f1",
+                "size_in_bytes": 3803
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/fix-commonmark.txt",
+                "path_type": "hardlink",
+                "sha256": "0d4bac29c50b5710f00cc94a00b5cfd117475b6cfc7045f76979a76b90ec4e0a",
+                "sha256_in_prefix": "0d4bac29c50b5710f00cc94a00b5cfd117475b6cfc7045f76979a76b90ec4e0a",
+                "size_in_bytes": 2728
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/footnotes.txt",
+                "path_type": "hardlink",
+                "sha256": "a93adb82a46d3f9f50d42f8b30ffd7ae20b4f7a2a2811dbfc0271f19c1986d43",
+                "sha256_in_prefix": "a93adb82a46d3f9f50d42f8b30ffd7ae20b4f7a2a2811dbfc0271f19c1986d43",
+                "size_in_bytes": 4322
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/hook_toc.txt",
+                "path_type": "hardlink",
+                "sha256": "bb951fceca8be66eaacfca9753e40ba8accbd94efb93e25cac907324d02a9498",
+                "sha256_in_prefix": "bb951fceca8be66eaacfca9753e40ba8accbd94efb93e25cac907324d02a9498",
+                "size_in_bytes": 2000
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/include/hello.md",
+                "path_type": "hardlink",
+                "sha256": "389aaf8f17da55ef35fedf530bc70cd1287042f6410ec94c2b44c1b22c36e60a",
+                "sha256_in_prefix": "389aaf8f17da55ef35fedf530bc70cd1287042f6410ec94c2b44c1b22c36e60a",
+                "size_in_bytes": 8
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/include/hello.txt",
+                "path_type": "hardlink",
+                "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+                "sha256_in_prefix": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/include/text.html",
+                "path_type": "hardlink",
+                "sha256": "bac2f8a2e3937f8923da8e560248d2a52867b502fbda531ba73f1d066b35d2ba",
+                "sha256_in_prefix": "bac2f8a2e3937f8923da8e560248d2a52867b502fbda531ba73f1d066b35d2ba",
+                "size_in_bytes": 24
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/include/text.md",
+                "path_type": "hardlink",
+                "sha256": "3ffb497b2829ca6333bc6eb4e7d2959aa7baeaa44180225a4820e0051ae7ef75",
+                "sha256_in_prefix": "3ffb497b2829ca6333bc6eb4e7d2959aa7baeaa44180225a4820e0051ae7ef75",
+                "size_in_bytes": 163
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/insert.txt",
+                "path_type": "hardlink",
+                "sha256": "de7b89a58c2cbd2d4948c10b8c599fd7500b3ae6734d271a35ff2cf2854b1572",
+                "sha256_in_prefix": "de7b89a58c2cbd2d4948c10b8c599fd7500b3ae6734d271a35ff2cf2854b1572",
+                "size_in_bytes": 1165
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/mark.txt",
+                "path_type": "hardlink",
+                "sha256": "6b5c232cf89f61097ae6d032865a99bdcd9f65e3ef99517d9423b2da0aa983d0",
+                "sha256_in_prefix": "6b5c232cf89f61097ae6d032865a99bdcd9f65e3ef99517d9423b2da0aa983d0",
+                "size_in_bytes": 1138
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/math.txt",
+                "path_type": "hardlink",
+                "sha256": "bb67a32acbaecb39577e795fe4d24c624150c7394bd481a5bf29b9e5af710e9c",
+                "sha256_in_prefix": "bb67a32acbaecb39577e795fe4d24c624150c7394bd481a5bf29b9e5af710e9c",
+                "size_in_bytes": 2681
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/renderer_markdown.txt",
+                "path_type": "hardlink",
+                "sha256": "b982e18be294de117c318a392b043cd8547995b0c1a6fc7ff0e8f72c353ce08c",
+                "sha256_in_prefix": "b982e18be294de117c318a392b043cd8547995b0c1a6fc7ff0e8f72c353ce08c",
+                "size_in_bytes": 3573
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/renderer_rst.txt",
+                "path_type": "hardlink",
+                "sha256": "111f65daa41677a5f442f6d5137eb70d9d006d54221b8d6d89bafbf7c7ea497c",
+                "sha256_in_prefix": "111f65daa41677a5f442f6d5137eb70d9d006d54221b8d6d89bafbf7c7ea497c",
+                "size_in_bytes": 3172
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/rst_admonition.txt",
+                "path_type": "hardlink",
+                "sha256": "821676f07a4e595c51c84da87edc592e22e8bbed6241e070040d87a4de7c5d7e",
+                "sha256_in_prefix": "821676f07a4e595c51c84da87edc592e22e8bbed6241e070040d87a4de7c5d7e",
+                "size_in_bytes": 848
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/rst_toc.txt",
+                "path_type": "hardlink",
+                "sha256": "81f54ba03ba750a625ba3a18cc84e548ac2b96ccf818a54e01da2045721c5177",
+                "sha256_in_prefix": "81f54ba03ba750a625ba3a18cc84e548ac2b96ccf818a54e01da2045721c5177",
+                "size_in_bytes": 3790
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/ruby.txt",
+                "path_type": "hardlink",
+                "sha256": "1f7cad5ee3fc8ddcc6eb50c0949cdb3d4ebf9cf83d6f1337c3b51cad4e0f777b",
+                "sha256_in_prefix": "1f7cad5ee3fc8ddcc6eb50c0949cdb3d4ebf9cf83d6f1337c3b51cad4e0f777b",
+                "size_in_bytes": 1805
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/spoiler.txt",
+                "path_type": "hardlink",
+                "sha256": "18ef06cf7f2660749da69743fd4a244564366a2a41009cde646ecc4efe90020e",
+                "sha256_in_prefix": "18ef06cf7f2660749da69743fd4a244564366a2a41009cde646ecc4efe90020e",
+                "size_in_bytes": 1429
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/strikethrough.txt",
+                "path_type": "hardlink",
+                "sha256": "fee85a2207da74bdcf437c2c58804b009b657b4dfd505989fdbee46f78feac07",
+                "sha256_in_prefix": "fee85a2207da74bdcf437c2c58804b009b657b4dfd505989fdbee46f78feac07",
+                "size_in_bytes": 886
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/subscript.txt",
+                "path_type": "hardlink",
+                "sha256": "61fd94b4718edbbfaa782533f659f4f193585fb09e61761a662cd313906932b8",
+                "sha256_in_prefix": "61fd94b4718edbbfaa782533f659f4f193585fb09e61761a662cd313906932b8",
+                "size_in_bytes": 521
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/superscript.txt",
+                "path_type": "hardlink",
+                "sha256": "658ac752d95d74e6e97e7daceba6f48ef279dc6f1389a878610bc608e82f34b3",
+                "sha256_in_prefix": "658ac752d95d74e6e97e7daceba6f48ef279dc6f1389a878610bc608e82f34b3",
+                "size_in_bytes": 523
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/table.txt",
+                "path_type": "hardlink",
+                "sha256": "20ed40b289975c1f386ac79bb3f22fcc6ccbd8b60b87018d3f25f7c7bdf0f3ff",
+                "sha256_in_prefix": "20ed40b289975c1f386ac79bb3f22fcc6ccbd8b60b87018d3f25f7c7bdf0f3ff",
+                "size_in_bytes": 5822
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/task_lists.txt",
+                "path_type": "hardlink",
+                "sha256": "6f65037c8914e0ec4fd07008392cf99357722f1e8820fbef2197aaef5ba97bab",
+                "sha256_in_prefix": "6f65037c8914e0ec4fd07008392cf99357722f1e8820fbef2197aaef5ba97bab",
+                "size_in_bytes": 4190
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/fixtures/url.txt",
+                "path_type": "hardlink",
+                "sha256": "441ea5e1e27f6edcd52b51f8c20ca1eee8b76d4adcc3b2fcdd419448c528ef21",
+                "sha256_in_prefix": "441ea5e1e27f6edcd52b51f8c20ca1eee8b76d4adcc3b2fcdd419448c528ef21",
+                "size_in_bytes": 530
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/perf_utils.py",
+                "path_type": "hardlink",
+                "sha256": "01492a5c7bc5f80410342cd631fa6d3f4e6e097a15751e187d2f6d1b421f4b89",
+                "sha256_in_prefix": "01492a5c7bc5f80410342cd631fa6d3f4e6e097a15751e187d2f6d1b421f4b89",
+                "size_in_bytes": 1278
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_cli.py",
+                "path_type": "hardlink",
+                "sha256": "ca92e47ddf79a6497b9d559723da48b7588de85f06a380d8b16f3cde3ce18edd",
+                "sha256_in_prefix": "ca92e47ddf79a6497b9d559723da48b7588de85f06a380d8b16f3cde3ce18edd",
+                "size_in_bytes": 565
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_commonmark.py",
+                "path_type": "hardlink",
+                "sha256": "450b10f82c143049ccc9505970dbe6e7642eea57379a84e8084c714940608156",
+                "sha256_in_prefix": "450b10f82c143049ccc9505970dbe6e7642eea57379a84e8084c714940608156",
+                "size_in_bytes": 1319
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_def_list.py",
+                "path_type": "hardlink",
+                "sha256": "93f635175af30d975764f1011ef4eeb8f68775f80f8252db10c41444f146741f",
+                "sha256_in_prefix": "93f635175af30d975764f1011ef4eeb8f68775f80f8252db10c41444f146741f",
+                "size_in_bytes": 2261
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_directives.py",
+                "path_type": "hardlink",
+                "sha256": "75907ca7ec0cbe7ec2e666bb53eaf244792a18ba728a0bd6be0e10ac46472d70",
+                "sha256_in_prefix": "75907ca7ec0cbe7ec2e666bb53eaf244792a18ba728a0bd6be0e10ac46472d70",
+                "size_in_bytes": 4549
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_hooks.py",
+                "path_type": "hardlink",
+                "sha256": "13b58a89f6e5057095c807a316cf9a4b6bcfc0183748a30901cb733417a5afc8",
+                "sha256_in_prefix": "13b58a89f6e5057095c807a316cf9a4b6bcfc0183748a30901cb733417a5afc8",
+                "size_in_bytes": 878
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_inline_limits.py",
+                "path_type": "hardlink",
+                "sha256": "fe0a6871a31a5d43acf8606f105af2b26e29e41b738c40ab64922315fe9f3a0c",
+                "sha256_in_prefix": "fe0a6871a31a5d43acf8606f105af2b26e29e41b738c40ab64922315fe9f3a0c",
+                "size_in_bytes": 8136
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_misc.py",
+                "path_type": "hardlink",
+                "sha256": "2b8ab74fbcee170168602f6b369d54bbf7083396d37fde845c353a134f3dac60",
+                "sha256_in_prefix": "2b8ab74fbcee170168602f6b369d54bbf7083396d37fde845c353a134f3dac60",
+                "size_in_bytes": 20745
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_plugins.py",
+                "path_type": "hardlink",
+                "sha256": "0f6a6b61ce1b7abcbba1c596802650ee7fde4ec2a7a917c7746f2aa49df259b3",
+                "sha256_in_prefix": "0f6a6b61ce1b7abcbba1c596802650ee7fde4ec2a7a917c7746f2aa49df259b3",
+                "size_in_bytes": 3671
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_renderers.py",
+                "path_type": "hardlink",
+                "sha256": "ea1c12a5fb1ac9e1504b65d3bef7f120524516d6ccc039cb083ecef9ad1d8023",
+                "sha256_in_prefix": "ea1c12a5fb1ac9e1504b65d3bef7f120524516d6ccc039cb083ecef9ad1d8023",
+                "size_in_bytes": 16435
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_edge_cases.py",
+                "path_type": "hardlink",
+                "sha256": "0bd8165ad97e5f4c42b1717f07477a36f37cd9c36e07e7f3e06dc5f27ae6a389",
+                "sha256_in_prefix": "0bd8165ad97e5f4c42b1717f07477a36f37cd9c36e07e7f3e06dc5f27ae6a389",
+                "size_in_bytes": 2305
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_footnotes.py",
+                "path_type": "hardlink",
+                "sha256": "790d457821de4913e6b95b7755ab65b4875983c92ce2a9da9bb5bca45919bcfc",
+                "sha256_in_prefix": "790d457821de4913e6b95b7755ab65b4875983c92ce2a9da9bb5bca45919bcfc",
+                "size_in_bytes": 1223
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_formatting.py",
+                "path_type": "hardlink",
+                "sha256": "36bf70026edbe002dabd643cab74ffd12ae454d61b4a6c960aa7c5b3bf2becd1",
+                "sha256_in_prefix": "36bf70026edbe002dabd643cab74ffd12ae454d61b4a6c960aa7c5b3bf2becd1",
+                "size_in_bytes": 1497
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_image.py",
+                "path_type": "hardlink",
+                "sha256": "67d59e3a1fbbef4c71681d3f985e94a7df8095e634da00a39553734f5c5b47f9",
+                "sha256_in_prefix": "67d59e3a1fbbef4c71681d3f985e94a7df8095e634da00a39553734f5c5b47f9",
+                "size_in_bytes": 2195
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_include.py",
+                "path_type": "hardlink",
+                "sha256": "38d77d680d836007b3b427438515e625d1ddfa2d0548d965a10abe9221be1448",
+                "sha256_in_prefix": "38d77d680d836007b3b427438515e625d1ddfa2d0548d965a10abe9221be1448",
+                "size_in_bytes": 2742
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_inline.py",
+                "path_type": "hardlink",
+                "sha256": "5b9f1ae05b0d16da09c08f87259595abfdd45aa8eec9af642fe98bf4f9f4e13e",
+                "sha256_in_prefix": "5b9f1ae05b0d16da09c08f87259595abfdd45aa8eec9af642fe98bf4f9f4e13e",
+                "size_in_bytes": 4157
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_math.py",
+                "path_type": "hardlink",
+                "sha256": "4fea7341b3ba7dd8a39f9cc378f122b76dbf25a419b994e78f4a7c2f75cdbb9b",
+                "sha256_in_prefix": "4fea7341b3ba7dd8a39f9cc378f122b76dbf25a419b994e78f4a7c2f75cdbb9b",
+                "size_in_bytes": 1136
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_ref_links.py",
+                "path_type": "hardlink",
+                "sha256": "76b1ee9d736ebf3a369dcf5d6e0c0e33d18d549abe01ea192cf7e096242a35a2",
+                "sha256_in_prefix": "76b1ee9d736ebf3a369dcf5d6e0c0e33d18d549abe01ea192cf7e096242a35a2",
+                "size_in_bytes": 448
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_toc.py",
+                "path_type": "hardlink",
+                "sha256": "0b387ca55f3616680720b805dfd73d016d7fbcf1ce9391f19543b7ec85fd36ea",
+                "sha256_in_prefix": "0b387ca55f3616680720b805dfd73d016d7fbcf1ce9391f19543b7ec85fd36ea",
+                "size_in_bytes": 3288
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_security_urls.py",
+                "path_type": "hardlink",
+                "sha256": "396ab9f99742b1733e388ce40f61cc1f27cca864ee71cd0a892dce635a23daf8",
+                "sha256_in_prefix": "396ab9f99742b1733e388ce40f61cc1f27cca864ee71cd0a892dce635a23daf8",
+                "size_in_bytes": 3056
+            },
+            {
+                "_path": "etc/conda/test-files/mistune/1/tests/test_syntax.py",
+                "path_type": "hardlink",
+                "sha256": "6f2cc5d15bcc38b623ad5a7b0224c3ee3ee3731cd3e8910e057d0d8dc8dae18b",
+                "sha256_in_prefix": "6f2cc5d15bcc38b623ad5a7b0224c3ee3ee3731cd3e8910e057d0d8dc8dae18b",
+                "size_in_bytes": 294
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5db98b27cc587a67ed4c31f2cd2654215662a132cfcfa818d86338295a2e6d95",
+                "sha256_in_prefix": "5db98b27cc587a67ed4c31f2cd2654215662a132cfcfa818d86338295a2e6d95",
+                "size_in_bytes": 3439
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "f49b752ce8dfe0056ab7a178892cc46439ea39b44d906d9f33570f2cd83800a4",
+                "sha256_in_prefix": "f49b752ce8dfe0056ab7a178892cc46439ea39b44d906d9f33570f2cd83800a4",
+                "size_in_bytes": 3375
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "dd42de423d705210638fb2ae17f947f9f6f45db0aa8db45b05bf741ae2f5850e",
+                "sha256_in_prefix": "dd42de423d705210638fb2ae17f947f9f6f45db0aa8db45b05bf741ae2f5850e",
+                "size_in_bytes": 52
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/delimiters.py",
+                "path_type": "hardlink",
+                "sha256": "f71b5ee946f173419894ac442ba4c5553ee7057ada500366c3de524683d3aaa4",
+                "sha256_in_prefix": "f71b5ee946f173419894ac442ba4c5553ee7057ada500366c3de524683d3aaa4",
+                "size_in_bytes": 2591
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/emphasis.py",
+                "path_type": "hardlink",
+                "sha256": "88af1e692af1298ee03de434f0c6aaf063c272971812411c3cfe89e7f9f7c843",
+                "sha256_in_prefix": "88af1e692af1298ee03de434f0c6aaf063c272971812411c3cfe89e7f9f7c843",
+                "size_in_bytes": 14986
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/links.py",
+                "path_type": "hardlink",
+                "sha256": "173dbf8b72e920b43feb4bc9a9c473c96ff45d7b09c365ba256ef9e1c25419c1",
+                "sha256_in_prefix": "173dbf8b72e920b43feb4bc9a9c473c96ff45d7b09c365ba256ef9e1c25419c1",
+                "size_in_bytes": 5164
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/block_parser.py",
+                "path_type": "hardlink",
+                "sha256": "7fa30e6609222d99aed4d3fff747f1a25bf90b092e750185c1dbff883b1e2dee",
+                "sha256_in_prefix": "7fa30e6609222d99aed4d3fff747f1a25bf90b092e750185c1dbff883b1e2dee",
+                "size_in_bytes": 20598
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/core.py",
+                "path_type": "hardlink",
+                "sha256": "45fc6d430321d8f7cef850b01a986c88ac28f7aa45e622e1bac2831f340b0b11",
+                "sha256_in_prefix": "45fc6d430321d8f7cef850b01a986c88ac28f7aa45e622e1bac2831f340b0b11",
+                "size_in_bytes": 9150
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a93eed8287b31f6f19417b9f96664d97f3ad377e7592137c534c217c37ae0e4e",
+                "sha256_in_prefix": "a93eed8287b31f6f19417b9f96664d97f3ad377e7592137c534c217c37ae0e4e",
+                "size_in_bytes": 867
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/_base.py",
+                "path_type": "hardlink",
+                "sha256": "e75dd99df9a2201a7ebeffd205249254063357eaa51cd0f70ad04b2625120dfd",
+                "sha256_in_prefix": "e75dd99df9a2201a7ebeffd205249254063357eaa51cd0f70ad04b2625120dfd",
+                "size_in_bytes": 4556
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/_fenced.py",
+                "path_type": "hardlink",
+                "sha256": "47add31449b94bf9dc82fc3a4505cc8b5cc2ed72833370507aa1be1548768c0e",
+                "sha256_in_prefix": "47add31449b94bf9dc82fc3a4505cc8b5cc2ed72833370507aa1be1548768c0e",
+                "size_in_bytes": 4826
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/_rst.py",
+                "path_type": "hardlink",
+                "sha256": "9596e21b46c7bb0f26c8a8b48a4c89a1856297ec13d4ad4a1cbdf4b6ab033bbb",
+                "sha256_in_prefix": "9596e21b46c7bb0f26c8a8b48a4c89a1856297ec13d4ad4a1cbdf4b6ab033bbb",
+                "size_in_bytes": 2203
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/admonition.py",
+                "path_type": "hardlink",
+                "sha256": "4b740ce0b6babf24f4c367a6c19b676e3a3c3d4f8165aacff1edad89e146d460",
+                "sha256_in_prefix": "4b740ce0b6babf24f4c367a6c19b676e3a3c3d4f8165aacff1edad89e146d460",
+                "size_in_bytes": 2261
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/image.py",
+                "path_type": "hardlink",
+                "sha256": "1846927cdf1abb235d8fb8a079926f4a4341cfd73b70093ec2035ad6a10b2645",
+                "sha256_in_prefix": "1846927cdf1abb235d8fb8a079926f4a4341cfd73b70093ec2035ad6a10b2645",
+                "size_in_bytes": 5640
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/include.py",
+                "path_type": "hardlink",
+                "sha256": "3f972e8bfd0a45698fd3a85e98d26c5cda1675fd441d82d2a9c4394527c097fc",
+                "sha256_in_prefix": "3f972e8bfd0a45698fd3a85e98d26c5cda1675fd441d82d2a9c4394527c097fc",
+                "size_in_bytes": 3816
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/toc.py",
+                "path_type": "hardlink",
+                "sha256": "85bbe4d8c71fb7907353ce01e498950969de52ba1cdde4b2eaa530524369960c",
+                "sha256_in_prefix": "85bbe4d8c71fb7907353ce01e498950969de52ba1cdde4b2eaa530524369960c",
+                "size_in_bytes": 4071
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/helpers.py",
+                "path_type": "hardlink",
+                "sha256": "0de3ddc7a03e6053fdc4a3437dc8c22ccb6351b193679d04c74e2baea1841c58",
+                "sha256_in_prefix": "0de3ddc7a03e6053fdc4a3437dc8c22ccb6351b193679d04c74e2baea1841c58",
+                "size_in_bytes": 7551
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/inline_parser.py",
+                "path_type": "hardlink",
+                "sha256": "b28a223d901c881d728a83f9e1e607950bce85fd6dcf8828c2500920b6e368b2",
+                "sha256_in_prefix": "b28a223d901c881d728a83f9e1e607950bce85fd6dcf8828c2500920b6e368b2",
+                "size_in_bytes": 15014
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/list_parser.py",
+                "path_type": "hardlink",
+                "sha256": "69dac96f0aa5ab9064b43469cad66ccd200952c4bedb017992d89d9d1b20c4f9",
+                "sha256_in_prefix": "69dac96f0aa5ab9064b43469cad66ccd200952c4bedb017992d89d9d1b20c4f9",
+                "size_in_bytes": 11676
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/markdown.py",
+                "path_type": "hardlink",
+                "sha256": "7c8e6bfa95d46b281505fab7b0d0e36873393df27929ef9696bec27bf2bc260d",
+                "sha256_in_prefix": "7c8e6bfa95d46b281505fab7b0d0e36873393df27929ef9696bec27bf2bc260d",
+                "size_in_bytes": 4135
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "30628af1adf5ca5b14052f14ab9ba448bb0de3466874ca65e7d048f79515e631",
+                "sha256_in_prefix": "30628af1adf5ca5b14052f14ab9ba448bb0de3466874ca65e7d048f79515e631",
+                "size_in_bytes": 1570
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/abbr.py",
+                "path_type": "hardlink",
+                "sha256": "4ae21650afbc4d0e468a9a97c151517bb9de4802397c983258cb1713da50e964",
+                "sha256_in_prefix": "4ae21650afbc4d0e468a9a97c151517bb9de4802397c983258cb1713da50e964",
+                "size_in_bytes": 4348
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/def_list.py",
+                "path_type": "hardlink",
+                "sha256": "4f789d47094b02eb155b9dc6db2bfeb21df035b3274897766a135d1f397c2599",
+                "sha256_in_prefix": "4f789d47094b02eb155b9dc6db2bfeb21df035b3274897766a135d1f397c2599",
+                "size_in_bytes": 5781
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/footnotes.py",
+                "path_type": "hardlink",
+                "sha256": "db30d529410a594ecc1f823468fb520c8ea8d268c4a874d023716f9a245832de",
+                "sha256_in_prefix": "db30d529410a594ecc1f823468fb520c8ea8d268c4a874d023716f9a245832de",
+                "size_in_bytes": 5447
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/formatting.py",
+                "path_type": "hardlink",
+                "sha256": "ac43398a36b544100157319e25038319117e2068c2f1a414532cca2bfefc1792",
+                "sha256_in_prefix": "ac43398a36b544100157319e25038319117e2068c2f1a414532cca2bfefc1792",
+                "size_in_bytes": 5343
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/math.py",
+                "path_type": "hardlink",
+                "sha256": "f66e8c48bb81823af4b7b04743e0d85211a238210c3d4fd8e87669b1ebcd6568",
+                "sha256_in_prefix": "f66e8c48bb81823af4b7b04743e0d85211a238210c3d4fd8e87669b1ebcd6568",
+                "size_in_bytes": 2872
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/ruby.py",
+                "path_type": "hardlink",
+                "sha256": "33a698abf6c5f0c449b1f7a25e4baa843cbb9a0865a4f1328a502416fd0f7943",
+                "sha256_in_prefix": "33a698abf6c5f0c449b1f7a25e4baa843cbb9a0865a4f1328a502416fd0f7943",
+                "size_in_bytes": 3471
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/speedup.py",
+                "path_type": "hardlink",
+                "sha256": "7d91f85daffbe974722d61eb0a17e936427adc3ac04aed609b7805a1b4cec25e",
+                "sha256_in_prefix": "7d91f85daffbe974722d61eb0a17e936427adc3ac04aed609b7805a1b4cec25e",
+                "size_in_bytes": 402
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/spoiler.py",
+                "path_type": "hardlink",
+                "sha256": "69a7199eb31816dcad9e39edc2e29fe4883e5cd8ae9d5a5e420facee05328abe",
+                "sha256_in_prefix": "69a7199eb31816dcad9e39edc2e29fe4883e5cd8ae9d5a5e420facee05328abe",
+                "size_in_bytes": 3128
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/table.py",
+                "path_type": "hardlink",
+                "sha256": "5a9cdf688a156dff516df943bf51ef4cef7f856c813a12227cdecbbcb0f4764d",
+                "sha256_in_prefix": "5a9cdf688a156dff516df943bf51ef4cef7f856c813a12227cdecbbcb0f4764d",
+                "size_in_bytes": 7568
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/task_lists.py",
+                "path_type": "hardlink",
+                "sha256": "7400f6db8494d044f6a23443bea70fc126b729a109dd1acc9ffb4807aebe758f",
+                "sha256_in_prefix": "7400f6db8494d044f6a23443bea70fc126b729a109dd1acc9ffb4807aebe758f",
+                "size_in_bytes": 2086
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/url.py",
+                "path_type": "hardlink",
+                "sha256": "9b8a7976df3b13abfac6caaf9c38ea6c72f596ca0f7934dbe12902bc3b09c88d",
+                "sha256_in_prefix": "9b8a7976df3b13abfac6caaf9c38ea6c72f596ca0f7934dbe12902bc3b09c88d",
+                "size_in_bytes": 1018
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/py.typed",
+                "path_type": "hardlink",
+                "sha256": "76eadfdc791e9dfa7de4830b629bfe19c0a76ca965c51639d437264d926ab01f",
+                "sha256_in_prefix": "76eadfdc791e9dfa7de4830b629bfe19c0a76ca965c51639d437264d926ab01f",
+                "size_in_bytes": 181
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/_list.py",
+                "path_type": "hardlink",
+                "sha256": "aef3a2e3ac66371693b71d8b06729f310c05dca4d064d8662194a082ed5ff40d",
+                "sha256_in_prefix": "aef3a2e3ac66371693b71d8b06729f310c05dca4d064d8662194a082ed5ff40d",
+                "size_in_bytes": 2485
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/html.py",
+                "path_type": "hardlink",
+                "sha256": "016cc5b95830cc7b7cf0c30010b16763c074ab4b6508c77df8a483bc526d7412",
+                "sha256_in_prefix": "016cc5b95830cc7b7cf0c30010b16763c074ab4b6508c77df8a483bc526d7412",
+                "size_in_bytes": 7165
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/markdown.py",
+                "path_type": "hardlink",
+                "sha256": "79a3e0a9838a7fc97c0485446081a01680e60080951270bb267c1ef92d11a5aa",
+                "sha256_in_prefix": "79a3e0a9838a7fc97c0485446081a01680e60080951270bb267c1ef92d11a5aa",
+                "size_in_bytes": 12595
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/rst.py",
+                "path_type": "hardlink",
+                "sha256": "e09624be516b77634e4ea8050b5ed1c744e711313fcd0a849423f7c22df59ac5",
+                "sha256_in_prefix": "e09624be516b77634e4ea8050b5ed1c744e711313fcd0a849423f7c22df59ac5",
+                "size_in_bytes": 6090
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/toc.py",
+                "path_type": "hardlink",
+                "sha256": "5826e425983d4e065d9c16ba8f1303afa632233ddfd0fed362a7a7bf55ba519c",
+                "sha256_in_prefix": "5826e425983d4e065d9c16ba8f1303afa632233ddfd0fed362a7a7bf55ba519c",
+                "size_in_bytes": 4924
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/util.py",
+                "path_type": "hardlink",
+                "sha256": "ecf09e21569fbfa344df3721558085b553d4bf1e027dbf6ab5038637b751893e",
+                "sha256_in_prefix": "ecf09e21569fbfa344df3721558085b553d4bf1e027dbf6ab5038637b751893e",
+                "size_in_bytes": 2662
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "63032f44fb2cac78a935689a5cd3b1762e6a1db5398b865f3e191fce493a9ed4",
+                "sha256_in_prefix": "63032f44fb2cac78a935689a5cd3b1762e6a1db5398b865f3e191fce493a9ed4",
+                "size_in_bytes": 2117
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "d81e249edc2badd51f0b0a5348dc8b7bb349018912cacb209860ef8b1ed1354f",
+                "sha256_in_prefix": "d81e249edc2badd51f0b0a5348dc8b7bb349018912cacb209860ef8b1ed1354f",
+                "size_in_bytes": 6228
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "963c300ab2317af0fc42315346309370f72fe862810ed687f7f38054e5c90e8a",
+                "sha256_in_prefix": "963c300ab2317af0fc42315346309370f72fe862810ed687f7f38054e5c90e8a",
+                "size_in_bytes": 118
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "43683b9619fb43087d517656413fbda218269ed762dd76dca0d0f76385313377",
+                "sha256_in_prefix": "43683b9619fb43087d517656413fbda218269ed762dd76dca0d0f76385313377",
+                "size_in_bytes": 49
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "539013fd8e19f744f8bf0e27a532bbff54cd689ecef7a800f56ae5dc824be870",
+                "sha256_in_prefix": "539013fd8e19f744f8bf0e27a532bbff54cd689ecef7a800f56ae5dc824be870",
+                "size_in_bytes": 1475
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune-3.4.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "b6325333ae6401dc0a009da603bebdb670c661895f47ca6a46ca1b2a35447dc8",
+                "sha256_in_prefix": "b6325333ae6401dc0a009da603bebdb670c661895f47ca6a46ca1b2a35447dc8",
+                "size_in_bytes": 8
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/__pycache__/delimiters.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/__pycache__/emphasis.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/_inline/__pycache__/links.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/block_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/core.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/_base.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/_fenced.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/_rst.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/admonition.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/image.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/include.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/directives/__pycache__/toc.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/helpers.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/inline_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/list_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/markdown.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/abbr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/def_list.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/footnotes.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/formatting.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/math.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/ruby.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/speedup.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/spoiler.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/table.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/task_lists.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/plugins/__pycache__/url.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__pycache__/_list.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__pycache__/html.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__pycache__/markdown.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/renderers/__pycache__/rst.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/toc.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/mistune/__pycache__/util.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "bin/mistune",
+                "path_type": "unix_python_entry_point"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "f2b30583b1e77530b16faa5d599d53399d4ca943316043c4cec19359ae5c625a",
+    "size": 103476,
+    "subdir": "noarch",
+    "timestamp": 1792409478,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/mistune-3.4.0-pyh5ded981_0.conda",
+    "version": "3.4.0"
+}

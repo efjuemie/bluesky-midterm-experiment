@@ -1,0 +1,41 @@
+{
+    "arch": "arm64",
+    "build": "py311ha1ab1f8_0",
+    "build_number": 0,
+    "build_string": "py311ha1ab1f8_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libarrow-acero 26.0.1.*",
+        "libarrow-dataset 26.0.1.*",
+        "libarrow-s3 26.0.1.*",
+        "libarrow-substrait 26.0.1.*",
+        "libparquet 26.0.1.*",
+        "pyarrow-core 26.0.1 *_0_*",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyarrow-26.0.1-py311ha1ab1f8_0",
+    "files": [],
+    "fn": "pyarrow-26.0.1-py311ha1ab1f8_0.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyarrow-26.0.1-py311ha1ab1f8_0",
+        "type": 1
+    },
+    "md5": "560c0336db9b02608e59abac5c681853",
+    "name": "pyarrow",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyarrow-26.0.1-py311ha1ab1f8_0.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "pyarrow",
+    "sha256": "b991f02c82940066e2ff0015e44f2df28df60ab7846ff9f708342f38851191bd",
+    "size": 25861,
+    "subdir": "osx-arm64",
+    "timestamp": 1793868086,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pyarrow-26.0.1-py311ha1ab1f8_0.conda",
+    "version": "26.0.1"
+}

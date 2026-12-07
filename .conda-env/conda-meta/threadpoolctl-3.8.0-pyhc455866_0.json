@@ -1,0 +1,106 @@
+{
+    "arch": null,
+    "build": "pyhc455866_0",
+    "build_number": 0,
+    "build_string": "pyhc455866_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0",
+    "files": [
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/threadpoolctl.py",
+        "lib/python3.11/site-packages/__pycache__/threadpoolctl.cpython-311.pyc"
+    ],
+    "fn": "threadpoolctl-3.8.0-pyhc455866_0.conda",
+    "license": "BSD-3-Clause",
+    "license_family": "BSD",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0",
+        "type": 1
+    },
+    "md5": "a84c9b62a40f5d6f1c07df8117ae770b",
+    "name": "threadpoolctl",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "029ce653dcfe225efdebe95d40c6539948bb7048d15de74bb8d9899c88a3de4f",
+                "sha256_in_prefix": "029ce653dcfe225efdebe95d40c6539948bb7048d15de74bb8d9899c88a3de4f",
+                "size_in_bytes": 29481
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "09ce7b64043b2ecff81de7b32719b73bd8ca57d81deadce1e9ebbe48a964a14e",
+                "sha256_in_prefix": "09ce7b64043b2ecff81de7b32719b73bd8ca57d81deadce1e9ebbe48a964a14e",
+                "size_in_bytes": 742
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "sha256_in_prefix": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "b76cbfe48413f6dc14ca9c0263b1162d0ca42223a51681e883d03279ab4c4291",
+                "sha256_in_prefix": "b76cbfe48413f6dc14ca9c0263b1162d0ca42223a51681e883d03279ab4c4291",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl-3.8.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "ecd5f3320c3064582c4ebd53e413d8cd3ee5bb85f039e4137a3e9d3497a43cd4",
+                "sha256_in_prefix": "ecd5f3320c3064582c4ebd53e413d8cd3ee5bb85f039e4137a3e9d3497a43cd4",
+                "size_in_bytes": 1508
+            },
+            {
+                "_path": "lib/python3.11/site-packages/threadpoolctl.py",
+                "path_type": "hardlink",
+                "sha256": "bc96c525c34e83ef7cac997181a784c8c6662e61a3f38f58d202bd3b50e1d866",
+                "sha256_in_prefix": "bc96c525c34e83ef7cac997181a784c8c6662e61a3f38f58d202bd3b50e1d866",
+                "size_in_bytes": 82267
+            },
+            {
+                "_path": "lib/python3.11/site-packages/__pycache__/threadpoolctl.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "6dde58ec2e194419a7381622a3177fa9d4c424823e9c65b04b905892ce7d7779",
+    "size": 37101,
+    "subdir": "noarch",
+    "timestamp": 1794307004,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda",
+    "version": "3.8.0"
+}

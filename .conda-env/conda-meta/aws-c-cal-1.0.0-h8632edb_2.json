@@ -1,0 +1,171 @@
+{
+    "arch": "arm64",
+    "build": "h8632edb_2",
+    "build_number": 2,
+    "build_string": "h8632edb_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "aws-c-common >=1.0.7,<1.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-cal-1.0.0-h8632edb_2",
+    "files": [
+        "etc/conda/test-files/aws-c-cal/0/cmake_test/CMakeLists.txt",
+        "include/aws/cal/cal.h",
+        "include/aws/cal/ecc.h",
+        "include/aws/cal/ed25519.h",
+        "include/aws/cal/exports.h",
+        "include/aws/cal/hash.h",
+        "include/aws/cal/hkdf.h",
+        "include/aws/cal/hmac.h",
+        "include/aws/cal/rsa.h",
+        "include/aws/cal/symmetric_cipher.h",
+        "lib/cmake/aws-c-cal/aws-c-cal-config.cmake",
+        "lib/cmake/aws-c-cal/modules/Findcrypto.cmake",
+        "lib/cmake/aws-c-cal/shared/aws-c-cal-targets-release.cmake",
+        "lib/cmake/aws-c-cal/shared/aws-c-cal-targets.cmake",
+        "lib/libaws-c-cal.1.0.0.dylib",
+        "lib/libaws-c-cal.1.0.dylib",
+        "lib/libaws-c-cal.dylib"
+    ],
+    "fn": "aws-c-cal-1.0.0-h8632edb_2.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-cal-1.0.0-h8632edb_2",
+        "type": 1
+    },
+    "md5": "b5d02b3fedf7c1e7b530857092833ce7",
+    "name": "aws-c-cal",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-cal-1.0.0-h8632edb_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/aws-c-cal/0/cmake_test/CMakeLists.txt",
+                "path_type": "hardlink",
+                "sha256": "7ea48fa5e71c724d886652a49d05a672836a8ad0e3832a616e4cf2a1c5bab625",
+                "sha256_in_prefix": "7ea48fa5e71c724d886652a49d05a672836a8ad0e3832a616e4cf2a1c5bab625",
+                "size_in_bytes": 133
+            },
+            {
+                "_path": "include/aws/cal/cal.h",
+                "path_type": "hardlink",
+                "sha256": "301f724813b9bce45dfd42831e45ef8129f52ba83eb85683fe17c67d6a54a6e7",
+                "sha256_in_prefix": "301f724813b9bce45dfd42831e45ef8129f52ba83eb85683fe17c67d6a54a6e7",
+                "size_in_bytes": 1782
+            },
+            {
+                "_path": "include/aws/cal/ecc.h",
+                "path_type": "hardlink",
+                "sha256": "cf1a1fe31b6ec5c0422964cb0ed37701889babf153658ea0d865dc9fd80c8107",
+                "sha256_in_prefix": "cf1a1fe31b6ec5c0422964cb0ed37701889babf153658ea0d865dc9fd80c8107",
+                "size_in_bytes": 8459
+            },
+            {
+                "_path": "include/aws/cal/ed25519.h",
+                "path_type": "hardlink",
+                "sha256": "2c795adc5ffe79c4472d19b971e029d6f7a2f9146fde512f9fafdacd820cd087",
+                "sha256_in_prefix": "2c795adc5ffe79c4472d19b971e029d6f7a2f9146fde512f9fafdacd820cd087",
+                "size_in_bytes": 3136
+            },
+            {
+                "_path": "include/aws/cal/exports.h",
+                "path_type": "hardlink",
+                "sha256": "3a5e05d052fb792d374c41523838b78f7c4c16110160747b69a10dfa58ee7860",
+                "sha256_in_prefix": "3a5e05d052fb792d374c41523838b78f7c4c16110160747b69a10dfa58ee7860",
+                "size_in_bytes": 919
+            },
+            {
+                "_path": "include/aws/cal/hash.h",
+                "path_type": "hardlink",
+                "sha256": "9b65bab673bc5a6b08ab9bc3b89aeb0894c0824c7e8dfe74527be1ebff91b46b",
+                "sha256_in_prefix": "9b65bab673bc5a6b08ab9bc3b89aeb0894c0824c7e8dfe74527be1ebff91b46b",
+                "size_in_bytes": 6161
+            },
+            {
+                "_path": "include/aws/cal/hkdf.h",
+                "path_type": "hardlink",
+                "sha256": "a5478a8e2991fbff798870851062a1e35ef3ba73c94b6482064867ef62912683",
+                "sha256_in_prefix": "a5478a8e2991fbff798870851062a1e35ef3ba73c94b6482064867ef62912683",
+                "size_in_bytes": 1407
+            },
+            {
+                "_path": "include/aws/cal/hmac.h",
+                "path_type": "hardlink",
+                "sha256": "676982546ba4a127641980a85b17e4e240d2642eb82ffb0bec596b628f6fe05e",
+                "sha256_in_prefix": "676982546ba4a127641980a85b17e4e240d2642eb82ffb0bec596b628f6fe05e",
+                "size_in_bytes": 4442
+            },
+            {
+                "_path": "include/aws/cal/rsa.h",
+                "path_type": "hardlink",
+                "sha256": "cef68f980e9933f0f32732f0060f9979b033efdd0c02eeeaa596c58cfca632ba",
+                "sha256_in_prefix": "cef68f980e9933f0f32732f0060f9979b033efdd0c02eeeaa596c58cfca632ba",
+                "size_in_bytes": 5931
+            },
+            {
+                "_path": "include/aws/cal/symmetric_cipher.h",
+                "path_type": "hardlink",
+                "sha256": "eae3551dad2d2e3807c7ed8468cb8c8196c3a6f77c1b84c441173b1e2707922b",
+                "sha256_in_prefix": "eae3551dad2d2e3807c7ed8468cb8c8196c3a6f77c1b84c441173b1e2707922b",
+                "size_in_bytes": 11888
+            },
+            {
+                "_path": "lib/cmake/aws-c-cal/aws-c-cal-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "c2d687b1b0827d8b988ba8393d63a7534131db182371586fd4a26868b993ff1d",
+                "sha256_in_prefix": "c2d687b1b0827d8b988ba8393d63a7534131db182371586fd4a26868b993ff1d",
+                "size_in_bytes": 1042
+            },
+            {
+                "_path": "lib/cmake/aws-c-cal/modules/Findcrypto.cmake",
+                "path_type": "hardlink",
+                "sha256": "b2c6d8d5eb8afebb97bc09de6e294907511e2334e22bcfaa673c608456779fed",
+                "sha256_in_prefix": "b2c6d8d5eb8afebb97bc09de6e294907511e2334e22bcfaa673c608456779fed",
+                "size_in_bytes": 4392
+            },
+            {
+                "_path": "lib/cmake/aws-c-cal/shared/aws-c-cal-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "2cc68d98ebe33a140f764dfa72665393f364dc7e665774cdd409a1746342aee8",
+                "sha256_in_prefix": "2cc68d98ebe33a140f764dfa72665393f364dc7e665774cdd409a1746342aee8",
+                "size_in_bytes": 877
+            },
+            {
+                "_path": "lib/cmake/aws-c-cal/shared/aws-c-cal-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "957234ca8fb03a3df2dd8f96655a71fef13d655add1e365e5441e3bc38bb214a",
+                "sha256_in_prefix": "957234ca8fb03a3df2dd8f96655a71fef13d655add1e365e5441e3bc38bb214a",
+                "size_in_bytes": 4340
+            },
+            {
+                "_path": "lib/libaws-c-cal.1.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "6a4c38443c4a7673714843790c9510f9f72f359813e8eee718e762927444aff4",
+                "sha256_in_prefix": "cfd35706973a89347176be0b75ed965ca7e8147c34cf057835c79762db039e59",
+                "size_in_bytes": 139872
+            },
+            {
+                "_path": "lib/libaws-c-cal.1.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cfd35706973a89347176be0b75ed965ca7e8147c34cf057835c79762db039e59",
+                "size_in_bytes": 24
+            },
+            {
+                "_path": "lib/libaws-c-cal.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cfd35706973a89347176be0b75ed965ca7e8147c34cf057835c79762db039e59",
+                "size_in_bytes": 22
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "2221ad75a70d05b93e492a5a0f54afa0d642efbdbaf9c2f5f09d187e84d88df8",
+    "size": 48073,
+    "subdir": "osx-arm64",
+    "timestamp": 1796384397,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-cal-1.0.0-h8632edb_2.conda",
+    "version": "1.0.0"
+}

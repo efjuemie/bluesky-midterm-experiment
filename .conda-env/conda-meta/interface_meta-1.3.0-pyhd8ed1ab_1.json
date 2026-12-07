@@ -1,0 +1,222 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_1",
+    "build_number": 1,
+    "build_string": "pyhd8ed1ab_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.9"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/interface_meta-1.3.0-pyhd8ed1ab_1",
+    "files": [
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/LICENSE",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/interface_meta/__init__.py",
+        "lib/python3.11/site-packages/interface_meta/_version.py",
+        "lib/python3.11/site-packages/interface_meta/decorators.py",
+        "lib/python3.11/site-packages/interface_meta/interface.py",
+        "lib/python3.11/site-packages/interface_meta/utils/__init__.py",
+        "lib/python3.11/site-packages/interface_meta/utils/conformance.py",
+        "lib/python3.11/site-packages/interface_meta/utils/docs.py",
+        "lib/python3.11/site-packages/interface_meta/utils/errors.py",
+        "lib/python3.11/site-packages/interface_meta/utils/inspection.py",
+        "lib/python3.11/site-packages/interface_meta/utils/reporting.py",
+        "lib/python3.11/site-packages/interface_meta/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/__pycache__/_version.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/__pycache__/decorators.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/__pycache__/interface.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/conformance.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/docs.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/errors.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/inspection.cpython-311.pyc",
+        "lib/python3.11/site-packages/interface_meta/utils/__pycache__/reporting.cpython-311.pyc"
+    ],
+    "fn": "interface_meta-1.3.0-pyhd8ed1ab_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/interface_meta-1.3.0-pyhd8ed1ab_1",
+        "type": 1
+    },
+    "md5": "97f07ae607e01877f0454fce4c833e40",
+    "name": "interface_meta",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/interface_meta-1.3.0-pyhd8ed1ab_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "84897fa209a185912827c2cfc7b66cf9d15485ef041deff220820aa5e475df89",
+                "sha256_in_prefix": "84897fa209a185912827c2cfc7b66cf9d15485ef041deff220820aa5e475df89",
+                "size_in_bytes": 1072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "5e381006ddc1fb804c3a9c327b2d76e50b8c654d261f2086410b0e935192d092",
+                "sha256_in_prefix": "5e381006ddc1fb804c3a9c327b2d76e50b8c654d261f2086410b0e935192d092",
+                "size_in_bytes": 6880
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "cc2dc41394102000cb10b45ab418c9bdd45d00f490193b16bcb043017108f2df",
+                "sha256_in_prefix": "cc2dc41394102000cb10b45ab418c9bdd45d00f490193b16bcb043017108f2df",
+                "size_in_bytes": 2069
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "36af367bdad4027123b7df09e8c95598c0996feb7d71813622bd64a419a759fb",
+                "sha256_in_prefix": "36af367bdad4027123b7df09e8c95598c0996feb7d71813622bd64a419a759fb",
+                "size_in_bytes": 88
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta-1.3.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "1a1c49a8b8ac9e5b483ee56b6be2131fc0fd3ed8d089ba9772e942e40188cda5",
+                "sha256_in_prefix": "1a1c49a8b8ac9e5b483ee56b6be2131fc0fd3ed8d089ba9772e942e40188cda5",
+                "size_in_bytes": 110
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "8825b36dee2afe7be4c92cd6c8618efc997c1497e2edd82da76347bc2856692c",
+                "sha256_in_prefix": "8825b36dee2afe7be4c92cd6c8618efc997c1497e2edd82da76347bc2856692c",
+                "size_in_bytes": 368
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/_version.py",
+                "path_type": "hardlink",
+                "sha256": "7e8a02cb0dee74beab2765315f20a3c99f7bcf233a4f3c320b156e2988a3651b",
+                "sha256_in_prefix": "7e8a02cb0dee74beab2765315f20a3c99f7bcf233a4f3c320b156e2988a3651b",
+                "size_in_bytes": 117
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/decorators.py",
+                "path_type": "hardlink",
+                "sha256": "d6f7fa59634cff24395014caa4da802077864b681b808820754bfbfd5aea5f30",
+                "sha256_in_prefix": "d6f7fa59634cff24395014caa4da802077864b681b808820754bfbfd5aea5f30",
+                "size_in_bytes": 3689
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/interface.py",
+                "path_type": "hardlink",
+                "sha256": "436d572a200b1e02cc1a9c30d42db8a8a2cabc27931c7ab6140c5225df4357ce",
+                "sha256_in_prefix": "436d572a200b1e02cc1a9c30d42db8a8a2cabc27931c7ab6140c5225df4357ce",
+                "size_in_bytes": 7433
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/conformance.py",
+                "path_type": "hardlink",
+                "sha256": "30c75c09a00af53fb322ad488695741ca9644745519d46dc182244089e02ce56",
+                "sha256_in_prefix": "30c75c09a00af53fb322ad488695741ca9644745519d46dc182244089e02ce56",
+                "size_in_bytes": 6504
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/docs.py",
+                "path_type": "hardlink",
+                "sha256": "5651ec8de0c75b4586325a6811b76597b6e4fb12999b28d4b24d7b1c67f8372a",
+                "sha256_in_prefix": "5651ec8de0c75b4586325a6811b76597b6e4fb12999b28d4b24d7b1c67f8372a",
+                "size_in_bytes": 6060
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/errors.py",
+                "path_type": "hardlink",
+                "sha256": "2af778b3063c0455da710819c846c1f2e545b8807e9720865416d16c00579fbe",
+                "sha256_in_prefix": "2af778b3063c0455da710819c846c1f2e545b8807e9720865416d16c00579fbe",
+                "size_in_bytes": 56
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/inspection.py",
+                "path_type": "hardlink",
+                "sha256": "cb52751122108c26f1b6fdd9f1df5142311b65ec7c6e3aa40643878cd177e66a",
+                "sha256_in_prefix": "cb52751122108c26f1b6fdd9f1df5142311b65ec7c6e3aa40643878cd177e66a",
+                "size_in_bytes": 5603
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/reporting.py",
+                "path_type": "hardlink",
+                "sha256": "0a24f64aeb20eed6065d910bd067523a4901813b49a7c2a64313c656da036386",
+                "sha256_in_prefix": "0a24f64aeb20eed6065d910bd067523a4901813b49a7c2a64313c656da036386",
+                "size_in_bytes": 503
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/__pycache__/_version.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/__pycache__/decorators.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/__pycache__/interface.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/conformance.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/docs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/errors.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/inspection.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/interface_meta/utils/__pycache__/reporting.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "cdd4377e9565f383e3e69f26b43fc1abc892fda591fa724af508e498c2dc0859",
+    "size": 18422,
+    "subdir": "noarch",
+    "timestamp": 1734284523,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/interface_meta-1.3.0-pyhd8ed1ab_1.conda",
+    "version": "1.3.0"
+}

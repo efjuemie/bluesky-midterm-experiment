@@ -1,0 +1,112 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nest-asyncio2-1.7.4-pyh5ded981_0",
+    "files": [
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/METADATA",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/RECORD",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/WHEEL",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/nest_asyncio2.py",
+        "lib/python3.11/site-packages/__pycache__/nest_asyncio2.cpython-311.pyc"
+    ],
+    "fn": "nest-asyncio2-1.7.4-pyh5ded981_0.conda",
+    "license": "BSD-2-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nest-asyncio2-1.7.4-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "35c982da7a815a0de896d2c313e2c4bb",
+    "name": "nest-asyncio2",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nest-asyncio2-1.7.4-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "9a0ef1a102935c197dd14e7e4422076dbf34846c882d1f9ccf9b334edc688b5a",
+                "sha256_in_prefix": "9a0ef1a102935c197dd14e7e4422076dbf34846c882d1f9ccf9b334edc688b5a",
+                "size_in_bytes": 6867
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "1e2579145ce2e18bbd284bcdeda13baeab4b160cc633f27860aa1bdfbf6b53e5",
+                "sha256_in_prefix": "1e2579145ce2e18bbd284bcdeda13baeab4b160cc633f27860aa1bdfbf6b53e5",
+                "size_in_bytes": 840
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "26ee9b5f2c5dd09b07010e24b2076a8da7fbdfaa985105d4486fff082c1b0d0f",
+                "sha256_in_prefix": "26ee9b5f2c5dd09b07010e24b2076a8da7fbdfaa985105d4486fff082c1b0d0f",
+                "size_in_bytes": 133
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "cec819c02a99e78449d64f3c0217d415c3a210f2a6abfcd827c6b1cb76954e78",
+                "sha256_in_prefix": "cec819c02a99e78449d64f3c0217d415c3a210f2a6abfcd827c6b1cb76954e78",
+                "size_in_bytes": 1347
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2-1.7.4.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "60c61ddbc8f513034557faac75331b88181926c23209e64979419df28a761297",
+                "sha256_in_prefix": "60c61ddbc8f513034557faac75331b88181926c23209e64979419df28a761297",
+                "size_in_bytes": 14
+            },
+            {
+                "_path": "lib/python3.11/site-packages/nest_asyncio2.py",
+                "path_type": "hardlink",
+                "sha256": "108d009e185d898dadd3938ee398b0a30126362792b9809daf82bbd68ea510e2",
+                "sha256_in_prefix": "108d009e185d898dadd3938ee398b0a30126362792b9809daf82bbd68ea510e2",
+                "size_in_bytes": 15300
+            },
+            {
+                "_path": "lib/python3.11/site-packages/__pycache__/nest_asyncio2.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "a0538fbc167648ba79be9530f0111ef8f26e262f9d892f65280c27027ae3471c",
+    "size": 16323,
+    "subdir": "noarch",
+    "timestamp": 1793096318,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/nest-asyncio2-1.7.4-pyh5ded981_0.conda",
+    "version": "1.7.4"
+}

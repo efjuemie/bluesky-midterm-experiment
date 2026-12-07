@@ -1,0 +1,189 @@
+{
+    "arch": "arm64",
+    "build": "h8a4e6d2_3",
+    "build_number": 3,
+    "build_string": "h8a4e6d2_3",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "aws-c-common >=1.0.6,<1.1.0a0",
+        "aws-c-io >=1.1.2,<1.2.0a0",
+        "aws-c-http >=1.2.0,<1.3.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-mqtt-1.0.0-h8a4e6d2_3",
+    "files": [
+        "bin/elastipubsub",
+        "bin/elastipubsub5",
+        "bin/elastishadow",
+        "bin/mqtt5canary",
+        "include/aws/mqtt/client.h",
+        "include/aws/mqtt/exports.h",
+        "include/aws/mqtt/mqtt.h",
+        "include/aws/mqtt/private/mqtt_client_test_helper.h",
+        "include/aws/mqtt/request-response/request_response_client.h",
+        "include/aws/mqtt/v5/mqtt5_client.h",
+        "include/aws/mqtt/v5/mqtt5_listener.h",
+        "include/aws/mqtt/v5/mqtt5_packet_storage.h",
+        "include/aws/mqtt/v5/mqtt5_types.h",
+        "lib/cmake/aws-c-mqtt/aws-c-mqtt-config.cmake",
+        "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets-release.cmake",
+        "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets.cmake",
+        "lib/libaws-c-mqtt.1.0.0.dylib",
+        "lib/libaws-c-mqtt.1.0.dylib",
+        "lib/libaws-c-mqtt.dylib"
+    ],
+    "fn": "aws-c-mqtt-1.0.0-h8a4e6d2_3.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-mqtt-1.0.0-h8a4e6d2_3",
+        "type": 1
+    },
+    "md5": "42d40fb5fa228e067b598b042f530b14",
+    "name": "aws-c-mqtt",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-mqtt-1.0.0-h8a4e6d2_3.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/elastipubsub",
+                "path_type": "hardlink",
+                "sha256": "ceb68278ced6f44c3252951a75f3d453d370cbb36de9e4edbdb8a909d9899084",
+                "sha256_in_prefix": "2911e35ac281901a1bd6be1815aa963e051481700b3dda4f1d65eeb2f1263e95",
+                "size_in_bytes": 90576
+            },
+            {
+                "_path": "bin/elastipubsub5",
+                "path_type": "hardlink",
+                "sha256": "fba5fc4fd38f803aaccbf9ecf8565a30d07cc0a7fb7d096a59c35879c32d93bb",
+                "sha256_in_prefix": "0fdb4b648f5f08f051689c87d62e4aafe1e78c2c5e92ac1a598b6a0878f64a0b",
+                "size_in_bytes": 90832
+            },
+            {
+                "_path": "bin/elastishadow",
+                "path_type": "hardlink",
+                "sha256": "7c38a8d30f9631e3f1e4a87a901747ccc64c96bcbd4ac87ffe0160f07959b8d1",
+                "sha256_in_prefix": "20bc74e81b667b8fefa6450d7326e767ea7daa2956c9a490edb5e8650fe9288e",
+                "size_in_bytes": 92384
+            },
+            {
+                "_path": "bin/mqtt5canary",
+                "path_type": "hardlink",
+                "sha256": "d10b90a520feb0e944c56707c881ea68ac798b974f6b0d3011f2df8749236fe6",
+                "sha256_in_prefix": "d10b90a520feb0e944c56707c881ea68ac798b974f6b0d3011f2df8749236fe6",
+                "size_in_bytes": 90400
+            },
+            {
+                "_path": "include/aws/mqtt/client.h",
+                "path_type": "hardlink",
+                "sha256": "be8678454d0d5ab281890bb9bd0452788aca3ec4798649b117baaccffa1101f2",
+                "sha256_in_prefix": "be8678454d0d5ab281890bb9bd0452788aca3ec4798649b117baaccffa1101f2",
+                "size_in_bytes": 29170
+            },
+            {
+                "_path": "include/aws/mqtt/exports.h",
+                "path_type": "hardlink",
+                "sha256": "5c4f7674789db42728a365bac7f5366de87cf81c4c2e2e2da6492d807530a556",
+                "sha256_in_prefix": "5c4f7674789db42728a365bac7f5366de87cf81c4c2e2e2da6492d807530a556",
+                "size_in_bytes": 923
+            },
+            {
+                "_path": "include/aws/mqtt/mqtt.h",
+                "path_type": "hardlink",
+                "sha256": "65a18267cbaa8cea217a4f34528edb900c132204266d0b1382ae98c39da44549",
+                "sha256_in_prefix": "65a18267cbaa8cea217a4f34528edb900c132204266d0b1382ae98c39da44549",
+                "size_in_bytes": 5603
+            },
+            {
+                "_path": "include/aws/mqtt/private/mqtt_client_test_helper.h",
+                "path_type": "hardlink",
+                "sha256": "5f446cf0474ff5f290c43185dbf5fa558b0169ffe68af3373b37073710d388c1",
+                "sha256_in_prefix": "5f446cf0474ff5f290c43185dbf5fa558b0169ffe68af3373b37073710d388c1",
+                "size_in_bytes": 1090
+            },
+            {
+                "_path": "include/aws/mqtt/request-response/request_response_client.h",
+                "path_type": "hardlink",
+                "sha256": "412c5ce0a17910e013281bb89c260f6decca4b42ae0f08126dac5a8302f125ae",
+                "sha256_in_prefix": "412c5ce0a17910e013281bb89c260f6decca4b42ae0f08126dac5a8302f125ae",
+                "size_in_bytes": 9909
+            },
+            {
+                "_path": "include/aws/mqtt/v5/mqtt5_client.h",
+                "path_type": "hardlink",
+                "sha256": "af06cd038a76dd716397a9b6c391eab920d87d675b23d8b0ea349b6859621304",
+                "sha256_in_prefix": "af06cd038a76dd716397a9b6c391eab920d87d675b23d8b0ea349b6859621304",
+                "size_in_bytes": 30882
+            },
+            {
+                "_path": "include/aws/mqtt/v5/mqtt5_listener.h",
+                "path_type": "hardlink",
+                "sha256": "db1ae186806ea891a26b7d96d8a3d48efdeae392e602ed4cbc40f3a6aefc9c62",
+                "sha256_in_prefix": "db1ae186806ea891a26b7d96d8a3d48efdeae392e602ed4cbc40f3a6aefc9c62",
+                "size_in_bytes": 2674
+            },
+            {
+                "_path": "include/aws/mqtt/v5/mqtt5_packet_storage.h",
+                "path_type": "hardlink",
+                "sha256": "c47168264bab41eeff45c9661c6763b76a67d126af481f2f40002fcf20513436",
+                "sha256_in_prefix": "c47168264bab41eeff45c9661c6763b76a67d126af481f2f40002fcf20513436",
+                "size_in_bytes": 9907
+            },
+            {
+                "_path": "include/aws/mqtt/v5/mqtt5_types.h",
+                "path_type": "hardlink",
+                "sha256": "5b9cbb1841dd2a0b22a8fa5728024421e7d21ad3576b03b6e93ed968b93f0fe6",
+                "sha256_in_prefix": "5b9cbb1841dd2a0b22a8fa5728024421e7d21ad3576b03b6e93ed968b93f0fe6",
+                "size_in_bytes": 16386
+            },
+            {
+                "_path": "lib/cmake/aws-c-mqtt/aws-c-mqtt-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "f23b325f9f814f2cc23fe568f27e0564233f116ca405dde965152f1436812b69",
+                "sha256_in_prefix": "f23b325f9f814f2cc23fe568f27e0564233f116ca405dde965152f1436812b69",
+                "size_in_bytes": 564
+            },
+            {
+                "_path": "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "57e4e0f65a4201395e1189fb68685d909a0b00b77bd3ab15212668fa5ce0c242",
+                "sha256_in_prefix": "57e4e0f65a4201395e1189fb68685d909a0b00b77bd3ab15212668fa5ce0c242",
+                "size_in_bytes": 885
+            },
+            {
+                "_path": "lib/cmake/aws-c-mqtt/shared/aws-c-mqtt-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "05cefc401f3e5986ceff89e6c28a14222197d750813e8097654c51cb857e7ba6",
+                "sha256_in_prefix": "05cefc401f3e5986ceff89e6c28a14222197d750813e8097654c51cb857e7ba6",
+                "size_in_bytes": 4298
+            },
+            {
+                "_path": "lib/libaws-c-mqtt.1.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "d2aaf72f660cc6f37ee95717bc9a7209e889a989a994d747cd469e60e43467cc",
+                "sha256_in_prefix": "cef4405739b7a9307df6616c3be35328204292e05aba8398e4f5954cd70b80e4",
+                "size_in_bytes": 416592
+            },
+            {
+                "_path": "lib/libaws-c-mqtt.1.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cef4405739b7a9307df6616c3be35328204292e05aba8398e4f5954cd70b80e4",
+                "size_in_bytes": 25
+            },
+            {
+                "_path": "lib/libaws-c-mqtt.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cef4405739b7a9307df6616c3be35328204292e05aba8398e4f5954cd70b80e4",
+                "size_in_bytes": 23
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "1470d2ecd8b75c420cdd8cfabf91751562b1332511db01c00cd6afc56425a39a",
+    "size": 187086,
+    "subdir": "osx-arm64",
+    "timestamp": 1795448969,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-mqtt-1.0.0-h8a4e6d2_3.conda",
+    "version": "1.0.0"
+}

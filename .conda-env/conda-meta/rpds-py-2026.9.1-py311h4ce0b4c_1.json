@@ -1,0 +1,189 @@
+{
+    "arch": "arm64",
+    "build": "py311h4ce0b4c_1",
+    "build_number": 1,
+    "build_string": "py311h4ce0b4c_1",
+    "channel": "conda-forge",
+    "constrains": [
+        "__osx >=11.0"
+    ],
+    "depends": [
+        "python",
+        "__osx >=11.0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/rpds-py-2026.9.1-py311h4ce0b4c_1",
+    "files": [
+        "etc/conda/test-files/rpds-py/1/tests/__init__.py",
+        "etc/conda/test-files/rpds-py/1/tests/test_hash_trie_map.py",
+        "etc/conda/test-files/rpds-py/1/tests/test_hash_trie_set.py",
+        "etc/conda/test-files/rpds-py/1/tests/test_list.py",
+        "etc/conda/test-files/rpds-py/1/tests/test_queue.py",
+        "etc/conda/test-files/rpds-py/1/tests/test_stack.py",
+        "lib/python3.11/site-packages/rpds/__init__.py",
+        "lib/python3.11/site-packages/rpds/__init__.pyi",
+        "lib/python3.11/site-packages/rpds/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/rpds/py.typed",
+        "lib/python3.11/site-packages/rpds/rpds.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/METADATA",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/RECORD",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/WHEEL",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json"
+    ],
+    "fn": "rpds-py-2026.9.1-py311h4ce0b4c_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/rpds-py-2026.9.1-py311h4ce0b4c_1",
+        "type": 1
+    },
+    "md5": "447e44c53851b8c218d534ba5fac69ed",
+    "name": "rpds-py",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/rpds-py-2026.9.1-py311h4ce0b4c_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/test_hash_trie_map.py",
+                "path_type": "hardlink",
+                "sha256": "a3f9a1aa361fda5291171a641ea2d78fbfd3d88aa3844057a014005a387971c6",
+                "sha256_in_prefix": "a3f9a1aa361fda5291171a641ea2d78fbfd3d88aa3844057a014005a387971c6",
+                "size_in_bytes": 15358
+            },
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/test_hash_trie_set.py",
+                "path_type": "hardlink",
+                "sha256": "ea05c08aea4fbe65170b712b9b849bf0fc82d4abb8da26c1071861787687983c",
+                "sha256_in_prefix": "ea05c08aea4fbe65170b712b9b849bf0fc82d4abb8da26c1071861787687983c",
+                "size_in_bytes": 6094
+            },
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/test_list.py",
+                "path_type": "hardlink",
+                "sha256": "b148c00972cdf4175db4880820f0dfb1b91aadc12188e10e86556e1bab99a830",
+                "sha256_in_prefix": "b148c00972cdf4175db4880820f0dfb1b91aadc12188e10e86556e1bab99a830",
+                "size_in_bytes": 4323
+            },
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/test_queue.py",
+                "path_type": "hardlink",
+                "sha256": "dcdd088b3be388b375e85bdb1576924083a0aac0b1c8b278ab5518700ebb263a",
+                "sha256_in_prefix": "dcdd088b3be388b375e85bdb1576924083a0aac0b1c8b278ab5518700ebb263a",
+                "size_in_bytes": 3666
+            },
+            {
+                "_path": "etc/conda/test-files/rpds-py/1/tests/test_stack.py",
+                "path_type": "hardlink",
+                "sha256": "a989e9c357b74735b20c60c934e838db52bef17be7b7870e673dbcfc5162e648",
+                "sha256_in_prefix": "a989e9c357b74735b20c60c934e838db52bef17be7b7870e673dbcfc5162e648",
+                "size_in_bytes": 4176
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "c373205d6ee5a530880b0d0a5dbc36d105f9ef7fe46ec12758878cb0202e82f3",
+                "sha256_in_prefix": "c373205d6ee5a530880b0d0a5dbc36d105f9ef7fe46ec12758878cb0202e82f3",
+                "size_in_bytes": 99
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds/__init__.pyi",
+                "path_type": "hardlink",
+                "sha256": "6a6ef1ea831afe9bbf92fd4d96896a25b3ebebf52f0afa32c462ab0c648c2849",
+                "sha256_in_prefix": "6a6ef1ea831afe9bbf92fd4d96896a25b3ebebf52f0afa32c462ab0c648c2849",
+                "size_in_bytes": 2602
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "baeb2d3f8b71e9be57b86fae644119f08f8003cc208f8e57ceba17cfc501633f",
+                "sha256_in_prefix": "baeb2d3f8b71e9be57b86fae644119f08f8003cc208f8e57ceba17cfc501633f",
+                "size_in_bytes": 572
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds/rpds.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "b3e6ed3f75ea6b4471a29e181b2cca9fc2c81a77dfce90cebce5bdb3017ae5dc",
+                "sha256_in_prefix": "b3e6ed3f75ea6b4471a29e181b2cca9fc2c81a77dfce90cebce5bdb3017ae5dc",
+                "size_in_bytes": 641136
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+                "sha256_in_prefix": "5d72dca2e387c8d2b4180b68ee87c15b64751e059100a6db58891ec9995445c3",
+                "size_in_bytes": 4147
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "06686f4e325e574ce5474b6779a8f30828c6aba6b81a18885a9436245dd7f15b",
+                "sha256_in_prefix": "06686f4e325e574ce5474b6779a8f30828c6aba6b81a18885a9436245dd7f15b",
+                "size_in_bytes": 1066
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "f6dbdd392775a61c08428f82f736deed6c23d0262ebd5b931ab9af85f3449c44",
+                "sha256_in_prefix": "f6dbdd392775a61c08428f82f736deed6c23d0262ebd5b931ab9af85f3449c44",
+                "size_in_bytes": 105
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "6ef7d623a2266de3ec7dc8bf66303e8f40195b116297cfd5d4b12f6afa1d0869",
+                "sha256_in_prefix": "6ef7d623a2266de3ec7dc8bf66303e8f40195b116297cfd5d4b12f6afa1d0869",
+                "size_in_bytes": 119
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909",
+                "sha256_in_prefix": "314e4e91be3baa93c0fb4bccc9e4e97cd643eb839b065af921782c2175fe9909",
+                "size_in_bytes": 1057
+            },
+            {
+                "_path": "lib/python3.11/site-packages/rpds_py-2026.9.1.dist-info/sboms/rpds-py.cyclonedx.json",
+                "path_type": "hardlink",
+                "sha256": "1d6202ef11fd002ae39e41cfe4209e9a17ad57751ce911728fe5018f0e402e87",
+                "sha256_in_prefix": "1d6202ef11fd002ae39e41cfe4209e9a17ad57751ce911728fe5018f0e402e87",
+                "size_in_bytes": 20701
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "1dbd564265d72e3396468939f98b0fee5d34955a0cc8f9082c30bea166615b78",
+    "size": 286470,
+    "subdir": "osx-arm64",
+    "timestamp": 1795793713,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/rpds-py-2026.9.1-py311h4ce0b4c_1.conda",
+    "version": "2026.9.1"
+}

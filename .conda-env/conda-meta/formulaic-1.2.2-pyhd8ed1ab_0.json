@@ -1,0 +1,857 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_0",
+    "build_number": 0,
+    "build_string": "pyhd8ed1ab_0",
+    "channel": "conda-forge",
+    "constrains": [
+        "polars >=1",
+        "pyarrow >=1",
+        "sympy >=1.3,!=1.10"
+    ],
+    "depends": [
+        "interface_meta >=1.2",
+        "narwhals >=1.17",
+        "numpy >=1.20",
+        "pandas >=1.3",
+        "python >=3.10",
+        "scipy >=1.6",
+        "typing-extensions >=4.2",
+        "wrapt >=1.17"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/formulaic-1.2.2-pyhd8ed1ab_0",
+    "files": [
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/METADATA",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/RECORD",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/WHEEL",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/formulaic/__init__.py",
+        "lib/python3.11/site-packages/formulaic/_version.py",
+        "lib/python3.11/site-packages/formulaic/errors.py",
+        "lib/python3.11/site-packages/formulaic/formula.py",
+        "lib/python3.11/site-packages/formulaic/materializers/__init__.py",
+        "lib/python3.11/site-packages/formulaic/materializers/base.py",
+        "lib/python3.11/site-packages/formulaic/materializers/narwhals.py",
+        "lib/python3.11/site-packages/formulaic/materializers/pandas.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__init__.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/enums.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/evaluated_factor.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/factor_values.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/scoped_factor.py",
+        "lib/python3.11/site-packages/formulaic/materializers/types/scoped_term.py",
+        "lib/python3.11/site-packages/formulaic/model_matrix.py",
+        "lib/python3.11/site-packages/formulaic/model_spec.py",
+        "lib/python3.11/site-packages/formulaic/parser/__init__.py",
+        "lib/python3.11/site-packages/formulaic/parser/algos/__init__.py",
+        "lib/python3.11/site-packages/formulaic/parser/algos/sanitize_tokens.py",
+        "lib/python3.11/site-packages/formulaic/parser/algos/tokenize.py",
+        "lib/python3.11/site-packages/formulaic/parser/algos/tokens_to_ast.py",
+        "lib/python3.11/site-packages/formulaic/parser/parser.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/__init__.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/ast_node.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/factor.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/formula_parser.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/operator.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/operator_resolver.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/ordered_set.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/term.py",
+        "lib/python3.11/site-packages/formulaic/parser/types/token.py",
+        "lib/python3.11/site-packages/formulaic/parser/utils.py",
+        "lib/python3.11/site-packages/formulaic/sugar.py",
+        "lib/python3.11/site-packages/formulaic/transforms/__init__.py",
+        "lib/python3.11/site-packages/formulaic/transforms/basis_spline.py",
+        "lib/python3.11/site-packages/formulaic/transforms/contrasts.py",
+        "lib/python3.11/site-packages/formulaic/transforms/cubic_spline.py",
+        "lib/python3.11/site-packages/formulaic/transforms/hashed.py",
+        "lib/python3.11/site-packages/formulaic/transforms/identity.py",
+        "lib/python3.11/site-packages/formulaic/transforms/lag.py",
+        "lib/python3.11/site-packages/formulaic/transforms/patsy_compat.py",
+        "lib/python3.11/site-packages/formulaic/transforms/poly.py",
+        "lib/python3.11/site-packages/formulaic/transforms/scale.py",
+        "lib/python3.11/site-packages/formulaic/utils/__init__.py",
+        "lib/python3.11/site-packages/formulaic/utils/calculus.py",
+        "lib/python3.11/site-packages/formulaic/utils/cast.py",
+        "lib/python3.11/site-packages/formulaic/utils/code.py",
+        "lib/python3.11/site-packages/formulaic/utils/constraints.py",
+        "lib/python3.11/site-packages/formulaic/utils/context.py",
+        "lib/python3.11/site-packages/formulaic/utils/deprecations.py",
+        "lib/python3.11/site-packages/formulaic/utils/iterators.py",
+        "lib/python3.11/site-packages/formulaic/utils/layered_mapping.py",
+        "lib/python3.11/site-packages/formulaic/utils/null_handling.py",
+        "lib/python3.11/site-packages/formulaic/utils/sentinels.py",
+        "lib/python3.11/site-packages/formulaic/utils/sparse.py",
+        "lib/python3.11/site-packages/formulaic/utils/stateful_transforms.py",
+        "lib/python3.11/site-packages/formulaic/utils/structured.py",
+        "lib/python3.11/site-packages/formulaic/utils/variables.py",
+        "lib/python3.11/site-packages/formulaic/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/_version.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/errors.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/formula.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/__pycache__/base.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/__pycache__/narwhals.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/__pycache__/pandas.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/enums.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/evaluated_factor.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/factor_values.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/scoped_factor.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/scoped_term.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/model_matrix.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/model_spec.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/sanitize_tokens.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/tokenize.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/tokens_to_ast.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/__pycache__/parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/ast_node.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/factor.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/formula_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/operator.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/operator_resolver.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/ordered_set.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/term.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/token.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/parser/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/__pycache__/sugar.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/basis_spline.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/contrasts.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/cubic_spline.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/hashed.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/identity.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/lag.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/patsy_compat.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/poly.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/transforms/__pycache__/scale.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/calculus.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/cast.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/code.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/constraints.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/context.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/deprecations.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/iterators.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/layered_mapping.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/null_handling.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/sentinels.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/sparse.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/stateful_transforms.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/structured.cpython-311.pyc",
+        "lib/python3.11/site-packages/formulaic/utils/__pycache__/variables.cpython-311.pyc"
+    ],
+    "fn": "formulaic-1.2.2-pyhd8ed1ab_0.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/formulaic-1.2.2-pyhd8ed1ab_0",
+        "type": 1
+    },
+    "md5": "f18f43fb3e20ab309d46faebfb3348b0",
+    "name": "formulaic",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/formulaic-1.2.2-pyhd8ed1ab_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "abc2ce34c42d629b55aa1665550d8f1ba50fcacf874db97954f3b9f2890e0643",
+                "sha256_in_prefix": "abc2ce34c42d629b55aa1665550d8f1ba50fcacf874db97954f3b9f2890e0643",
+                "size_in_bytes": 7021
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "337b4d61cbc6aedcad1854ff0208792b2dd2236a20b1d1e57d7002f5f9611a5f",
+                "sha256_in_prefix": "337b4d61cbc6aedcad1854ff0208792b2dd2236a20b1d1e57d7002f5f9611a5f",
+                "size_in_bytes": 9302
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "99f7cfcbcc019d9427d959c9514e6313df4ab316927e2c8c1d5f58b7468b571b",
+                "sha256_in_prefix": "99f7cfcbcc019d9427d959c9514e6313df4ab316927e2c8c1d5f58b7468b571b",
+                "size_in_bytes": 87
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "f9268f9a9337964952f082a734717bf8f20b9d395f4d0c4cd53aa01963d6e556",
+                "sha256_in_prefix": "f9268f9a9337964952f082a734717bf8f20b9d395f4d0c4cd53aa01963d6e556",
+                "size_in_bytes": 105
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic-1.2.2.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "5230cd90a175a680a8ceb1874fa6508d25abb4d0b873a30f10fe2888f3d7e280",
+                "sha256_in_prefix": "5230cd90a175a680a8ceb1874fa6508d25abb4d0b873a30f10fe2888f3d7e280",
+                "size_in_bytes": 1072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "b7f251616ba5a98e5b1ccfdc7e36d18ce135ba02bdc276ee672987dc96be132d",
+                "sha256_in_prefix": "b7f251616ba5a98e5b1ccfdc7e36d18ce135ba02bdc276ee672987dc96be132d",
+                "size_in_bytes": 826
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/_version.py",
+                "path_type": "hardlink",
+                "sha256": "64b74eddcd0aae6d6251afbaad55d097d99d46a435025c11a73df9ef5fdc62f3",
+                "sha256_in_prefix": "64b74eddcd0aae6d6251afbaad55d097d99d46a435025c11a73df9ef5fdc62f3",
+                "size_in_bytes": 520
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/errors.py",
+                "path_type": "hardlink",
+                "sha256": "02a08581dae2119447caac10a900313398e82c3e36a154ecc6ac2c9831728bcc",
+                "sha256_in_prefix": "02a08581dae2119447caac10a900313398e82c3e36a154ecc6ac2c9831728bcc",
+                "size_in_bytes": 995
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/formula.py",
+                "path_type": "hardlink",
+                "sha256": "103a3c9d414e22ef60559e2cf5014a85fe90e1aade318550b4abe6cd7ab0d73e",
+                "sha256_in_prefix": "103a3c9d414e22ef60559e2cf5014a85fe90e1aade318550b4abe6cd7ab0d73e",
+                "size_in_bytes": 28944
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "9cf2fad80a87a684ad8779790cd0e5d84c9b478f1bba6932326ca2adec78eff0",
+                "sha256_in_prefix": "9cf2fad80a87a684ad8779790cd0e5d84c9b478f1bba6932326ca2adec78eff0",
+                "size_in_bytes": 341
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/base.py",
+                "path_type": "hardlink",
+                "sha256": "3df96547801b9b3f4d1083ea82e9b98fcc191166c9850836f24976c950b78dc0",
+                "sha256_in_prefix": "3df96547801b9b3f4d1083ea82e9b98fcc191166c9850836f24976c950b78dc0",
+                "size_in_bytes": 38223
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/narwhals.py",
+                "path_type": "hardlink",
+                "sha256": "1094d63de438440824ef72c16db7e139486fc0161e315b34be96a22a42a19c60",
+                "sha256_in_prefix": "1094d63de438440824ef72c16db7e139486fc0161e315b34be96a22a42a19c60",
+                "size_in_bytes": 7068
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/pandas.py",
+                "path_type": "hardlink",
+                "sha256": "94c65421de8be853f22a2a3e9a7da890df28b44181125e09371bfa0f65f256c9",
+                "sha256_in_prefix": "94c65421de8be853f22a2a3e9a7da890df28b44181125e09371bfa0f65f256c9",
+                "size_in_bytes": 6587
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "2f400f8a11fdcf939fe8cd70846b735c14186dddee2c02cbfd957bda3ec85c3d",
+                "sha256_in_prefix": "2f400f8a11fdcf939fe8cd70846b735c14186dddee2c02cbfd957bda3ec85c3d",
+                "size_in_bytes": 330
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/enums.py",
+                "path_type": "hardlink",
+                "sha256": "86b9108cfc28b2d88ba2add497bc85f49b8a5da5eb9db6a3b7afbb325dfd61bf",
+                "sha256_in_prefix": "86b9108cfc28b2d88ba2add497bc85f49b8a5da5eb9db6a3b7afbb325dfd61bf",
+                "size_in_bytes": 193
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/evaluated_factor.py",
+                "path_type": "hardlink",
+                "sha256": "d4c5c59ca352fd43bba3402d6adce38db54dae590b7368dff7a4951ac904abda",
+                "sha256_in_prefix": "d4c5c59ca352fd43bba3402d6adce38db54dae590b7368dff7a4951ac904abda",
+                "size_in_bytes": 1923
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/factor_values.py",
+                "path_type": "hardlink",
+                "sha256": "8068d71322db900ac78409556c09fd20e78174fe4cda7e105f0696234f88fafd",
+                "sha256_in_prefix": "8068d71322db900ac78409556c09fd20e78174fe4cda7e105f0696234f88fafd",
+                "size_in_bytes": 5964
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/scoped_factor.py",
+                "path_type": "hardlink",
+                "sha256": "3fe0b55b62d3b0756d534d09e1c9e0cc41d6e23d506f430dff7d573828901c65",
+                "sha256_in_prefix": "3fe0b55b62d3b0756d534d09e1c9e0cc41d6e23d506f430dff7d573828901c65",
+                "size_in_bytes": 1048
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/scoped_term.py",
+                "path_type": "hardlink",
+                "sha256": "752297e4e2cef56804b28cb461cfbd7bd8dfcd455b2d42a2797f5a1ced4b692a",
+                "sha256_in_prefix": "752297e4e2cef56804b28cb461cfbd7bd8dfcd455b2d42a2797f5a1ced4b692a",
+                "size_in_bytes": 3478
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/model_matrix.py",
+                "path_type": "hardlink",
+                "sha256": "71dfbedda0db9c59285389a42a97d8b83c9368acbe72c1f921ce1393eef8d471",
+                "sha256_in_prefix": "71dfbedda0db9c59285389a42a97d8b83c9368acbe72c1f921ce1393eef8d471",
+                "size_in_bytes": 3499
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/model_spec.py",
+                "path_type": "hardlink",
+                "sha256": "707cc347080143e2f60b95ddb5e3472ba199a7e5be7f4bbfa685b9d807d33375",
+                "sha256_in_prefix": "707cc347080143e2f60b95ddb5e3472ba199a7e5be7f4bbfa685b9d807d33375",
+                "size_in_bytes": 32647
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "156a7ace11895f7a3e240c5bef147a5244eb682107faa08c0831bd52caf3f688",
+                "sha256_in_prefix": "156a7ace11895f7a3e240c5bef147a5244eb682107faa08c0831bd52caf3f688",
+                "size_in_bytes": 153
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "cd47f65699fffd6f7bff2d152c9343940d566e466f38fe48ab92058cba6b3467",
+                "sha256_in_prefix": "cd47f65699fffd6f7bff2d152c9343940d566e466f38fe48ab92058cba6b3467",
+                "size_in_bytes": 124
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/sanitize_tokens.py",
+                "path_type": "hardlink",
+                "sha256": "54067148562b16a1c170d27c3ec3eafc5e8682b19678b5a4e72cf9ba9a20ebc1",
+                "sha256_in_prefix": "54067148562b16a1c170d27c3ec3eafc5e8682b19678b5a4e72cf9ba9a20ebc1",
+                "size_in_bytes": 1329
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/tokenize.py",
+                "path_type": "hardlink",
+                "sha256": "17b111aadb27aa9b6b7044d80eb2b90b51d40ed0ac335cb299400a40ea8e67fc",
+                "sha256_in_prefix": "17b111aadb27aa9b6b7044d80eb2b90b51d40ed0ac335cb299400a40ea8e67fc",
+                "size_in_bytes": 6953
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/tokens_to_ast.py",
+                "path_type": "hardlink",
+                "sha256": "db9e947efe58cf7c4ab66dfe37f89bd448d817c45a9a4b7792de8ef5b6d569a0",
+                "sha256_in_prefix": "db9e947efe58cf7c4ab66dfe37f89bd448d817c45a9a4b7792de8ef5b6d569a0",
+                "size_in_bytes": 7493
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/parser.py",
+                "path_type": "hardlink",
+                "sha256": "6315a6e397dd61093609ac1b2693dc7903e096fedc4db34f1da39bc4d940e9e6",
+                "sha256_in_prefix": "6315a6e397dd61093609ac1b2693dc7903e096fedc4db34f1da39bc4d940e9e6",
+                "size_in_bytes": 20685
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "ca7d8c50d71083b0ab06c7c16a5db61d754c3485062361193c1e56e7c4238a7e",
+                "sha256_in_prefix": "ca7d8c50d71083b0ab06c7c16a5db61d754c3485062361193c1e56e7c4238a7e",
+                "size_in_bytes": 410
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/ast_node.py",
+                "path_type": "hardlink",
+                "sha256": "6e0037f947de3c5b9f8bab203f356e2f80bcd6bfbf68ddbff012627ebc3cf401",
+                "sha256_in_prefix": "6e0037f947de3c5b9f8bab203f356e2f80bcd6bfbf68ddbff012627ebc3cf401",
+                "size_in_bytes": 3849
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/factor.py",
+                "path_type": "hardlink",
+                "sha256": "4212be9cb2b2fdf5ade56c98dc3b9499aad1c206b1ac31e91ed2c625b0989910",
+                "sha256_in_prefix": "4212be9cb2b2fdf5ade56c98dc3b9499aad1c206b1ac31e91ed2c625b0989910",
+                "size_in_bytes": 5031
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/formula_parser.py",
+                "path_type": "hardlink",
+                "sha256": "691d3b443b0219513d90142313ff33f3218d66e12ebcddf16b36615987c6ccd1",
+                "sha256_in_prefix": "691d3b443b0219513d90142313ff33f3218d66e12ebcddf16b36615987c6ccd1",
+                "size_in_bytes": 7400
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/operator.py",
+                "path_type": "hardlink",
+                "sha256": "354bbeae3ffa24a49947e719269a6903f08b9a5242316d3ac85fefb8b4db5676",
+                "sha256_in_prefix": "354bbeae3ffa24a49947e719269a6903f08b9a5242316d3ac85fefb8b4db5676",
+                "size_in_bytes": 4688
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/operator_resolver.py",
+                "path_type": "hardlink",
+                "sha256": "ebacd45f6c0ad1020c80184c17bf1ce3e3244055e079bbd9275974d24bea14c5",
+                "sha256_in_prefix": "ebacd45f6c0ad1020c80184c17bf1ce3e3244055e079bbd9275974d24bea14c5",
+                "size_in_bytes": 3198
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/ordered_set.py",
+                "path_type": "hardlink",
+                "sha256": "40cc65de6ffb5c07195c4c70a94e2f91add3f73793ea2c0c638f10788eb2fc3a",
+                "sha256_in_prefix": "40cc65de6ffb5c07195c4c70a94e2f91add3f73793ea2c0c638f10788eb2fc3a",
+                "size_in_bytes": 742
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/term.py",
+                "path_type": "hardlink",
+                "sha256": "22dd155e13fda8a554353a990483cd4d207fcb81535d3604329ce40081b0d232",
+                "sha256_in_prefix": "22dd155e13fda8a554353a990483cd4d207fcb81535d3604329ce40081b0d232",
+                "size_in_bytes": 2565
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/token.py",
+                "path_type": "hardlink",
+                "sha256": "df7fdedb231b469c3d8636e829e7eae2c9c1278e821e2632eda74921511f5abb",
+                "sha256_in_prefix": "df7fdedb231b469c3d8636e829e7eae2c9c1278e821e2632eda74921511f5abb",
+                "size_in_bytes": 9595
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/utils.py",
+                "path_type": "hardlink",
+                "sha256": "29674e3b074a47756eb7c499862fd4755afc455c6b904e5c8a49b2c2b380080e",
+                "sha256_in_prefix": "29674e3b074a47756eb7c499862fd4755afc455c6b904e5c8a49b2c2b380080e",
+                "size_in_bytes": 9573
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/sugar.py",
+                "path_type": "hardlink",
+                "sha256": "6fc31d5e0491d6a2b551ab8e91ba3e15ecaca44ee97c6bb6b0e4d0b95a9bcf67",
+                "sha256_in_prefix": "6fc31d5e0491d6a2b551ab8e91ba3e15ecaca44ee97c6bb6b0e4d0b95a9bcf67",
+                "size_in_bytes": 2901
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "996fe4664d3638dc7ac8092ce6bc74e5a8cef494915e5df11ae716fc5f009e61",
+                "sha256_in_prefix": "996fe4664d3638dc7ac8092ce6bc74e5a8cef494915e5df11ae716fc5f009e61",
+                "size_in_bytes": 1302
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/basis_spline.py",
+                "path_type": "hardlink",
+                "sha256": "e0aaf6809c140f163915cf10a80e38c3c99871fcdeb1dc5825ad605ac0d28474",
+                "sha256_in_prefix": "e0aaf6809c140f163915cf10a80e38c3c99871fcdeb1dc5825ad605ac0d28474",
+                "size_in_bytes": 9114
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/contrasts.py",
+                "path_type": "hardlink",
+                "sha256": "f9f8164491c392abcba973c0891be9c9b5a93e8822bb35f495b65f9f20896428",
+                "sha256_in_prefix": "f9f8164491c392abcba973c0891be9c9b5a93e8822bb35f495b65f9f20896428",
+                "size_in_bytes": 33591
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/cubic_spline.py",
+                "path_type": "hardlink",
+                "sha256": "d850a9557ad223588a970e78356dfe6f8b02970646bde55c1973fcca25340739",
+                "sha256_in_prefix": "d850a9557ad223588a970e78356dfe6f8b02970646bde55c1973fcca25340739",
+                "size_in_bytes": 22582
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/hashed.py",
+                "path_type": "hardlink",
+                "sha256": "aa4501a51f03ecae51df77896c8e867ac2a7d6b795327cc2722b71f828cadfe9",
+                "sha256_in_prefix": "aa4501a51f03ecae51df77896c8e867ac2a7d6b795327cc2722b71f828cadfe9",
+                "size_in_bytes": 2524
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/identity.py",
+                "path_type": "hardlink",
+                "sha256": "074f5c46de1849726b6ad31974692adfc25635d405e0d9c733dc583daa5519e8",
+                "sha256_in_prefix": "074f5c46de1849726b6ad31974692adfc25635d405e0d9c733dc583daa5519e8",
+                "size_in_bytes": 160
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/lag.py",
+                "path_type": "hardlink",
+                "sha256": "8b9fd73515667141ecfc6067f2b27f4a4afb3340139b737521f811d33c8a523b",
+                "sha256_in_prefix": "8b9fd73515667141ecfc6067f2b27f4a4afb3340139b737521f811d33c8a523b",
+                "size_in_bytes": 1432
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/patsy_compat.py",
+                "path_type": "hardlink",
+                "sha256": "5ca1b28d1488dd4f783366b742dbd0218e283da31ae0e8e5bd3a5717c335747d",
+                "sha256_in_prefix": "5ca1b28d1488dd4f783366b742dbd0218e283da31ae0e8e5bd3a5717c335747d",
+                "size_in_bytes": 1204
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/poly.py",
+                "path_type": "hardlink",
+                "sha256": "f306d49e543f8e7e4d25e9903b52ba76a263f91e92686368f6cd2f34d0a314f6",
+                "sha256_in_prefix": "f306d49e543f8e7e4d25e9903b52ba76a263f91e92686368f6cd2f34d0a314f6",
+                "size_in_bytes": 5312
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/scale.py",
+                "path_type": "hardlink",
+                "sha256": "c542f691065a01cd0b34aaee14bd3887a890ca01886196a328ce2fbbfee07d92",
+                "sha256_in_prefix": "c542f691065a01cd0b34aaee14bd3887a890ca01886196a328ce2fbbfee07d92",
+                "size_in_bytes": 2269
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/calculus.py",
+                "path_type": "hardlink",
+                "sha256": "02de14255de2c629129d261b3e736a4d591c91995849a406f28d9beff373509c",
+                "sha256_in_prefix": "02de14255de2c629129d261b3e736a4d591c91995849a406f28d9beff373509c",
+                "size_in_bytes": 3945
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/cast.py",
+                "path_type": "hardlink",
+                "sha256": "68fa564dab99c358f7c710dfda731c27b02768e25bce6ae82ced15ea1a0e0e71",
+                "sha256_in_prefix": "68fa564dab99c358f7c710dfda731c27b02768e25bce6ae82ced15ea1a0e0e71",
+                "size_in_bytes": 2148
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/code.py",
+                "path_type": "hardlink",
+                "sha256": "6055dbd9b619bedd5bcfc90e1b6574d93e3f1242e4797b038d24a2b2c70779d6",
+                "sha256_in_prefix": "6055dbd9b619bedd5bcfc90e1b6574d93e3f1242e4797b038d24a2b2c70779d6",
+                "size_in_bytes": 4030
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/constraints.py",
+                "path_type": "hardlink",
+                "sha256": "bb9219bf9b0908402f8079b8e12d7d678e9e81b6a18fd9ce410b96709a66ebb4",
+                "sha256_in_prefix": "bb9219bf9b0908402f8079b8e12d7d678e9e81b6a18fd9ce410b96709a66ebb4",
+                "size_in_bytes": 19015
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/context.py",
+                "path_type": "hardlink",
+                "sha256": "a0010735b190c987b0209b6523c4b7f1f6b20f731e8b81327a2110ee7629ed5e",
+                "sha256_in_prefix": "a0010735b190c987b0209b6523c4b7f1f6b20f731e8b81327a2110ee7629ed5e",
+                "size_in_bytes": 1899
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/deprecations.py",
+                "path_type": "hardlink",
+                "sha256": "ef9c8e1ee91c3bb9849ad04844fbc6f74a7fe9720e1011fbca6fbb8e8578117b",
+                "sha256_in_prefix": "ef9c8e1ee91c3bb9849ad04844fbc6f74a7fe9720e1011fbca6fbb8e8578117b",
+                "size_in_bytes": 1004
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/iterators.py",
+                "path_type": "hardlink",
+                "sha256": "853b2937f343b75dc4131cf8c25a4f4066b1a07096bdf215f7e8ab782ae1c2df",
+                "sha256_in_prefix": "853b2937f343b75dc4131cf8c25a4f4066b1a07096bdf215f7e8ab782ae1c2df",
+                "size_in_bytes": 1084
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/layered_mapping.py",
+                "path_type": "hardlink",
+                "sha256": "a984d3557cee1db8b4cc598a07610a820f236829d9fe18be2beff4e7dd756fd8",
+                "sha256_in_prefix": "a984d3557cee1db8b4cc598a07610a820f236829d9fe18be2beff4e7dd756fd8",
+                "size_in_bytes": 5961
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/null_handling.py",
+                "path_type": "hardlink",
+                "sha256": "532732916c3bf3170b51e9e3b796ac7c964c19b12989d939ca36684155c197df",
+                "sha256_in_prefix": "532732916c3bf3170b51e9e3b796ac7c964c19b12989d939ca36684155c197df",
+                "size_in_bytes": 4357
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/sentinels.py",
+                "path_type": "hardlink",
+                "sha256": "7b250ef5ddf4e0ace50590d3ac555304ec89826cd15d3dede227e02699525095",
+                "sha256_in_prefix": "7b250ef5ddf4e0ace50590d3ac555304ec89826cd15d3dede227e02699525095",
+                "size_in_bytes": 480
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/sparse.py",
+                "path_type": "hardlink",
+                "sha256": "5eed2348864922a0c36436445141c01e0b57328ecaf2ba3374703040892a3499",
+                "sha256_in_prefix": "5eed2348864922a0c36436445141c01e0b57328ecaf2ba3374703040892a3499",
+                "size_in_bytes": 1698
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/stateful_transforms.py",
+                "path_type": "hardlink",
+                "sha256": "c9cafc1023ff60f598b689d93aacf59a45b9d162ae49822513ec1042c40ca050",
+                "sha256_in_prefix": "c9cafc1023ff60f598b689d93aacf59a45b9d162ae49822513ec1042c40ca050",
+                "size_in_bytes": 8921
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/structured.py",
+                "path_type": "hardlink",
+                "sha256": "6395877d48f74a62796299b16d136de2a7f47f50f955c6cb46570a194cb279b8",
+                "sha256_in_prefix": "6395877d48f74a62796299b16d136de2a7f47f50f955c6cb46570a194cb279b8",
+                "size_in_bytes": 20341
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/variables.py",
+                "path_type": "hardlink",
+                "sha256": "605e542d2783cd18a3ad6afc53c935ff56ca719a49e00a29cb471d876820c430",
+                "sha256_in_prefix": "605e542d2783cd18a3ad6afc53c935ff56ca719a49e00a29cb471d876820c430",
+                "size_in_bytes": 5691
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/_version.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/errors.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/formula.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/__pycache__/base.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/__pycache__/narwhals.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/__pycache__/pandas.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/enums.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/evaluated_factor.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/factor_values.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/scoped_factor.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/materializers/types/__pycache__/scoped_term.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/model_matrix.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/model_spec.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/sanitize_tokens.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/tokenize.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/algos/__pycache__/tokens_to_ast.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/__pycache__/parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/ast_node.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/factor.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/formula_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/operator.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/operator_resolver.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/ordered_set.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/term.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/types/__pycache__/token.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/parser/__pycache__/utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/__pycache__/sugar.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/basis_spline.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/contrasts.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/cubic_spline.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/hashed.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/identity.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/lag.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/patsy_compat.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/poly.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/transforms/__pycache__/scale.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/calculus.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/cast.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/code.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/constraints.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/context.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/deprecations.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/iterators.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/layered_mapping.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/null_handling.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/sentinels.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/sparse.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/stateful_transforms.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/structured.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/formulaic/utils/__pycache__/variables.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "a6e065128ef1f2b6b2636268409155c1013460babb619e6e8415686305e776ea",
+    "size": 90142,
+    "subdir": "noarch",
+    "timestamp": 1780453843,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/formulaic-1.2.2-pyhd8ed1ab_0.conda",
+    "version": "1.2.2"
+}

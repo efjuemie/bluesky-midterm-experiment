@@ -1,0 +1,130 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/webencodings-0.6.1-pyh5ded981_0",
+    "files": [
+        "lib/python3.11/site-packages/webencodings/__init__.py",
+        "lib/python3.11/site-packages/webencodings/custom.py",
+        "lib/python3.11/site-packages/webencodings/labels.py",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/METADATA",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/RECORD",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/WHEEL",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/webencodings/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/webencodings/__pycache__/custom.cpython-311.pyc",
+        "lib/python3.11/site-packages/webencodings/__pycache__/labels.cpython-311.pyc"
+    ],
+    "fn": "webencodings-0.6.1-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/webencodings-0.6.1-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "004d63af670b535a09d0dc06dd1f2902",
+    "name": "webencodings",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/webencodings-0.6.1-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a53144a7b71688567c4395c28a878e28d2d08a680f52cecb830f8795b854bbcc",
+                "sha256_in_prefix": "a53144a7b71688567c4395c28a878e28d2d08a680f52cecb830f8795b854bbcc",
+                "size_in_bytes": 10717
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/custom.py",
+                "path_type": "hardlink",
+                "sha256": "baebdb3dd3be70b11ce577fed08c4909d8c78d35f0cc6a8a2c80e03339ef11e4",
+                "sha256_in_prefix": "baebdb3dd3be70b11ce577fed08c4909d8c78d35f0cc6a8a2c80e03339ef11e4",
+                "size_in_bytes": 2457
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/labels.py",
+                "path_type": "hardlink",
+                "sha256": "910e9cca23c84d58824c6dea4fba3a27947fa077adfa3841cdc9293168d27277",
+                "sha256_in_prefix": "910e9cca23c84d58824c6dea4fba3a27947fa077adfa3841cdc9293168d27277",
+                "size_in_bytes": 9525
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "3d9819d1209e5b56d4c6315efca7d5ca452ba7e55d4c3617ec63555c099bfb70",
+                "sha256_in_prefix": "3d9819d1209e5b56d4c6315efca7d5ca452ba7e55d4c3617ec63555c099bfb70",
+                "size_in_bytes": 3426
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "833fe1a05895c41727e7a10119cf85167dd7965654371fbbf871f4ce60f94b5c",
+                "sha256_in_prefix": "833fe1a05895c41727e7a10119cf85167dd7965654371fbbf871f4ce60f94b5c",
+                "size_in_bytes": 1012
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d",
+                "sha256_in_prefix": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "443de4c633c7a593f95b54bba9a6ef1f1b56efad2f13bffac3adb6193a001360",
+                "sha256_in_prefix": "443de4c633c7a593f95b54bba9a6ef1f1b56efad2f13bffac3adb6193a001360",
+                "size_in_bytes": 123
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings-0.6.1.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "e06ef33485e7498ad592887c41fa79cc8a7fecde576c7210e11bfdddef58040e",
+                "sha256_in_prefix": "e06ef33485e7498ad592887c41fa79cc8a7fecde576c7210e11bfdddef58040e",
+                "size_in_bytes": 1519
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/__pycache__/custom.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/webencodings/__pycache__/labels.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "d8e064037320c57907bf53b485e54c4446184fdc7862cccd0ebe4f19f63e8e7b",
+    "size": 15503,
+    "subdir": "noarch",
+    "timestamp": 1792563247,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/webencodings-0.6.1-pyh5ded981_0.conda",
+    "version": "0.6.1"
+}

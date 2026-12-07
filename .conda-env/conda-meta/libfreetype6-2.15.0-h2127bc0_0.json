@@ -1,0 +1,48 @@
+{
+    "arch": "arm64",
+    "build": "h2127bc0_0",
+    "build_number": 0,
+    "build_string": "h2127bc0_0",
+    "channel": "conda-forge",
+    "constrains": [
+        "freetype >=2.15.0"
+    ],
+    "depends": [
+        "__osx >=11.0",
+        "libpng >=1.6.59,<1.7.0a0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libfreetype6-2.15.0-h2127bc0_0",
+    "files": [
+        "lib/libfreetype.6.dylib"
+    ],
+    "fn": "libfreetype6-2.15.0-h2127bc0_0.conda",
+    "license": "GPL-2.0-only OR FTL",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libfreetype6-2.15.0-h2127bc0_0",
+        "type": 1
+    },
+    "md5": "cf38942ef97a161c3c41a48f9d5907c5",
+    "name": "libfreetype6",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libfreetype6-2.15.0-h2127bc0_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libfreetype.6.dylib",
+                "path_type": "hardlink",
+                "sha256": "af4130edf23db6870a8063d988fac37c666e3ac27521e5f63685efd28a4cc34f",
+                "sha256_in_prefix": "af4130edf23db6870a8063d988fac37c666e3ac27521e5f63685efd28a4cc34f",
+                "size_in_bytes": 771280
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "82fbb17f3b115c71a1e8261de6a97c6f83a4f025872ff98446deaa15ec7d3e8e",
+    "size": 354823,
+    "subdir": "osx-arm64",
+    "timestamp": 1796236598,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libfreetype6-2.15.0-h2127bc0_0.conda",
+    "version": "2.15.0"
+}

@@ -1,0 +1,1039 @@
+{
+    "arch": "arm64",
+    "build": "py311hcf9e9d8_0",
+    "build_number": 0,
+    "build_string": "py311hcf9e9d8_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21",
+        "numpy >=1.23,<3",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-duckdb-2.0.1-py311hcf9e9d8_0",
+    "files": [
+        "lib/python3.11/site-packages/_duckdb-stubs/__init__.pyi",
+        "lib/python3.11/site-packages/_duckdb-stubs/_enums.pyi",
+        "lib/python3.11/site-packages/_duckdb-stubs/_func.pyi",
+        "lib/python3.11/site-packages/_duckdb-stubs/_sqltypes.pyi",
+        "lib/python3.11/site-packages/_duckdb-stubs/_typing.pyi",
+        "lib/python3.11/site-packages/_duckdb.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/adbc_driver_duckdb/__init__.py",
+        "lib/python3.11/site-packages/adbc_driver_duckdb/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/adbc_driver_duckdb/__pycache__/dbapi.cpython-311.pyc",
+        "lib/python3.11/site-packages/adbc_driver_duckdb/dbapi.py",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/METADATA",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/RECORD",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/WHEEL",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/duckdb/__init__.py",
+        "lib/python3.11/site-packages/duckdb/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_build_info.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_dbapi_type_object.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_expression.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_expression_aggregates.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_expression_namespaces.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_relation.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_seam.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_sql_keywords.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/_version.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/bytes_io_wrapper.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/filesystem.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/polars_io.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/__pycache__/udf.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_build_info.py",
+        "lib/python3.11/site-packages/duckdb/_dbapi_type_object.py",
+        "lib/python3.11/site-packages/duckdb/_expression.py",
+        "lib/python3.11/site-packages/duckdb/_expression_aggregates.py",
+        "lib/python3.11/site-packages/duckdb/_expression_namespaces.py",
+        "lib/python3.11/site-packages/duckdb/_relation.py",
+        "lib/python3.11/site-packages/duckdb/_seam.py",
+        "lib/python3.11/site-packages/duckdb/_sources/__init__.py",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/arrow.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/nodes.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/polars.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/pyarrow.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/to_arrow.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/__pycache__/to_polars.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/_sources/arrow.py",
+        "lib/python3.11/site-packages/duckdb/_sources/nodes.py",
+        "lib/python3.11/site-packages/duckdb/_sources/polars.py",
+        "lib/python3.11/site-packages/duckdb/_sources/pyarrow.py",
+        "lib/python3.11/site-packages/duckdb/_sources/to_arrow.py",
+        "lib/python3.11/site-packages/duckdb/_sources/to_polars.py",
+        "lib/python3.11/site-packages/duckdb/_sql_keywords.py",
+        "lib/python3.11/site-packages/duckdb/_version.py",
+        "lib/python3.11/site-packages/duckdb/bytes_io_wrapper.py",
+        "lib/python3.11/site-packages/duckdb/experimental/__init__.py",
+        "lib/python3.11/site-packages/duckdb/experimental/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/LICENSE",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__init__.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/_globals.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/_typing.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/conf.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/context.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/exception.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/_globals.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/_typing.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/conf.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/context.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__init__.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/error_classes.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/error_classes.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__init__.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__pycache__/base.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/base.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/errors/utils.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/exception.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__init__.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/_typing.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/catalog.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/column.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/conf.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/dataframe.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/group.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/readwriter.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/session.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/streaming.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/type_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/types.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/udf.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/_typing.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/catalog.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/column.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/conf.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/dataframe.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/functions.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/group.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/readwriter.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/session.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/streaming.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/type_utils.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/types.py",
+        "lib/python3.11/site-packages/duckdb/experimental/spark/sql/udf.py",
+        "lib/python3.11/site-packages/duckdb/filesystem.py",
+        "lib/python3.11/site-packages/duckdb/func/__init__.py",
+        "lib/python3.11/site-packages/duckdb/func/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/polars_io.py",
+        "lib/python3.11/site-packages/duckdb/py.typed",
+        "lib/python3.11/site-packages/duckdb/query_graph/__init__.py",
+        "lib/python3.11/site-packages/duckdb/query_graph/__main__.py",
+        "lib/python3.11/site-packages/duckdb/query_graph/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/query_graph/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/sqltypes/__init__.py",
+        "lib/python3.11/site-packages/duckdb/sqltypes/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/udf.py",
+        "lib/python3.11/site-packages/duckdb/value/__init__.py",
+        "lib/python3.11/site-packages/duckdb/value/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/duckdb/value/constant/__init__.py",
+        "lib/python3.11/site-packages/duckdb/value/constant/__pycache__/__init__.cpython-311.pyc"
+    ],
+    "fn": "python-duckdb-2.0.1-py311hcf9e9d8_0.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-duckdb-2.0.1-py311hcf9e9d8_0",
+        "type": 1
+    },
+    "md5": "6a817cf8badf359b7c75c4e80c820d83",
+    "name": "python-duckdb",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-duckdb-2.0.1-py311hcf9e9d8_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb-stubs/__init__.pyi",
+                "path_type": "hardlink",
+                "sha256": "a02f4e304f7f5b56eb459a98769fc6fe3578556ff66e46245e2acd5bf0fbf1b1",
+                "sha256_in_prefix": "a02f4e304f7f5b56eb459a98769fc6fe3578556ff66e46245e2acd5bf0fbf1b1",
+                "size_in_bytes": 32013
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb-stubs/_enums.pyi",
+                "path_type": "hardlink",
+                "sha256": "af7e1f596a2b88f587a26dac6a33ceb3343ab08a424f3fad653150aaa091d62e",
+                "sha256_in_prefix": "af7e1f596a2b88f587a26dac6a33ceb3343ab08a424f3fad653150aaa091d62e",
+                "size_in_bytes": 7454
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb-stubs/_func.pyi",
+                "path_type": "hardlink",
+                "sha256": "223f3d865fbb0e28ed76d3e2643f90d7e9f3042585028b6e726b8631541d0355",
+                "sha256_in_prefix": "223f3d865fbb0e28ed76d3e2643f90d7e9f3042585028b6e726b8631541d0355",
+                "size_in_bytes": 1146
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb-stubs/_sqltypes.pyi",
+                "path_type": "hardlink",
+                "sha256": "bda4d8aefd59c5dadedcf846967505e77f72d33e66f9eeb36ee873fd43bc8ae5",
+                "sha256_in_prefix": "bda4d8aefd59c5dadedcf846967505e77f72d33e66f9eeb36ee873fd43bc8ae5",
+                "size_in_bytes": 2332
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb-stubs/_typing.pyi",
+                "path_type": "hardlink",
+                "sha256": "11706da5385d1a7066ba765c33c17754f4657f7dcc40f1740cb34b04d95891d8",
+                "sha256_in_prefix": "11706da5385d1a7066ba765c33c17754f4657f7dcc40f1740cb34b04d95891d8",
+                "size_in_bytes": 7851
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_duckdb.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "6049f73e2c5a574663060cf6c868e9515750e4532eb4a39fe67bf98999ff3c22",
+                "sha256_in_prefix": "6049f73e2c5a574663060cf6c868e9515750e4532eb4a39fe67bf98999ff3c22",
+                "size_in_bytes": 56563056
+            },
+            {
+                "_path": "lib/python3.11/site-packages/adbc_driver_duckdb/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "96d53c934790fe1cd5901cfa5b0a12ddabb92eaba98f47dd5a0ca22f272a56d1",
+                "sha256_in_prefix": "96d53c934790fe1cd5901cfa5b0a12ddabb92eaba98f47dd5a0ca22f272a56d1",
+                "size_in_bytes": 1822
+            },
+            {
+                "_path": "lib/python3.11/site-packages/adbc_driver_duckdb/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e5aab95b7cce175b5c962f84b6849b781326e9c34597eb07694c1fe7bd26bb4f",
+                "sha256_in_prefix": "e5aab95b7cce175b5c962f84b6849b781326e9c34597eb07694c1fe7bd26bb4f",
+                "size_in_bytes": 1811
+            },
+            {
+                "_path": "lib/python3.11/site-packages/adbc_driver_duckdb/__pycache__/dbapi.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "02c45b9ae7e354dfc4bfe71ff23d7d7f241a5d7f9b480639fb371590d7985c43",
+                "sha256_in_prefix": "02c45b9ae7e354dfc4bfe71ff23d7d7f241a5d7f9b480639fb371590d7985c43",
+                "size_in_bytes": 2466
+            },
+            {
+                "_path": "lib/python3.11/site-packages/adbc_driver_duckdb/dbapi.py",
+                "path_type": "hardlink",
+                "sha256": "ce3febfacb48dca2631f5a7d0c11cdd82f77bf2cd90e7684397363df83665935",
+                "sha256_in_prefix": "ce3febfacb48dca2631f5a7d0c11cdd82f77bf2cd90e7684397363df83665935",
+                "size_in_bytes": 3436
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "9f534ce88d9fa6ef2fd6b43e1c6cf3e79f9dc1f170a3af555dead8099a1bd8e3",
+                "sha256_in_prefix": "9f534ce88d9fa6ef2fd6b43e1c6cf3e79f9dc1f170a3af555dead8099a1bd8e3",
+                "size_in_bytes": 4147
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "b69ed0dd8ce0c5bb3074c7c7a7b776dd3bc296c7cbafc17faa7476ed99d0de53",
+                "sha256_in_prefix": "b69ed0dd8ce0c5bb3074c7c7a7b776dd3bc296c7cbafc17faa7476ed99d0de53",
+                "size_in_bytes": 9548
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "d9b5d405ffe656647524ecda28e738994950facf03793c6c5c62c53ef823b9bc",
+                "sha256_in_prefix": "d9b5d405ffe656647524ecda28e738994950facf03793c6c5c62c53ef823b9bc",
+                "size_in_bytes": 113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "b9a6e654afe6e0430e46c5c9c9243b1a5711e557546d3d21ae8a5c7f74634166",
+                "sha256_in_prefix": "b9a6e654afe6e0430e46c5c9c9243b1a5711e557546d3d21ae8a5c7f74634166",
+                "size_in_bytes": 107
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb-2.0.1.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "075c33400ffcb0c586dd106a029d3e733e9da3693f8fcb9cebfc651c8a2f14e3",
+                "sha256_in_prefix": "075c33400ffcb0c586dd106a029d3e733e9da3693f8fcb9cebfc651c8a2f14e3",
+                "size_in_bytes": 1072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "85ce0baebdb7a81409c005056ef962270947aff974df00fb79d84642f11ac0e7",
+                "sha256_in_prefix": "85ce0baebdb7a81409c005056ef962270947aff974df00fb79d84642f11ac0e7",
+                "size_in_bytes": 9154
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "5c665c18bfefbb6b76a8e015c2f823728d59096edcf1eb98a55e43a469524243",
+                "sha256_in_prefix": "5c665c18bfefbb6b76a8e015c2f823728d59096edcf1eb98a55e43a469524243",
+                "size_in_bytes": 9849
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_build_info.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "cf9d7b12a02d5c43c40e8005f3b9e691f13def37ae6217d8a7c0e03de7186e20",
+                "sha256_in_prefix": "cf9d7b12a02d5c43c40e8005f3b9e691f13def37ae6217d8a7c0e03de7186e20",
+                "size_in_bytes": 310
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_dbapi_type_object.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2138843d9dc935184ebe9b8c74b5b2c9cf302768ed581f30a57bb9d286dd6202",
+                "sha256_in_prefix": "2138843d9dc935184ebe9b8c74b5b2c9cf302768ed581f30a57bb9d286dd6202",
+                "size_in_bytes": 5565
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_expression.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ba51b04b66d12b74713510b048814d72650eb2d317243dbe8a187ff6e3daadf9",
+                "sha256_in_prefix": "ba51b04b66d12b74713510b048814d72650eb2d317243dbe8a187ff6e3daadf9",
+                "size_in_bytes": 139219
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_expression_aggregates.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "390cb13dc23a4c9b378c057b31ed0e0739f75d9216f14689aca06374456353ba",
+                "sha256_in_prefix": "390cb13dc23a4c9b378c057b31ed0e0739f75d9216f14689aca06374456353ba",
+                "size_in_bytes": 10183
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_expression_namespaces.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "90936eb43cba355ae92868228548b7b02c0aa776eea4325526856bb224fe3b4e",
+                "sha256_in_prefix": "90936eb43cba355ae92868228548b7b02c0aa776eea4325526856bb224fe3b4e",
+                "size_in_bytes": 61191
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_relation.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1376ab7406b5442277c0fb26ccb5355cbf12cdd748d385a95116bb21af74da4a",
+                "sha256_in_prefix": "1376ab7406b5442277c0fb26ccb5355cbf12cdd748d385a95116bb21af74da4a",
+                "size_in_bytes": 310341
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_seam.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "062b7d3fd4906981b4e3ad70bc9163aadc2e3d81a2f4e684e6f5c568dcb2ea9b",
+                "sha256_in_prefix": "062b7d3fd4906981b4e3ad70bc9163aadc2e3d81a2f4e684e6f5c568dcb2ea9b",
+                "size_in_bytes": 12779
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_sql_keywords.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "206d86e0e54c2f76dcf21b605c8706f3f3f6f93cb3fe3bbae40d0543236849fc",
+                "sha256_in_prefix": "206d86e0e54c2f76dcf21b605c8706f3f3f6f93cb3fe3bbae40d0543236849fc",
+                "size_in_bytes": 16229
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/_version.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e931f61a04647cc6ed87d2efe241b9ff2a620d710b9cf5d286dc4641e122f455",
+                "sha256_in_prefix": "e931f61a04647cc6ed87d2efe241b9ff2a620d710b9cf5d286dc4641e122f455",
+                "size_in_bytes": 1736
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/bytes_io_wrapper.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "14dc26ab6c59bfd13354b69a9e8a2c35cee18572d81f98ebc012f5c27fd8f5c7",
+                "sha256_in_prefix": "14dc26ab6c59bfd13354b69a9e8a2c35cee18572d81f98ebc012f5c27fd8f5c7",
+                "size_in_bytes": 3656
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/filesystem.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "09ee7809d9796b5ca7f9c638c14a0ab45919c16e8cc4fc358c9001825de2b0bf",
+                "sha256_in_prefix": "09ee7809d9796b5ca7f9c638c14a0ab45919c16e8cc4fc358c9001825de2b0bf",
+                "size_in_bytes": 2130
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/polars_io.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "d2edfcef4e3814894cc0a7b65a92882b124d2281399eb6a1c71f4fea398accf4",
+                "sha256_in_prefix": "d2edfcef4e3814894cc0a7b65a92882b124d2281399eb6a1c71f4fea398accf4",
+                "size_in_bytes": 39789
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/__pycache__/udf.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "cc81abf8ba95e0621bdc8c33ee1ede31db4e0747b6cbd1c354386761a4bc3fcc",
+                "sha256_in_prefix": "cc81abf8ba95e0621bdc8c33ee1ede31db4e0747b6cbd1c354386761a4bc3fcc",
+                "size_in_bytes": 1248
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_build_info.py",
+                "path_type": "hardlink",
+                "sha256": "bccdc2e13433e231878249d1e60b7b097fa072cf988d79fb37ede426a71fded4",
+                "sha256_in_prefix": "bccdc2e13433e231878249d1e60b7b097fa072cf988d79fb37ede426a71fded4",
+                "size_in_bytes": 140
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_dbapi_type_object.py",
+                "path_type": "hardlink",
+                "sha256": "8035a9e56820d6265c5dc5c0562a81aac7d32325b8593f2d2e9c4c8dc0dfd2cd",
+                "sha256_in_prefix": "8035a9e56820d6265c5dc5c0562a81aac7d32325b8593f2d2e9c4c8dc0dfd2cd",
+                "size_in_bytes": 7235
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_expression.py",
+                "path_type": "hardlink",
+                "sha256": "b90fd6698b80c032161774e56e2859c38efb33b27b3f8fa9b820251c57b08656",
+                "sha256_in_prefix": "b90fd6698b80c032161774e56e2859c38efb33b27b3f8fa9b820251c57b08656",
+                "size_in_bytes": 82913
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_expression_aggregates.py",
+                "path_type": "hardlink",
+                "sha256": "2659461bc41e2019f694c9e29cf0185ace7bc0328ccd2dc663080010f5ad0859",
+                "sha256_in_prefix": "2659461bc41e2019f694c9e29cf0185ace7bc0328ccd2dc663080010f5ad0859",
+                "size_in_bytes": 7467
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_expression_namespaces.py",
+                "path_type": "hardlink",
+                "sha256": "15ebdec61c526f9456669b6b542c31f695e2e445f8b4d63f27818ccbdf6ad48a",
+                "sha256_in_prefix": "15ebdec61c526f9456669b6b542c31f695e2e445f8b4d63f27818ccbdf6ad48a",
+                "size_in_bytes": 50145
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_relation.py",
+                "path_type": "hardlink",
+                "sha256": "a426735b72a77d31298947415ca14ac3f7d356f86c2ed78e20fc676b2711fdf2",
+                "sha256_in_prefix": "a426735b72a77d31298947415ca14ac3f7d356f86c2ed78e20fc676b2711fdf2",
+                "size_in_bytes": 205579
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_seam.py",
+                "path_type": "hardlink",
+                "sha256": "d2b8ce671a6a028fb9b7c49fbad9d1e54343462f1bdb7d9c553fc27a1b4cc93e",
+                "sha256_in_prefix": "d2b8ce671a6a028fb9b7c49fbad9d1e54343462f1bdb7d9c553fc27a1b4cc93e",
+                "size_in_bytes": 9513
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "33b12c0cefde457d3069d4c7379357c7c08a52c8d721f59deae4f78ecb651f4e",
+                "sha256_in_prefix": "33b12c0cefde457d3069d4c7379357c7c08a52c8d721f59deae4f78ecb651f4e",
+                "size_in_bytes": 2433
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1b7c1ef922a539985eadfd4c1b16a06af3870b3ff9228ed3ebc22ed52069e527",
+                "sha256_in_prefix": "1b7c1ef922a539985eadfd4c1b16a06af3870b3ff9228ed3ebc22ed52069e527",
+                "size_in_bytes": 3656
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/arrow.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "748e754a8b3e262e156f59c50b136b920f533c755cbe747f9d6b48c2fc107a29",
+                "sha256_in_prefix": "748e754a8b3e262e156f59c50b136b920f533c755cbe747f9d6b48c2fc107a29",
+                "size_in_bytes": 10891
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/nodes.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "769008ef73454934531c0a1355d482efae5b9153669c83b1c32eb4b3f866028e",
+                "sha256_in_prefix": "769008ef73454934531c0a1355d482efae5b9153669c83b1c32eb4b3f866028e",
+                "size_in_bytes": 16666
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/polars.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c257421495d62ab327c44430c2503e5927bbc5c560e2ca708b9dea61456989f8",
+                "sha256_in_prefix": "c257421495d62ab327c44430c2503e5927bbc5c560e2ca708b9dea61456989f8",
+                "size_in_bytes": 7018
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/pyarrow.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a5abae97d6e1c83cdbe783e3e9306c8001447433a128aad9b2dd32bb9468982c",
+                "sha256_in_prefix": "a5abae97d6e1c83cdbe783e3e9306c8001447433a128aad9b2dd32bb9468982c",
+                "size_in_bytes": 10061
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/to_arrow.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "98abb9751c2160a85f20fc02e07cc0b14dc54dd4612f419780d636909eb9de54",
+                "sha256_in_prefix": "98abb9751c2160a85f20fc02e07cc0b14dc54dd4612f419780d636909eb9de54",
+                "size_in_bytes": 18914
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/__pycache__/to_polars.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "d4a6eb40b9332c4734192f6b01e7f926f6d033b9ab9aa9278a4c281d5300e4ab",
+                "sha256_in_prefix": "d4a6eb40b9332c4734192f6b01e7f926f6d033b9ab9aa9278a4c281d5300e4ab",
+                "size_in_bytes": 12114
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/arrow.py",
+                "path_type": "hardlink",
+                "sha256": "c38f09972eec82de56537f82503ca625b3a017687c1954905b8d0893ae06ab21",
+                "sha256_in_prefix": "c38f09972eec82de56537f82503ca625b3a017687c1954905b8d0893ae06ab21",
+                "size_in_bytes": 6508
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/nodes.py",
+                "path_type": "hardlink",
+                "sha256": "71783c7fe46c9d1a1486a0741389689543f5ed226f0150d76afe6939f7f65d30",
+                "sha256_in_prefix": "71783c7fe46c9d1a1486a0741389689543f5ed226f0150d76afe6939f7f65d30",
+                "size_in_bytes": 8706
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/polars.py",
+                "path_type": "hardlink",
+                "sha256": "15f8ec9a0f1406d4594f33b51891b3034d2e2adea4778cf7bf6bab3320b9b094",
+                "sha256_in_prefix": "15f8ec9a0f1406d4594f33b51891b3034d2e2adea4778cf7bf6bab3320b9b094",
+                "size_in_bytes": 3951
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/pyarrow.py",
+                "path_type": "hardlink",
+                "sha256": "65cb4ef535f654e77f524ae59ae1f56af35929de8c732e3c26455b6d4c103c0d",
+                "sha256_in_prefix": "65cb4ef535f654e77f524ae59ae1f56af35929de8c732e3c26455b6d4c103c0d",
+                "size_in_bytes": 5676
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/to_arrow.py",
+                "path_type": "hardlink",
+                "sha256": "e2f7016b310bb34563e4f005b7f4575acabfd297cf056eb4ecac582165595380",
+                "sha256_in_prefix": "e2f7016b310bb34563e4f005b7f4575acabfd297cf056eb4ecac582165595380",
+                "size_in_bytes": 12088
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sources/to_polars.py",
+                "path_type": "hardlink",
+                "sha256": "5698e8f91d62766c9d15ce7931f0c2759b7c482d39ff3b0e6b1fc80b15859be0",
+                "sha256_in_prefix": "5698e8f91d62766c9d15ce7931f0c2759b7c482d39ff3b0e6b1fc80b15859be0",
+                "size_in_bytes": 8223
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_sql_keywords.py",
+                "path_type": "hardlink",
+                "sha256": "b12cedde3c96453620e5ed80379c91df8f2bc59cb86c8d18c3cbf2cd915bb2fb",
+                "sha256_in_prefix": "b12cedde3c96453620e5ed80379c91df8f2bc59cb86c8d18c3cbf2cd915bb2fb",
+                "size_in_bytes": 14748
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/_version.py",
+                "path_type": "hardlink",
+                "sha256": "aa2abcf9c83b9124e380cf18a0e7fd2b2df68b2224ec6ef189576a48b1be920c",
+                "sha256_in_prefix": "aa2abcf9c83b9124e380cf18a0e7fd2b2df68b2224ec6ef189576a48b1be920c",
+                "size_in_bytes": 1560
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/bytes_io_wrapper.py",
+                "path_type": "hardlink",
+                "sha256": "807e585b8ddf99be4d4670d238c042996ca364135fc3cdaea403e46ac3bb9d1d",
+                "sha256_in_prefix": "807e585b8ddf99be4d4670d238c042996ca364135fc3cdaea403e46ac3bb9d1d",
+                "size_in_bytes": 3062
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "42e84870dc8a9da9212423d343fcba88ee4c2ac5ea327caab04ee93e9bb924a4",
+                "sha256_in_prefix": "42e84870dc8a9da9212423d343fcba88ee4c2ac5ea327caab04ee93e9bb924a4",
+                "size_in_bytes": 62
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "67f293ca316a019bda474b9c7c96df48618f14775b11f5cc3518d5a04b08b623",
+                "sha256_in_prefix": "67f293ca316a019bda474b9c7c96df48618f14775b11f5cc3518d5a04b08b623",
+                "size_in_bytes": 243
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "ff5aa49c52e9830627582e9854fa76827d19c3b040b856162d172d72a9e95067",
+                "sha256_in_prefix": "ff5aa49c52e9830627582e9854fa76827d19c3b040b856162d172d72a9e95067",
+                "size_in_bytes": 13387
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "9fcf20ed45ae92c8449eac61a98288c6ea9ea8104820f252abfd0b300ab792f0",
+                "sha256_in_prefix": "9fcf20ed45ae92c8449eac61a98288c6ea9ea8104820f252abfd0b300ab792f0",
+                "size_in_bytes": 267
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "916c550e01886e25aed3426a31319ecd5c80793e81780c06f7d07ed14156b84a",
+                "sha256_in_prefix": "916c550e01886e25aed3426a31319ecd5c80793e81780c06f7d07ed14156b84a",
+                "size_in_bytes": 498
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/_globals.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "201d5584ef1533b0e39465f12c6a1fb03fd3e9f4e7c1834968531240c93dc690",
+                "sha256_in_prefix": "201d5584ef1533b0e39465f12c6a1fb03fd3e9f4e7c1834968531240c93dc690",
+                "size_in_bytes": 2589
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/_typing.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e10a31eefb7d8c7048b7b3272a1471dd38d9e113ccab54230ff4deca3b64cb83",
+                "sha256_in_prefix": "e10a31eefb7d8c7048b7b3272a1471dd38d9e113ccab54230ff4deca3b64cb83",
+                "size_in_bytes": 1721
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/conf.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8177d98ab86f14bcfed71503ca7ff5fdf24a2705486480085c3fa4da1c174a33",
+                "sha256_in_prefix": "8177d98ab86f14bcfed71503ca7ff5fdf24a2705486480085c3fa4da1c174a33",
+                "size_in_bytes": 2961
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/context.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "16250100f7dcff64567edabc1c6e1c12fb9fcedb5b2db5d50de1397fa97592d7",
+                "sha256_in_prefix": "16250100f7dcff64567edabc1c6e1c12fb9fcedb5b2db5d50de1397fa97592d7",
+                "size_in_bytes": 6507
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/__pycache__/exception.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f4080d7e08e017d18ad6242ce32acec3c5ac8c080d0c26696c85fa6f7c9d81a3",
+                "sha256_in_prefix": "f4080d7e08e017d18ad6242ce32acec3c5ac8c080d0c26696c85fa6f7c9d81a3",
+                "size_in_bytes": 1236
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/_globals.py",
+                "path_type": "hardlink",
+                "sha256": "54e39dedc7704beef71c03ebfd2af4ccea567ec230a82616b7a51524de6a1c36",
+                "sha256_in_prefix": "54e39dedc7704beef71c03ebfd2af4ccea567ec230a82616b7a51524de6a1c36",
+                "size_in_bytes": 2499
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/_typing.py",
+                "path_type": "hardlink",
+                "sha256": "718be9abbfeae05ce4ccd32f6660bbd6be4ca74edae905a51272b6626fe86db8",
+                "sha256_in_prefix": "718be9abbfeae05ce4ccd32f6660bbd6be4ca74edae905a51272b6626fe86db8",
+                "size_in_bytes": 1325
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/conf.py",
+                "path_type": "hardlink",
+                "sha256": "6824b8c8e6b6c996501419f544c780564df734e1187c126a60eb931a2ba165b2",
+                "sha256_in_prefix": "6824b8c8e6b6c996501419f544c780564df734e1187c126a60eb931a2ba165b2",
+                "size_in_bytes": 1532
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/context.py",
+                "path_type": "hardlink",
+                "sha256": "be5cea860ed163a4b4514c16f8dd0af4c5e76ea7056b3a678ae95ad9bcca5e77",
+                "sha256_in_prefix": "be5cea860ed163a4b4514c16f8dd0af4c5e76ea7056b3a678ae95ad9bcca5e77",
+                "size_in_bytes": 6751
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "6d9b877a67a94569465974ec312fa1d47fc82381a734b417d34161c726f1245f",
+                "sha256_in_prefix": "6d9b877a67a94569465974ec312fa1d47fc82381a734b417d34161c726f1245f",
+                "size_in_bytes": 2130
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "cb527937803648a756df9f7632e34644df177d73d303fa6fbe248d9f1718f896",
+                "sha256_in_prefix": "cb527937803648a756df9f7632e34644df177d73d303fa6fbe248d9f1718f896",
+                "size_in_bytes": 1258
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/error_classes.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4246b56469bedd738bc01c5f78b51962d57dc03a751ec79dd14a880ae174992c",
+                "sha256_in_prefix": "4246b56469bedd738bc01c5f78b51962d57dc03a751ec79dd14a880ae174992c",
+                "size_in_bytes": 30079
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "98980f98024fd97f0fa21c9067b59a0a5b8097ecba16064399b292ca612b6266",
+                "sha256_in_prefix": "98980f98024fd97f0fa21c9067b59a0a5b8097ecba16064399b292ca612b6266",
+                "size_in_bytes": 4908
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/error_classes.py",
+                "path_type": "hardlink",
+                "sha256": "30d7c8853e622640abdc47d321aae74f024b253894cdbfa2258b5c6275a862b2",
+                "sha256_in_prefix": "30d7c8853e622640abdc47d321aae74f024b253894cdbfa2258b5c6275a862b2",
+                "size_in_bytes": 30699
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a6d474a901ac0b7035c6a80d0e3e3300c69d70d1c20aabae933415d32b5ecbdc",
+                "sha256_in_prefix": "a6d474a901ac0b7035c6a80d0e3e3300c69d70d1c20aabae933415d32b5ecbdc",
+                "size_in_bytes": 798
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "7f9cfd68ffd64425dae7be00fadb8270e373218a629b684b533b68f1cee465e5",
+                "sha256_in_prefix": "7f9cfd68ffd64425dae7be00fadb8270e373218a629b684b533b68f1cee465e5",
+                "size_in_bytes": 193
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/__pycache__/base.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "664429ee4d4cc877b5c9deb2f526ca75cad33044077d34014127c086fbd06524",
+                "sha256_in_prefix": "664429ee4d4cc877b5c9deb2f526ca75cad33044077d34014127c086fbd06524",
+                "size_in_bytes": 10022
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/exceptions/base.py",
+                "path_type": "hardlink",
+                "sha256": "2cb3f5139722e5331627f397e734b1097c2ef83409509e4912be0df2d4ac2c4a",
+                "sha256_in_prefix": "2cb3f5139722e5331627f397e734b1097c2ef83409509e4912be0df2d4ac2c4a",
+                "size_in_bytes": 5451
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/errors/utils.py",
+                "path_type": "hardlink",
+                "sha256": "b5191cb98e22bb8bed3ea83f87f4b01d2a764e0a3e49f1dc700d42b23573ad6c",
+                "sha256_in_prefix": "b5191cb98e22bb8bed3ea83f87f4b01d2a764e0a3e49f1dc700d42b23573ad6c",
+                "size_in_bytes": 4713
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/exception.py",
+                "path_type": "hardlink",
+                "sha256": "d4acdac2257ad83864e2f51d882fa3380c9759e695824ffd476e279252be6170",
+                "sha256_in_prefix": "d4acdac2257ad83864e2f51d882fa3380c9759e695824ffd476e279252be6170",
+                "size_in_bytes": 581
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "17765100326fba3eb0d5c8512941d9459cf9a4c42037a695ee13c7c7552c6fea",
+                "sha256_in_prefix": "17765100326fba3eb0d5c8512941d9459cf9a4c42037a695ee13c7c7552c6fea",
+                "size_in_bytes": 300
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "bd6aaebc228f87b705310687ea7986664eed20282da1d05a7252e9ba8cac7b3c",
+                "sha256_in_prefix": "bd6aaebc228f87b705310687ea7986664eed20282da1d05a7252e9ba8cac7b3c",
+                "size_in_bytes": 582
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/_typing.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "fee0da772f5e32eb93331aa5d093e00975ac290cb9e78c14c8e776824d4a5bd4",
+                "sha256_in_prefix": "fee0da772f5e32eb93331aa5d093e00975ac290cb9e78c14c8e776824d4a5bd4",
+                "size_in_bytes": 3558
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/catalog.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "689dd55887cb9f333ab1aaa5e4ebaeeb4c78fe0c953544457509f5e1065bac27",
+                "sha256_in_prefix": "689dd55887cb9f333ab1aaa5e4ebaeeb4c78fe0c953544457509f5e1065bac27",
+                "size_in_bytes": 6201
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/column.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4970971e0a21ebf7db72b131cf7faad1fe83602a3ac2b710819d076001defe6d",
+                "sha256_in_prefix": "4970971e0a21ebf7db72b131cf7faad1fe83602a3ac2b710819d076001defe6d",
+                "size_in_bytes": 62007
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/conf.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "d2b20a8abf0ab5049e3cdebf3d03ca5a0b00c17883def6fa132f20513edc7667",
+                "sha256_in_prefix": "d2b20a8abf0ab5049e3cdebf3d03ca5a0b00c17883def6fa132f20513edc7667",
+                "size_in_bytes": 1668
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/dataframe.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "15d22e79f0c907f8376103f58a3c5653ba21a9b67bfd16ff68fc2917ab0195ca",
+                "sha256_in_prefix": "15d22e79f0c907f8376103f58a3c5653ba21a9b67bfd16ff68fc2917ab0195ca",
+                "size_in_bytes": 163325
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/functions.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6357e94db586c8904a8a61714a7330ec53fdf73900ae3c9b080522029ce8e7f3",
+                "sha256_in_prefix": "6357e94db586c8904a8a61714a7330ec53fdf73900ae3c9b080522029ce8e7f3",
+                "size_in_bytes": 255094
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/group.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c3c7c681bc3c38ac1251a43510bdc93499c2e9ebeb68cee501d0c9d170268d8e",
+                "sha256_in_prefix": "c3c7c681bc3c38ac1251a43510bdc93499c2e9ebeb68cee501d0c9d170268d8e",
+                "size_in_bytes": 19780
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/readwriter.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ad37ec49ac9d1e764eab2581c3a9217cc26a5d797411c9a6d01c45968f3028c6",
+                "sha256_in_prefix": "ad37ec49ac9d1e764eab2581c3a9217cc26a5d797411c9a6d01c45968f3028c6",
+                "size_in_bytes": 50462
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/session.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "5236214460e326cc0b902be5a1d0084baa986249c0a971a2bee97350b3a62a55",
+                "sha256_in_prefix": "5236214460e326cc0b902be5a1d0084baa986249c0a971a2bee97350b3a62a55",
+                "size_in_bytes": 32112
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/streaming.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "aadb5cdb411e18907af502fdd9fd07fc1ba33b2e3cae7e14d7fe1f46a8968951",
+                "sha256_in_prefix": "aadb5cdb411e18907af502fdd9fd07fc1ba33b2e3cae7e14d7fe1f46a8968951",
+                "size_in_bytes": 2042
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/type_utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4e29b307c7199776c6e2fe8cfce09d35e46d69d4eb29e4fa98c4dc96fc186686",
+                "sha256_in_prefix": "4e29b307c7199776c6e2fe8cfce09d35e46d69d4eb29e4fa98c4dc96fc186686",
+                "size_in_bytes": 5517
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/types.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4e6db3c11817ab05fdc12bd709837f97d1bb8b9fc21e9159e5be1ce0598733c6",
+                "sha256_in_prefix": "4e6db3c11817ab05fdc12bd709837f97d1bb8b9fc21e9159e5be1ce0598733c6",
+                "size_in_bytes": 132788
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/__pycache__/udf.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "66e5b2457abe3695641cb25de7a45b5a66f5c93185e9e61743eef83629747d2f",
+                "sha256_in_prefix": "66e5b2457abe3695641cb25de7a45b5a66f5c93185e9e61743eef83629747d2f",
+                "size_in_bytes": 12601
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/_typing.py",
+                "path_type": "hardlink",
+                "sha256": "7c1fcf9a5d764f9bfce931277a2f89a377c8d9f30d647cbec983428c26a9f8f6",
+                "sha256_in_prefix": "7c1fcf9a5d764f9bfce931277a2f89a377c8d9f30d647cbec983428c26a9f8f6",
+                "size_in_bytes": 2150
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/catalog.py",
+                "path_type": "hardlink",
+                "sha256": "1575ad274f505de8708010893c13b88e0d2c87745a95418a6679aad5f2cd6d28",
+                "sha256_in_prefix": "1575ad274f505de8708010893c13b88e0d2c87745a95418a6679aad5f2cd6d28",
+                "size_in_bytes": 2450
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/column.py",
+                "path_type": "hardlink",
+                "sha256": "ae8cdd3031da4004e2baaa24044d1a86f736398bc38fa3699fb4bf0cd8efd7b0",
+                "sha256_in_prefix": "ae8cdd3031da4004e2baaa24044d1a86f736398bc38fa3699fb4bf0cd8efd7b0",
+                "size_in_bytes": 40805
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/conf.py",
+                "path_type": "hardlink",
+                "sha256": "736dc275f0c5f0b5938add69cb61e12f1c88d30fbfec658902b714e54e3a82b7",
+                "sha256_in_prefix": "736dc275f0c5f0b5938add69cb61e12f1c88d30fbfec658902b714e54e3a82b7",
+                "size_in_bytes": 704
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/dataframe.py",
+                "path_type": "hardlink",
+                "sha256": "517e8e18370ca36fce84fb6aafc08ff786fbf438e247fe19906e5b9bd0f97954",
+                "sha256_in_prefix": "517e8e18370ca36fce84fb6aafc08ff786fbf438e247fe19906e5b9bd0f97954",
+                "size_in_bytes": 103752
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/functions.py",
+                "path_type": "hardlink",
+                "sha256": "09550e3f45797e37a6c52a421bea2d0b703cb3b55e049d223e12b4da685f8180",
+                "sha256_in_prefix": "09550e3f45797e37a6c52a421bea2d0b703cb3b55e049d223e12b4da685f8180",
+                "size_in_bytes": 209719
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/group.py",
+                "path_type": "hardlink",
+                "sha256": "3eabb52749502d2b87bc2579b2a41a885b8338548c429281d78ff0ea869e98ac",
+                "sha256_in_prefix": "3eabb52749502d2b87bc2579b2a41a885b8338548c429281d78ff0ea869e98ac",
+                "size_in_bytes": 14436
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/readwriter.py",
+                "path_type": "hardlink",
+                "sha256": "b825493936bcdf5f03ed2e2eaa1fa4fba7ee20c44b0842be4eab1e7b0450edc7",
+                "sha256_in_prefix": "b825493936bcdf5f03ed2e2eaa1fa4fba7ee20c44b0842be4eab1e7b0450edc7",
+                "size_in_bytes": 36997
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/session.py",
+                "path_type": "hardlink",
+                "sha256": "469c548bdcd27e01f8aca428d455673d9ff73566d22c842ff6a7b9a6d111c82c",
+                "sha256_in_prefix": "469c548bdcd27e01f8aca428d455673d9ff73566d22c842ff6a7b9a6d111c82c",
+                "size_in_bytes": 20092
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/streaming.py",
+                "path_type": "hardlink",
+                "sha256": "9399f8f8960adcfe0d2bc4772820c0cb7bbccdd50006b3176a5e028445e40bc6",
+                "sha256_in_prefix": "9399f8f8960adcfe0d2bc4772820c0cb7bbccdd50006b3176a5e028445e40bc6",
+                "size_in_bytes": 1019
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/type_utils.py",
+                "path_type": "hardlink",
+                "sha256": "854246bba64808ad7b29166799c5917a896bb2893bdd3b30164462394e8e91bb",
+                "sha256_in_prefix": "854246bba64808ad7b29166799c5917a896bb2893bdd3b30164462394e8e91bb",
+                "size_in_bytes": 3571
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/types.py",
+                "path_type": "hardlink",
+                "sha256": "43b0e201d80b0b3a0103bcb9576a5e7587282488aa852e3b9a229c4afee7ff33",
+                "sha256_in_prefix": "43b0e201d80b0b3a0103bcb9576a5e7587282488aa852e3b9a229c4afee7ff33",
+                "size_in_bytes": 75115
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/experimental/spark/sql/udf.py",
+                "path_type": "hardlink",
+                "sha256": "9d687b55cffb63bfb1957a050b66048cb6c6de9f4c78ccc719f37259636aa324",
+                "sha256_in_prefix": "9d687b55cffb63bfb1957a050b66048cb6c6de9f4c78ccc719f37259636aa324",
+                "size_in_bytes": 7973
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/filesystem.py",
+                "path_type": "hardlink",
+                "sha256": "1a3297f24359ac64d5b59911aeeea93ceebe039a163f50ddf108bcf49eb64ea0",
+                "sha256_in_prefix": "1a3297f24359ac64d5b59911aeeea93ceebe039a163f50ddf108bcf49eb64ea0",
+                "size_in_bytes": 1299
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/func/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a22b176a70e92988c11beb52d4030656da1d0c6a8a66ca586c22d7e5895b58b4",
+                "sha256_in_prefix": "a22b176a70e92988c11beb52d4030656da1d0c6a8a66ca586c22d7e5895b58b4",
+                "size_in_bytes": 203
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/func/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c59da059322fb4a52cd76565303ff74aa2ff3bbf4c538ee6ef85da1537795f2f",
+                "sha256_in_prefix": "c59da059322fb4a52cd76565303ff74aa2ff3bbf4c538ee6ef85da1537795f2f",
+                "size_in_bytes": 382
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/polars_io.py",
+                "path_type": "hardlink",
+                "sha256": "a8fda185eec746662c41dc4f93619f52dd2e1d89c985913832c3c69006452817",
+                "sha256_in_prefix": "a8fda185eec746662c41dc4f93619f52dd2e1d89c985913832c3c69006452817",
+                "size_in_bytes": 32391
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/query_graph/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5ee16f3a6c7a1f3d5ace378e32c1cf868fdbb291cf6c27a76724d983270e6db4",
+                "sha256_in_prefix": "5ee16f3a6c7a1f3d5ace378e32c1cf868fdbb291cf6c27a76724d983270e6db4",
+                "size_in_bytes": 79
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/query_graph/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "e39e8414b970566ff6e57348bf626cc4446767cb0d0da4b83eb155df11f4d65b",
+                "sha256_in_prefix": "e39e8414b970566ff6e57348bf626cc4446767cb0d0da4b83eb155df11f4d65b",
+                "size_in_bytes": 21721
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/query_graph/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3a74b5852248f0313bd4954a0e671b78825126ba05c383c9b0ebf0a8ee5b34e7",
+                "sha256_in_prefix": "3a74b5852248f0313bd4954a0e671b78825126ba05c383c9b0ebf0a8ee5b34e7",
+                "size_in_bytes": 254
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/query_graph/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4b59eed3ba41a2835706181c6ae54b8257b219fd3781548a95c959fcb5027bd7",
+                "sha256_in_prefix": "4b59eed3ba41a2835706181c6ae54b8257b219fd3781548a95c959fcb5027bd7",
+                "size_in_bytes": 28702
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/sqltypes/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "1611e373fb639582d236317dfd4d69bc8dc53ae0d1c1cccf376a0c8c1c068093",
+                "sha256_in_prefix": "1611e373fb639582d236317dfd4d69bc8dc53ae0d1c1cccf376a0c8c1c068093",
+                "size_in_bytes": 942
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/sqltypes/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9bea7964f17a562c52240b032d8277c2de5b7fb5da69ddcc7838f6939dd2f4a4",
+                "sha256_in_prefix": "9bea7964f17a562c52240b032d8277c2de5b7fb5da69ddcc7838f6939dd2f4a4",
+                "size_in_bytes": 1290
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/udf.py",
+                "path_type": "hardlink",
+                "sha256": "274b8d4f99c0cb17acb915bf3853a926822e7032234586e66a8821e0af39d7d2",
+                "sha256_in_prefix": "274b8d4f99c0cb17acb915bf3853a926822e7032234586e66a8821e0af39d7d2",
+                "size_in_bytes": 773
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/value/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d1e5457d57766995d364715770b667164f0c7ed208e1c321441058b771e6dcb2",
+                "sha256_in_prefix": "d1e5457d57766995d364715770b667164f0c7ed208e1c321441058b771e6dcb2",
+                "size_in_bytes": 13
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/value/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1cf4db11f4b3d9473c487a32f48aa2570c383ab3dfeee928d2810c8ac96430fb",
+                "sha256_in_prefix": "1cf4db11f4b3d9473c487a32f48aa2570c383ab3dfeee928d2810c8ac96430fb",
+                "size_in_bytes": 162
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/value/constant/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "7362b2184b5884a89c8ee0f5d6d21abcf2236f5b11957ffb826abff109d1b082",
+                "sha256_in_prefix": "7362b2184b5884a89c8ee0f5d6d21abcf2236f5b11957ffb826abff109d1b082",
+                "size_in_bytes": 5825
+            },
+            {
+                "_path": "lib/python3.11/site-packages/duckdb/value/constant/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "842b144d4b0046e1fd3f00d30f48cfb9bb0fae21a60fd33772a64cd720301e4e",
+                "sha256_in_prefix": "842b144d4b0046e1fd3f00d30f48cfb9bb0fae21a60fd33772a64cd720301e4e",
+                "size_in_bytes": 17826
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "0488685647bf26a9301f741d80dbbe2b309d58d4a510325ec3066f59ce222c40",
+    "size": 14290845,
+    "subdir": "osx-arm64",
+    "timestamp": 1795188417,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/python-duckdb-2.0.1-py311hcf9e9d8_0.conda",
+    "version": "2.0.1"
+}

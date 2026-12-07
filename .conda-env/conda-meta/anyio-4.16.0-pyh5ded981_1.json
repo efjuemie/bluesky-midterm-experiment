@@ -1,0 +1,977 @@
+{
+    "build": "pyh5ded981_1",
+    "build_number": 1,
+    "build_string": "pyh5ded981_1",
+    "channel": "conda-forge",
+    "constrains": [
+        "trio >=0.32.0",
+        "uvloop >=0.22.1",
+        "winloop >=0.2.3"
+    ],
+    "depends": [
+        "idna >=2.8",
+        "python >=3.11",
+        "typing_extensions >=4.16.0",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/anyio-4.16.0-pyh5ded981_1",
+    "files": [
+        "etc/conda/test-files/anyio/1/pyproject.toml",
+        "etc/conda/test-files/anyio/1/tests/__init__.py",
+        "etc/conda/test-files/anyio/1/tests/conftest.py",
+        "etc/conda/test-files/anyio/1/tests/streams/__init__.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_buffered.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_file.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_memory.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_stapled.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_text.py",
+        "etc/conda/test-files/anyio/1/tests/streams/test_tls.py",
+        "etc/conda/test-files/anyio/1/tests/test_all_attributes.py",
+        "etc/conda/test-files/anyio/1/tests/test_concurrency_utils.py",
+        "etc/conda/test-files/anyio/1/tests/test_contextmanagers.py",
+        "etc/conda/test-files/anyio/1/tests/test_debugging.py",
+        "etc/conda/test-files/anyio/1/tests/test_eventloop.py",
+        "etc/conda/test-files/anyio/1/tests/test_fileio.py",
+        "etc/conda/test-files/anyio/1/tests/test_from_thread.py",
+        "etc/conda/test-files/anyio/1/tests/test_functools.py",
+        "etc/conda/test-files/anyio/1/tests/test_futures.py",
+        "etc/conda/test-files/anyio/1/tests/test_itertools.py",
+        "etc/conda/test-files/anyio/1/tests/test_lazyimport.py",
+        "etc/conda/test-files/anyio/1/tests/test_lowlevel.py",
+        "etc/conda/test-files/anyio/1/tests/test_pytest_plugin.py",
+        "etc/conda/test-files/anyio/1/tests/test_signals.py",
+        "etc/conda/test-files/anyio/1/tests/test_sockets.py",
+        "etc/conda/test-files/anyio/1/tests/test_subprocesses.py",
+        "etc/conda/test-files/anyio/1/tests/test_synchronization.py",
+        "etc/conda/test-files/anyio/1/tests/test_taskgroups.py",
+        "etc/conda/test-files/anyio/1/tests/test_tempfile.py",
+        "etc/conda/test-files/anyio/1/tests/test_to_interpreter.py",
+        "etc/conda/test-files/anyio/1/tests/test_to_process.py",
+        "etc/conda/test-files/anyio/1/tests/test_to_thread.py",
+        "etc/conda/test-files/anyio/1/tests/test_typedattr.py",
+        "lib/python3.11/site-packages/anyio/__init__.py",
+        "lib/python3.11/site-packages/anyio/_backends/__init__.py",
+        "lib/python3.11/site-packages/anyio/_backends/_asyncio.py",
+        "lib/python3.11/site-packages/anyio/_backends/_trio.py",
+        "lib/python3.11/site-packages/anyio/_core/__init__.py",
+        "lib/python3.11/site-packages/anyio/_core/_asyncio_selector_thread.py",
+        "lib/python3.11/site-packages/anyio/_core/_concurrency_utils.py",
+        "lib/python3.11/site-packages/anyio/_core/_contextmanagers.py",
+        "lib/python3.11/site-packages/anyio/_core/_eventloop.py",
+        "lib/python3.11/site-packages/anyio/_core/_exceptions.py",
+        "lib/python3.11/site-packages/anyio/_core/_fileio.py",
+        "lib/python3.11/site-packages/anyio/_core/_futures.py",
+        "lib/python3.11/site-packages/anyio/_core/_resources.py",
+        "lib/python3.11/site-packages/anyio/_core/_signals.py",
+        "lib/python3.11/site-packages/anyio/_core/_sockets.py",
+        "lib/python3.11/site-packages/anyio/_core/_streams.py",
+        "lib/python3.11/site-packages/anyio/_core/_subprocesses.py",
+        "lib/python3.11/site-packages/anyio/_core/_synchronization.py",
+        "lib/python3.11/site-packages/anyio/_core/_tasks.py",
+        "lib/python3.11/site-packages/anyio/_core/_tempfile.py",
+        "lib/python3.11/site-packages/anyio/_core/_testing.py",
+        "lib/python3.11/site-packages/anyio/_core/_typedattr.py",
+        "lib/python3.11/site-packages/anyio/_lazyimport.py",
+        "lib/python3.11/site-packages/anyio/abc/__init__.py",
+        "lib/python3.11/site-packages/anyio/abc/_eventloop.py",
+        "lib/python3.11/site-packages/anyio/abc/_resources.py",
+        "lib/python3.11/site-packages/anyio/abc/_sockets.py",
+        "lib/python3.11/site-packages/anyio/abc/_streams.py",
+        "lib/python3.11/site-packages/anyio/abc/_subprocesses.py",
+        "lib/python3.11/site-packages/anyio/abc/_tasks.py",
+        "lib/python3.11/site-packages/anyio/abc/_testing.py",
+        "lib/python3.11/site-packages/anyio/from_thread.py",
+        "lib/python3.11/site-packages/anyio/functools.py",
+        "lib/python3.11/site-packages/anyio/itertools.py",
+        "lib/python3.11/site-packages/anyio/lowlevel.py",
+        "lib/python3.11/site-packages/anyio/py.typed",
+        "lib/python3.11/site-packages/anyio/pytest_plugin.py",
+        "lib/python3.11/site-packages/anyio/streams/__init__.py",
+        "lib/python3.11/site-packages/anyio/streams/buffered.py",
+        "lib/python3.11/site-packages/anyio/streams/file.py",
+        "lib/python3.11/site-packages/anyio/streams/memory.py",
+        "lib/python3.11/site-packages/anyio/streams/stapled.py",
+        "lib/python3.11/site-packages/anyio/streams/text.py",
+        "lib/python3.11/site-packages/anyio/streams/tls.py",
+        "lib/python3.11/site-packages/anyio/to_interpreter.py",
+        "lib/python3.11/site-packages/anyio/to_process.py",
+        "lib/python3.11/site-packages/anyio/to_thread.py",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/anyio-4.16.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/anyio/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_backends/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_backends/__pycache__/_asyncio.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_backends/__pycache__/_trio.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_asyncio_selector_thread.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_concurrency_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_contextmanagers.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_eventloop.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_exceptions.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_fileio.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_futures.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_resources.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_signals.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_sockets.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_streams.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_subprocesses.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_synchronization.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_tasks.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_tempfile.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_testing.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/_core/__pycache__/_typedattr.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/_lazyimport.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_eventloop.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_resources.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_sockets.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_streams.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_subprocesses.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_tasks.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/abc/__pycache__/_testing.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/from_thread.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/functools.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/itertools.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/lowlevel.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/pytest_plugin.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/buffered.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/file.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/memory.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/stapled.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/text.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/streams/__pycache__/tls.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/to_interpreter.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/to_process.cpython-311.pyc",
+        "lib/python3.11/site-packages/anyio/__pycache__/to_thread.cpython-311.pyc"
+    ],
+    "fn": "anyio-4.16.0-pyh5ded981_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/anyio-4.16.0-pyh5ded981_1",
+        "type": 1
+    },
+    "md5": "501963580398172e51881617fa03b0b9",
+    "name": "anyio",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/anyio-4.16.0-pyh5ded981_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/anyio/1/pyproject.toml",
+                "path_type": "hardlink",
+                "sha256": "4ff2418608d7017617cee5ed71912aa276bd8c8b0d8e99f511777f9f5a35dbfc",
+                "sha256_in_prefix": "4ff2418608d7017617cee5ed71912aa276bd8c8b0d8e99f511777f9f5a35dbfc",
+                "size_in_bytes": 6570
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/conftest.py",
+                "path_type": "hardlink",
+                "sha256": "991a92102674383a510c616bf77ff04aeccd7a64376964e87d84651583abb194",
+                "sha256_in_prefix": "991a92102674383a510c616bf77ff04aeccd7a64376964e87d84651583abb194",
+                "size_in_bytes": 5731
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_buffered.py",
+                "path_type": "hardlink",
+                "sha256": "2eb858ff74a93150ba3e54ff5adc660ae3d0872a03b647b279454209d02a9458",
+                "sha256_in_prefix": "2eb858ff74a93150ba3e54ff5adc660ae3d0872a03b647b279454209d02a9458",
+                "size_in_bytes": 6477
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_file.py",
+                "path_type": "hardlink",
+                "sha256": "390a674d30b5a390340e6d9081dc4cfad5e4291eb39a12699992f65ab5e6e698",
+                "sha256_in_prefix": "390a674d30b5a390340e6d9081dc4cfad5e4291eb39a12699992f65ab5e6e698",
+                "size_in_bytes": 5303
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_memory.py",
+                "path_type": "hardlink",
+                "sha256": "2f47734c816520b4ac608f12097cc9f58cbac36e9d08a9b824df7b3c26ff3144",
+                "sha256_in_prefix": "2f47734c816520b4ac608f12097cc9f58cbac36e9d08a9b824df7b3c26ff3144",
+                "size_in_bytes": 18511
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_stapled.py",
+                "path_type": "hardlink",
+                "sha256": "415de0bdf20b8506799e02e3bcf496c9bca8c6b5be64b9384023e3cc83582c12",
+                "sha256_in_prefix": "415de0bdf20b8506799e02e3bcf496c9bca8c6b5be64b9384023e3cc83582c12",
+                "size_in_bytes": 7891
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_text.py",
+                "path_type": "hardlink",
+                "sha256": "1cd7376d2bd358b17d1009cb35f61f406310bb85b290f46705a50539811ec156",
+                "sha256_in_prefix": "1cd7376d2bd358b17d1009cb35f61f406310bb85b290f46705a50539811ec156",
+                "size_in_bytes": 4811
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/streams/test_tls.py",
+                "path_type": "hardlink",
+                "sha256": "74269b21a54636a8118f41ac9d019477f8d1a1ee30bfabd89c1bb86cb6f2117c",
+                "sha256_in_prefix": "74269b21a54636a8118f41ac9d019477f8d1a1ee30bfabd89c1bb86cb6f2117c",
+                "size_in_bytes": 25863
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_all_attributes.py",
+                "path_type": "hardlink",
+                "sha256": "f5e9185c930ff241f50cd0f30f608370894ea070be832a0a4eeb3f34e1917576",
+                "sha256_in_prefix": "f5e9185c930ff241f50cd0f30f608370894ea070be832a0a4eeb3f34e1917576",
+                "size_in_bytes": 1689
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_concurrency_utils.py",
+                "path_type": "hardlink",
+                "sha256": "194d6539ea368822a3771f572f7b329bd2e2a5d8de98a9cfbf132a424ecf1e5f",
+                "sha256_in_prefix": "194d6539ea368822a3771f572f7b329bd2e2a5d8de98a9cfbf132a424ecf1e5f",
+                "size_in_bytes": 4070
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_contextmanagers.py",
+                "path_type": "hardlink",
+                "sha256": "f7b30ad5c1b4bf8c5db09ca5d34f914274af4054dc459a66c90a2b9e01949c80",
+                "sha256_in_prefix": "f7b30ad5c1b4bf8c5db09ca5d34f914274af4054dc459a66c90a2b9e01949c80",
+                "size_in_bytes": 8529
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_debugging.py",
+                "path_type": "hardlink",
+                "sha256": "860f560e77197b875e089349707cfd18568b4ef4ec8143675b609e2d152bd3df",
+                "sha256_in_prefix": "860f560e77197b875e089349707cfd18568b4ef4ec8143675b609e2d152bd3df",
+                "size_in_bytes": 4797
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_eventloop.py",
+                "path_type": "hardlink",
+                "sha256": "e7c73e0c4a008796262614750e4c64af7e2e5b0f0242fb52b2647f3727f3ff40",
+                "sha256_in_prefix": "e7c73e0c4a008796262614750e4c64af7e2e5b0f0242fb52b2647f3727f3ff40",
+                "size_in_bytes": 5189
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_fileio.py",
+                "path_type": "hardlink",
+                "sha256": "b56cd590a7df6f952cdbf117ac64ee2e48d02aa29cf888b22a567cf48351cec8",
+                "sha256_in_prefix": "b56cd590a7df6f952cdbf117ac64ee2e48d02aa29cf888b22a567cf48351cec8",
+                "size_in_bytes": 36426
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_from_thread.py",
+                "path_type": "hardlink",
+                "sha256": "a90b3bc93b37c754922a7b85d0a1f3f7b5a99eb38db69195b97631c1998f264c",
+                "sha256_in_prefix": "a90b3bc93b37c754922a7b85d0a1f3f7b5a99eb38db69195b97631c1998f264c",
+                "size_in_bytes": 38915
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_functools.py",
+                "path_type": "hardlink",
+                "sha256": "a48eaa3fd0c5d677588879c4a887b7d2d69ad2b9506855718b281191e66cd56a",
+                "sha256_in_prefix": "a48eaa3fd0c5d677588879c4a887b7d2d69ad2b9506855718b281191e66cd56a",
+                "size_in_bytes": 15627
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_futures.py",
+                "path_type": "hardlink",
+                "sha256": "06360838f02a834994f2ca293e0f47acbe4312aad956f04584a9a5e4361a942d",
+                "sha256_in_prefix": "06360838f02a834994f2ca293e0f47acbe4312aad956f04584a9a5e4361a942d",
+                "size_in_bytes": 4583
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_itertools.py",
+                "path_type": "hardlink",
+                "sha256": "a5769dd0f2cef848b862ffb473f2d1ed24cae51c068ab241eaf8729c80ff3550",
+                "sha256_in_prefix": "a5769dd0f2cef848b862ffb473f2d1ed24cae51c068ab241eaf8729c80ff3550",
+                "size_in_bytes": 34992
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_lazyimport.py",
+                "path_type": "hardlink",
+                "sha256": "314e4cd9f3fb0ec0d5f3128ecc8b183a66d87d508478c7f61552e44fae966d98",
+                "sha256_in_prefix": "314e4cd9f3fb0ec0d5f3128ecc8b183a66d87d508478c7f61552e44fae966d98",
+                "size_in_bytes": 5922
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_lowlevel.py",
+                "path_type": "hardlink",
+                "sha256": "51ea652793f3b27a93c883d1cdc5f86f8dd8e76878a46d40761a587db90869ff",
+                "sha256_in_prefix": "51ea652793f3b27a93c883d1cdc5f86f8dd8e76878a46d40761a587db90869ff",
+                "size_in_bytes": 3952
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_pytest_plugin.py",
+                "path_type": "hardlink",
+                "sha256": "c7dc03febccc7d17bc8291cd7ace6cbe7e87da8350434bbf88f1b9b26033b5fe",
+                "sha256_in_prefix": "c7dc03febccc7d17bc8291cd7ace6cbe7e87da8350434bbf88f1b9b26033b5fe",
+                "size_in_bytes": 25515
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_signals.py",
+                "path_type": "hardlink",
+                "sha256": "f589e64f58bd38c57d434eaa7bac3c9a5214ac67f4befe4bf96ef96ac38c17fd",
+                "sha256_in_prefix": "f589e64f58bd38c57d434eaa7bac3c9a5214ac67f4befe4bf96ef96ac38c17fd",
+                "size_in_bytes": 2109
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_sockets.py",
+                "path_type": "hardlink",
+                "sha256": "c005ff715721c87fa4541ed9d3822126b8ae7b8ea34af16ccd3478662a02ca89",
+                "sha256_in_prefix": "c005ff715721c87fa4541ed9d3822126b8ae7b8ea34af16ccd3478662a02ca89",
+                "size_in_bytes": 131397
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_subprocesses.py",
+                "path_type": "hardlink",
+                "sha256": "f74a5f83a62c13e7580b02b39b73f72dfa55bb2f216dc3057244298aacb0cc47",
+                "sha256_in_prefix": "f74a5f83a62c13e7580b02b39b73f72dfa55bb2f216dc3057244298aacb0cc47",
+                "size_in_bytes": 15475
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_synchronization.py",
+                "path_type": "hardlink",
+                "sha256": "995f715189287128752b4b7106e82111eaf1718f82654400bb319ef002e8c5b8",
+                "sha256_in_prefix": "995f715189287128752b4b7106e82111eaf1718f82654400bb319ef002e8c5b8",
+                "size_in_bytes": 37392
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_taskgroups.py",
+                "path_type": "hardlink",
+                "sha256": "8992c4b19f7def69bb1c25a11836a017dc12225dbfe1a07aa2395b52e3ddf971",
+                "sha256_in_prefix": "8992c4b19f7def69bb1c25a11836a017dc12225dbfe1a07aa2395b52e3ddf971",
+                "size_in_bytes": 81952
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_tempfile.py",
+                "path_type": "hardlink",
+                "sha256": "16280f1306ec9c2b80bfb3efbb2510f762d2b149d3b2a4e9cad3752823afcbd3",
+                "sha256_in_prefix": "16280f1306ec9c2b80bfb3efbb2510f762d2b149d3b2a4e9cad3752823afcbd3",
+                "size_in_bytes": 10375
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_to_interpreter.py",
+                "path_type": "hardlink",
+                "sha256": "c5cd9aafb17f34c7f0d8ced410215e2aa1b8c8cbf7656c2f62321d65a0f51f5c",
+                "sha256_in_prefix": "c5cd9aafb17f34c7f0d8ced410215e2aa1b8c8cbf7656c2f62321d65a0f51f5c",
+                "size_in_bytes": 1467
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_to_process.py",
+                "path_type": "hardlink",
+                "sha256": "ec04b99d74ca1d278171a0efa0cf19c8274ddfb1ff451954cfd794e93a709bb1",
+                "sha256_in_prefix": "ec04b99d74ca1d278171a0efa0cf19c8274ddfb1ff451954cfd794e93a709bb1",
+                "size_in_bytes": 5592
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_to_thread.py",
+                "path_type": "hardlink",
+                "sha256": "09a63c0ed42815457381363f0dc53d128a1e770a08e9ba461e6de93136b56c36",
+                "sha256_in_prefix": "09a63c0ed42815457381363f0dc53d128a1e770a08e9ba461e6de93136b56c36",
+                "size_in_bytes": 15997
+            },
+            {
+                "_path": "etc/conda/test-files/anyio/1/tests/test_typedattr.py",
+                "path_type": "hardlink",
+                "sha256": "923ad561129d214f40617fda441bc7500dada6042e4bc98f37dea582a7a6f894",
+                "sha256_in_prefix": "923ad561129d214f40617fda441bc7500dada6042e4bc98f37dea582a7a6f894",
+                "size_in_bytes": 1094
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "39fae86118c8530fc9163d19c21d4901a6a331083856ab6802dd17a0e1c34701",
+                "sha256_in_prefix": "39fae86118c8530fc9163d19c21d4901a6a331083856ab6802dd17a0e1c34701",
+                "size_in_bytes": 7602
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/_asyncio.py",
+                "path_type": "hardlink",
+                "sha256": "b8a895e8b5f53777ab174c8ec6faec328fd56a278b7ce78cee2fdf27727a9bb7",
+                "sha256_in_prefix": "b8a895e8b5f53777ab174c8ec6faec328fd56a278b7ce78cee2fdf27727a9bb7",
+                "size_in_bytes": 112180
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/_trio.py",
+                "path_type": "hardlink",
+                "sha256": "ed8535afe6a425301a7e2e1e99e431dea5064108fafd9d989e7c9d9d2b4f0e1f",
+                "sha256_in_prefix": "ed8535afe6a425301a7e2e1e99e431dea5064108fafd9d989e7c9d9d2b4f0e1f",
+                "size_in_bytes": 46332
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_asyncio_selector_thread.py",
+                "path_type": "hardlink",
+                "sha256": "d8f77114cddcb34d8aa7a052a696ef9914fbabb6acade4d6e45801c44b1f941a",
+                "sha256_in_prefix": "d8f77114cddcb34d8aa7a052a696ef9914fbabb6acade4d6e45801c44b1f941a",
+                "size_in_bytes": 5626
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_concurrency_utils.py",
+                "path_type": "hardlink",
+                "sha256": "92f45732b9c3aa041306465cf9fdbbf7e9419d933861b493a17aa19c05027d27",
+                "sha256_in_prefix": "92f45732b9c3aa041306465cf9fdbbf7e9419d933861b493a17aa19c05027d27",
+                "size_in_bytes": 4522
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_contextmanagers.py",
+                "path_type": "hardlink",
+                "sha256": "6089c109a6e211e4be51a3ff25dc5ad426850bbd444cf5bc1d94c720cf11b1cf",
+                "sha256_in_prefix": "6089c109a6e211e4be51a3ff25dc5ad426850bbd444cf5bc1d94c720cf11b1cf",
+                "size_in_bytes": 7215
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_eventloop.py",
+                "path_type": "hardlink",
+                "sha256": "b3c11dc612313000717fed560dd16697101de1e795517314e1c090bb2d48165f",
+                "sha256_in_prefix": "b3c11dc612313000717fed560dd16697101de1e795517314e1c090bb2d48165f",
+                "size_in_bytes": 6823
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_exceptions.py",
+                "path_type": "hardlink",
+                "sha256": "0786612e40504f8b48eaf4a1bf8f8626e8b8f76209b282034f0d454091249802",
+                "sha256_in_prefix": "0786612e40504f8b48eaf4a1bf8f8626e8b8f76209b282034f0d454091249802",
+                "size_in_bytes": 5618
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_fileio.py",
+                "path_type": "hardlink",
+                "sha256": "1df4f9221a3e3ad5e47f16ebfb3804e842a09933de8ff041d9e06858e7f30401",
+                "sha256_in_prefix": "1df4f9221a3e3ad5e47f16ebfb3804e842a09933de8ff041d9e06858e7f30401",
+                "size_in_bytes": 34231
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_futures.py",
+                "path_type": "hardlink",
+                "sha256": "610ab9ba19c29ca40c403eb6b4e2dfcc49bb7545d8dc6428ac9747ea085f8084",
+                "sha256_in_prefix": "610ab9ba19c29ca40c403eb6b4e2dfcc49bb7545d8dc6428ac9747ea085f8084",
+                "size_in_bytes": 6177
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_resources.py",
+                "path_type": "hardlink",
+                "sha256": "2dde5db827bd37080f7c8ec420e87708c201610eebaba65011aec2152d2ef447",
+                "sha256_in_prefix": "2dde5db827bd37080f7c8ec420e87708c201610eebaba65011aec2152d2ef447",
+                "size_in_bytes": 450
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_signals.py",
+                "path_type": "hardlink",
+                "sha256": "9a34c107685328d3d1954d088678a379079da563861110e23234a5250b05aee8",
+                "sha256_in_prefix": "9a34c107685328d3d1954d088678a379079da563861110e23234a5250b05aee8",
+                "size_in_bytes": 1016
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_sockets.py",
+                "path_type": "hardlink",
+                "sha256": "2553705a54d05b793693a3401d62639c0adaedc4aa2489ec6d76baea7b495d50",
+                "sha256_in_prefix": "2553705a54d05b793693a3401d62639c0adaedc4aa2489ec6d76baea7b495d50",
+                "size_in_bytes": 36032
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_streams.py",
+                "path_type": "hardlink",
+                "sha256": "15ccc5c08803a6790ad1b3835895cca6c50961dbc00f4e24694686cc953c0cad",
+                "sha256_in_prefix": "15ccc5c08803a6790ad1b3835895cca6c50961dbc00f4e24694686cc953c0cad",
+                "size_in_bytes": 1806
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_subprocesses.py",
+                "path_type": "hardlink",
+                "sha256": "4cc06e18d20bcfee3bc39b7dbdac89d46a42a434fa2f1b0ca212431427b02117",
+                "sha256_in_prefix": "4cc06e18d20bcfee3bc39b7dbdac89d46a42a434fa2f1b0ca212431427b02117",
+                "size_in_bytes": 7938
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_synchronization.py",
+                "path_type": "hardlink",
+                "sha256": "814b478ed64c7ff4c13f23767e5f3b3977e676b31f6b1f0ae31ab36b06c9fb4e",
+                "sha256_in_prefix": "814b478ed64c7ff4c13f23767e5f3b3977e676b31f6b1f0ae31ab36b06c9fb4e",
+                "size_in_bytes": 21656
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_tasks.py",
+                "path_type": "hardlink",
+                "sha256": "27676133f26adc6aec7e0fde9cd5a9473d92c5f335e6e2edfa911fbe842adee0",
+                "sha256_in_prefix": "27676133f26adc6aec7e0fde9cd5a9473d92c5f335e6e2edfa911fbe842adee0",
+                "size_in_bytes": 15391
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_tempfile.py",
+                "path_type": "hardlink",
+                "sha256": "58462dc060a8900255006fa2972731830ea75d51c9a431edf6f4143c3cd1a9ee",
+                "sha256_in_prefix": "58462dc060a8900255006fa2972731830ea75d51c9a431edf6f4143c3cd1a9ee",
+                "size_in_bytes": 20059
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_testing.py",
+                "path_type": "hardlink",
+                "sha256": "651b9c2e1e64aa188558024c31b77cc99eae22fcf4aeadd6c0bef695da2cc405",
+                "sha256_in_prefix": "651b9c2e1e64aa188558024c31b77cc99eae22fcf4aeadd6c0bef695da2cc405",
+                "size_in_bytes": 2340
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/_typedattr.py",
+                "path_type": "hardlink",
+                "sha256": "a14072d8d186d3ca8c4e2dc6aef3e0dcda80e0743b53f37a589d358ccc88d603",
+                "sha256_in_prefix": "a14072d8d186d3ca8c4e2dc6aef3e0dcda80e0743b53f37a589d358ccc88d603",
+                "size_in_bytes": 2818
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_lazyimport.py",
+                "path_type": "hardlink",
+                "sha256": "3bda498fc4ab3abd3bbe6e1b01ea22603388e9a65997cb90db9e2165f1c95189",
+                "sha256_in_prefix": "3bda498fc4ab3abd3bbe6e1b01ea22603388e9a65997cb90db9e2165f1c95189",
+                "size_in_bytes": 6095
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5c856f088d9cea8c9a39ca977bde24dabcd4e7fb3bf99367971193937e07e13d",
+                "sha256_in_prefix": "5c856f088d9cea8c9a39ca977bde24dabcd4e7fb3bf99367971193937e07e13d",
+                "size_in_bytes": 3050
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_eventloop.py",
+                "path_type": "hardlink",
+                "sha256": "7081869cd4ff9838218f790529635be60ea69489afa713b32c0194e26539e97b",
+                "sha256_in_prefix": "7081869cd4ff9838218f790529635be60ea69489afa713b32c0194e26539e97b",
+                "size_in_bytes": 11520
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_resources.py",
+                "path_type": "hardlink",
+                "sha256": "86b6f42d75201d2a778bc1ba5bc249721773297820d66d13f8beee7579afdb2d",
+                "sha256_in_prefix": "86b6f42d75201d2a778bc1ba5bc249721773297820d66d13f8beee7579afdb2d",
+                "size_in_bytes": 900
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_sockets.py",
+                "path_type": "hardlink",
+                "sha256": "8d05a73d7ee20c80f2bf2bd591bb858637b3c38a08d96820cdb5ba565dbe7aab",
+                "sha256_in_prefix": "8d05a73d7ee20c80f2bf2bd591bb858637b3c38a08d96820cdb5ba565dbe7aab",
+                "size_in_bytes": 13162
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_streams.py",
+                "path_type": "hardlink",
+                "sha256": "20c78e3cfbad15745bc9e02eb715751c97bb154419629daa2ab249a4fd430afd",
+                "sha256_in_prefix": "20c78e3cfbad15745bc9e02eb715751c97bb154419629daa2ab249a4fd430afd",
+                "size_in_bytes": 7620
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_subprocesses.py",
+                "path_type": "hardlink",
+                "sha256": "083a94d69d07b814b4a57533056fe16df86285325133aee7fffeea666a0f53ce",
+                "sha256_in_prefix": "083a94d69d07b814b4a57533056fe16df86285325133aee7fffeea666a0f53ce",
+                "size_in_bytes": 2123
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_tasks.py",
+                "path_type": "hardlink",
+                "sha256": "1c13e94fbd9a3b2d1bc0c0310422a69d7b11df6f30098463626de2695c367d0a",
+                "sha256_in_prefix": "1c13e94fbd9a3b2d1bc0c0310422a69d7b11df6f30098463626de2695c367d0a",
+                "size_in_bytes": 7070
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/_testing.py",
+                "path_type": "hardlink",
+                "sha256": "03d63c4400a520f9f503468d1c137c628691cbf30a3a96c51846d31c05e007a5",
+                "sha256_in_prefix": "03d63c4400a520f9f503468d1c137c628691cbf30a3a96c51846d31c05e007a5",
+                "size_in_bytes": 2145
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/from_thread.py",
+                "path_type": "hardlink",
+                "sha256": "7e13bb147e59d5604c8667be31266a0a70261835592bbb5b1eff82b7573657d4",
+                "sha256_in_prefix": "7e13bb147e59d5604c8667be31266a0a70261835592bbb5b1eff82b7573657d4",
+                "size_in_bytes": 23082
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/functools.py",
+                "path_type": "hardlink",
+                "sha256": "4f8252f085eafb1d52d0b6e8da8c05f25f5fcdad8aca93b5e3b40b7b2cf8723b",
+                "sha256_in_prefix": "4f8252f085eafb1d52d0b6e8da8c05f25f5fcdad8aca93b5e3b40b7b2cf8723b",
+                "size_in_bytes": 11797
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/itertools.py",
+                "path_type": "hardlink",
+                "sha256": "902bde51444e81ed472d45f9aedddbe4193ccc60014a53802ddb5027357deec7",
+                "sha256_in_prefix": "902bde51444e81ed472d45f9aedddbe4193ccc60014a53802ddb5027357deec7",
+                "size_in_bytes": 16363
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/lowlevel.py",
+                "path_type": "hardlink",
+                "sha256": "4325a4bdf7ad6c21f498792abf5cb11b039a899edfcb18696641d63973d5e495",
+                "sha256_in_prefix": "4325a4bdf7ad6c21f498792abf5cb11b039a899edfcb18696641d63973d5e495",
+                "size_in_bytes": 6280
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/pytest_plugin.py",
+                "path_type": "hardlink",
+                "sha256": "05dc0e6e7e581a5730a88087b4e79e1a26320a5c0134620e779c8c5485fa6727",
+                "sha256_in_prefix": "05dc0e6e7e581a5730a88087b4e79e1a26320a5c0134620e779c8c5485fa6727",
+                "size_in_bytes": 14712
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/buffered.py",
+                "path_type": "hardlink",
+                "sha256": "062fefe4513be32c1495f9f0196ab60757f7e1faf608289a217bb53333a506cd",
+                "sha256_in_prefix": "062fefe4513be32c1495f9f0196ab60757f7e1faf608289a217bb53333a506cd",
+                "size_in_bytes": 7106
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/file.py",
+                "path_type": "hardlink",
+                "sha256": "442479d2c973be44619789026be38bec3737400094e76bff66f7bf90f50a42db",
+                "sha256_in_prefix": "442479d2c973be44619789026be38bec3737400094e76bff66f7bf90f50a42db",
+                "size_in_bytes": 4672
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/memory.py",
+                "path_type": "hardlink",
+                "sha256": "72bcc3866f77129cf895810b7ee79b408b919f4af5c66da5ece270b4af8efdf4",
+                "sha256_in_prefix": "72bcc3866f77129cf895810b7ee79b408b919f4af5c66da5ece270b4af8efdf4",
+                "size_in_bytes": 12312
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/stapled.py",
+                "path_type": "hardlink",
+                "sha256": "509d9182dd0d526335568bd134ea19a2273deb495c6c38dbdef85f660ddbfd9d",
+                "sha256_in_prefix": "509d9182dd0d526335568bd134ea19a2273deb495c6c38dbdef85f660ddbfd9d",
+                "size_in_bytes": 4845
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/text.py",
+                "path_type": "hardlink",
+                "sha256": "021d4cb4223fea915982eac91d98fde6c130c1c20e7d14117253110f64674671",
+                "sha256_in_prefix": "021d4cb4223fea915982eac91d98fde6c130c1c20e7d14117253110f64674671",
+                "size_in_bytes": 6153
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/tls.py",
+                "path_type": "hardlink",
+                "sha256": "5ede06cc427d23a5de7e86a16a63ef8e5414fb1d76ec0c4ba12f890f77e189d8",
+                "sha256_in_prefix": "5ede06cc427d23a5de7e86a16a63ef8e5414fb1d76ec0c4ba12f890f77e189d8",
+                "size_in_bytes": 16296
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/to_interpreter.py",
+                "path_type": "hardlink",
+                "sha256": "0139e84fa91e8bdc0399066d5d30374ac63808aed72abf136b8ff1e62ea96d3c",
+                "sha256_in_prefix": "0139e84fa91e8bdc0399066d5d30374ac63808aed72abf136b8ff1e62ea96d3c",
+                "size_in_bytes": 7100
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/to_process.py",
+                "path_type": "hardlink",
+                "sha256": "a7a9fc8f49eb789525d4312447ff4f2fa291a0ab4da85c4e4539fca9906f9fde",
+                "sha256_in_prefix": "a7a9fc8f49eb789525d4312447ff4f2fa291a0ab4da85c4e4539fca9906f9fde",
+                "size_in_bytes": 9850
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/to_thread.py",
+                "path_type": "hardlink",
+                "sha256": "f0c3d5aeb42af2db46bd5db571277af2b32da396e1c49d3e8bd0aea576a0e46b",
+                "sha256_in_prefix": "f0c3d5aeb42af2db46bd5db571277af2b32da396e1c49d3e8bd0aea576a0e46b",
+                "size_in_bytes": 2750
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+                "sha256_in_prefix": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e",
+                "size_in_bytes": 4733
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "7f64b9f3833e6656b16716e48b8f6d451a4b900e8ce0084ef654dfd435027925",
+                "sha256_in_prefix": "7f64b9f3833e6656b16716e48b8f6d451a4b900e8ce0084ef654dfd435027925",
+                "size_in_bytes": 6978
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "3c6454d2767dab2965fe3f7c3a4aa64ebe80899e4982861898dc57a866b6b5ba",
+                "sha256_in_prefix": "3c6454d2767dab2965fe3f7c3a4aa64ebe80899e4982861898dc57a866b6b5ba",
+                "size_in_bytes": 125
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "fdde98bbaba269998d7b40b2768c22ac4f429a0ef350bda0d3cb50a684b742f7",
+                "sha256_in_prefix": "fdde98bbaba269998d7b40b2768c22ac4f429a0ef350bda0d3cb50a684b742f7",
+                "size_in_bytes": 39
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+                "sha256_in_prefix": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+                "size_in_bytes": 1081
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio-4.16.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "420952322597f3fe5da685401081dd118cefa8531d4985a60a3ead630d884e44",
+                "sha256_in_prefix": "420952322597f3fe5da685401081dd118cefa8531d4985a60a3ead630d884e44",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/__pycache__/_asyncio.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_backends/__pycache__/_trio.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_asyncio_selector_thread.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_concurrency_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_contextmanagers.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_eventloop.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_exceptions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_fileio.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_futures.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_resources.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_signals.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_sockets.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_streams.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_subprocesses.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_synchronization.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_tasks.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_tempfile.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_testing.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/_core/__pycache__/_typedattr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/_lazyimport.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_eventloop.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_resources.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_sockets.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_streams.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_subprocesses.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_tasks.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/abc/__pycache__/_testing.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/from_thread.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/functools.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/itertools.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/lowlevel.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/pytest_plugin.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/buffered.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/file.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/memory.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/stapled.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/text.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/streams/__pycache__/tls.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/to_interpreter.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/to_process.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/anyio/__pycache__/to_thread.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "7a5d6533f3b9a59a19a7492865ff4492c1c170396c0c04b2f9c5820f603610d9",
+    "size": 186057,
+    "subdir": "noarch",
+    "timestamp": 1793540058,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/anyio-4.16.0-pyh5ded981_1.conda",
+    "version": "4.16.0"
+}

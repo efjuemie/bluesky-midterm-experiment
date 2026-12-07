@@ -1,0 +1,354 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "wrapt",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/smart_open-10.0.2-pyh5ded981_0",
+    "files": [
+        "lib/python3.11/site-packages/smart_open/__init__.py",
+        "lib/python3.11/site-packages/smart_open/_typing.py",
+        "lib/python3.11/site-packages/smart_open/azure.py",
+        "lib/python3.11/site-packages/smart_open/bytebuffer.py",
+        "lib/python3.11/site-packages/smart_open/compression.py",
+        "lib/python3.11/site-packages/smart_open/concurrency.py",
+        "lib/python3.11/site-packages/smart_open/constants.py",
+        "lib/python3.11/site-packages/smart_open/doctools.py",
+        "lib/python3.11/site-packages/smart_open/ftp.py",
+        "lib/python3.11/site-packages/smart_open/gcs.py",
+        "lib/python3.11/site-packages/smart_open/hdfs.py",
+        "lib/python3.11/site-packages/smart_open/http.py",
+        "lib/python3.11/site-packages/smart_open/local_file.py",
+        "lib/python3.11/site-packages/smart_open/py.typed",
+        "lib/python3.11/site-packages/smart_open/s3.py",
+        "lib/python3.11/site-packages/smart_open/smart_open_lib.py",
+        "lib/python3.11/site-packages/smart_open/ssh.py",
+        "lib/python3.11/site-packages/smart_open/transport.py",
+        "lib/python3.11/site-packages/smart_open/utils.py",
+        "lib/python3.11/site-packages/smart_open/webhdfs.py",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/METADATA",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/RECORD",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/WHEEL",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/smart_open/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/_typing.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/azure.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/bytebuffer.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/compression.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/concurrency.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/constants.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/doctools.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/ftp.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/gcs.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/hdfs.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/http.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/local_file.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/s3.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/smart_open_lib.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/ssh.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/transport.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/smart_open/__pycache__/webhdfs.cpython-311.pyc"
+    ],
+    "fn": "smart_open-10.0.2-pyh5ded981_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/smart_open-10.0.2-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "6805ee38f4291de8042435a69ca28e3d",
+    "name": "smart_open",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/smart_open-10.0.2-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "82aa7dddee5235223a6fbef4a748576f5d2f8f3495a232e44c8645d87cd0fc74",
+                "sha256_in_prefix": "82aa7dddee5235223a6fbef4a748576f5d2f8f3495a232e44c8645d87cd0fc74",
+                "size_in_bytes": 1249
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/_typing.py",
+                "path_type": "hardlink",
+                "sha256": "16e9f51bf9f3be22693f67c4f30035169cd6048e43823fe12af6f9b831208c27",
+                "sha256_in_prefix": "16e9f51bf9f3be22693f67c4f30035169cd6048e43823fe12af6f9b831208c27",
+                "size_in_bytes": 1091
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/azure.py",
+                "path_type": "hardlink",
+                "sha256": "a43eb006cacbe879dfbcedb324d662d33610dbbb7e9e5575164f4cf701911cc3",
+                "sha256_in_prefix": "a43eb006cacbe879dfbcedb324d662d33610dbbb7e9e5575164f4cf701911cc3",
+                "size_in_bytes": 26143
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/bytebuffer.py",
+                "path_type": "hardlink",
+                "sha256": "fa7ecae607f23100177aedb28071eb84292a54f02d5ad54ef7610ed927f8f497",
+                "sha256_in_prefix": "fa7ecae607f23100177aedb28071eb84292a54f02d5ad54ef7610ed927f8f497",
+                "size_in_bytes": 7455
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/compression.py",
+                "path_type": "hardlink",
+                "sha256": "a78b8931e0805a5e9177f02388420122c57678d55c78bcd96944d3c26d84d787",
+                "sha256_in_prefix": "a78b8931e0805a5e9177f02388420122c57678d55c78bcd96944d3c26d84d787",
+                "size_in_bytes": 6439
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/concurrency.py",
+                "path_type": "hardlink",
+                "sha256": "b1f55fd0430779345d62bb0faf71f206a1f7a188811e1c4ce6935ebf6bcb37b2",
+                "sha256_in_prefix": "b1f55fd0430779345d62bb0faf71f206a1f7a188811e1c4ce6935ebf6bcb37b2",
+                "size_in_bytes": 2859
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/constants.py",
+                "path_type": "hardlink",
+                "sha256": "51aaaddb5242dd8dd47b70a2cbc05b9e28873a80c67192c4d2a2e13501ed7ba4",
+                "sha256_in_prefix": "51aaaddb5242dd8dd47b70a2cbc05b9e28873a80c67192c4d2a2e13501ed7ba4",
+                "size_in_bytes": 684
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/doctools.py",
+                "path_type": "hardlink",
+                "sha256": "6069b9f726caf938a4900fc4e7957d90941ea7639c1987f8f87e0be843446e4f",
+                "sha256_in_prefix": "6069b9f726caf938a4900fc4e7957d90941ea7639c1987f8f87e0be843446e4f",
+                "size_in_bytes": 8162
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/ftp.py",
+                "path_type": "hardlink",
+                "sha256": "bacbcdf5ab93bb1cd3fbaac05792b400d86d0550b4f3ff3173adb7ac5c071c57",
+                "sha256_in_prefix": "bacbcdf5ab93bb1cd3fbaac05792b400d86d0550b4f3ff3173adb7ac5c071c57",
+                "size_in_bytes": 6786
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/gcs.py",
+                "path_type": "hardlink",
+                "sha256": "a58436165c1fd9cb6396fcb695e75ce62c4b7e0d1773e7c403c85c886cee67e4",
+                "sha256_in_prefix": "a58436165c1fd9cb6396fcb695e75ce62c4b7e0d1773e7c403c85c886cee67e4",
+                "size_in_bytes": 5654
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/hdfs.py",
+                "path_type": "hardlink",
+                "sha256": "29d1c83cfef86e36ca86b8ae10ad03dd8e7a959a10962e69eef24f1a378976d8",
+                "sha256_in_prefix": "29d1c83cfef86e36ca86b8ae10ad03dd8e7a959a10962e69eef24f1a378976d8",
+                "size_in_bytes": 9367
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/http.py",
+                "path_type": "hardlink",
+                "sha256": "45166a48d0b758fc176e083ffefda93f161bd49e86f93bf373661bc4f444f39e",
+                "sha256_in_prefix": "45166a48d0b758fc176e083ffefda93f161bd49e86f93bf373661bc4f444f39e",
+                "size_in_bytes": 19622
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/local_file.py",
+                "path_type": "hardlink",
+                "sha256": "8bb7bab7f89a9a9a8a6908a3d5d67a830698ab6ea6d89321d701a9a05501d0d3",
+                "sha256_in_prefix": "8bb7bab7f89a9a9a8a6908a3d5d67a830698ab6ea6d89321d701a9a05501d0d3",
+                "size_in_bytes": 1822
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/s3.py",
+                "path_type": "hardlink",
+                "sha256": "b2eb3a96ce73a6c9e03c1a6aaa1ea9afa24e5babfbd7537f5542120affd170cd",
+                "sha256_in_prefix": "b2eb3a96ce73a6c9e03c1a6aaa1ea9afa24e5babfbd7537f5542120affd170cd",
+                "size_in_bytes": 60830
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/smart_open_lib.py",
+                "path_type": "hardlink",
+                "sha256": "4755091fed6af278b599bd8fa27b7b1ced22a61e29d6353a2ea05fd51cb7b81a",
+                "sha256_in_prefix": "4755091fed6af278b599bd8fa27b7b1ced22a61e29d6353a2ea05fd51cb7b81a",
+                "size_in_bytes": 18715
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/ssh.py",
+                "path_type": "hardlink",
+                "sha256": "9f6da4efa756b329408961759d43747e4f6483934b360bc15b492584cde63b9b",
+                "sha256_in_prefix": "9f6da4efa756b329408961759d43747e4f6483934b360bc15b492584cde63b9b",
+                "size_in_bytes": 12825
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/transport.py",
+                "path_type": "hardlink",
+                "sha256": "9494d49e9538526d73df2182a94f00f73f8d8299ad92819c8f5da6a4e74dd3d3",
+                "sha256_in_prefix": "9494d49e9538526d73df2182a94f00f73f8d8299ad92819c8f5da6a4e74dd3d3",
+                "size_in_bytes": 3582
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/utils.py",
+                "path_type": "hardlink",
+                "sha256": "fb53e48af534fdbb015efe6b57a0d26947ef1026a4197f63e96139f7335c8cf6",
+                "sha256_in_prefix": "fb53e48af534fdbb015efe6b57a0d26947ef1026a4197f63e96139f7335c8cf6",
+                "size_in_bytes": 7826
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/webhdfs.py",
+                "path_type": "hardlink",
+                "sha256": "1312170021991193ce48dadc5943ca0d230dd62d861432d2f63da448e7a091d8",
+                "sha256_in_prefix": "1312170021991193ce48dadc5943ca0d230dd62d861432d2f63da448e7a091d8",
+                "size_in_bytes": 10248
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "13d900d2793007fab6af50ea378cba1aaad881ce2c403a63ed65b26aef04aa8b",
+                "sha256_in_prefix": "13d900d2793007fab6af50ea378cba1aaad881ce2c403a63ed65b26aef04aa8b",
+                "size_in_bytes": 25228
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "06484794b06e75cf116415834f2ca9d37eb1df3387854b76cfc3344d9bdbaf26",
+                "sha256_in_prefix": "06484794b06e75cf116415834f2ca9d37eb1df3387854b76cfc3344d9bdbaf26",
+                "size_in_bytes": 3235
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "c79a5f37397457b666b3ac2d18ea61801c35a2ff02daff1448de3eaef8961b57",
+                "sha256_in_prefix": "c79a5f37397457b666b3ac2d18ea61801c35a2ff02daff1448de3eaef8961b57",
+                "size_in_bytes": 135
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "aedb4d99609243cb7d21e878af73a08cdf0fe32b94d6e09f59b39e8c2279844e",
+                "sha256_in_prefix": "aedb4d99609243cb7d21e878af73a08cdf0fe32b94d6e09f59b39e8c2279844e",
+                "size_in_bytes": 1083
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open-10.0.2.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "eab955131518468dca5265e154b02a17ce926d9bd65a16b9c9be2bffcf687584",
+                "sha256_in_prefix": "eab955131518468dca5265e154b02a17ce926d9bd65a16b9c9be2bffcf687584",
+                "size_in_bytes": 11
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/_typing.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/azure.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/bytebuffer.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/compression.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/concurrency.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/constants.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/doctools.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/ftp.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/gcs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/hdfs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/http.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/local_file.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/s3.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/smart_open_lib.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/ssh.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/transport.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/smart_open/__pycache__/webhdfs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "9996187418e95beeaa24a95cfe431d00df615233adc312130453cdcc0724f51f",
+    "size": 66917,
+    "subdir": "noarch",
+    "timestamp": 1796393335,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/smart_open-10.0.2-pyh5ded981_0.conda",
+    "version": "10.0.2"
+}

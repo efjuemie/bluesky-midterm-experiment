@@ -1,0 +1,70 @@
+{
+    "arch": "arm64",
+    "build": "h08d577c_2",
+    "build_number": 2,
+    "build_string": "h08d577c_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libcxx >=21",
+        "__osx >=11.0",
+        "icu >=79.1,<80.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h08d577c_2",
+    "files": [
+        "include/libpsl.h",
+        "lib/libpsl.5.dylib",
+        "lib/libpsl.dylib",
+        "lib/pkgconfig/libpsl.pc"
+    ],
+    "fn": "libpsl-0.23.1-h08d577c_2.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h08d577c_2",
+        "type": 1
+    },
+    "md5": "64a42178811749e5dd8c82a345464e9e",
+    "name": "libpsl",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h08d577c_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/libpsl.h",
+                "path_type": "hardlink",
+                "sha256": "c6ef8f826ae6af359f3cd303314164aa13c7ff61e2e38daa11c4ede5b528532e",
+                "sha256_in_prefix": "c6ef8f826ae6af359f3cd303314164aa13c7ff61e2e38daa11c4ede5b528532e",
+                "size_in_bytes": 5766
+            },
+            {
+                "_path": "lib/libpsl.5.dylib",
+                "path_type": "hardlink",
+                "sha256": "e0e760d3456fa7c5a60777137ed932b0448edc27cc93f6affbc2b672fac402d2",
+                "sha256_in_prefix": "e0e760d3456fa7c5a60777137ed932b0448edc27cc93f6affbc2b672fac402d2",
+                "size_in_bytes": 137392
+            },
+            {
+                "_path": "lib/libpsl.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e0e760d3456fa7c5a60777137ed932b0448edc27cc93f6affbc2b672fac402d2",
+                "size_in_bytes": 14
+            },
+            {
+                "_path": "lib/pkgconfig/libpsl.pc",
+                "path_type": "hardlink",
+                "sha256": "5ddc21cd32c39b331f020f8a34de37641622a6105ea2437bf614300d1d72d8eb",
+                "sha256_in_prefix": "62ee25efab10511923d8fa1c3d70c359e210b69fe4c8b2c6464113a04a3c63ce",
+                "size_in_bytes": 458
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "abbf2067e931cebbedf5440f188f127a71a709d8f01834b23e1c46eff09759cc",
+    "size": 72589,
+    "subdir": "osx-arm64",
+    "timestamp": 1793221983,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h08d577c_2.conda",
+    "version": "0.23.1"
+}

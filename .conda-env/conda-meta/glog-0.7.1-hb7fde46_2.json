@@ -1,0 +1,172 @@
+{
+    "arch": "arm64",
+    "build": "hb7fde46_2",
+    "build_number": 2,
+    "build_string": "hb7fde46_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "gflags >=2.3.1,<2.4.0a0",
+        "libcxx >=22"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/glog-0.7.1-hb7fde46_2",
+    "files": [
+        "include/glog/export.h",
+        "include/glog/flags.h",
+        "include/glog/log_severity.h",
+        "include/glog/logging.h",
+        "include/glog/platform.h",
+        "include/glog/raw_logging.h",
+        "include/glog/stl_logging.h",
+        "include/glog/types.h",
+        "include/glog/vlog_is_on.h",
+        "lib/cmake/glog/glog-config-version.cmake",
+        "lib/cmake/glog/glog-config.cmake",
+        "lib/cmake/glog/glog-modules.cmake",
+        "lib/cmake/glog/glog-targets-release.cmake",
+        "lib/cmake/glog/glog-targets.cmake",
+        "lib/libglog.0.7.1.dylib",
+        "lib/libglog.2.dylib",
+        "lib/libglog.dylib"
+    ],
+    "fn": "glog-0.7.1-hb7fde46_2.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/glog-0.7.1-hb7fde46_2",
+        "type": 1
+    },
+    "md5": "41cf5071c7d99ca03d21353406c18ea4",
+    "name": "glog",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/glog-0.7.1-hb7fde46_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/glog/export.h",
+                "path_type": "hardlink",
+                "sha256": "9c1436b75e2caa1d077e524ef325168cc11195456422b4ee72a97423687fb7e7",
+                "sha256_in_prefix": "9c1436b75e2caa1d077e524ef325168cc11195456422b4ee72a97423687fb7e7",
+                "size_in_bytes": 1037
+            },
+            {
+                "_path": "include/glog/flags.h",
+                "path_type": "hardlink",
+                "sha256": "e649cbd1759d9446a53ac643266a2c8ae60c9d005ac2a12a425e50922321fab7",
+                "sha256_in_prefix": "e649cbd1759d9446a53ac643266a2c8ae60c9d005ac2a12a425e50922321fab7",
+                "size_in_bytes": 5990
+            },
+            {
+                "_path": "include/glog/log_severity.h",
+                "path_type": "hardlink",
+                "sha256": "e1a6bc7b146d9bc0c54f3740b424561b421181052bad4b0253fc0de066e364ff",
+                "sha256_in_prefix": "e1a6bc7b146d9bc0c54f3740b424561b421181052bad4b0253fc0de066e364ff",
+                "size_in_bytes": 4206
+            },
+            {
+                "_path": "include/glog/logging.h",
+                "path_type": "hardlink",
+                "sha256": "59882ed5221cec88eb43af93b60461d74abefe1225c321c8eed9a05e9117b032",
+                "sha256_in_prefix": "59882ed5221cec88eb43af93b60461d74abefe1225c321c8eed9a05e9117b032",
+                "size_in_bytes": 73016
+            },
+            {
+                "_path": "include/glog/platform.h",
+                "path_type": "hardlink",
+                "sha256": "941725dc507a8e741adada0af50f721221d96edf0896ce9d822ee0163d0d08e3",
+                "sha256_in_prefix": "941725dc507a8e741adada0af50f721221d96edf0896ce9d822ee0163d0d08e3",
+                "size_in_bytes": 2511
+            },
+            {
+                "_path": "include/glog/raw_logging.h",
+                "path_type": "hardlink",
+                "sha256": "af81c12092579db955c541c87a9b5ce54953e26c84346284f2ac92e7fc596baa",
+                "sha256_in_prefix": "af81c12092579db955c541c87a9b5ce54953e26c84346284f2ac92e7fc596baa",
+                "size_in_bytes": 7013
+            },
+            {
+                "_path": "include/glog/stl_logging.h",
+                "path_type": "hardlink",
+                "sha256": "4ba223f90ceab8ccb603117f920b3d5d2ad909d91236e00ce6aa22698fcf3f58",
+                "sha256_in_prefix": "4ba223f90ceab8ccb603117f920b3d5d2ad909d91236e00ce6aa22698fcf3f58",
+                "size_in_bytes": 6902
+            },
+            {
+                "_path": "include/glog/types.h",
+                "path_type": "hardlink",
+                "sha256": "225bf289f5145549f978a0c87b675d3f0073d1552ac832317d7952f51c3dc114",
+                "sha256_in_prefix": "225bf289f5145549f978a0c87b675d3f0073d1552ac832317d7952f51c3dc114",
+                "size_in_bytes": 2882
+            },
+            {
+                "_path": "include/glog/vlog_is_on.h",
+                "path_type": "hardlink",
+                "sha256": "e09f7cd8d599d6a0875d1e435303961fdac2975b5586b581b81d8ccd1229abd1",
+                "sha256_in_prefix": "e09f7cd8d599d6a0875d1e435303961fdac2975b5586b581b81d8ccd1229abd1",
+                "size_in_bytes": 6115
+            },
+            {
+                "_path": "lib/cmake/glog/glog-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "b70fc4770c9fc76dad0be531f88453b59f5a0a64d9aecc07ea4d65fe4588e1df",
+                "sha256_in_prefix": "b70fc4770c9fc76dad0be531f88453b59f5a0a64d9aecc07ea4d65fe4588e1df",
+                "size_in_bytes": 2762
+            },
+            {
+                "_path": "lib/cmake/glog/glog-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "4d503490aa55f6c66a568c991d14a3daf554de93de237e361b27753ea744e901",
+                "sha256_in_prefix": "4d503490aa55f6c66a568c991d14a3daf554de93de237e361b27753ea744e901",
+                "size_in_bytes": 973
+            },
+            {
+                "_path": "lib/cmake/glog/glog-modules.cmake",
+                "path_type": "hardlink",
+                "sha256": "c0f08312418396ab1648322985c33ce31d5db76ae2aa44af3a4c62dfb99e89ea",
+                "sha256_in_prefix": "c0f08312418396ab1648322985c33ce31d5db76ae2aa44af3a4c62dfb99e89ea",
+                "size_in_bytes": 712
+            },
+            {
+                "_path": "lib/cmake/glog/glog-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "f70868f03c6808866b27083d3cc13812d3f7b4762aa9858babe47b79392009a9",
+                "sha256_in_prefix": "f70868f03c6808866b27083d3cc13812d3f7b4762aa9858babe47b79392009a9",
+                "size_in_bytes": 840
+            },
+            {
+                "_path": "lib/cmake/glog/glog-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "1cd6c63e6d7abc4a8607276d7cb2ae8fdc291456485962ec528411f14baefafe",
+                "sha256_in_prefix": "1cd6c63e6d7abc4a8607276d7cb2ae8fdc291456485962ec528411f14baefafe",
+                "size_in_bytes": 4251
+            },
+            {
+                "_path": "lib/libglog.0.7.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "366f721b635be9632b2e248174f7c36b836da7af69bfab3752929174c1fed3a6",
+                "sha256_in_prefix": "366f721b635be9632b2e248174f7c36b836da7af69bfab3752929174c1fed3a6",
+                "size_in_bytes": 264592
+            },
+            {
+                "_path": "lib/libglog.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "366f721b635be9632b2e248174f7c36b836da7af69bfab3752929174c1fed3a6",
+                "size_in_bytes": 264592
+            },
+            {
+                "_path": "lib/libglog.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "366f721b635be9632b2e248174f7c36b836da7af69bfab3752929174c1fed3a6",
+                "size_in_bytes": 264592
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "be0294d897a4066eb27b9ccabd6802427b52c6abdc828a99db4eccf8c3484fd3",
+    "size": 113803,
+    "subdir": "osx-arm64",
+    "timestamp": 1796431314,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/glog-0.7.1-hb7fde46_2.conda",
+    "version": "0.7.1"
+}

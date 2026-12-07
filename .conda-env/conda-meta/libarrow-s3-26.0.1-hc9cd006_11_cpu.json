@@ -1,0 +1,114 @@
+{
+    "arch": "arm64",
+    "build": "hc9cd006_11_cpu",
+    "build_number": 11,
+    "build_string": "hc9cd006_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "aws-crt-cpp >=0.43.9,<0.43.10.0a0",
+        "aws-sdk-cpp >=1.11.931,<1.11.932.0a0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libcxx >=21",
+        "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+        "libprotobuf >=7.35.1,<7.35.2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-s3-26.0.1-hc9cd006_11_cpu",
+    "files": [
+        "lib/cmake/ArrowS3/ArrowS3Config.cmake",
+        "lib/cmake/ArrowS3/ArrowS3ConfigVersion.cmake",
+        "lib/cmake/ArrowS3/ArrowS3Targets-release.cmake",
+        "lib/cmake/ArrowS3/ArrowS3Targets.cmake",
+        "lib/cmake/ArrowS3/FindAWSSDKAlt.cmake",
+        "lib/libarrow_s3.2600.1.0.dylib",
+        "lib/libarrow_s3.2600.dylib",
+        "lib/libarrow_s3.dylib",
+        "lib/pkgconfig/arrow-s3.pc"
+    ],
+    "fn": "libarrow-s3-26.0.1-hc9cd006_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-s3-26.0.1-hc9cd006_11_cpu",
+        "type": 1
+    },
+    "md5": "4d580d93e4739452ea126f6394b3de5f",
+    "name": "libarrow-s3",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-s3-26.0.1-hc9cd006_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/ArrowS3/ArrowS3Config.cmake",
+                "path_type": "hardlink",
+                "sha256": "bccec93d58d76901f621f688f5ee881e3bc26efd2a8c476a17e87cb8dd202b2c",
+                "sha256_in_prefix": "bccec93d58d76901f621f688f5ee881e3bc26efd2a8c476a17e87cb8dd202b2c",
+                "size_in_bytes": 2421
+            },
+            {
+                "_path": "lib/cmake/ArrowS3/ArrowS3ConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/ArrowS3/ArrowS3Targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "cf15e4e798e8ee542479a7c2fd3bc96b77a0bb98b189ab37e561688e17d65046",
+                "sha256_in_prefix": "cf15e4e798e8ee542479a7c2fd3bc96b77a0bb98b189ab37e561688e17d65046",
+                "size_in_bytes": 1126
+            },
+            {
+                "_path": "lib/cmake/ArrowS3/ArrowS3Targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "3ea1ee64b27b0e2edf33bee854e28e93947924e218355495c5ed80bfa430548a",
+                "sha256_in_prefix": "3ea1ee64b27b0e2edf33bee854e28e93947924e218355495c5ed80bfa430548a",
+                "size_in_bytes": 4209
+            },
+            {
+                "_path": "lib/cmake/ArrowS3/FindAWSSDKAlt.cmake",
+                "path_type": "hardlink",
+                "sha256": "ffc9a52e248efe94845ce5d722c6eef62663af3d25360d319bcebbf3e9e0656d",
+                "sha256_in_prefix": "ffc9a52e248efe94845ce5d722c6eef62663af3d25360d319bcebbf3e9e0656d",
+                "size_in_bytes": 1874
+            },
+            {
+                "_path": "lib/libarrow_s3.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "309acfb447c61ad2da51a602e98e039d959a65b9300e204854d608bf6aae2944",
+                "sha256_in_prefix": "309acfb447c61ad2da51a602e98e039d959a65b9300e204854d608bf6aae2944",
+                "size_in_bytes": 836624
+            },
+            {
+                "_path": "lib/libarrow_s3.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "309acfb447c61ad2da51a602e98e039d959a65b9300e204854d608bf6aae2944",
+                "size_in_bytes": 836624
+            },
+            {
+                "_path": "lib/libarrow_s3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "309acfb447c61ad2da51a602e98e039d959a65b9300e204854d608bf6aae2944",
+                "size_in_bytes": 836624
+            },
+            {
+                "_path": "lib/pkgconfig/arrow-s3.pc",
+                "path_type": "hardlink",
+                "sha256": "13d6368164b89fc28a8a93e2d7fd9024c678b4999658f3cfb7718fce6fa591e1",
+                "sha256_in_prefix": "a27bbcf3319f865deb0b17e5b281e5cf7680888aab09b65e2be56cbb47a1822d",
+                "size_in_bytes": 1297
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "106ace61b45270cdbfc80f5acc19e4f82912100000496ea2e4e4f5a2387016c2",
+    "size": 235002,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158570,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-s3-26.0.1-hc9cd006_11_cpu.conda",
+    "version": "26.0.1"
+}

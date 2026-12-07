@@ -1,0 +1,115 @@
+{
+    "arch": "arm64",
+    "build": "hb8e9f31_4",
+    "build_number": 4,
+    "build_string": "hb8e9f31_4",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libre2-11 2025.11.05 he907333_4"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/re2-2025.11.05-hb8e9f31_4",
+    "files": [
+        "include/re2/filtered_re2.h",
+        "include/re2/re2.h",
+        "include/re2/set.h",
+        "include/re2/stringpiece.h",
+        "lib/cmake/re2/re2Config.cmake",
+        "lib/cmake/re2/re2ConfigVersion.cmake",
+        "lib/cmake/re2/re2Targets-release.cmake",
+        "lib/cmake/re2/re2Targets.cmake",
+        "lib/libre2.dylib",
+        "lib/pkgconfig/re2.pc"
+    ],
+    "fn": "re2-2025.11.05-hb8e9f31_4.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/re2-2025.11.05-hb8e9f31_4",
+        "type": 1
+    },
+    "md5": "ea5dabdf8fa45aa629d0682d398f73a7",
+    "name": "re2",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/re2-2025.11.05-hb8e9f31_4.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/re2/filtered_re2.h",
+                "path_type": "hardlink",
+                "sha256": "1ea210499ecb637cd0c8ebc5f20d0c3be02697e4aa0f614ebc831812709227f5",
+                "sha256_in_prefix": "1ea210499ecb637cd0c8ebc5f20d0c3be02697e4aa0f614ebc831812709227f5",
+                "size_in_bytes": 4281
+            },
+            {
+                "_path": "include/re2/re2.h",
+                "path_type": "hardlink",
+                "sha256": "59f4d4b5318fcb6acf0c90f17d17e71903a87ec25d75fcf5d13e738beb29490f",
+                "sha256_in_prefix": "59f4d4b5318fcb6acf0c90f17d17e71903a87ec25d75fcf5d13e738beb29490f",
+                "size_in_bytes": 42153
+            },
+            {
+                "_path": "include/re2/set.h",
+                "path_type": "hardlink",
+                "sha256": "d862a0e44570aad753ab7b68ec1c3e34a95075aaf95e50b208b26b894cefd903",
+                "sha256_in_prefix": "d862a0e44570aad753ab7b68ec1c3e34a95075aaf95e50b208b26b894cefd903",
+                "size_in_bytes": 2693
+            },
+            {
+                "_path": "include/re2/stringpiece.h",
+                "path_type": "hardlink",
+                "sha256": "59c1438095decbdab33a6140f6b358634e3dc31c36408ba9ce3b382ab3fb6c5a",
+                "sha256_in_prefix": "59c1438095decbdab33a6140f6b358634e3dc31c36408ba9ce3b382ab3fb6c5a",
+                "size_in_bytes": 504
+            },
+            {
+                "_path": "lib/cmake/re2/re2Config.cmake",
+                "path_type": "hardlink",
+                "sha256": "382134b3768060ad7ccdfe110feb2baac9110ccf0b5f3307d9fb3a147e540d42",
+                "sha256_in_prefix": "382134b3768060ad7ccdfe110feb2baac9110ccf0b5f3307d9fb3a147e540d42",
+                "size_in_bytes": 1382
+            },
+            {
+                "_path": "lib/cmake/re2/re2ConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "0646009b5688c6b38b691169fc0ed61fa393a9856fae8dcbc14ba2a4992b3792",
+                "sha256_in_prefix": "0646009b5688c6b38b691169fc0ed61fa393a9856fae8dcbc14ba2a4992b3792",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/re2/re2Targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "9613749f12397b04bc420003b882f8044e6466ec509f18c84acd68fe1e00d5bb",
+                "sha256_in_prefix": "9613749f12397b04bc420003b882f8044e6466ec509f18c84acd68fe1e00d5bb",
+                "size_in_bytes": 830
+            },
+            {
+                "_path": "lib/cmake/re2/re2Targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "2aeacbafb9206a73835af7e87ec1717878554abb84d2aed5cc6fb3f4553aed24",
+                "sha256_in_prefix": "2aeacbafb9206a73835af7e87ec1717878554abb84d2aed5cc6fb3f4553aed24",
+                "size_in_bytes": 4423
+            },
+            {
+                "_path": "lib/libre2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0bae77d349e4cb5c7532a0a873e4d285965cb18d2c86b4a4914cef3734f16dca",
+                "size_in_bytes": 480560
+            },
+            {
+                "_path": "lib/pkgconfig/re2.pc",
+                "path_type": "hardlink",
+                "sha256": "38bba48661c493cd6bdbc017b84ce37786e249f0d356808187daf7d5a8cdc646",
+                "sha256_in_prefix": "fdbc912f35ff124147a3241ce6fec35f6f1d32ed15e6b2bd12b41a55736a5d68",
+                "size_in_bytes": 950
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "406f5df67b9821cedc0f45e666b5bd4495fbb5cf894f1dc91eca63ec9aee2ef9",
+    "size": 27578,
+    "subdir": "osx-arm64",
+    "timestamp": 1794259652,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/re2-2025.11.05-hb8e9f31_4.conda",
+    "version": "2025.11.05"
+}

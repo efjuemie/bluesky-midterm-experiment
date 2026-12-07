@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "ha4d55f7_1",
+    "build_number": 1,
+    "build_string": "ha4d55f7_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libutf8proc-2.12.0-ha4d55f7_1",
+    "files": [
+        "include/utf8proc.h",
+        "lib/cmake/utf8proc/utf8proc-config-version.cmake",
+        "lib/cmake/utf8proc/utf8proc-config.cmake",
+        "lib/cmake/utf8proc/utf8proc-targets-release.cmake",
+        "lib/cmake/utf8proc/utf8proc-targets.cmake",
+        "lib/libutf8proc.3.3.0.dylib",
+        "lib/libutf8proc.3.dylib",
+        "lib/libutf8proc.dylib",
+        "lib/pkgconfig/libutf8proc.pc"
+    ],
+    "fn": "libutf8proc-2.12.0-ha4d55f7_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libutf8proc-2.12.0-ha4d55f7_1",
+        "type": 1
+    },
+    "md5": "1a5825f5959b46a813bdce90a5ae03e9",
+    "name": "libutf8proc",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libutf8proc-2.12.0-ha4d55f7_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/utf8proc.h",
+                "path_type": "hardlink",
+                "sha256": "08da85e820efaa3613500946c26b2dc427a07f76001ed7c16bc90f298b814c35",
+                "sha256_in_prefix": "08da85e820efaa3613500946c26b2dc427a07f76001ed7c16bc90f298b814c35",
+                "size_in_bytes": 34834
+            },
+            {
+                "_path": "lib/cmake/utf8proc/utf8proc-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "ed95c2654b3d54646e2fc175685754d46f3fb86439165b26c31d9130ecc10e3f",
+                "sha256_in_prefix": "ed95c2654b3d54646e2fc175685754d46f3fb86439165b26c31d9130ecc10e3f",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/utf8proc/utf8proc-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "a6fedadca3702ebba6dad98edf96af2ced6df8b232d409990a61747545ca6e21",
+                "sha256_in_prefix": "a6fedadca3702ebba6dad98edf96af2ced6df8b232d409990a61747545ca6e21",
+                "size_in_bytes": 904
+            },
+            {
+                "_path": "lib/cmake/utf8proc/utf8proc-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "644af110a0752abec74b941d64b764af1f92300ea37c6f27d14c6d44196b4e4d",
+                "sha256_in_prefix": "644af110a0752abec74b941d64b764af1f92300ea37c6f27d14c6d44196b4e4d",
+                "size_in_bytes": 892
+            },
+            {
+                "_path": "lib/cmake/utf8proc/utf8proc-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "6e3ae92ec751df0a6d81f07f4ac9633cf7ce679a4e739dceedcf4b06a30f59cc",
+                "sha256_in_prefix": "6e3ae92ec751df0a6d81f07f4ac9633cf7ce679a4e739dceedcf4b06a30f59cc",
+                "size_in_bytes": 4134
+            },
+            {
+                "_path": "lib/libutf8proc.3.3.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "8136950323cd37952da487dee60d5a4afbf452fec9b4eed2e58cb85898fa3dd7",
+                "sha256_in_prefix": "8136950323cd37952da487dee60d5a4afbf452fec9b4eed2e58cb85898fa3dd7",
+                "size_in_bytes": 400128
+            },
+            {
+                "_path": "lib/libutf8proc.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "8136950323cd37952da487dee60d5a4afbf452fec9b4eed2e58cb85898fa3dd7",
+                "size_in_bytes": 400128
+            },
+            {
+                "_path": "lib/libutf8proc.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "8136950323cd37952da487dee60d5a4afbf452fec9b4eed2e58cb85898fa3dd7",
+                "size_in_bytes": 400128
+            },
+            {
+                "_path": "lib/pkgconfig/libutf8proc.pc",
+                "path_type": "hardlink",
+                "sha256": "42537411247d2677a8b8346ba4c2abfea46058245bbb3da06476b350f77e5337",
+                "sha256_in_prefix": "a73ec53f43faea9c0527b63810c09590409671fe9a48f4f82e33e267f8243904",
+                "size_in_bytes": 1213
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "42974e8eb74e72c420cb6a3f39b377591cc6f26c306cb8b252c2c39844ae2c0a",
+    "size": 90654,
+    "subdir": "osx-arm64",
+    "timestamp": 1795647853,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libutf8proc-2.12.0-ha4d55f7_1.conda",
+    "version": "2.12.0"
+}

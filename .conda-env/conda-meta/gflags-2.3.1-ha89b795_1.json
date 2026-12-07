@@ -1,0 +1,177 @@
+{
+    "arch": "arm64",
+    "build": "ha89b795_1",
+    "build_number": 1,
+    "build_string": "ha89b795_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gflags-2.3.1-ha89b795_1",
+    "files": [
+        "bin/gflags_completions.sh",
+        "include/gflags/gflags.h",
+        "include/gflags/gflags_completions.h",
+        "include/gflags/gflags_declare.h",
+        "include/gflags/gflags_gflags.h",
+        "lib/cmake/gflags/gflags-config-version.cmake",
+        "lib/cmake/gflags/gflags-config.cmake",
+        "lib/cmake/gflags/gflags-nonamespace-targets-release.cmake",
+        "lib/cmake/gflags/gflags-nonamespace-targets.cmake",
+        "lib/cmake/gflags/gflags-targets-release.cmake",
+        "lib/cmake/gflags/gflags-targets.cmake",
+        "lib/libgflags.2.3.0.dylib",
+        "lib/libgflags.2.3.dylib",
+        "lib/libgflags.dylib",
+        "lib/libgflags_nothreads.2.3.0.dylib",
+        "lib/libgflags_nothreads.2.3.dylib",
+        "lib/libgflags_nothreads.dylib",
+        "lib/pkgconfig/gflags.pc"
+    ],
+    "fn": "gflags-2.3.1-ha89b795_1.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gflags-2.3.1-ha89b795_1",
+        "type": 1
+    },
+    "md5": "c70154237af8b5eb6c1fc02198c94a25",
+    "name": "gflags",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gflags-2.3.1-ha89b795_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/gflags_completions.sh",
+                "path_type": "hardlink",
+                "sha256": "cc8a0aae240363a0f2561f5e664ee0e96e8f04dee152f9750583ee4344606ace",
+                "sha256_in_prefix": "cc8a0aae240363a0f2561f5e664ee0e96e8f04dee152f9750583ee4344606ace",
+                "size_in_bytes": 5126
+            },
+            {
+                "_path": "include/gflags/gflags.h",
+                "path_type": "hardlink",
+                "sha256": "3dce32afc10dada5503b92ef6204896c9b001bf99c8aa50097a7749e8dcea6cd",
+                "sha256_in_prefix": "3dce32afc10dada5503b92ef6204896c9b001bf99c8aa50097a7749e8dcea6cd",
+                "size_in_bytes": 30600
+            },
+            {
+                "_path": "include/gflags/gflags_completions.h",
+                "path_type": "hardlink",
+                "sha256": "586cd2db72a43282f34f30a35bd2adf5cc8e208d14977d17b8561c24b852edf1",
+                "sha256_in_prefix": "586cd2db72a43282f34f30a35bd2adf5cc8e208d14977d17b8561c24b852edf1",
+                "size_in_bytes": 5762
+            },
+            {
+                "_path": "include/gflags/gflags_declare.h",
+                "path_type": "hardlink",
+                "sha256": "d101c69d005e42b832b85cb5f66acaee96f5c02e0fb131c6962e5edf8a039a86",
+                "sha256_in_prefix": "d101c69d005e42b832b85cb5f66acaee96f5c02e0fb131c6962e5edf8a039a86",
+                "size_in_bytes": 5366
+            },
+            {
+                "_path": "include/gflags/gflags_gflags.h",
+                "path_type": "hardlink",
+                "sha256": "6040845c7dd3b491c9f9ea39d7ef0ce38144206558ba95fee21b91205d3599fa",
+                "sha256_in_prefix": "6040845c7dd3b491c9f9ea39d7ef0ce38144206558ba95fee21b91205d3599fa",
+                "size_in_bytes": 4071
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "246676104084dc672eaae641a966b27d5251363b0c9f8b542ad867654994994d",
+                "sha256_in_prefix": "246676104084dc672eaae641a966b27d5251363b0c9f8b542ad867654994994d",
+                "size_in_bytes": 1238
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "d7d3539caaa51a5a1bfea30c13695ea9f836c0ac7d8d5bbe55bb3c37b352636b",
+                "sha256_in_prefix": "d7d3539caaa51a5a1bfea30c13695ea9f836c0ac7d8d5bbe55bb3c37b352636b",
+                "size_in_bytes": 6264
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-nonamespace-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "625b17a15d914f5dbbf34df189d543049a87a59ee83ef88f58826c79de57bc67",
+                "sha256_in_prefix": "625b17a15d914f5dbbf34df189d543049a87a59ee83ef88f58826c79de57bc67",
+                "size_in_bytes": 1428
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-nonamespace-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "97b4400c1dfd09cf7c73d34506d50f9eb6d61fe4c13dca20f2b13d4db7af442b",
+                "sha256_in_prefix": "97b4400c1dfd09cf7c73d34506d50f9eb6d61fe4c13dca20f2b13d4db7af442b",
+                "size_in_bytes": 4475
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "30f38481aba1a77cfd8bb0d34ee5a5ac5fd0e32627c92abe3267d23cdb95e0f7",
+                "sha256_in_prefix": "30f38481aba1a77cfd8bb0d34ee5a5ac5fd0e32627c92abe3267d23cdb95e0f7",
+                "size_in_bytes": 1508
+            },
+            {
+                "_path": "lib/cmake/gflags/gflags-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "08f7ef4afb918000b09c52bdabbc819b7b1977bb4142fc50b24886363bcaf38f",
+                "sha256_in_prefix": "08f7ef4afb918000b09c52bdabbc819b7b1977bb4142fc50b24886363bcaf38f",
+                "size_in_bytes": 4527
+            },
+            {
+                "_path": "lib/libgflags.2.3.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "ba012c55ddfbf82225a278e9b729e19b4d5f486865052d152c28f1de8f1da698",
+                "sha256_in_prefix": "ba012c55ddfbf82225a278e9b729e19b4d5f486865052d152c28f1de8f1da698",
+                "size_in_bytes": 180384
+            },
+            {
+                "_path": "lib/libgflags.2.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ba012c55ddfbf82225a278e9b729e19b4d5f486865052d152c28f1de8f1da698",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libgflags.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ba012c55ddfbf82225a278e9b729e19b4d5f486865052d152c28f1de8f1da698",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/libgflags_nothreads.2.3.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "5835e7f5253fdcc3eaf81123ee686299c826bb4c2d537d636cb50a092c922e25",
+                "sha256_in_prefix": "5835e7f5253fdcc3eaf81123ee686299c826bb4c2d537d636cb50a092c922e25",
+                "size_in_bytes": 179312
+            },
+            {
+                "_path": "lib/libgflags_nothreads.2.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "5835e7f5253fdcc3eaf81123ee686299c826bb4c2d537d636cb50a092c922e25",
+                "size_in_bytes": 31
+            },
+            {
+                "_path": "lib/libgflags_nothreads.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "5835e7f5253fdcc3eaf81123ee686299c826bb4c2d537d636cb50a092c922e25",
+                "size_in_bytes": 29
+            },
+            {
+                "_path": "lib/pkgconfig/gflags.pc",
+                "path_type": "hardlink",
+                "sha256": "3ebb50883911e78b50b23e0aae3dc3187c8f04a99687195c6e7a93fef921f6ee",
+                "sha256_in_prefix": "28c1802372e9ef07db398337d5213e7f40c4e2dfc9f9079f6612daafcbe9ad5b",
+                "size_in_bytes": 593
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "9a8f9de41787813352144ad23acf1dcb32b8f5dc24bb68a305d736c18916ed4f",
+    "size": 93810,
+    "subdir": "osx-arm64",
+    "timestamp": 1795647708,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/gflags-2.3.1-ha89b795_1.conda",
+    "version": "2.3.1"
+}

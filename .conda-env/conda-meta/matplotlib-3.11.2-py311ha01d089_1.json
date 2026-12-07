@@ -1,0 +1,38 @@
+{
+    "arch": "arm64",
+    "build": "py311ha01d089_1",
+    "build_number": 1,
+    "build_string": "py311ha01d089_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "matplotlib-base >=3.11.2,<3.11.3.0a0",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311",
+        "tornado >=5"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.11.2-py311ha01d089_1",
+    "files": [],
+    "fn": "matplotlib-3.11.2-py311ha01d089_1.conda",
+    "license": "PSF-2.0",
+    "license_family": "PSF",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.11.2-py311ha01d089_1",
+        "type": 1
+    },
+    "md5": "6d9ad784f1a61c2a04f71b4cf662ca0d",
+    "name": "matplotlib",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.11.2-py311ha01d089_1.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "matplotlib",
+    "sha256": "abe61a4c45c07349f590e26ad9ebab8ec2eff847fbd4e678991a1a51589a2044",
+    "size": 14914,
+    "subdir": "osx-arm64",
+    "timestamp": 1789824063,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.11.2-py311ha01d089_1.conda",
+    "version": "3.11.2"
+}

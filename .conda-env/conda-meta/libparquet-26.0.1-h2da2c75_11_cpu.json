@@ -1,0 +1,611 @@
+{
+    "arch": "arm64",
+    "build": "h2da2c75_11_cpu",
+    "build_number": 11,
+    "build_string": "h2da2c75_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libcxx >=21",
+        "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+        "libprotobuf >=7.35.1,<7.35.2.0a0",
+        "libthrift >=0.25.0,<0.25.1.0a0",
+        "openssl >=3.5.9,<4.0a0",
+        "simdjson >=5.3.0,<5.4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libparquet-26.0.1-h2da2c75_11_cpu",
+    "files": [
+        "include/parquet/api/io.h",
+        "include/parquet/api/reader.h",
+        "include/parquet/api/schema.h",
+        "include/parquet/api/writer.h",
+        "include/parquet/arrow/reader.h",
+        "include/parquet/arrow/schema.h",
+        "include/parquet/arrow/test_util.h",
+        "include/parquet/arrow/writer.h",
+        "include/parquet/benchmark_util.h",
+        "include/parquet/bloom_filter.h",
+        "include/parquet/bloom_filter_reader.h",
+        "include/parquet/bloom_filter_writer.h",
+        "include/parquet/column_page.h",
+        "include/parquet/column_reader.h",
+        "include/parquet/column_scanner.h",
+        "include/parquet/column_writer.h",
+        "include/parquet/encoding.h",
+        "include/parquet/encryption/crypto_factory.h",
+        "include/parquet/encryption/encryption.h",
+        "include/parquet/encryption/file_key_material_store.h",
+        "include/parquet/encryption/file_key_unwrapper.h",
+        "include/parquet/encryption/file_key_wrapper.h",
+        "include/parquet/encryption/file_system_key_material_store.h",
+        "include/parquet/encryption/key_encryption_key.h",
+        "include/parquet/encryption/key_material.h",
+        "include/parquet/encryption/key_metadata.h",
+        "include/parquet/encryption/key_toolkit.h",
+        "include/parquet/encryption/kms_client.h",
+        "include/parquet/encryption/kms_client_factory.h",
+        "include/parquet/encryption/local_wrap_kms_client.h",
+        "include/parquet/encryption/test_encryption_util.h",
+        "include/parquet/encryption/test_in_memory_kms.h",
+        "include/parquet/encryption/two_level_cache_with_expiration.h",
+        "include/parquet/encryption/type_fwd.h",
+        "include/parquet/exception.h",
+        "include/parquet/file_reader.h",
+        "include/parquet/file_writer.h",
+        "include/parquet/geospatial/statistics.h",
+        "include/parquet/hasher.h",
+        "include/parquet/index_location.h",
+        "include/parquet/level_comparison.h",
+        "include/parquet/level_comparison_inc.h",
+        "include/parquet/level_conversion.h",
+        "include/parquet/level_conversion_inc.h",
+        "include/parquet/metadata.h",
+        "include/parquet/page_index.h",
+        "include/parquet/parquet_version.h",
+        "include/parquet/platform.h",
+        "include/parquet/printer.h",
+        "include/parquet/properties.h",
+        "include/parquet/schema.h",
+        "include/parquet/size_statistics.h",
+        "include/parquet/statistics.h",
+        "include/parquet/stream_reader.h",
+        "include/parquet/stream_writer.h",
+        "include/parquet/test_util.h",
+        "include/parquet/type_fwd.h",
+        "include/parquet/types.h",
+        "include/parquet/visit_type_inline.h",
+        "include/parquet/windows_compatibility.h",
+        "include/parquet/windows_fixup.h",
+        "include/parquet/xxhasher.h",
+        "lib/cmake/Parquet/FindThriftAlt.cmake",
+        "lib/cmake/Parquet/ParquetConfig.cmake",
+        "lib/cmake/Parquet/ParquetConfigVersion.cmake",
+        "lib/cmake/Parquet/ParquetTargets-release.cmake",
+        "lib/cmake/Parquet/ParquetTargets.cmake",
+        "lib/libparquet.2600.1.0.dylib",
+        "lib/libparquet.2600.dylib",
+        "lib/libparquet.dylib",
+        "lib/pkgconfig/parquet.pc"
+    ],
+    "fn": "libparquet-26.0.1-h2da2c75_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libparquet-26.0.1-h2da2c75_11_cpu",
+        "type": 1
+    },
+    "md5": "c24cdd8011ed388d526369a2b0df76c0",
+    "name": "libparquet",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libparquet-26.0.1-h2da2c75_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/parquet/api/io.h",
+                "path_type": "hardlink",
+                "sha256": "46272ad1dd91e105c78866426e3c59ff417f4262aad08adf4e274dbb93685cf2",
+                "sha256_in_prefix": "46272ad1dd91e105c78866426e3c59ff417f4262aad08adf4e274dbb93685cf2",
+                "size_in_bytes": 847
+            },
+            {
+                "_path": "include/parquet/api/reader.h",
+                "path_type": "hardlink",
+                "sha256": "be73395c33e7d5356c0c993848381bdd95364dae2f76b4730a90d63bdd2b6079",
+                "sha256_in_prefix": "be73395c33e7d5356c0c993848381bdd95364dae2f76b4730a90d63bdd2b6079",
+                "size_in_bytes": 1204
+            },
+            {
+                "_path": "include/parquet/api/schema.h",
+                "path_type": "hardlink",
+                "sha256": "2ac349e76f69121edb1946b4acb50271f6a723dad6dae4938ab829bcaab485d7",
+                "sha256_in_prefix": "2ac349e76f69121edb1946b4acb50271f6a723dad6dae4938ab829bcaab485d7",
+                "size_in_bytes": 855
+            },
+            {
+                "_path": "include/parquet/api/writer.h",
+                "path_type": "hardlink",
+                "sha256": "50965b63c40655132d026a33ce3a0cf539c8e20b2caa534550a097070d887ee2",
+                "sha256_in_prefix": "50965b63c40655132d026a33ce3a0cf539c8e20b2caa534550a097070d887ee2",
+                "size_in_bytes": 1007
+            },
+            {
+                "_path": "include/parquet/arrow/reader.h",
+                "path_type": "hardlink",
+                "sha256": "1387fd3959ae35c92ac84c62ced5c760db66a5545e1f89cf9d94fb758582ffa5",
+                "sha256_in_prefix": "1387fd3959ae35c92ac84c62ced5c760db66a5545e1f89cf9d94fb758582ffa5",
+                "size_in_bytes": 15566
+            },
+            {
+                "_path": "include/parquet/arrow/schema.h",
+                "path_type": "hardlink",
+                "sha256": "322e7aba5ee2b4d4ba3436cca4a3890ae7e31d5a9a498e7fadbb0d44d2c4e7ad",
+                "sha256_in_prefix": "322e7aba5ee2b4d4ba3436cca4a3890ae7e31d5a9a498e7fadbb0d44d2c4e7ad",
+                "size_in_bytes": 6204
+            },
+            {
+                "_path": "include/parquet/arrow/test_util.h",
+                "path_type": "hardlink",
+                "sha256": "ffff880783360cec828fb63fa19e6ae48aef2f2ad29530e0794d86fc3d6b451e",
+                "sha256_in_prefix": "ffff880783360cec828fb63fa19e6ae48aef2f2ad29530e0794d86fc3d6b451e",
+                "size_in_bytes": 18842
+            },
+            {
+                "_path": "include/parquet/arrow/writer.h",
+                "path_type": "hardlink",
+                "sha256": "d1e771d1f832cdeeaec538290f269c4a58ca3146b2f3aa51aaf21143b019a579",
+                "sha256_in_prefix": "d1e771d1f832cdeeaec538290f269c4a58ca3146b2f3aa51aaf21143b019a579",
+                "size_in_bytes": 7005
+            },
+            {
+                "_path": "include/parquet/benchmark_util.h",
+                "path_type": "hardlink",
+                "sha256": "7a60e96886ed7d43652b4336ccc3fea13cb64b6ada43e2e94142cafc6ef83ad3",
+                "sha256_in_prefix": "7a60e96886ed7d43652b4336ccc3fea13cb64b6ada43e2e94142cafc6ef83ad3",
+                "size_in_bytes": 1758
+            },
+            {
+                "_path": "include/parquet/bloom_filter.h",
+                "path_type": "hardlink",
+                "sha256": "b2cc2b8cc3d27ed7b2e3702ca0003c24cb541d16a4dc33b7101477a2ce678f73",
+                "sha256_in_prefix": "b2cc2b8cc3d27ed7b2e3702ca0003c24cb541d16a4dc33b7101477a2ce678f73",
+                "size_in_bytes": 17014
+            },
+            {
+                "_path": "include/parquet/bloom_filter_reader.h",
+                "path_type": "hardlink",
+                "sha256": "51db3e9d285f980334bf2343c963ed47c3937862ad2b781e3b867e1e90458021",
+                "sha256_in_prefix": "51db3e9d285f980334bf2343c963ed47c3937862ad2b781e3b867e1e90458021",
+                "size_in_bytes": 2890
+            },
+            {
+                "_path": "include/parquet/bloom_filter_writer.h",
+                "path_type": "hardlink",
+                "sha256": "e36023b66d2e39221ca04d7ee587a1e03f0d8f5f32c39aad3ba8be1b0a0cf54a",
+                "sha256_in_prefix": "e36023b66d2e39221ca04d7ee587a1e03f0d8f5f32c39aad3ba8be1b0a0cf54a",
+                "size_in_bytes": 4341
+            },
+            {
+                "_path": "include/parquet/column_page.h",
+                "path_type": "hardlink",
+                "sha256": "2ec82759d27d3c5b6d0601dcc9f5cd6fbfb199b73c2e2cf767d5d5d4083ac8d6",
+                "sha256_in_prefix": "2ec82759d27d3c5b6d0601dcc9f5cd6fbfb199b73c2e2cf767d5d5d4083ac8d6",
+                "size_in_bytes": 6999
+            },
+            {
+                "_path": "include/parquet/column_reader.h",
+                "path_type": "hardlink",
+                "sha256": "5344a1e5b70de203805f4d04fd78629da6cbc1519d5a19d893a29e782c8e80f2",
+                "sha256_in_prefix": "5344a1e5b70de203805f4d04fd78629da6cbc1519d5a19d893a29e782c8e80f2",
+                "size_in_bytes": 20547
+            },
+            {
+                "_path": "include/parquet/column_scanner.h",
+                "path_type": "hardlink",
+                "sha256": "1de701be1fb3d27ff51c9b03f8621d7061d002f0ce1ca94bce9a41f5106c0fdb",
+                "sha256_in_prefix": "1de701be1fb3d27ff51c9b03f8621d7061d002f0ce1ca94bce9a41f5106c0fdb",
+                "size_in_bytes": 8863
+            },
+            {
+                "_path": "include/parquet/column_writer.h",
+                "path_type": "hardlink",
+                "sha256": "1546f414300b46f8af8f2b9e1abb21f798aae515c48047976d466880819e069d",
+                "sha256_in_prefix": "1546f414300b46f8af8f2b9e1abb21f798aae515c48047976d466880819e069d",
+                "size_in_bytes": 13515
+            },
+            {
+                "_path": "include/parquet/encoding.h",
+                "path_type": "hardlink",
+                "sha256": "9e5b80079bc1ca480d321a9b16ad70300e29c6aae1cd77dbf2ee154284742ad0",
+                "sha256_in_prefix": "9e5b80079bc1ca480d321a9b16ad70300e29c6aae1cd77dbf2ee154284742ad0",
+                "size_in_bytes": 18189
+            },
+            {
+                "_path": "include/parquet/encryption/crypto_factory.h",
+                "path_type": "hardlink",
+                "sha256": "a51b0db7c2593a1ed2725ad60071151adb2e0bab4e0f89159b914e36d988f773",
+                "sha256_in_prefix": "a51b0db7c2593a1ed2725ad60071151adb2e0bab4e0f89159b914e36d988f773",
+                "size_in_bytes": 7755
+            },
+            {
+                "_path": "include/parquet/encryption/encryption.h",
+                "path_type": "hardlink",
+                "sha256": "2fc4ce3eeec93b0386cfaa540de1f34f1ea39766a25e36ec63a31a3305e2c285",
+                "sha256_in_prefix": "2fc4ce3eeec93b0386cfaa540de1f34f1ea39766a25e36ec63a31a3305e2c285",
+                "size_in_bytes": 16245
+            },
+            {
+                "_path": "include/parquet/encryption/file_key_material_store.h",
+                "path_type": "hardlink",
+                "sha256": "6330153b73361f9bf9173d9bfd6966077184e7055b3049c54cbdd2f573c7ea4d",
+                "sha256_in_prefix": "6330153b73361f9bf9173d9bfd6966077184e7055b3049c54cbdd2f573c7ea4d",
+                "size_in_bytes": 2200
+            },
+            {
+                "_path": "include/parquet/encryption/file_key_unwrapper.h",
+                "path_type": "hardlink",
+                "sha256": "3285817361c08cf5c33ad3f11f4cca12346cdacde55de9b3856d7dcbd1d19509",
+                "sha256_in_prefix": "3285817361c08cf5c33ad3f11f4cca12346cdacde55de9b3856d7dcbd1d19509",
+                "size_in_bytes": 4880
+            },
+            {
+                "_path": "include/parquet/encryption/file_key_wrapper.h",
+                "path_type": "hardlink",
+                "sha256": "c57952fb2c988545b6d12df5444b128f92716d56e28ffb5dd1694f6e0c4d6988",
+                "sha256_in_prefix": "c57952fb2c988545b6d12df5444b128f92716d56e28ffb5dd1694f6e0c4d6988",
+                "size_in_bytes": 3778
+            },
+            {
+                "_path": "include/parquet/encryption/file_system_key_material_store.h",
+                "path_type": "hardlink",
+                "sha256": "c4071ca7eec897652b9c8b712e6384e32c2140a81e6a9cb154dc2c843a5a9f46",
+                "sha256_in_prefix": "c4071ca7eec897652b9c8b712e6384e32c2140a81e6a9cb154dc2c843a5a9f46",
+                "size_in_bytes": 3695
+            },
+            {
+                "_path": "include/parquet/encryption/key_encryption_key.h",
+                "path_type": "hardlink",
+                "sha256": "e9d24d05803fe19fddc8ca61ef5439288d1ac5efb2cdd8d39d1806ff38f6397d",
+                "sha256_in_prefix": "e9d24d05803fe19fddc8ca61ef5439288d1ac5efb2cdd8d39d1806ff38f6397d",
+                "size_in_bytes": 2318
+            },
+            {
+                "_path": "include/parquet/encryption/key_material.h",
+                "path_type": "hardlink",
+                "sha256": "ed06dfdcf9b83d287e86c5b8a48bf96d90a71d7f680dd03ee66f2dfdee3cd9d4",
+                "sha256_in_prefix": "ed06dfdcf9b83d287e86c5b8a48bf96d90a71d7f680dd03ee66f2dfdee3cd9d4",
+                "size_in_bytes": 5976
+            },
+            {
+                "_path": "include/parquet/encryption/key_metadata.h",
+                "path_type": "hardlink",
+                "sha256": "3dcd2703d2d6dc573d34b30cc73ee8b1bc3cb22da34a23954c44be27ef51d32d",
+                "sha256_in_prefix": "3dcd2703d2d6dc573d34b30cc73ee8b1bc3cb22da34a23954c44be27ef51d32d",
+                "size_in_bytes": 4003
+            },
+            {
+                "_path": "include/parquet/encryption/key_toolkit.h",
+                "path_type": "hardlink",
+                "sha256": "c4c2616472e29a53eab731fc04c627b240804645a53d04d65cb53eb713cc5130",
+                "sha256_in_prefix": "c4c2616472e29a53eab731fc04c627b240804645a53d04d65cb53eb713cc5130",
+                "size_in_bytes": 4696
+            },
+            {
+                "_path": "include/parquet/encryption/kms_client.h",
+                "path_type": "hardlink",
+                "sha256": "30cf3bd2a442ff2738864cf1ef154f68f9b5d84ad1f2ca858034c72d61dc457d",
+                "sha256_in_prefix": "30cf3bd2a442ff2738864cf1ef154f68f9b5d84ad1f2ca858034c72d61dc457d",
+                "size_in_bytes": 3222
+            },
+            {
+                "_path": "include/parquet/encryption/kms_client_factory.h",
+                "path_type": "hardlink",
+                "sha256": "559f7b08c803431c79a195851a9ae35ec68cd61674c0db9d3e6154d7f9678807",
+                "sha256_in_prefix": "559f7b08c803431c79a195851a9ae35ec68cd61674c0db9d3e6154d7f9678807",
+                "size_in_bytes": 1293
+            },
+            {
+                "_path": "include/parquet/encryption/local_wrap_kms_client.h",
+                "path_type": "hardlink",
+                "sha256": "756e457b79541cff1d9ac48f0c631b95d1a5d86967111e08f735a1094ea0ffbf",
+                "sha256_in_prefix": "756e457b79541cff1d9ac48f0c631b95d1a5d86967111e08f735a1094ea0ffbf",
+                "size_in_bytes": 4037
+            },
+            {
+                "_path": "include/parquet/encryption/test_encryption_util.h",
+                "path_type": "hardlink",
+                "sha256": "ad87650ead67999bb782c73bbcf7010d53b0771112c957275530c234c3dd9a80",
+                "sha256_in_prefix": "ad87650ead67999bb782c73bbcf7010d53b0771112c957275530c234c3dd9a80",
+                "size_in_bytes": 5349
+            },
+            {
+                "_path": "include/parquet/encryption/test_in_memory_kms.h",
+                "path_type": "hardlink",
+                "sha256": "57bfd90b5aea6d41ae4525c0b751efebb6619949725497ef1daffb3d6c2e95cc",
+                "sha256_in_prefix": "57bfd90b5aea6d41ae4525c0b751efebb6619949725497ef1daffb3d6c2e95cc",
+                "size_in_bytes": 4059
+            },
+            {
+                "_path": "include/parquet/encryption/two_level_cache_with_expiration.h",
+                "path_type": "hardlink",
+                "sha256": "da436f8b1577e9b623525509aaeaa769a38ef8d23b7bc3b7566d71fb10cfc830",
+                "sha256_in_prefix": "da436f8b1577e9b623525509aaeaa769a38ef8d23b7bc3b7566d71fb10cfc830",
+                "size_in_bytes": 4818
+            },
+            {
+                "_path": "include/parquet/encryption/type_fwd.h",
+                "path_type": "hardlink",
+                "sha256": "74bf2c9f2530363853404d854367570148d36e8117847d8939e850a2f1df8b17",
+                "sha256_in_prefix": "74bf2c9f2530363853404d854367570148d36e8117847d8939e850a2f1df8b17",
+                "size_in_bytes": 955
+            },
+            {
+                "_path": "include/parquet/exception.h",
+                "path_type": "hardlink",
+                "sha256": "4c96f1e97fe487157a7bad6b51f1d8d0fafae44a31293bb6c69bce01d87d04ca",
+                "sha256_in_prefix": "4c96f1e97fe487157a7bad6b51f1d8d0fafae44a31293bb6c69bce01d87d04ca",
+                "size_in_bytes": 6104
+            },
+            {
+                "_path": "include/parquet/file_reader.h",
+                "path_type": "hardlink",
+                "sha256": "67546238fef863db4cbfb919ec5597d39211d39ab381239344aad8ef5a4b3891",
+                "sha256_in_prefix": "67546238fef863db4cbfb919ec5597d39211d39ab381239344aad8ef5a4b3891",
+                "size_in_bytes": 11185
+            },
+            {
+                "_path": "include/parquet/file_writer.h",
+                "path_type": "hardlink",
+                "sha256": "b1a923c95c7304c85a4333b7241b6061d18fecd8284e6892d09c1d69606be496",
+                "sha256_in_prefix": "b1a923c95c7304c85a4333b7241b6061d18fecd8284e6892d09c1d69606be496",
+                "size_in_bytes": 9940
+            },
+            {
+                "_path": "include/parquet/geospatial/statistics.h",
+                "path_type": "hardlink",
+                "sha256": "efb89e2b141c638e8507b8e0099864d377dad86fc9d92f4d27c474fc953ea86b",
+                "sha256_in_prefix": "efb89e2b141c638e8507b8e0099864d377dad86fc9d92f4d27c474fc953ea86b",
+                "size_in_bytes": 8892
+            },
+            {
+                "_path": "include/parquet/hasher.h",
+                "path_type": "hardlink",
+                "sha256": "af2e589975fd1148321fcd96f5cfbdb85d5f925bec94ae54dbcbbac156df1ed3",
+                "sha256_in_prefix": "af2e589975fd1148321fcd96f5cfbdb85d5f925bec94ae54dbcbbac156df1ed3",
+                "size_in_bytes": 5428
+            },
+            {
+                "_path": "include/parquet/index_location.h",
+                "path_type": "hardlink",
+                "sha256": "1a0f11e05bfede967f78cad0846040e1d6300379091e8daf5bef89b774887196",
+                "sha256_in_prefix": "1a0f11e05bfede967f78cad0846040e1d6300379091e8daf5bef89b774887196",
+                "size_in_bytes": 1477
+            },
+            {
+                "_path": "include/parquet/level_comparison.h",
+                "path_type": "hardlink",
+                "sha256": "e73e1f50924f5aaf56eb49760ac008ed3ec4d9ab86603ee6d1fa51e6b7cb9acc",
+                "sha256_in_prefix": "e73e1f50924f5aaf56eb49760ac008ed3ec4d9ab86603ee6d1fa51e6b7cb9acc",
+                "size_in_bytes": 1306
+            },
+            {
+                "_path": "include/parquet/level_comparison_inc.h",
+                "path_type": "hardlink",
+                "sha256": "af6d3fe91bf92fb52614627af1ff89699e612d76fcef0bd96bcd2164d42817e2",
+                "sha256_in_prefix": "af6d3fe91bf92fb52614627af1ff89699e612d76fcef0bd96bcd2164d42817e2",
+                "size_in_bytes": 2494
+            },
+            {
+                "_path": "include/parquet/level_conversion.h",
+                "path_type": "hardlink",
+                "sha256": "584f98c84ab9de56d1d2eb66775123ddb769ad7b6a41f59ea1330017de2fed48",
+                "sha256_in_prefix": "584f98c84ab9de56d1d2eb66775123ddb769ad7b6a41f59ea1330017de2fed48",
+                "size_in_bytes": 8801
+            },
+            {
+                "_path": "include/parquet/level_conversion_inc.h",
+                "path_type": "hardlink",
+                "sha256": "328354fad6c9dce7dccab90938e61be4d8f10c408c73ee79d896d241f2585021",
+                "sha256_in_prefix": "328354fad6c9dce7dccab90938e61be4d8f10c408c73ee79d896d241f2585021",
+                "size_in_bytes": 14218
+            },
+            {
+                "_path": "include/parquet/metadata.h",
+                "path_type": "hardlink",
+                "sha256": "e422459efe4d71a0e7a0ceb1d816c719f38fab7f85f20d247fa3f07d31d90e97",
+                "sha256_in_prefix": "e422459efe4d71a0e7a0ceb1d816c719f38fab7f85f20d247fa3f07d31d90e97",
+                "size_in_bytes": 21069
+            },
+            {
+                "_path": "include/parquet/page_index.h",
+                "path_type": "hardlink",
+                "sha256": "294e7d7b51afad66762ad6c0d9ff5ccdbd55d4d4291338c7f8655c7dbdbc267a",
+                "sha256_in_prefix": "294e7d7b51afad66762ad6c0d9ff5ccdbd55d4d4291338c7f8655c7dbdbc267a",
+                "size_in_bytes": 17379
+            },
+            {
+                "_path": "include/parquet/parquet_version.h",
+                "path_type": "hardlink",
+                "sha256": "e10d331588408317778eb2f7f3d9cba64bd379a17dfab251b374345885cffc74",
+                "sha256_in_prefix": "e10d331588408317778eb2f7f3d9cba64bd379a17dfab251b374345885cffc74",
+                "size_in_bytes": 1164
+            },
+            {
+                "_path": "include/parquet/platform.h",
+                "path_type": "hardlink",
+                "sha256": "0f5ad73fa5ac65577afe99583cab1fbb83d97bad94a1329519edb35563ea96e1",
+                "sha256_in_prefix": "0f5ad73fa5ac65577afe99583cab1fbb83d97bad94a1329519edb35563ea96e1",
+                "size_in_bytes": 3939
+            },
+            {
+                "_path": "include/parquet/printer.h",
+                "path_type": "hardlink",
+                "sha256": "857ab3c2e8f9a75a0a6366b066454eabba97c7e46ca28e903c7d684c4f780075",
+                "sha256_in_prefix": "857ab3c2e8f9a75a0a6366b066454eabba97c7e46ca28e903c7d684c4f780075",
+                "size_in_bytes": 1548
+            },
+            {
+                "_path": "include/parquet/properties.h",
+                "path_type": "hardlink",
+                "sha256": "2101af2f529f470f9a978ddad39cc7d2f64fbcf64f0dea2184d9c8ae4e923040",
+                "sha256_in_prefix": "2101af2f529f470f9a978ddad39cc7d2f64fbcf64f0dea2184d9c8ae4e923040",
+                "size_in_bytes": 65850
+            },
+            {
+                "_path": "include/parquet/schema.h",
+                "path_type": "hardlink",
+                "sha256": "d29614d362f31241238999b8309e41c4d5ceecaa7807303c9220ac5de7b3e978",
+                "sha256_in_prefix": "d29614d362f31241238999b8309e41c4d5ceecaa7807303c9220ac5de7b3e978",
+                "size_in_bytes": 18877
+            },
+            {
+                "_path": "include/parquet/size_statistics.h",
+                "path_type": "hardlink",
+                "sha256": "ef30ef1d54039f0babbb8ead472ac4b9b401297e7c93bef6b5277d695d00ae91",
+                "sha256_in_prefix": "ef30ef1d54039f0babbb8ead472ac4b9b401297e7c93bef6b5277d695d00ae91",
+                "size_in_bytes": 4268
+            },
+            {
+                "_path": "include/parquet/statistics.h",
+                "path_type": "hardlink",
+                "sha256": "cb5594231dff15256b4afeb9564e39d76b6e6ad38afe785dde46b6cad4454c36",
+                "sha256_in_prefix": "cb5594231dff15256b4afeb9564e39d76b6e6ad38afe785dde46b6cad4454c36",
+                "size_in_bytes": 18195
+            },
+            {
+                "_path": "include/parquet/stream_reader.h",
+                "path_type": "hardlink",
+                "sha256": "5a8ca61f56b1ba9ba5537c86f17c8294b98ce649a45723d52840eca6a76e041c",
+                "sha256_in_prefix": "5a8ca61f56b1ba9ba5537c86f17c8294b98ce649a45723d52840eca6a76e041c",
+                "size_in_bytes": 8856
+            },
+            {
+                "_path": "include/parquet/stream_writer.h",
+                "path_type": "hardlink",
+                "sha256": "37c255def637cbfebb4b81ee88ed813645ba94b8e31bc012789e2a299ed5d77f",
+                "sha256_in_prefix": "37c255def637cbfebb4b81ee88ed813645ba94b8e31bc012789e2a299ed5d77f",
+                "size_in_bytes": 7807
+            },
+            {
+                "_path": "include/parquet/test_util.h",
+                "path_type": "hardlink",
+                "sha256": "74193212d2d8e4d9f83d36f4e693261f9cf8552cc2a7444576db6cfc80c8d85d",
+                "sha256_in_prefix": "74193212d2d8e4d9f83d36f4e693261f9cf8552cc2a7444576db6cfc80c8d85d",
+                "size_in_bytes": 33106
+            },
+            {
+                "_path": "include/parquet/type_fwd.h",
+                "path_type": "hardlink",
+                "sha256": "37f2ed8c4712f49d83578ca50e25f376694a45395cc3563393366ef36322cdfb",
+                "sha256_in_prefix": "37f2ed8c4712f49d83578ca50e25f376694a45395cc3563393366ef36322cdfb",
+                "size_in_bytes": 3128
+            },
+            {
+                "_path": "include/parquet/types.h",
+                "path_type": "hardlink",
+                "sha256": "088dc4ac084624affc4c9ae2ee0dd1e26d8ada0ce252f0818695382a817de4f6",
+                "sha256_in_prefix": "088dc4ac084624affc4c9ae2ee0dd1e26d8ada0ce252f0818695382a817de4f6",
+                "size_in_bytes": 27720
+            },
+            {
+                "_path": "include/parquet/visit_type_inline.h",
+                "path_type": "hardlink",
+                "sha256": "18d804dbfbd8205465b9679d423339e465c9ea1569f2a7580c1634280b6ebe0e",
+                "sha256_in_prefix": "18d804dbfbd8205465b9679d423339e465c9ea1569f2a7580c1634280b6ebe0e",
+                "size_in_bytes": 2321
+            },
+            {
+                "_path": "include/parquet/windows_compatibility.h",
+                "path_type": "hardlink",
+                "sha256": "c481061d6df9e144607483fd038577d374c92fc035224084be9d3c6cc2ac1d35",
+                "sha256_in_prefix": "c481061d6df9e144607483fd038577d374c92fc035224084be9d3c6cc2ac1d35",
+                "size_in_bytes": 897
+            },
+            {
+                "_path": "include/parquet/windows_fixup.h",
+                "path_type": "hardlink",
+                "sha256": "0e9c960b2c31f1822aa2eba7e8125c80cac714c4c2060a3059d2759a7267436b",
+                "sha256_in_prefix": "0e9c960b2c31f1822aa2eba7e8125c80cac714c4c2060a3059d2759a7267436b",
+                "size_in_bytes": 1052
+            },
+            {
+                "_path": "include/parquet/xxhasher.h",
+                "path_type": "hardlink",
+                "sha256": "79f7a4ef66718840b3ba95e3e67fac504d463defcd21c7d8e6ab4389ee981d9a",
+                "sha256_in_prefix": "79f7a4ef66718840b3ba95e3e67fac504d463defcd21c7d8e6ab4389ee981d9a",
+                "size_in_bytes": 2130
+            },
+            {
+                "_path": "lib/cmake/Parquet/FindThriftAlt.cmake",
+                "path_type": "hardlink",
+                "sha256": "b1f23078d7ba308077d6dcfcb34cb3b6699d99e0c32e8dc415b5d9393ecd1d7d",
+                "sha256_in_prefix": "b1f23078d7ba308077d6dcfcb34cb3b6699d99e0c32e8dc415b5d9393ecd1d7d",
+                "size_in_bytes": 6572
+            },
+            {
+                "_path": "lib/cmake/Parquet/ParquetConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "7c5be6bb2a6499079401409e583c4ed480de4843ad6d0d96e58490b64df5a234",
+                "sha256_in_prefix": "7c5be6bb2a6499079401409e583c4ed480de4843ad6d0d96e58490b64df5a234",
+                "size_in_bytes": 2710
+            },
+            {
+                "_path": "lib/cmake/Parquet/ParquetConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/Parquet/ParquetTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "1575f53cdfdf2d05442946617fbc270fc5b024a449156238a331b0bab181f7d8",
+                "sha256_in_prefix": "1575f53cdfdf2d05442946617fbc270fc5b024a449156238a331b0bab181f7d8",
+                "size_in_bytes": 1227
+            },
+            {
+                "_path": "lib/cmake/Parquet/ParquetTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "616ac04387b60e0e67b53487bf92f7d0334fc1b60a97607593fec15c9641e23a",
+                "sha256_in_prefix": "616ac04387b60e0e67b53487bf92f7d0334fc1b60a97607593fec15c9641e23a",
+                "size_in_bytes": 4205
+            },
+            {
+                "_path": "lib/libparquet.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "e4ba164b9fbee83cc989ea428452baeaad1d28fe8faf62c4677bed1a721cac2e",
+                "sha256_in_prefix": "e4ba164b9fbee83cc989ea428452baeaad1d28fe8faf62c4677bed1a721cac2e",
+                "size_in_bytes": 4703456
+            },
+            {
+                "_path": "lib/libparquet.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e4ba164b9fbee83cc989ea428452baeaad1d28fe8faf62c4677bed1a721cac2e",
+                "size_in_bytes": 4703456
+            },
+            {
+                "_path": "lib/libparquet.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e4ba164b9fbee83cc989ea428452baeaad1d28fe8faf62c4677bed1a721cac2e",
+                "size_in_bytes": 4703456
+            },
+            {
+                "_path": "lib/pkgconfig/parquet.pc",
+                "path_type": "hardlink",
+                "sha256": "4e3d6d20d218d071b019e2ba209f174406b4c41c8c89057bcd29f3c0b7f32aa0",
+                "sha256_in_prefix": "73a20dbc75c3e49f4b1ac7dee3f40ef456009f7cae78960f48f4f2c2166e2774",
+                "size_in_bytes": 1356
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "ad293b1ac6e7d57a5df59f4f929ce505438d7a18d5a83ab5511ac114e92cc166",
+    "size": 1109883,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158602,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libparquet-26.0.1-h2da2c75_11_cpu.conda",
+    "version": "26.0.1"
+}

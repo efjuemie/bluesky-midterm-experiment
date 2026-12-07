@@ -1,0 +1,308 @@
+{
+    "arch": "arm64",
+    "build": "py311ha1ab1f8_0",
+    "build_number": 0,
+    "build_string": "py311ha1ab1f8_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "numba >=0.51.2",
+        "numpy >=1.17",
+        "pynndescent >=0.5",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311",
+        "scikit-learn >=0.22",
+        "scipy >=1.3.1",
+        "setuptools",
+        "tbb >=2019.0",
+        "tqdm"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/umap-learn-0.6.0-py311ha1ab1f8_0",
+    "files": [
+        "lib/python3.11/site-packages/umap/__init__.py",
+        "lib/python3.11/site-packages/umap/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/aligned_umap.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/distances.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/label_prop.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/layouts.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/parametric_umap.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/plot.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/sparse.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/spectral.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/umap_.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/__pycache__/validation.cpython-311.pyc",
+        "lib/python3.11/site-packages/umap/aligned_umap.py",
+        "lib/python3.11/site-packages/umap/distances.py",
+        "lib/python3.11/site-packages/umap/label_prop.py",
+        "lib/python3.11/site-packages/umap/layouts.py",
+        "lib/python3.11/site-packages/umap/parametric_umap.py",
+        "lib/python3.11/site-packages/umap/plot.py",
+        "lib/python3.11/site-packages/umap/py.typed",
+        "lib/python3.11/site-packages/umap/sparse.py",
+        "lib/python3.11/site-packages/umap/spectral.py",
+        "lib/python3.11/site-packages/umap/umap_.py",
+        "lib/python3.11/site-packages/umap/utils.py",
+        "lib/python3.11/site-packages/umap/validation.py",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/licenses/LICENSE.txt",
+        "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/top_level.txt"
+    ],
+    "fn": "umap-learn-0.6.0-py311ha1ab1f8_0.conda",
+    "license": "BSD-2-Clause",
+    "license_family": "BSD",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/umap-learn-0.6.0-py311ha1ab1f8_0",
+        "type": 1
+    },
+    "md5": "bf2a43a1b0e0d68119048a9b4632026a",
+    "name": "umap-learn",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/umap-learn-0.6.0-py311ha1ab1f8_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/umap/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "ff3c7da50cc742c3bc3b8c5faceacbcb476fccdbe65bd582edd4dc98a415f013",
+                "sha256_in_prefix": "ff3c7da50cc742c3bc3b8c5faceacbcb476fccdbe65bd582edd4dc98a415f013",
+                "size_in_bytes": 1210
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "152bf4225342674d1eb2be235af264abc2fe82185eb02509c75372809a783ff7",
+                "sha256_in_prefix": "152bf4225342674d1eb2be235af264abc2fe82185eb02509c75372809a783ff7",
+                "size_in_bytes": 2117
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/aligned_umap.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "23fb001ff64123a12865d5a74b5a126d00fd5a0124c5336cfaa0b00c4409a64c",
+                "sha256_in_prefix": "23fb001ff64123a12865d5a74b5a126d00fd5a0124c5336cfaa0b00c4409a64c",
+                "size_in_bytes": 34743
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/distances.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "fb55cea378cb35bd5d139d6f6b8e804c330e147dbfc92ee3674bad9492aacc3e",
+                "sha256_in_prefix": "fb55cea378cb35bd5d139d6f6b8e804c330e147dbfc92ee3674bad9492aacc3e",
+                "size_in_bytes": 72481
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/label_prop.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "7b3136192d54f1c9e233f819fce2669c98944db790eb48719cb501a281e9f791",
+                "sha256_in_prefix": "7b3136192d54f1c9e233f819fce2669c98944db790eb48719cb501a281e9f791",
+                "size_in_bytes": 47219
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/layouts.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "09590f20e5180578fc644ef7037c5383993cb8f30abe8b74f449e320f123d73e",
+                "sha256_in_prefix": "09590f20e5180578fc644ef7037c5383993cb8f30abe8b74f449e320f123d73e",
+                "size_in_bytes": 119728
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/parametric_umap.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6c3be43831383f9c5d2d84ae56e884a56a390a8042e6f47cba62d1dab91cbff5",
+                "sha256_in_prefix": "6c3be43831383f9c5d2d84ae56e884a56a390a8042e6f47cba62d1dab91cbff5",
+                "size_in_bytes": 55412
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/plot.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "13fcbb48eb7a88271b73a0a88f694d3d0aedb0e3ec26f8c20449920b17578492",
+                "sha256_in_prefix": "13fcbb48eb7a88271b73a0a88f694d3d0aedb0e3ec26f8c20449920b17578492",
+                "size_in_bytes": 67958
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/sparse.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3841483b333ff1462a6db7ec2d982c3b4176b8cde0aafcf059adb1660733deb5",
+                "sha256_in_prefix": "3841483b333ff1462a6db7ec2d982c3b4176b8cde0aafcf059adb1660733deb5",
+                "size_in_bytes": 23963
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/spectral.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3a428545cde07b0425b17cad343933c328d35a7857d0dcb449ea6b2de75a995e",
+                "sha256_in_prefix": "3a428545cde07b0425b17cad343933c328d35a7857d0dcb449ea6b2de75a995e",
+                "size_in_bytes": 28060
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/umap_.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6d1aacf987d16dde95328b7757ebc9460344de579ed7e80e46a45d9e1156b758",
+                "sha256_in_prefix": "6d1aacf987d16dde95328b7757ebc9460344de579ed7e80e46a45d9e1156b758",
+                "size_in_bytes": 200433
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1e80350a0f1c0963e7488246e340d5ef580c53fe9bf9d510cfbae7dcd6f7573d",
+                "sha256_in_prefix": "1e80350a0f1c0963e7488246e340d5ef580c53fe9bf9d510cfbae7dcd6f7573d",
+                "size_in_bytes": 13155
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/__pycache__/validation.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "52b4fa80b0c8e4443eecc90e7a0809916b811f495b1d4ab48fddd5c3dd6faf29",
+                "sha256_in_prefix": "52b4fa80b0c8e4443eecc90e7a0809916b811f495b1d4ab48fddd5c3dd6faf29",
+                "size_in_bytes": 3899
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/aligned_umap.py",
+                "path_type": "hardlink",
+                "sha256": "eb26dac7da3541a4b12c5f30dff10c59ad86ab950dc8e223e6ce9952f066efee",
+                "sha256_in_prefix": "eb26dac7da3541a4b12c5f30dff10c59ad86ab950dc8e223e6ce9952f066efee",
+                "size_in_bytes": 28498
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/distances.py",
+                "path_type": "hardlink",
+                "sha256": "0a5c99b47e0b53e943df916afa467a027bcda201c2511cc07e3cb0bc0cb5d1c2",
+                "sha256_in_prefix": "0a5c99b47e0b53e943df916afa467a027bcda201c2511cc07e3cb0bc0cb5d1c2",
+                "size_in_bytes": 42529
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/label_prop.py",
+                "path_type": "hardlink",
+                "sha256": "5447ce40fd99340161ec592807917fa55e31327cc719cb198be593012b656745",
+                "sha256_in_prefix": "5447ce40fd99340161ec592807917fa55e31327cc719cb198be593012b656745",
+                "size_in_bytes": 40535
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/layouts.py",
+                "path_type": "hardlink",
+                "sha256": "802c106f33bcfca071c96de3b20bc519cb26750571cee9f8f7e12a5339d37e70",
+                "sha256_in_prefix": "802c106f33bcfca071c96de3b20bc519cb26750571cee9f8f7e12a5339d37e70",
+                "size_in_bytes": 139055
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/parametric_umap.py",
+                "path_type": "hardlink",
+                "sha256": "d146afe99304c03e5c2b5e0ab7d76d555876f0d2a9ea7606f5574989d22168a3",
+                "sha256_in_prefix": "d146afe99304c03e5c2b5e0ab7d76d555876f0d2a9ea7606f5574989d22168a3",
+                "size_in_bytes": 50023
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/plot.py",
+                "path_type": "hardlink",
+                "sha256": "c24428d55cd94588273229e1aa4226e8aa3211e9743efc2a0265ceae5fccdb39",
+                "sha256_in_prefix": "c24428d55cd94588273229e1aa4226e8aa3211e9743efc2a0265ceae5fccdb39",
+                "size_in_bytes": 59718
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/sparse.py",
+                "path_type": "hardlink",
+                "sha256": "6daa6336074a1f37e0bf518e861a18b5fa1e3575e5cf42bc580c29621bd7b0d9",
+                "sha256_in_prefix": "6daa6336074a1f37e0bf518e861a18b5fa1e3575e5cf42bc580c29621bd7b0d9",
+                "size_in_bytes": 16722
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/spectral.py",
+                "path_type": "hardlink",
+                "sha256": "1a52c314133ee45fdbf7febcaac9914119fa646a59811e87e2c2095104473561",
+                "sha256_in_prefix": "1a52c314133ee45fdbf7febcaac9914119fa646a59811e87e2c2095104473561",
+                "size_in_bytes": 27470
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/umap_.py",
+                "path_type": "hardlink",
+                "sha256": "1441f803cf35a3412172c9d598f3ed6309e21dcfc4e416e4e677163faf05af88",
+                "sha256_in_prefix": "1441f803cf35a3412172c9d598f3ed6309e21dcfc4e416e4e677163faf05af88",
+                "size_in_bytes": 198470
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/utils.py",
+                "path_type": "hardlink",
+                "sha256": "4190abe01868256f00ac77291d52f893639f3c9cb2ba5384e34a65f16d6cd255",
+                "sha256_in_prefix": "4190abe01868256f00ac77291d52f893639f3c9cb2ba5384e34a65f16d6cd255",
+                "size_in_bytes": 9867
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap/validation.py",
+                "path_type": "hardlink",
+                "sha256": "d5b67785726c25a419ae98829abece1bcecdf24d72f55a1b95146cd319bdf9b8",
+                "sha256_in_prefix": "d5b67785726c25a419ae98829abece1bcecdf24d72f55a1b95146cd319bdf9b8",
+                "size_in_bytes": 2539
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "fb57cee026e9ba5e102e93c927d2dc5f72d45a6ff908a3d71e6d0e5265130e05",
+                "sha256_in_prefix": "fb57cee026e9ba5e102e93c927d2dc5f72d45a6ff908a3d71e6d0e5265130e05",
+                "size_in_bytes": 24963
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "51de183f9be286d89bcfd95126b9bbd28f805b9a46e0ce924cffb8069b1f4855",
+                "sha256_in_prefix": "51de183f9be286d89bcfd95126b9bbd28f805b9a46e0ce924cffb8069b1f4855",
+                "size_in_bytes": 2212
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "536deff8676e4f9eeb790a278d29d664c3744b894f0381d94513f7438a0f9760",
+                "sha256_in_prefix": "536deff8676e4f9eeb790a278d29d664c3744b894f0381d94513f7438a0f9760",
+                "size_in_bytes": 98
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/licenses/LICENSE.txt",
+                "path_type": "hardlink",
+                "sha256": "46fc974145ef85e0992ac3173d03ffe6cdf2611292950e323c5a69b9ca35ff1e",
+                "sha256_in_prefix": "46fc974145ef85e0992ac3173d03ffe6cdf2611292950e323c5a69b9ca35ff1e",
+                "size_in_bytes": 1514
+            },
+            {
+                "_path": "lib/python3.11/site-packages/umap_learn-0.6.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "2bf1553a88d436c588e29ed9d91ba6476f61958c39972fbe3b3b4fa890ae8110",
+                "sha256_in_prefix": "2bf1553a88d436c588e29ed9d91ba6476f61958c39972fbe3b3b4fa890ae8110",
+                "size_in_bytes": 5
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "umap-learn",
+    "sha256": "4cdc68a48d8c9047641d3b91ab4362be33a59c6c1802e1ae0842d87cd6f15051",
+    "size": 291271,
+    "subdir": "osx-arm64",
+    "timestamp": 1794403087,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/umap-learn-0.6.0-py311ha1ab1f8_0.conda",
+    "version": "0.6.0"
+}

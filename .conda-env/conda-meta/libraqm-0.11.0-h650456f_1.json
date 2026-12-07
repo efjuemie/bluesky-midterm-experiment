@@ -1,0 +1,79 @@
+{
+    "arch": "arm64",
+    "build": "h650456f_1",
+    "build_number": 1,
+    "build_string": "h650456f_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "fribidi >=1.0.18,<2.0a0",
+        "libharfbuzz >=15.2.0",
+        "libfreetype >=2.15.0",
+        "libfreetype6 >=2.15.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h650456f_1",
+    "files": [
+        "include/raqm-version.h",
+        "include/raqm.h",
+        "lib/libraqm.0.dylib",
+        "lib/libraqm.dylib",
+        "lib/pkgconfig/raqm.pc"
+    ],
+    "fn": "libraqm-0.11.0-h650456f_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h650456f_1",
+        "type": 1
+    },
+    "md5": "7c8278ae13401f65d3704dfa06c099df",
+    "name": "libraqm",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h650456f_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/raqm-version.h",
+                "path_type": "hardlink",
+                "sha256": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+                "sha256_in_prefix": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+                "size_in_bytes": 1556
+            },
+            {
+                "_path": "include/raqm.h",
+                "path_type": "hardlink",
+                "sha256": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+                "sha256_in_prefix": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+                "size_in_bytes": 6170
+            },
+            {
+                "_path": "lib/libraqm.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "ec3644608e820e07ba4b0d6d63971f2f9236cd8c7e96171ec96460660b7c2e6f",
+                "sha256_in_prefix": "ec3644608e820e07ba4b0d6d63971f2f9236cd8c7e96171ec96460660b7c2e6f",
+                "size_in_bytes": 89280
+            },
+            {
+                "_path": "lib/libraqm.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ec3644608e820e07ba4b0d6d63971f2f9236cd8c7e96171ec96460660b7c2e6f",
+                "size_in_bytes": 15
+            },
+            {
+                "_path": "lib/pkgconfig/raqm.pc",
+                "path_type": "hardlink",
+                "sha256": "20c837502e72cedf504433675a08f60dd3db1f454f4d04f43cd7fccf7c68d7c1",
+                "sha256_in_prefix": "357ce63e8d74ff377844eef75e1e9ccc3030b887e43ce9a3ea7c36e0165eb1b1",
+                "size_in_bytes": 558
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "bd0e01c1e469ac338e505b488157d19ddc314628b3d2bea26ccd501ed593411d",
+    "size": 31874,
+    "subdir": "osx-arm64",
+    "timestamp": 1796258442,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h650456f_1.conda",
+    "version": "0.11.0"
+}

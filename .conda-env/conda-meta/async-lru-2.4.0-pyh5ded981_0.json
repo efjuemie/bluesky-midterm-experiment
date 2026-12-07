@@ -1,0 +1,255 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/async-lru-2.4.0-pyh5ded981_0",
+    "files": [
+        "etc/conda/test-files/async-lru/1/tests/conftest.py",
+        "etc/conda/test-files/async-lru/1/tests/test_basic.py",
+        "etc/conda/test-files/async-lru/1/tests/test_cache_clear.py",
+        "etc/conda/test-files/async-lru/1/tests/test_cache_contains.py",
+        "etc/conda/test-files/async-lru/1/tests/test_cache_info.py",
+        "etc/conda/test-files/async-lru/1/tests/test_cache_invalidate.py",
+        "etc/conda/test-files/async-lru/1/tests/test_cancel.py",
+        "etc/conda/test-files/async-lru/1/tests/test_close.py",
+        "etc/conda/test-files/async-lru/1/tests/test_deferred_annotations.py",
+        "etc/conda/test-files/async-lru/1/tests/test_exception.py",
+        "etc/conda/test-files/async-lru/1/tests/test_internals.py",
+        "etc/conda/test-files/async-lru/1/tests/test_key.py",
+        "etc/conda/test-files/async-lru/1/tests/test_partialmethod.py",
+        "etc/conda/test-files/async-lru/1/tests/test_readme_examples.py",
+        "etc/conda/test-files/async-lru/1/tests/test_size.py",
+        "etc/conda/test-files/async-lru/1/tests/test_thread_safety.py",
+        "etc/conda/test-files/async-lru/1/tests/test_ttl.py",
+        "lib/python3.11/site-packages/async_lru/__init__.py",
+        "lib/python3.11/site-packages/async_lru/py.typed",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/async_lru/__pycache__/__init__.cpython-311.pyc"
+    ],
+    "fn": "async-lru-2.4.0-pyh5ded981_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/async-lru-2.4.0-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "6db849521a38ec0cd85c90e2e5c0a6bd",
+    "name": "async-lru",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/async-lru-2.4.0-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/conftest.py",
+                "path_type": "hardlink",
+                "sha256": "b00d8fafa59622b6d36ea68eaba9e7e31d8a95dd3595815ee353f1712b57076d",
+                "sha256_in_prefix": "b00d8fafa59622b6d36ea68eaba9e7e31d8a95dd3595815ee353f1712b57076d",
+                "size_in_bytes": 630
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_basic.py",
+                "path_type": "hardlink",
+                "sha256": "c70b64fc5ac3ca75ebb3802ed6cae67ab0799d3fcfda31867294ee60255b19f3",
+                "sha256_in_prefix": "c70b64fc5ac3ca75ebb3802ed6cae67ab0799d3fcfda31867294ee60255b19f3",
+                "size_in_bytes": 6903
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_cache_clear.py",
+                "path_type": "hardlink",
+                "sha256": "5c0472103ff2ffd4d32f648e3e521b427a5a2e9915b4e60542c95961a5ad6c97",
+                "sha256_in_prefix": "5c0472103ff2ffd4d32f648e3e521b427a5a2e9915b4e60542c95961a5ad6c97",
+                "size_in_bytes": 1516
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_cache_contains.py",
+                "path_type": "hardlink",
+                "sha256": "8eb18b2654ea411cb3597f86e122d802b9bb97b5ee1f6eb0c61910db9af8d546",
+                "sha256_in_prefix": "8eb18b2654ea411cb3597f86e122d802b9bb97b5ee1f6eb0c61910db9af8d546",
+                "size_in_bytes": 3377
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_cache_info.py",
+                "path_type": "hardlink",
+                "sha256": "71b4ee637cd80a64f0ddf1de47c0a8151fe9126ae8526558a35710bf8e5d3c47",
+                "sha256_in_prefix": "71b4ee637cd80a64f0ddf1de47c0a8151fe9126ae8526558a35710bf8e5d3c47",
+                "size_in_bytes": 1008
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_cache_invalidate.py",
+                "path_type": "hardlink",
+                "sha256": "97760dd4dbb71d677f954a29096758971ccbb2225b88beed2278673c50df4f75",
+                "sha256_in_prefix": "97760dd4dbb71d677f954a29096758971ccbb2225b88beed2278673c50df4f75",
+                "size_in_bytes": 2561
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_cancel.py",
+                "path_type": "hardlink",
+                "sha256": "9bdd84864d22b31357754f337c2f5338e34c2b01441687f27f8a0963aa031306",
+                "sha256_in_prefix": "9bdd84864d22b31357754f337c2f5338e34c2b01441687f27f8a0963aa031306",
+                "size_in_bytes": 1673
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_close.py",
+                "path_type": "hardlink",
+                "sha256": "06d6a815adff28885294ed46be861728b23d373cd2878878850728ad4d954829",
+                "sha256_in_prefix": "06d6a815adff28885294ed46be861728b23d373cd2878878850728ad4d954829",
+                "size_in_bytes": 1647
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_deferred_annotations.py",
+                "path_type": "hardlink",
+                "sha256": "3b6196f87f8d01578b8ca2f0a9019cbfeca63b87365253733ee3bb374923c254",
+                "sha256_in_prefix": "3b6196f87f8d01578b8ca2f0a9019cbfeca63b87365253733ee3bb374923c254",
+                "size_in_bytes": 2510
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_exception.py",
+                "path_type": "hardlink",
+                "sha256": "dfc90d9816147bb740dee6a86055ca36db0c9803d6b83759bd3ee4d013c35fe0",
+                "sha256_in_prefix": "dfc90d9816147bb740dee6a86055ca36db0c9803d6b83759bd3ee4d013c35fe0",
+                "size_in_bytes": 1397
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_internals.py",
+                "path_type": "hardlink",
+                "sha256": "298a1981cbd1c5858194415aacd385e3b9d3d1b2cf3f31e7d5292e75448f8c24",
+                "sha256_in_prefix": "298a1981cbd1c5858194415aacd385e3b9d3d1b2cf3f31e7d5292e75448f8c24",
+                "size_in_bytes": 5958
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_key.py",
+                "path_type": "hardlink",
+                "sha256": "050df8bf894b54b6b3f7028deb2fbdc8f1e754b2201a284ce7fd7c960805ac38",
+                "sha256_in_prefix": "050df8bf894b54b6b3f7028deb2fbdc8f1e754b2201a284ce7fd7c960805ac38",
+                "size_in_bytes": 5201
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_partialmethod.py",
+                "path_type": "hardlink",
+                "sha256": "28dcc0e8e003ccac97d68a31a1f900e9aa8c2e06667d6571906958a6d1f55e24",
+                "sha256_in_prefix": "28dcc0e8e003ccac97d68a31a1f900e9aa8c2e06667d6571906958a6d1f55e24",
+                "size_in_bytes": 1188
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_readme_examples.py",
+                "path_type": "hardlink",
+                "sha256": "e8e1d4f4f09f4700100b31f63710c25f007564188f694f63f37160fa676140df",
+                "sha256_in_prefix": "e8e1d4f4f09f4700100b31f63710c25f007564188f694f63f37160fa676140df",
+                "size_in_bytes": 1531
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_size.py",
+                "path_type": "hardlink",
+                "sha256": "e0ad5270051d3dea1a48cf87c4ff0ef190338e48fed34876bdd729b660933b33",
+                "sha256_in_prefix": "e0ad5270051d3dea1a48cf87c4ff0ef190338e48fed34876bdd729b660933b33",
+                "size_in_bytes": 2197
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_thread_safety.py",
+                "path_type": "hardlink",
+                "sha256": "c27eb9ade135031e91bcd655a4e4ad624d53463a569fb67c58da5576c8ca60c4",
+                "sha256_in_prefix": "c27eb9ade135031e91bcd655a4e4ad624d53463a569fb67c58da5576c8ca60c4",
+                "size_in_bytes": 5833
+            },
+            {
+                "_path": "etc/conda/test-files/async-lru/1/tests/test_ttl.py",
+                "path_type": "hardlink",
+                "sha256": "1ab300d7e51448cbddbe589509bc46a96886f6a845c7349c09e15f5b423a3fd8",
+                "sha256_in_prefix": "1ab300d7e51448cbddbe589509bc46a96886f6a845c7349c09e15f5b423a3fd8",
+                "size_in_bytes": 3664
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "c2fd506b8b2e2181022d35fc71b6bc2a89fc46d9f0af2d681ca701b8fe4649a8",
+                "sha256_in_prefix": "c2fd506b8b2e2181022d35fc71b6bc2a89fc46d9f0af2d681ca701b8fe4649a8",
+                "size_in_bytes": 15809
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "3007de1666e8ab1b79fe0ed4be215c64a7c0e551251b909a5cf6a46b6a2dfc4a",
+                "sha256_in_prefix": "3007de1666e8ab1b79fe0ed4be215c64a7c0e551251b909a5cf6a46b6a2dfc4a",
+                "size_in_bytes": 10696
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "de8df3c761869535ee4bfbf3ca3ea8512d40ed34eb454adbcf74a9ee95e6eb37",
+                "sha256_in_prefix": "de8df3c761869535ee4bfbf3ca3ea8512d40ed34eb454adbcf74a9ee95e6eb37",
+                "size_in_bytes": 892
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "ac6cdd2a988be5c30d41497d86737b78e7157985b862efac2f569ab38b0fea6c",
+                "sha256_in_prefix": "ac6cdd2a988be5c30d41497d86737b78e7157985b862efac2f569ab38b0fea6c",
+                "size_in_bytes": 120
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "ea65975679bc2093be925d520358e41096bd96fddedee3e929160a5faadcf573",
+                "sha256_in_prefix": "ea65975679bc2093be925d520358e41096bd96fddedee3e929160a5faadcf573",
+                "size_in_bytes": 1226
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru-2.4.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "9d4cbe176b6afe07f462c40a206a879a44bf5c9c54fdd42520db976480074ec9",
+                "sha256_in_prefix": "9d4cbe176b6afe07f462c40a206a879a44bf5c9c54fdd42520db976480074ec9",
+                "size_in_bytes": 10
+            },
+            {
+                "_path": "lib/python3.11/site-packages/async_lru/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "b9dc6d90fd922001712bbdacc0987d981e22c803b22250d7685e89188881fcc6",
+    "size": 25979,
+    "subdir": "noarch",
+    "timestamp": 1791849022,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/async-lru-2.4.0-pyh5ded981_0.conda",
+    "version": "2.4.0"
+}

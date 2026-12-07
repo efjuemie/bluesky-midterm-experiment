@@ -1,0 +1,98 @@
+{
+    "arch": "arm64",
+    "build": "h81c76ee_0",
+    "build_number": 0,
+    "build_string": "h81c76ee_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21",
+        "libhwloc >=2.15.0,<2.15.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/tbb-2023.2.0-h81c76ee_0",
+    "files": [
+        "lib/libtbb.12.20.dylib",
+        "lib/libtbb.12.dylib",
+        "lib/libtbbbind_2_5.3.20.dylib",
+        "lib/libtbbbind_2_5.3.dylib",
+        "lib/libtbbmalloc.2.20.dylib",
+        "lib/libtbbmalloc.2.dylib",
+        "lib/libtbbmalloc_proxy.2.20.dylib",
+        "lib/libtbbmalloc_proxy.2.dylib"
+    ],
+    "fn": "tbb-2023.2.0-h81c76ee_0.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/tbb-2023.2.0-h81c76ee_0",
+        "type": 1
+    },
+    "md5": "85be362796834f4a90f6bd04836f4d2b",
+    "name": "tbb",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/tbb-2023.2.0-h81c76ee_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libtbb.12.20.dylib",
+                "path_type": "hardlink",
+                "sha256": "93ea18d43a07c8a5d82c9a3e2422d4979457ac4fc9d52eb34fcfb2590c595e1e",
+                "sha256_in_prefix": "93ea18d43a07c8a5d82c9a3e2422d4979457ac4fc9d52eb34fcfb2590c595e1e",
+                "size_in_bytes": 372992
+            },
+            {
+                "_path": "lib/libtbb.12.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "93ea18d43a07c8a5d82c9a3e2422d4979457ac4fc9d52eb34fcfb2590c595e1e",
+                "size_in_bytes": 372992
+            },
+            {
+                "_path": "lib/libtbbbind_2_5.3.20.dylib",
+                "path_type": "hardlink",
+                "sha256": "76a30a187eb22980475c4ec862076eefc3350e43996d583a05dd99c6f8540ab3",
+                "sha256_in_prefix": "76a30a187eb22980475c4ec862076eefc3350e43996d583a05dd99c6f8540ab3",
+                "size_in_bytes": 55712
+            },
+            {
+                "_path": "lib/libtbbbind_2_5.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "76a30a187eb22980475c4ec862076eefc3350e43996d583a05dd99c6f8540ab3",
+                "size_in_bytes": 55712
+            },
+            {
+                "_path": "lib/libtbbmalloc.2.20.dylib",
+                "path_type": "hardlink",
+                "sha256": "15142b48fea301d5dc534bee38c098af775b1b44d19bb3312567bbc61c2df2f6",
+                "sha256_in_prefix": "15142b48fea301d5dc534bee38c098af775b1b44d19bb3312567bbc61c2df2f6",
+                "size_in_bytes": 110960
+            },
+            {
+                "_path": "lib/libtbbmalloc.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "15142b48fea301d5dc534bee38c098af775b1b44d19bb3312567bbc61c2df2f6",
+                "size_in_bytes": 110960
+            },
+            {
+                "_path": "lib/libtbbmalloc_proxy.2.20.dylib",
+                "path_type": "hardlink",
+                "sha256": "edae17b9962d5060f1cd1063758b1671aa89f4f583f13a2be5a54e609d1da68c",
+                "sha256_in_prefix": "edae17b9962d5060f1cd1063758b1671aa89f4f583f13a2be5a54e609d1da68c",
+                "size_in_bytes": 54656
+            },
+            {
+                "_path": "lib/libtbbmalloc_proxy.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "edae17b9962d5060f1cd1063758b1671aa89f4f583f13a2be5a54e609d1da68c",
+                "size_in_bytes": 54656
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "23c423d05fd79ef0ef895ce5a4ccc7227915ae61af242d3a024d1b6b39f8c533",
+    "size": 132499,
+    "subdir": "osx-arm64",
+    "timestamp": 1795194654,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/tbb-2023.2.0-h81c76ee_0.conda",
+    "version": "2023.2.0"
+}

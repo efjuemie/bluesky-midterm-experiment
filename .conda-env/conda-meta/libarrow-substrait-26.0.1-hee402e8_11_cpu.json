@@ -1,0 +1,105 @@
+{
+    "arch": "arm64",
+    "build": "hee402e8_11_cpu",
+    "build_number": 11,
+    "build_string": "hee402e8_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libarrow-acero 26.0.1 h2c531f0_11_cpu",
+        "libarrow-dataset 26.0.1 h2c531f0_11_cpu",
+        "libcxx >=21",
+        "libprotobuf >=7.35.1,<7.35.2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-substrait-26.0.1-hee402e8_11_cpu",
+    "files": [
+        "lib/cmake/ArrowSubstrait/ArrowSubstraitConfig.cmake",
+        "lib/cmake/ArrowSubstrait/ArrowSubstraitConfigVersion.cmake",
+        "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets-release.cmake",
+        "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets.cmake",
+        "lib/libarrow_substrait.2600.1.0.dylib",
+        "lib/libarrow_substrait.2600.dylib",
+        "lib/libarrow_substrait.dylib",
+        "lib/pkgconfig/arrow-substrait.pc"
+    ],
+    "fn": "libarrow-substrait-26.0.1-hee402e8_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-substrait-26.0.1-hee402e8_11_cpu",
+        "type": 1
+    },
+    "md5": "d91a55129c6fea3b892d8501528c6ddb",
+    "name": "libarrow-substrait",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-substrait-26.0.1-hee402e8_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "97c977532a7e614c4096a57717cf5068155fc0d36c8f4a98fbc059bcecbb1091",
+                "sha256_in_prefix": "97c977532a7e614c4096a57717cf5068155fc0d36c8f4a98fbc059bcecbb1091",
+                "size_in_bytes": 2471
+            },
+            {
+                "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "56787f4032e9482136e81cbc24bcfea975da60a4d7889d0f6b671c8416b9f39c",
+                "sha256_in_prefix": "56787f4032e9482136e81cbc24bcfea975da60a4d7889d0f6b671c8416b9f39c",
+                "size_in_bytes": 1022
+            },
+            {
+                "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "a19c74ddc10defd069e02249ba77341d31e38e702a75299c65bc65f9282e5915",
+                "sha256_in_prefix": "a19c74ddc10defd069e02249ba77341d31e38e702a75299c65bc65f9282e5915",
+                "size_in_bytes": 4287
+            },
+            {
+                "_path": "lib/libarrow_substrait.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "e523bd4a0c89d1e28eccb033b1f3561d60a2ce30869f09f1aa5c922c09f43bbf",
+                "sha256_in_prefix": "e523bd4a0c89d1e28eccb033b1f3561d60a2ce30869f09f1aa5c922c09f43bbf",
+                "size_in_bytes": 1666576
+            },
+            {
+                "_path": "lib/libarrow_substrait.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e523bd4a0c89d1e28eccb033b1f3561d60a2ce30869f09f1aa5c922c09f43bbf",
+                "size_in_bytes": 1666576
+            },
+            {
+                "_path": "lib/libarrow_substrait.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "e523bd4a0c89d1e28eccb033b1f3561d60a2ce30869f09f1aa5c922c09f43bbf",
+                "size_in_bytes": 1666576
+            },
+            {
+                "_path": "lib/pkgconfig/arrow-substrait.pc",
+                "path_type": "hardlink",
+                "sha256": "29cd5fd0a50c91ddc3e47517144ed57f849c5747d9d66c8176e988dd7f54eba8",
+                "sha256_in_prefix": "36af3061f1b29351561650675a02d6d92b72a7ef2fdc78727c4ad2627967a226",
+                "size_in_bytes": 1286
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "39f8c181250d447b5a44a73327efc393cfa972cf356d243a3f1b2b6af56f5cc9",
+    "size": 401005,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158754,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-substrait-26.0.1-hee402e8_11_cpu.conda",
+    "version": "26.0.1"
+}

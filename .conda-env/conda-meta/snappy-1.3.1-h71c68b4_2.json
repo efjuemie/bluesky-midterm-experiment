@@ -1,0 +1,123 @@
+{
+    "arch": "arm64",
+    "build": "h71c68b4_2",
+    "build_number": 2,
+    "build_string": "h71c68b4_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libcxx >=22",
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/snappy-1.3.1-h71c68b4_2",
+    "files": [
+        "include/snappy-c.h",
+        "include/snappy-sinksource.h",
+        "include/snappy-stubs-public.h",
+        "include/snappy.h",
+        "lib/cmake/Snappy/SnappyConfig.cmake",
+        "lib/cmake/Snappy/SnappyConfigVersion.cmake",
+        "lib/cmake/Snappy/SnappyTargets-release.cmake",
+        "lib/cmake/Snappy/SnappyTargets.cmake",
+        "lib/libsnappy.1.3.1.dylib",
+        "lib/libsnappy.1.dylib",
+        "lib/libsnappy.dylib"
+    ],
+    "fn": "snappy-1.3.1-h71c68b4_2.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/snappy-1.3.1-h71c68b4_2",
+        "type": 1
+    },
+    "md5": "22f0839e051621b1ac5c14b1d6fe8871",
+    "name": "snappy",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/snappy-1.3.1-h71c68b4_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/snappy-c.h",
+                "path_type": "hardlink",
+                "sha256": "d175de5ce0133864b44d158bee297c4dc89817bda1d579c79779dd9a7fdf9809",
+                "sha256_in_prefix": "d175de5ce0133864b44d158bee297c4dc89817bda1d579c79779dd9a7fdf9809",
+                "size_in_bytes": 6069
+            },
+            {
+                "_path": "include/snappy-sinksource.h",
+                "path_type": "hardlink",
+                "sha256": "ba6308f8d64d670fbb068284096e2f4685e3919ed213a6de1a185aa3680203bb",
+                "sha256_in_prefix": "ba6308f8d64d670fbb068284096e2f4685e3919ed213a6de1a185aa3680203bb",
+                "size_in_bytes": 7265
+            },
+            {
+                "_path": "include/snappy-stubs-public.h",
+                "path_type": "hardlink",
+                "sha256": "2b51edb1bc0036a19b88413283ba8de346fc342b17d840d9360b417550706c9c",
+                "sha256_in_prefix": "2b51edb1bc0036a19b88413283ba8de346fc342b17d840d9360b417550706c9c",
+                "size_in_bytes": 2579
+            },
+            {
+                "_path": "include/snappy.h",
+                "path_type": "hardlink",
+                "sha256": "59771ef07f885f39a66b3765c8e26176c256358db4b3eefbc8732bdfea239e2d",
+                "sha256_in_prefix": "59771ef07f885f39a66b3765c8e26176c256358db4b3eefbc8732bdfea239e2d",
+                "size_in_bytes": 15751
+            },
+            {
+                "_path": "lib/cmake/Snappy/SnappyConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "c73d514a6f54da127837673c546cf19de0562dab3d146ac8e3836d8b663f9a92",
+                "sha256_in_prefix": "c73d514a6f54da127837673c546cf19de0562dab3d146ac8e3836d8b663f9a92",
+                "size_in_bytes": 2498
+            },
+            {
+                "_path": "lib/cmake/Snappy/SnappyConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "1619c4dff272a6adda779884673f70b6d36c79cd6b730b7e54e28450b01e19e6",
+                "sha256_in_prefix": "1619c4dff272a6adda779884673f70b6d36c79cd6b730b7e54e28450b01e19e6",
+                "size_in_bytes": 2762
+            },
+            {
+                "_path": "lib/cmake/Snappy/SnappyTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "c423315746daf508f7ca29d03f5d49eaee78e346acde6bf027b99f91a86db586",
+                "sha256_in_prefix": "c423315746daf508f7ca29d03f5d49eaee78e346acde6bf027b99f91a86db586",
+                "size_in_bytes": 866
+            },
+            {
+                "_path": "lib/cmake/Snappy/SnappyTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "f55036f02f584b2dfd9697d133c41060a3a0c51b01c7de9cf654591819129ae0",
+                "sha256_in_prefix": "f55036f02f584b2dfd9697d133c41060a3a0c51b01c7de9cf654591819129ae0",
+                "size_in_bytes": 4303
+            },
+            {
+                "_path": "lib/libsnappy.1.3.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "fb43e45b9c8407a4e61f4b849c0cce079fb95404667daa3694ad3f7ca5fcc144",
+                "sha256_in_prefix": "fb43e45b9c8407a4e61f4b849c0cce079fb95404667daa3694ad3f7ca5fcc144",
+                "size_in_bytes": 97072
+            },
+            {
+                "_path": "lib/libsnappy.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "fb43e45b9c8407a4e61f4b849c0cce079fb95404667daa3694ad3f7ca5fcc144",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/libsnappy.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "fb43e45b9c8407a4e61f4b849c0cce079fb95404667daa3694ad3f7ca5fcc144",
+                "size_in_bytes": 17
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "2cf06514678a9a1ad164a199fbde35014dd066863a600f5b03aac53444e8a491",
+    "size": 42278,
+    "subdir": "osx-arm64",
+    "timestamp": 1795647827,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/snappy-1.3.1-h71c68b4_2.conda",
+    "version": "1.3.1"
+}

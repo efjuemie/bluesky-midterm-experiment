@@ -1,0 +1,36 @@
+{
+    "arch": "arm64",
+    "build": "h07b0088_7",
+    "build_number": 7,
+    "build_string": "h07b0088_7",
+    "channel": "conda-forge",
+    "constrains": [
+        "libgfortran-ng ==16.2.0 *_7"
+    ],
+    "depends": [
+        "libgfortran5 16.2.0 hdb7a957_7"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_7",
+    "files": [],
+    "fn": "libgfortran-16.2.0-h07b0088_7.conda",
+    "license": "GPL-3.0-only WITH GCC-exception-3.1",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_7",
+        "type": 1
+    },
+    "md5": "2efa9518e126c501a7c7d638b2fa3a21",
+    "name": "libgfortran",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_7.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "a5b4b63d0ef4c7c59c37225b9f0307b5cd2a3a8499b2a40b6ddd2b9f072712a8",
+    "size": 99745,
+    "subdir": "osx-arm64",
+    "timestamp": 1790302083,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran-16.2.0-h07b0088_7.conda",
+    "version": "16.2.0"
+}

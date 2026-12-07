@@ -1,0 +1,51 @@
+{
+    "arch": "arm64",
+    "build": "h0677fcb_0_cpython",
+    "build_number": 0,
+    "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/libpython-3.11.18-h0677fcb_0_cpython",
+    "files": [
+        "lib/libpython3.11.dylib",
+        "lib/libpython3.dylib"
+    ],
+    "fn": "libpython-3.11.18-h0677fcb_0_cpython.conda",
+    "license": "Python-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/libpython-3.11.18-h0677fcb_0_cpython",
+        "type": 1
+    },
+    "md5": "a90d7af2c5ca4346113e3fd0e9b1a501",
+    "name": "libpython",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/libpython-3.11.18-h0677fcb_0_cpython.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libpython3.11.dylib",
+                "path_type": "hardlink",
+                "sha256": "aa9f94cd6380cd0343a560078860e4c0a700927f65b1058c54505aee15221863",
+                "sha256_in_prefix": "51f9c8186610a6e49b64b0e1acc15fe8fc9acdac635cd621e1b9a90fc87bdc55",
+                "size_in_bytes": 6058768
+            },
+            {
+                "_path": "lib/libpython3.dylib",
+                "path_type": "hardlink",
+                "sha256": "bf04ae030d6851909eeec1b71bc853e9041af0c26278a6f7ca3838cb74b97924",
+                "sha256_in_prefix": "d784d8440fc4db6850a673f5c88203f59fc5a8a05e3cbb317126b2f3ed6c3d19",
+                "size_in_bytes": 17872
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "darwin",
+    "requested_spec": "",
+    "sha256": "9c535e6d26f9ea3890d4c0e72f5d0cc872ac0b4eba6687858899225f9708920f",
+    "size": 1703674,
+    "subdir": "osx-arm64",
+    "timestamp": 1793014648237,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpython-3.11.18-h0677fcb_0_cpython.conda",
+    "version": "3.11.18"
+}

@@ -1,0 +1,50 @@
+{
+    "build": "hc364b38_0",
+    "build_number": 0,
+    "build_string": "hc364b38_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/pybind11-abi-12-hc364b38_0",
+    "files": [
+        "etc/conda/test-files/pybind11-abi/0/check_abi.py",
+        "etc/conda/test-files/pybind11-abi/0/include/pybind11/detail/internals.h"
+    ],
+    "fn": "pybind11-abi-12-hc364b38_0.conda",
+    "license": "BSD-3-Clause",
+    "license_family": "BSD",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/pybind11-abi-12-hc364b38_0",
+        "type": 1
+    },
+    "md5": "09aeb0e36d083ddb10904928445191fb",
+    "name": "pybind11-abi",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/pybind11-abi-12-hc364b38_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/pybind11-abi/0/check_abi.py",
+                "path_type": "hardlink",
+                "sha256": "22a26b69d0bd92e5a3f758bacc75546b2ed783e1fcab990dbf6c89f08684ede4",
+                "sha256_in_prefix": "22a26b69d0bd92e5a3f758bacc75546b2ed783e1fcab990dbf6c89f08684ede4",
+                "size_in_bytes": 876
+            },
+            {
+                "_path": "etc/conda/test-files/pybind11-abi/0/include/pybind11/detail/internals.h",
+                "path_type": "hardlink",
+                "sha256": "5eefa6b72e435277a3e75378597e13c295aefb6ff8d0943fa2220ed9efb54fbc",
+                "sha256_in_prefix": "5eefa6b72e435277a3e75378597e13c295aefb6ff8d0943fa2220ed9efb54fbc",
+                "size_in_bytes": 45731
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "3947ff5c277aea280489bdad25d793e7294a07ea36f22a4840a867b9bae36151",
+    "size": 18612,
+    "subdir": "noarch",
+    "timestamp": 1786200320,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/pybind11-abi-12-hc364b38_0.conda",
+    "version": "12"
+}

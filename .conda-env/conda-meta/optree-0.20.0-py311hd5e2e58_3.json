@@ -1,0 +1,383 @@
+{
+    "arch": "arm64",
+    "build": "py311hd5e2e58_3",
+    "build_number": 3,
+    "build_string": "py311hd5e2e58_3",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311",
+        "typing-extensions >=4.10"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/optree-0.20.0-py311hd5e2e58_3",
+    "files": [
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/optree-0.20.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/optree/_C.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/optree/_C.pyi",
+        "lib/python3.11/site-packages/optree/__init__.py",
+        "lib/python3.11/site-packages/optree/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/accessors.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/dataclasses.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/functools.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/ops.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/pytree.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/registry.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/treespec.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/typing.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/__pycache__/version.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/accessors.py",
+        "lib/python3.11/site-packages/optree/dataclasses.py",
+        "lib/python3.11/site-packages/optree/functools.py",
+        "lib/python3.11/site-packages/optree/integrations/__init__.py",
+        "lib/python3.11/site-packages/optree/integrations/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/integrations/__pycache__/attrs.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/integrations/__pycache__/jax.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/integrations/__pycache__/numpy.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/integrations/__pycache__/torch.cpython-311.pyc",
+        "lib/python3.11/site-packages/optree/integrations/attrs.py",
+        "lib/python3.11/site-packages/optree/integrations/jax.py",
+        "lib/python3.11/site-packages/optree/integrations/numpy.py",
+        "lib/python3.11/site-packages/optree/integrations/torch.py",
+        "lib/python3.11/site-packages/optree/ops.py",
+        "lib/python3.11/site-packages/optree/py.typed",
+        "lib/python3.11/site-packages/optree/pytree.py",
+        "lib/python3.11/site-packages/optree/registry.py",
+        "lib/python3.11/site-packages/optree/treespec.py",
+        "lib/python3.11/site-packages/optree/typing.py",
+        "lib/python3.11/site-packages/optree/utils.py",
+        "lib/python3.11/site-packages/optree/version.py"
+    ],
+    "fn": "optree-0.20.0-py311hd5e2e58_3.conda",
+    "license": "Apache-2.0",
+    "license_family": "Apache",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/optree-0.20.0-py311hd5e2e58_3",
+        "type": 1
+    },
+    "md5": "33cdd7f8651dddd880739426f4d975af",
+    "name": "optree",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/optree-0.20.0-py311hd5e2e58_3.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "109fba7dd19c88c020c74369b641d897a63b2820ae6c0b2f5c681e48034caa98",
+                "sha256_in_prefix": "109fba7dd19c88c020c74369b641d897a63b2820ae6c0b2f5c681e48034caa98",
+                "size_in_bytes": 32853
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "1c8705ad14b33c61e6a6260e95577be412ca81fec7c8e73a217f77252e893c93",
+                "sha256_in_prefix": "1c8705ad14b33c61e6a6260e95577be412ca81fec7c8e73a217f77252e893c93",
+                "size_in_bytes": 2968
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "sha256_in_prefix": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "707923862ca96093919d9aff370267142ff8894c1b92694485ab0524838cfc67",
+                "sha256_in_prefix": "707923862ca96093919d9aff370267142ff8894c1b92694485ab0524838cfc67",
+                "size_in_bytes": 94
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807",
+                "sha256_in_prefix": "c5788f5b708eedb082744bfb9d31345a029c16e83ea12be485bda54c8fe8a807",
+                "size_in_bytes": 11370
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree-0.20.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "c31816b139294a5733ddd5fd7cc25bf1287002515d054a6fae5311604df5fcfa",
+                "sha256_in_prefix": "c31816b139294a5733ddd5fd7cc25bf1287002515d054a6fae5311604df5fcfa",
+                "size_in_bytes": 7
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/_C.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "27eedb9380879ed7235f6c820dc97042e9e3e137f808f73695a070427f911574",
+                "sha256_in_prefix": "27eedb9380879ed7235f6c820dc97042e9e3e137f808f73695a070427f911574",
+                "size_in_bytes": 820992
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/_C.pyi",
+                "path_type": "hardlink",
+                "sha256": "43b4c9731ee77990348724a611dbf234f14e6b0a3e547dda358e4e092c1816e3",
+                "sha256_in_prefix": "43b4c9731ee77990348724a611dbf234f14e6b0a3e547dda358e4e092c1816e3",
+                "size_in_bytes": 8024
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5d8ab75cf15bc016ead924b9532e782398a17cba6e41e2d627b02c15a96a81a9",
+                "sha256_in_prefix": "5d8ab75cf15bc016ead924b9532e782398a17cba6e41e2d627b02c15a96a81a9",
+                "size_in_bytes": 6016
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "71b066ed8fddb78e5f8e274729b7256dc8b4533640e3c7a8aa6ab64a5b1d9c7f",
+                "sha256_in_prefix": "71b066ed8fddb78e5f8e274729b7256dc8b4533640e3c7a8aa6ab64a5b1d9c7f",
+                "size_in_bytes": 5068
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/accessors.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "158e793a1f6c2cafeb9fca49f6bce55111d08f57f123cde2de15a310d44e24d3",
+                "sha256_in_prefix": "158e793a1f6c2cafeb9fca49f6bce55111d08f57f123cde2de15a310d44e24d3",
+                "size_in_bytes": 24866
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/dataclasses.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f981539fe27400913ca0d1244b8cdf86928a4f1610c219a561d9470afedeb3ce",
+                "sha256_in_prefix": "f981539fe27400913ca0d1244b8cdf86928a4f1610c219a561d9470afedeb3ce",
+                "size_in_bytes": 25457
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/functools.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3916cce5fa728e3a6cdcf8fb20ad1894158f3b01c340b2f8a367dcd61859a51a",
+                "sha256_in_prefix": "3916cce5fa728e3a6cdcf8fb20ad1894158f3b01c340b2f8a367dcd61859a51a",
+                "size_in_bytes": 9053
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/ops.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "61a32a782f33eafdece6728a7f0dc7007f267caddca7dbdc8df12ea9e8934a1b",
+                "sha256_in_prefix": "61a32a782f33eafdece6728a7f0dc7007f267caddca7dbdc8df12ea9e8934a1b",
+                "size_in_bytes": 171955
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/pytree.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "0e61d975657a90e9f1bb5bff58616a8ebbcd980e70af6acaf8ec84af4c0cf54e",
+                "sha256_in_prefix": "0e61d975657a90e9f1bb5bff58616a8ebbcd980e70af6acaf8ec84af4c0cf54e",
+                "size_in_bytes": 17108
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/registry.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "539a9f5bfa3a8a0d40ef4797b18e1521ae9f4912d34e72b10bcd651647d11e0e",
+                "sha256_in_prefix": "539a9f5bfa3a8a0d40ef4797b18e1521ae9f4912d34e72b10bcd651647d11e0e",
+                "size_in_bytes": 44781
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/treespec.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9a69940525319836e674440a6a34e9a04fd64124b6a4bb0f9438894c690cf847",
+                "sha256_in_prefix": "9a69940525319836e674440a6a34e9a04fd64124b6a4bb0f9438894c690cf847",
+                "size_in_bytes": 1722
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/typing.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "702a85891c5a8a784ebcab881b621f20b948c505e5a27ab639e811d0b378654e",
+                "sha256_in_prefix": "702a85891c5a8a784ebcab881b621f20b948c505e5a27ab639e811d0b378654e",
+                "size_in_bytes": 28179
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e8407dba3103982f8e0ccd8f9fc6464691725ad6c912efcb35672dea7608f4b0",
+                "sha256_in_prefix": "e8407dba3103982f8e0ccd8f9fc6464691725ad6c912efcb35672dea7608f4b0",
+                "size_in_bytes": 4966
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/__pycache__/version.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3e3971b7023610e8b74701b5716286f59f38ec6526587e3707c473603b97e63b",
+                "sha256_in_prefix": "3e3971b7023610e8b74701b5716286f59f38ec6526587e3707c473603b97e63b",
+                "size_in_bytes": 1693
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/accessors.py",
+                "path_type": "hardlink",
+                "sha256": "a4606733a2dd5476b8a0d68b12c92654fdb4bb1f436a68ab5a3ad18bb906cd11",
+                "sha256_in_prefix": "a4606733a2dd5476b8a0d68b12c92654fdb4bb1f436a68ab5a3ad18bb906cd11",
+                "size_in_bytes": 16336
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/dataclasses.py",
+                "path_type": "hardlink",
+                "sha256": "ee27ae4bed8cca05c96f68c97bd1ace5e393289698e6d37dc07e83170293d008",
+                "sha256_in_prefix": "ee27ae4bed8cca05c96f68c97bd1ace5e393289698e6d37dc07e83170293d008",
+                "size_in_bytes": 26010
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/functools.py",
+                "path_type": "hardlink",
+                "sha256": "c03e5c662d0d2fa2d3504456d4dc8878e20c88d77b2cf0b9a910ffbdfcfc3077",
+                "sha256_in_prefix": "c03e5c662d0d2fa2d3504456d4dc8878e20c88d77b2cf0b9a910ffbdfcfc3077",
+                "size_in_bytes": 7135
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "cf8d288cb215cc4ac43b55e0cc7f772cfad78b7aa72216a6df3ba7a1f24bdfbd",
+                "sha256_in_prefix": "cf8d288cb215cc4ac43b55e0cc7f772cfad78b7aa72216a6df3ba7a1f24bdfbd",
+                "size_in_bytes": 1603
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6d617fb8da8c4a15ca40285e8fd544558466c31fa2ddc76a1aea1ec48252a29e",
+                "sha256_in_prefix": "6d617fb8da8c4a15ca40285e8fd544558466c31fa2ddc76a1aea1ec48252a29e",
+                "size_in_bytes": 1615
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__pycache__/attrs.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "af8bfa5f87110b64ee2f6ad4784bc7970b28c80dccb181a117ea550ad02f1b05",
+                "sha256_in_prefix": "af8bfa5f87110b64ee2f6ad4784bc7970b28c80dccb181a117ea550ad02f1b05",
+                "size_in_bytes": 20770
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__pycache__/jax.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "88a66a9e27b69c62b6a63c7071d67600d2d1bac40f2b165033cb86a135992b1c",
+                "sha256_in_prefix": "88a66a9e27b69c62b6a63c7071d67600d2d1bac40f2b165033cb86a135992b1c",
+                "size_in_bytes": 13862
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__pycache__/numpy.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c44ad700f4cec80236be62f3e7ae27c06b89c4821239ea81d01339ede6a54eec",
+                "sha256_in_prefix": "c44ad700f4cec80236be62f3e7ae27c06b89c4821239ea81d01339ede6a54eec",
+                "size_in_bytes": 10725
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/__pycache__/torch.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c15f870625e1a6d8ef2b6e38dec662c0fcc94d73df34910b673d85348d64d763",
+                "sha256_in_prefix": "c15f870625e1a6d8ef2b6e38dec662c0fcc94d73df34910b673d85348d64d763",
+                "size_in_bytes": 11330
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/attrs.py",
+                "path_type": "hardlink",
+                "sha256": "ee879c2b0e1cca8e39017eefccffe476c526ba719b4191bd4ece0e1c8d48e866",
+                "sha256_in_prefix": "ee879c2b0e1cca8e39017eefccffe476c526ba719b4191bd4ece0e1c8d48e866",
+                "size_in_bytes": 17316
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/jax.py",
+                "path_type": "hardlink",
+                "sha256": "eed8e0a69f56297cc7cc1941785d1d47473c0a4ecf605ae5f9cc8cc57120f497",
+                "sha256_in_prefix": "eed8e0a69f56297cc7cc1941785d1d47473c0a4ecf605ae5f9cc8cc57120f497",
+                "size_in_bytes": 10796
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/numpy.py",
+                "path_type": "hardlink",
+                "sha256": "6003526e85d599f3fd7d62f52fe3aced253d030df035cd24f936842f8f29ef15",
+                "sha256_in_prefix": "6003526e85d599f3fd7d62f52fe3aced253d030df035cd24f936842f8f29ef15",
+                "size_in_bytes": 7841
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/integrations/torch.py",
+                "path_type": "hardlink",
+                "sha256": "0dc42f5017c836e73adcfbafa465c92c27d5a8205de1ac30e83bb58ee8171122",
+                "sha256_in_prefix": "0dc42f5017c836e73adcfbafa465c92c27d5a8205de1ac30e83bb58ee8171122",
+                "size_in_bytes": 8152
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/ops.py",
+                "path_type": "hardlink",
+                "sha256": "f5273690760edaed21771c05bfcf85065948a627ae0e7e5cba9eb14bd9203ac5",
+                "sha256_in_prefix": "f5273690760edaed21771c05bfcf85065948a627ae0e7e5cba9eb14bd9203ac5",
+                "size_in_bytes": 168709
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/pytree.py",
+                "path_type": "hardlink",
+                "sha256": "205f57d7a21d7f47ec400f5127976373f29d6196a2878ae636730f7843c0740f",
+                "sha256_in_prefix": "205f57d7a21d7f47ec400f5127976373f29d6196a2878ae636730f7843c0740f",
+                "size_in_bytes": 15113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/registry.py",
+                "path_type": "hardlink",
+                "sha256": "a106ebfab1b74192470482d026b2756953d8579ee19262761b34072122db3f75",
+                "sha256_in_prefix": "a106ebfab1b74192470482d026b2756953d8579ee19262761b34072122db3f75",
+                "size_in_bytes": 39521
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/treespec.py",
+                "path_type": "hardlink",
+                "sha256": "c8ec17c3ff0a7542c102a1c57e3b17a37ff8c43918fd5c834d3cdf76f89f0b93",
+                "sha256_in_prefix": "c8ec17c3ff0a7542c102a1c57e3b17a37ff8c43918fd5c834d3cdf76f89f0b93",
+                "size_in_bytes": 2294
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/typing.py",
+                "path_type": "hardlink",
+                "sha256": "634444734b9f0b6db5a438c9916032f42be4f4657b30a7cdfd6504456a1da81e",
+                "sha256_in_prefix": "634444734b9f0b6db5a438c9916032f42be4f4657b30a7cdfd6504456a1da81e",
+                "size_in_bytes": 22576
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/utils.py",
+                "path_type": "hardlink",
+                "sha256": "6583e71c42eaff5e6fbb4b711066735df04c1336cd1e3ea503b2ffa90e18d554",
+                "sha256_in_prefix": "6583e71c42eaff5e6fbb4b711066735df04c1336cd1e3ea503b2ffa90e18d554",
+                "size_in_bytes": 4022
+            },
+            {
+                "_path": "lib/python3.11/site-packages/optree/version.py",
+                "path_type": "hardlink",
+                "sha256": "93cbab69bd5ff9fe5210eb0b606977b2f32365ef595f9dfcbf2d1c11d8aeac89",
+                "sha256_in_prefix": "93cbab69bd5ff9fe5210eb0b606977b2f32365ef595f9dfcbf2d1c11d8aeac89",
+                "size_in_bytes": 2067
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "f4b618c46d0f4780cd3d601441c6e5c74b1d45ddbdfd6622510c599f31655627",
+    "size": 492171,
+    "subdir": "osx-arm64",
+    "timestamp": 1794999456,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/optree-0.20.0-py311hd5e2e58_3.conda",
+    "version": "0.20.0"
+}

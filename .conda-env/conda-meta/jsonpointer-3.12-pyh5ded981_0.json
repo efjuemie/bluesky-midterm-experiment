@@ -1,0 +1,136 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0",
+    "files": [
+        "bin/jsonpointer",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/METADATA",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/RECORD",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/WHEEL",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/AUTHORS",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+        "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/jsonpointer-stubs/__init__.pyi",
+        "lib/python3.11/site-packages/jsonpointer.py",
+        "lib/python3.11/site-packages/__pycache__/jsonpointer.cpython-311.pyc"
+    ],
+    "fn": "jsonpointer-3.12-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "bc5565207e7c9351086e8f5259e1b669",
+    "name": "jsonpointer",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/jsonpointer",
+                "path_type": "hardlink",
+                "sha256": "cf526ba52d3bb17805bb428655b52b555aba84790fa6348644c7ed40fcacedf0",
+                "sha256_in_prefix": "a7ba55571543578d077588cda4539908bebd15ce55ac955b49a8d404124c9a75",
+                "size_in_bytes": 4672
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
+                "sha256_in_prefix": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb",
+                "size_in_bytes": 2688
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "c65effb45d4ba1befd166b36d515e2dc0292ff2c21b3e10a6a09805eb88ced2d",
+                "sha256_in_prefix": "c65effb45d4ba1befd166b36d515e2dc0292ff2c21b3e10a6a09805eb88ced2d",
+                "size_in_bytes": 1086
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "de73113c4b9d2c07ca73cf3ee2691e05c977a79b54011b7c7e4731777684af78",
+                "sha256_in_prefix": "de73113c4b9d2c07ca73cf3ee2691e05c977a79b54011b7c7e4731777684af78",
+                "size_in_bytes": 131
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/AUTHORS",
+                "path_type": "hardlink",
+                "sha256": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f",
+                "sha256_in_prefix": "4d58319d0f59c87bef5b07b3fe4db0f19c2d7d5545b034c6bf7b57c89bbef57f",
+                "size_in_bytes": 113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/licenses/LICENSE.txt",
+                "path_type": "hardlink",
+                "sha256": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5",
+                "sha256_in_prefix": "d8b24f15d472885f788a2d6e985850f264627b86012a17bb242c83f310d907e5",
+                "size_in_bytes": 1413
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-3.12.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "aa40bf30d0745be1f0e9f0ae7365f857fc697745b38f01d139b4e6a612354a43",
+                "sha256_in_prefix": "aa40bf30d0745be1f0e9f0ae7365f857fc697745b38f01d139b4e6a612354a43",
+                "size_in_bytes": 30
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer-stubs/__init__.pyi",
+                "path_type": "hardlink",
+                "sha256": "440f40ebaca0f070812b5cd933c79f5bb4e9074cb3f34f28c7a1545aee3b7e38",
+                "sha256_in_prefix": "440f40ebaca0f070812b5cd933c79f5bb4e9074cb3f34f28c7a1545aee3b7e38",
+                "size_in_bytes": 1980
+            },
+            {
+                "_path": "lib/python3.11/site-packages/jsonpointer.py",
+                "path_type": "hardlink",
+                "sha256": "e37f76c66ef4c22d65dfc16b3ff1a9d2917b6d0b51cecf65518d4a7e3d421c32",
+                "sha256_in_prefix": "e37f76c66ef4c22d65dfc16b3ff1a9d2917b6d0b51cecf65518d4a7e3d421c32",
+                "size_in_bytes": 14890
+            },
+            {
+                "_path": "lib/python3.11/site-packages/__pycache__/jsonpointer.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "11cddae19e859f3be877d5ea5d33c94403fea286a6213940962bc734f156f841",
+    "size": 16488,
+    "subdir": "noarch",
+    "timestamp": 1794439671,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/jsonpointer-3.12-pyh5ded981_0.conda",
+    "version": "3.12"
+}

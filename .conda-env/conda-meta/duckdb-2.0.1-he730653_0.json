@@ -1,0 +1,36 @@
+{
+    "arch": null,
+    "build": "he730653_0",
+    "build_number": 0,
+    "build_string": "he730653_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python-duckdb >=2.0.1,<2.0.2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/duckdb-2.0.1-he730653_0",
+    "files": [],
+    "fn": "duckdb-2.0.1-he730653_0.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/duckdb-2.0.1-he730653_0",
+        "type": 1
+    },
+    "md5": "b95bdea27398374dfc142908738e9977",
+    "name": "duckdb",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/duckdb-2.0.1-he730653_0.tar.bz2",
+    "paths_data": {
+        "paths": [],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "duckdb",
+    "sha256": "11e24336b586d6da23c7bd1d699cf5b4a69d5e1d68be7d3e3ee694144b3e26b6",
+    "size": 8176,
+    "subdir": "noarch",
+    "timestamp": 1795189342,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/duckdb-2.0.1-he730653_0.conda",
+    "version": "2.0.1"
+}

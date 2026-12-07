@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "h2c531f0_11_cpu",
+    "build_number": 11,
+    "build_string": "h2c531f0_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libarrow-acero 26.0.1 h2c531f0_11_cpu",
+        "libarrow-compute 26.0.1 h5f17654_11_cpu",
+        "libcxx >=21",
+        "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+        "libparquet 26.0.1 h2da2c75_11_cpu",
+        "libprotobuf >=7.35.1,<7.35.2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-dataset-26.0.1-h2c531f0_11_cpu",
+    "files": [
+        "lib/cmake/ArrowDataset/ArrowDatasetConfig.cmake",
+        "lib/cmake/ArrowDataset/ArrowDatasetConfigVersion.cmake",
+        "lib/cmake/ArrowDataset/ArrowDatasetTargets-release.cmake",
+        "lib/cmake/ArrowDataset/ArrowDatasetTargets.cmake",
+        "lib/libarrow_dataset.2600.1.0.dylib",
+        "lib/libarrow_dataset.2600.dylib",
+        "lib/libarrow_dataset.dylib",
+        "lib/pkgconfig/arrow-dataset.pc"
+    ],
+    "fn": "libarrow-dataset-26.0.1-h2c531f0_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-dataset-26.0.1-h2c531f0_11_cpu",
+        "type": 1
+    },
+    "md5": "5e2f8568f01aade149047b779b35cada",
+    "name": "libarrow-dataset",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-dataset-26.0.1-h2c531f0_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/ArrowDataset/ArrowDatasetConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "80ddb23ab3dbc10e81e10660b2295d9515e5974a551c39bb731c6fe483164f21",
+                "sha256_in_prefix": "80ddb23ab3dbc10e81e10660b2295d9515e5974a551c39bb731c6fe483164f21",
+                "size_in_bytes": 2793
+            },
+            {
+                "_path": "lib/cmake/ArrowDataset/ArrowDatasetConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/ArrowDataset/ArrowDatasetTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "e8799fcd2b2df91a48c0148033227ab3d5bf717b17179eea42dca9d403690925",
+                "sha256_in_prefix": "e8799fcd2b2df91a48c0148033227ab3d5bf717b17179eea42dca9d403690925",
+                "size_in_bytes": 1266
+            },
+            {
+                "_path": "lib/cmake/ArrowDataset/ArrowDatasetTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "f17d2313bfdde051100ba8ec10a39f6b56a802b0a290bcf045057eb199d854ba",
+                "sha256_in_prefix": "f17d2313bfdde051100ba8ec10a39f6b56a802b0a290bcf045057eb199d854ba",
+                "size_in_bytes": 4289
+            },
+            {
+                "_path": "lib/libarrow_dataset.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "04e3d948ab16534ded4ac36fdea7ee6a08d7f2ddae17008a822080320b239efd",
+                "sha256_in_prefix": "04e3d948ab16534ded4ac36fdea7ee6a08d7f2ddae17008a822080320b239efd",
+                "size_in_bytes": 2489680
+            },
+            {
+                "_path": "lib/libarrow_dataset.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "04e3d948ab16534ded4ac36fdea7ee6a08d7f2ddae17008a822080320b239efd",
+                "size_in_bytes": 2489680
+            },
+            {
+                "_path": "lib/libarrow_dataset.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "04e3d948ab16534ded4ac36fdea7ee6a08d7f2ddae17008a822080320b239efd",
+                "size_in_bytes": 2489680
+            },
+            {
+                "_path": "lib/pkgconfig/arrow-dataset.pc",
+                "path_type": "hardlink",
+                "sha256": "ade2002873ab4096ffa5045d4e1831a2fae618b6bc03ce2e289b716be482d5e6",
+                "sha256_in_prefix": "4e25d589dbc44e4e7bd76d9011411d45cd2abaab41285cb205dc60ab0d69e056",
+                "size_in_bytes": 1374
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "5ea507795990dbc522dc1b5a038fb542717db37cfa8dfccd97b55af14b23b633",
+    "size": 521071,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158723,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-dataset-26.0.1-h2c531f0_11_cpu.conda",
+    "version": "26.0.1"
+}

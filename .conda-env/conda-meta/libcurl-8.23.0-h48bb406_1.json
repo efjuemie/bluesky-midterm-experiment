@@ -1,0 +1,171 @@
+{
+    "arch": "arm64",
+    "build": "h48bb406_1",
+    "build_number": 1,
+    "build_string": "h48bb406_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "krb5 >=1.22.2,<1.23.0a0",
+        "libnghttp2 >=1.71.0,<2.0a0",
+        "libpsl >=0.23.1,<0.24.0a0",
+        "libssh2 >=1.11.1,<2.0a0",
+        "libzlib >=1.3.2,<2.0a0",
+        "openssl >=3.5.9,<4.0a0",
+        "zstd >=1.6.0,<1.7.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libcurl-8.23.0-h48bb406_1",
+    "files": [
+        "bin/curl-config",
+        "include/curl/curl.h",
+        "include/curl/curlver.h",
+        "include/curl/easy.h",
+        "include/curl/header.h",
+        "include/curl/mprintf.h",
+        "include/curl/multi.h",
+        "include/curl/options.h",
+        "include/curl/stdcheaders.h",
+        "include/curl/system.h",
+        "include/curl/typecheck-gcc.h",
+        "include/curl/urlapi.h",
+        "include/curl/websockets.h",
+        "lib/libcurl.4.dylib",
+        "lib/libcurl.dylib",
+        "lib/pkgconfig/libcurl.pc"
+    ],
+    "fn": "libcurl-8.23.0-h48bb406_1.conda",
+    "license": "curl",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libcurl-8.23.0-h48bb406_1",
+        "type": 1
+    },
+    "md5": "53e3286f07c2d7e8ea6f8a3f584f46c3",
+    "name": "libcurl",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libcurl-8.23.0-h48bb406_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/curl-config",
+                "path_type": "hardlink",
+                "sha256": "9ca57bc3745e90075630671bd41763c9f0de184ecef0df9924e400c6d046887d",
+                "sha256_in_prefix": "fdc05be0afe53fcfe45886b9038d2b0dc1d3f1e16d4be2ae8c784106cd005a4f",
+                "size_in_bytes": 11769
+            },
+            {
+                "_path": "include/curl/curl.h",
+                "path_type": "hardlink",
+                "sha256": "ad8989a81e79b407355e14d673410d51420bfec48287f4b890d0b211d9235ec3",
+                "sha256_in_prefix": "ad8989a81e79b407355e14d673410d51420bfec48287f4b890d0b211d9235ec3",
+                "size_in_bytes": 136671
+            },
+            {
+                "_path": "include/curl/curlver.h",
+                "path_type": "hardlink",
+                "sha256": "fed299993c517a6a1785f44b19893d4ae65061a7d7b5ca43036b35bf998065b4",
+                "sha256_in_prefix": "fed299993c517a6a1785f44b19893d4ae65061a7d7b5ca43036b35bf998065b4",
+                "size_in_bytes": 3052
+            },
+            {
+                "_path": "include/curl/easy.h",
+                "path_type": "hardlink",
+                "sha256": "f101da02dd373151ea7b00082cb62c9d6e482361ab26b6d430ee96aab1b71565",
+                "sha256_in_prefix": "f101da02dd373151ea7b00082cb62c9d6e482361ab26b6d430ee96aab1b71565",
+                "size_in_bytes": 4000
+            },
+            {
+                "_path": "include/curl/header.h",
+                "path_type": "hardlink",
+                "sha256": "e92525a91bb1119034dd45dd42d255ff9b6a49d964ca7105964e0107671b3395",
+                "sha256_in_prefix": "e92525a91bb1119034dd45dd42d255ff9b6a49d964ca7105964e0107671b3395",
+                "size_in_bytes": 2922
+            },
+            {
+                "_path": "include/curl/mprintf.h",
+                "path_type": "hardlink",
+                "sha256": "a79657fa15db71e732bcb58bc4645ab65bdb3222767f34be5bab56aa0d4f4cc9",
+                "sha256_in_prefix": "a79657fa15db71e732bcb58bc4645ab65bdb3222767f34be5bab56aa0d4f4cc9",
+                "size_in_bytes": 3078
+            },
+            {
+                "_path": "include/curl/multi.h",
+                "path_type": "hardlink",
+                "sha256": "621048debd536e82084cefa22d0cf8444c02991b7ade28d5e1884dbadcbe0189",
+                "sha256_in_prefix": "621048debd536e82084cefa22d0cf8444c02991b7ade28d5e1884dbadcbe0189",
+                "size_in_bytes": 21210
+            },
+            {
+                "_path": "include/curl/options.h",
+                "path_type": "hardlink",
+                "sha256": "32fe87f843367d25a9db91a47386652402f08c9668617b4c51295ef31d93f8b0",
+                "sha256_in_prefix": "32fe87f843367d25a9db91a47386652402f08c9668617b4c51295ef31d93f8b0",
+                "size_in_bytes": 2402
+            },
+            {
+                "_path": "include/curl/stdcheaders.h",
+                "path_type": "hardlink",
+                "sha256": "d7588b86814a35ffc3766ff6242e6f6705e04401fc9c208a195caff3503af81c",
+                "sha256_in_prefix": "d7588b86814a35ffc3766ff6242e6f6705e04401fc9c208a195caff3503af81c",
+                "size_in_bytes": 1362
+            },
+            {
+                "_path": "include/curl/system.h",
+                "path_type": "hardlink",
+                "sha256": "edb2c507a084448a5e3c7e2b9c65c408e22ffeaca5ab0c1ee2e76d82a21113fa",
+                "sha256_in_prefix": "edb2c507a084448a5e3c7e2b9c65c408e22ffeaca5ab0c1ee2e76d82a21113fa",
+                "size_in_bytes": 14943
+            },
+            {
+                "_path": "include/curl/typecheck-gcc.h",
+                "path_type": "hardlink",
+                "sha256": "62bf346ae4dc33bc61cd99a9e935c62dfbcd8120399cdbd5874d15897a57e681",
+                "sha256_in_prefix": "62bf346ae4dc33bc61cd99a9e935c62dfbcd8120399cdbd5874d15897a57e681",
+                "size_in_bytes": 58092
+            },
+            {
+                "_path": "include/curl/urlapi.h",
+                "path_type": "hardlink",
+                "sha256": "d888326d5bdebb84b5fe133d7ef7703d4e88732757ce4d6b0476f0c668d38a6e",
+                "sha256_in_prefix": "d888326d5bdebb84b5fe133d7ef7703d4e88732757ce4d6b0476f0c668d38a6e",
+                "size_in_bytes": 5870
+            },
+            {
+                "_path": "include/curl/websockets.h",
+                "path_type": "hardlink",
+                "sha256": "05b70dbce5274aa6e360703bb17d67a0390fea18bf4437745a25b08b55d6962b",
+                "sha256_in_prefix": "05b70dbce5274aa6e360703bb17d67a0390fea18bf4437745a25b08b55d6962b",
+                "size_in_bytes": 3197
+            },
+            {
+                "_path": "lib/libcurl.4.dylib",
+                "path_type": "hardlink",
+                "sha256": "04059db23ebd2ec7581bf3894eb199d55e78ad443066bc2f3aef1d0c9c5f6658",
+                "sha256_in_prefix": "74fc7f73f03d73a8776b79e8fcc274a272e8982f07825da37e6af05655f4898f",
+                "size_in_bytes": 940800
+            },
+            {
+                "_path": "lib/libcurl.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "74fc7f73f03d73a8776b79e8fcc274a272e8982f07825da37e6af05655f4898f",
+                "size_in_bytes": 940800
+            },
+            {
+                "_path": "lib/pkgconfig/libcurl.pc",
+                "path_type": "hardlink",
+                "sha256": "b47bcb6623703f7ddf528db6468cbac7ccea7f030228822b0b580527ed2a5834",
+                "sha256_in_prefix": "990b77e911be034e64c467cd8db8abc6783b0eb52cd2b31646c8c37a34a8427b",
+                "size_in_bytes": 3831
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "41f7d9f2b769a8f8ec1d59441fdaafc44687f1425088bb2440a56257f2d5864f",
+    "size": 425181,
+    "subdir": "osx-arm64",
+    "timestamp": 1795654442,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcurl-8.23.0-h48bb406_1.conda",
+    "version": "8.23.0"
+}

@@ -1,0 +1,75 @@
+{
+    "arch": "arm64",
+    "build": "h4c53d1a_0",
+    "build_number": 0,
+    "build_string": "h4c53d1a_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/yaml-0.2.7-h4c53d1a_0",
+    "files": [
+        "include/yaml.h",
+        "lib/libyaml-0.2.dylib",
+        "lib/libyaml.a",
+        "lib/libyaml.dylib",
+        "lib/pkgconfig/yaml-0.1.pc"
+    ],
+    "fn": "yaml-0.2.7-h4c53d1a_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/yaml-0.2.7-h4c53d1a_0",
+        "type": 1
+    },
+    "md5": "083c3f148b2cfe80387fb138466720fe",
+    "name": "yaml",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/yaml-0.2.7-h4c53d1a_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/yaml.h",
+                "path_type": "hardlink",
+                "sha256": "d5393735cb0a7f3affe718f68906f382fa98697d902f19f28b36041f96715129",
+                "sha256_in_prefix": "d5393735cb0a7f3affe718f68906f382fa98697d902f19f28b36041f96715129",
+                "size_in_bytes": 55171
+            },
+            {
+                "_path": "lib/libyaml-0.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "fdd96d851bcabd5a69514c03a05f327d7f566816490b47f6a4755f555e688bd5",
+                "sha256_in_prefix": "fdd96d851bcabd5a69514c03a05f327d7f566816490b47f6a4755f555e688bd5",
+                "size_in_bytes": 157808
+            },
+            {
+                "_path": "lib/libyaml.a",
+                "path_type": "hardlink",
+                "sha256": "db8c8ad6e93b39c36e6bbdde22adc0839a13683015d8c231a9537ad924dcd156",
+                "sha256_in_prefix": "db8c8ad6e93b39c36e6bbdde22adc0839a13683015d8c231a9537ad924dcd156",
+                "size_in_bytes": 125296
+            },
+            {
+                "_path": "lib/libyaml.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "fdd96d851bcabd5a69514c03a05f327d7f566816490b47f6a4755f555e688bd5",
+                "size_in_bytes": 17
+            },
+            {
+                "_path": "lib/pkgconfig/yaml-0.1.pc",
+                "path_type": "hardlink",
+                "sha256": "0984f78b76a0600861f91af3dc6a839af5065bcd68c7b254114cea539ea0c531",
+                "sha256_in_prefix": "dca7a51d72fb5866b26571b0e45491f9ae5881ef1d5d062b09bd051b73a3eeed",
+                "size_in_bytes": 463
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "2ee03b2caf8daad4f30be021bcdb03a7d54d5697c0e0de1ce0908e61bfdaa660",
+    "size": 77751,
+    "subdir": "osx-arm64",
+    "timestamp": 1795512020,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/yaml-0.2.7-h4c53d1a_0.conda",
+    "version": "0.2.7"
+}

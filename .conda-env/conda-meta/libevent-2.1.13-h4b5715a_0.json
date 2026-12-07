@@ -1,0 +1,433 @@
+{
+    "arch": "arm64",
+    "build": "h4b5715a_0",
+    "build_number": 0,
+    "build_string": "h4b5715a_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "openssl >=3.5.9,<4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libevent-2.1.13-h4b5715a_0",
+    "files": [
+        "include/evdns.h",
+        "include/event.h",
+        "include/event2/buffer.h",
+        "include/event2/buffer_compat.h",
+        "include/event2/bufferevent.h",
+        "include/event2/bufferevent_compat.h",
+        "include/event2/bufferevent_ssl.h",
+        "include/event2/bufferevent_struct.h",
+        "include/event2/dns.h",
+        "include/event2/dns_compat.h",
+        "include/event2/dns_struct.h",
+        "include/event2/event-config.h",
+        "include/event2/event.h",
+        "include/event2/event_compat.h",
+        "include/event2/event_struct.h",
+        "include/event2/http.h",
+        "include/event2/http_compat.h",
+        "include/event2/http_struct.h",
+        "include/event2/keyvalq_struct.h",
+        "include/event2/listener.h",
+        "include/event2/rpc.h",
+        "include/event2/rpc_compat.h",
+        "include/event2/rpc_struct.h",
+        "include/event2/tag.h",
+        "include/event2/tag_compat.h",
+        "include/event2/thread.h",
+        "include/event2/util.h",
+        "include/event2/visibility.h",
+        "include/evhttp.h",
+        "include/evrpc.h",
+        "include/evutil.h",
+        "lib/cmake/libevent/LibeventConfig.cmake",
+        "lib/cmake/libevent/LibeventConfigVersion.cmake",
+        "lib/cmake/libevent/LibeventTargets-shared-release.cmake",
+        "lib/cmake/libevent/LibeventTargets-shared.cmake",
+        "lib/libevent-2.1.7.dylib",
+        "lib/libevent.dylib",
+        "lib/libevent_core-2.1.7.dylib",
+        "lib/libevent_core.dylib",
+        "lib/libevent_extra-2.1.7.dylib",
+        "lib/libevent_extra.dylib",
+        "lib/libevent_openssl-2.1.7.dylib",
+        "lib/libevent_openssl.dylib",
+        "lib/libevent_pthreads-2.1.7.dylib",
+        "lib/libevent_pthreads.dylib",
+        "lib/pkgconfig/libevent.pc",
+        "lib/pkgconfig/libevent_core.pc",
+        "lib/pkgconfig/libevent_extra.pc",
+        "lib/pkgconfig/libevent_openssl.pc",
+        "lib/pkgconfig/libevent_pthreads.pc"
+    ],
+    "fn": "libevent-2.1.13-h4b5715a_0.conda",
+    "license": "BSD-3-Clause",
+    "license_family": "BSD",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libevent-2.1.13-h4b5715a_0",
+        "type": 1
+    },
+    "md5": "2b93be99ebbce1999222af13a20730c1",
+    "name": "libevent",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libevent-2.1.13-h4b5715a_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/evdns.h",
+                "path_type": "hardlink",
+                "sha256": "23a401ad32cfca6653e1529bb392c99f9eae5471d1d8126798b6a876da6f7c3c",
+                "sha256_in_prefix": "23a401ad32cfca6653e1529bb392c99f9eae5471d1d8126798b6a876da6f7c3c",
+                "size_in_bytes": 2019
+            },
+            {
+                "_path": "include/event.h",
+                "path_type": "hardlink",
+                "sha256": "6b6109226e90afb12183e08529b4e7feceb84b29643eb20519eb32411a3344e7",
+                "sha256_in_prefix": "6b6109226e90afb12183e08529b4e7feceb84b29643eb20519eb32411a3344e7",
+                "size_in_bytes": 2744
+            },
+            {
+                "_path": "include/event2/buffer.h",
+                "path_type": "hardlink",
+                "sha256": "ca0e01cd9996615a5a1f755e23371941703be4fb4439b25f8408184a06b08e4f",
+                "sha256_in_prefix": "ca0e01cd9996615a5a1f755e23371941703be4fb4439b25f8408184a06b08e4f",
+                "size_in_bytes": 39189
+            },
+            {
+                "_path": "include/event2/buffer_compat.h",
+                "path_type": "hardlink",
+                "sha256": "37f5a043b9c032f6917f7e1889bed07185eca6b3a3cb51e08caab99f9b30860a",
+                "sha256_in_prefix": "37f5a043b9c032f6917f7e1889bed07185eca6b3a3cb51e08caab99f9b30860a",
+                "size_in_bytes": 4741
+            },
+            {
+                "_path": "include/event2/bufferevent.h",
+                "path_type": "hardlink",
+                "sha256": "8f2094670cc294b29b947339741ed65787118359fae4aeb00ad38108836f64e6",
+                "sha256_in_prefix": "8f2094670cc294b29b947339741ed65787118359fae4aeb00ad38108836f64e6",
+                "size_in_bytes": 34683
+            },
+            {
+                "_path": "include/event2/bufferevent_compat.h",
+                "path_type": "hardlink",
+                "sha256": "87b760fbb0404ac0b6547827b14291725f3c77c8cb69b7d908395eaceb6eec06",
+                "sha256_in_prefix": "87b760fbb0404ac0b6547827b14291725f3c77c8cb69b7d908395eaceb6eec06",
+                "size_in_bytes": 4538
+            },
+            {
+                "_path": "include/event2/bufferevent_ssl.h",
+                "path_type": "hardlink",
+                "sha256": "9ca09315885b7acc1996634508bbfe3839e338c4fe09d0daa1baaf0312346950",
+                "sha256_in_prefix": "9ca09315885b7acc1996634508bbfe3839e338c4fe09d0daa1baaf0312346950",
+                "size_in_bytes": 4848
+            },
+            {
+                "_path": "include/event2/bufferevent_struct.h",
+                "path_type": "hardlink",
+                "sha256": "593efa39fd986b9fb1926764b0d51107a334777b8b82743d6e7c7c8bdf021d9f",
+                "sha256_in_prefix": "593efa39fd986b9fb1926764b0d51107a334777b8b82743d6e7c7c8bdf021d9f",
+                "size_in_bytes": 4135
+            },
+            {
+                "_path": "include/event2/dns.h",
+                "path_type": "hardlink",
+                "sha256": "bc40ab5ec25934e3a4ee8182f375f6c71f24b165e66ac8532f0079ed2c4c1133",
+                "sha256_in_prefix": "bc40ab5ec25934e3a4ee8182f375f6c71f24b165e66ac8532f0079ed2c4c1133",
+                "size_in_bytes": 28018
+            },
+            {
+                "_path": "include/event2/dns_compat.h",
+                "path_type": "hardlink",
+                "sha256": "c97eb16f1821df8bfd23ca645e025cf71ed5d9f77a9ac854806ba1a2b80e3a74",
+                "sha256_in_prefix": "c97eb16f1821df8bfd23ca645e025cf71ed5d9f77a9ac854806ba1a2b80e3a74",
+                "size_in_bytes": 12588
+            },
+            {
+                "_path": "include/event2/dns_struct.h",
+                "path_type": "hardlink",
+                "sha256": "70bfb11dd140f26cb96ee7fc3bbc62c56f2e6d0a261f0bf7c1b389733d170e02",
+                "sha256_in_prefix": "70bfb11dd140f26cb96ee7fc3bbc62c56f2e6d0a261f0bf7c1b389733d170e02",
+                "size_in_bytes": 2596
+            },
+            {
+                "_path": "include/event2/event-config.h",
+                "path_type": "hardlink",
+                "sha256": "a15c0b281c449c208123317d593521f74f3270aae17ebc96e076373e3ac340db",
+                "sha256_in_prefix": "a15c0b281c449c208123317d593521f74f3270aae17ebc96e076373e3ac340db",
+                "size_in_bytes": 15752
+            },
+            {
+                "_path": "include/event2/event.h",
+                "path_type": "hardlink",
+                "sha256": "a93b3346f3f653236a45799c2f67dabe0f5fe71612130d3e512efe53bfc2e2e6",
+                "sha256_in_prefix": "a93b3346f3f653236a45799c2f67dabe0f5fe71612130d3e512efe53bfc2e2e6",
+                "size_in_bytes": 62337
+            },
+            {
+                "_path": "include/event2/event_compat.h",
+                "path_type": "hardlink",
+                "sha256": "ca01dc1e74024f619cdf603dbc224113146243176dd05123c900b402623496eb",
+                "sha256_in_prefix": "ca01dc1e74024f619cdf603dbc224113146243176dd05123c900b402623496eb",
+                "size_in_bytes": 7639
+            },
+            {
+                "_path": "include/event2/event_struct.h",
+                "path_type": "hardlink",
+                "sha256": "7b52b49ccf92b2a93d330907a8834b6b7d7082ce7a6c21a923d68d712d4d1f0e",
+                "sha256_in_prefix": "7b52b49ccf92b2a93d330907a8834b6b7d7082ce7a6c21a923d68d712d4d1f0e",
+                "size_in_bytes": 5024
+            },
+            {
+                "_path": "include/event2/http.h",
+                "path_type": "hardlink",
+                "sha256": "8eae9570fe42f81d8821b827c79b450fa41b8f6490c59187854ba6ef074c8be7",
+                "sha256_in_prefix": "8eae9570fe42f81d8821b827c79b450fa41b8f6490c59187854ba6ef074c8be7",
+                "size_in_bytes": 42809
+            },
+            {
+                "_path": "include/event2/http_compat.h",
+                "path_type": "hardlink",
+                "sha256": "7268edcd165578ae3af6dbf726824b90ec62e4bcd245241c289525ad2a58d968",
+                "sha256_in_prefix": "7268edcd165578ae3af6dbf726824b90ec62e4bcd245241c289525ad2a58d968",
+                "size_in_bytes": 3265
+            },
+            {
+                "_path": "include/event2/http_struct.h",
+                "path_type": "hardlink",
+                "sha256": "06037f7be8eab59daed8207df0bc3388c80922c8589d5700915f0285d9f27f76",
+                "sha256_in_prefix": "06037f7be8eab59daed8207df0bc3388c80922c8589d5700915f0285d9f27f76",
+                "size_in_bytes": 4809
+            },
+            {
+                "_path": "include/event2/keyvalq_struct.h",
+                "path_type": "hardlink",
+                "sha256": "353f7341da0baf99451947a814ca97c76f409871bbe2db02fbccdbae0533348a",
+                "sha256_in_prefix": "353f7341da0baf99451947a814ca97c76f409871bbe2db02fbccdbae0533348a",
+                "size_in_bytes": 2603
+            },
+            {
+                "_path": "include/event2/listener.h",
+                "path_type": "hardlink",
+                "sha256": "71e54b24e55967a21cbb0bc96a1ee59c09d78fee004f61ab9b5e273c28a39459",
+                "sha256_in_prefix": "71e54b24e55967a21cbb0bc96a1ee59c09d78fee004f61ab9b5e273c28a39459",
+                "size_in_bytes": 7991
+            },
+            {
+                "_path": "include/event2/rpc.h",
+                "path_type": "hardlink",
+                "sha256": "477d073a8d7f0fdf202dd820fea62d0f9cf4be44decbca58f32e82e9d4a7e24c",
+                "sha256_in_prefix": "477d073a8d7f0fdf202dd820fea62d0f9cf4be44decbca58f32e82e9d4a7e24c",
+                "size_in_bytes": 21764
+            },
+            {
+                "_path": "include/event2/rpc_compat.h",
+                "path_type": "hardlink",
+                "sha256": "95eb790804950275eb12b1d4f60831fa77031ce3d08f853609cd562ed283b25d",
+                "sha256_in_prefix": "95eb790804950275eb12b1d4f60831fa77031ce3d08f853609cd562ed283b25d",
+                "size_in_bytes": 2351
+            },
+            {
+                "_path": "include/event2/rpc_struct.h",
+                "path_type": "hardlink",
+                "sha256": "d1041c44af37449a32d7c41c4d51e895fc872682fb1ab444a2240de743ad94fa",
+                "sha256_in_prefix": "d1041c44af37449a32d7c41c4d51e895fc872682fb1ab444a2240de743ad94fa",
+                "size_in_bytes": 3598
+            },
+            {
+                "_path": "include/event2/tag.h",
+                "path_type": "hardlink",
+                "sha256": "8715ebbe2047e547cf0c30617825c82d0bb03514810c61b7df5598f0e2772fdb",
+                "sha256_in_prefix": "8715ebbe2047e547cf0c30617825c82d0bb03514810c61b7df5598f0e2772fdb",
+                "size_in_bytes": 4975
+            },
+            {
+                "_path": "include/event2/tag_compat.h",
+                "path_type": "hardlink",
+                "sha256": "478ca6534915377b6895cf82181f772365b2ff097e68fe9c432b77d731110caa",
+                "sha256_in_prefix": "478ca6534915377b6895cf82181f772365b2ff097e68fe9c432b77d731110caa",
+                "size_in_bytes": 2141
+            },
+            {
+                "_path": "include/event2/thread.h",
+                "path_type": "hardlink",
+                "sha256": "9bbc4767426833fb71f3324fcd550c135d8fdd554e56d5876717f81ef732be1e",
+                "sha256_in_prefix": "9bbc4767426833fb71f3324fcd550c135d8fdd554e56d5876717f81ef732be1e",
+                "size_in_bytes": 9952
+            },
+            {
+                "_path": "include/event2/util.h",
+                "path_type": "hardlink",
+                "sha256": "c438dbc2b6085084366e70ef9bad6b02936ca34d2b6944f7b6dc7645edec66e8",
+                "sha256_in_prefix": "c438dbc2b6085084366e70ef9bad6b02936ca34d2b6944f7b6dc7645edec66e8",
+                "size_in_bytes": 29420
+            },
+            {
+                "_path": "include/event2/visibility.h",
+                "path_type": "hardlink",
+                "sha256": "7a8a2ae1c0cbdc01282b994caa72bc33cc4e66cca399a791864dbec4ac8a674d",
+                "sha256_in_prefix": "7a8a2ae1c0cbdc01282b994caa72bc33cc4e66cca399a791864dbec4ac8a674d",
+                "size_in_bytes": 2871
+            },
+            {
+                "_path": "include/evhttp.h",
+                "path_type": "hardlink",
+                "sha256": "c51a557d4fca95be83691a9dad87711f0bf2fdb921832d0eafab47a2d62bcaa0",
+                "sha256_in_prefix": "c51a557d4fca95be83691a9dad87711f0bf2fdb921832d0eafab47a2d62bcaa0",
+                "size_in_bytes": 2035
+            },
+            {
+                "_path": "include/evrpc.h",
+                "path_type": "hardlink",
+                "sha256": "941b0c0be213217c788ae542038d5415a97cb80ccfacf81a989c834aeb8ac3f2",
+                "sha256_in_prefix": "941b0c0be213217c788ae542038d5415a97cb80ccfacf81a989c834aeb8ac3f2",
+                "size_in_bytes": 2015
+            },
+            {
+                "_path": "include/evutil.h",
+                "path_type": "hardlink",
+                "sha256": "1ff1e5990aaa53eb2fb160523f5f8bd58196317436d5c48d402304d8a32f261a",
+                "sha256_in_prefix": "1ff1e5990aaa53eb2fb160523f5f8bd58196317436d5c48d402304d8a32f261a",
+                "size_in_bytes": 1782
+            },
+            {
+                "_path": "lib/cmake/libevent/LibeventConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "a690111ad827c8e33a2ac8abe6db6d297cfca37305508b7a0a95e5990d6a8852",
+                "sha256_in_prefix": "a690111ad827c8e33a2ac8abe6db6d297cfca37305508b7a0a95e5990d6a8852",
+                "size_in_bytes": 7203
+            },
+            {
+                "_path": "lib/cmake/libevent/LibeventConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "1c37c0f4f7d2f65f81fd334f68095511d809d48d01efe502282ac5b5056de6ef",
+                "sha256_in_prefix": "1c37c0f4f7d2f65f81fd334f68095511d809d48d01efe502282ac5b5056de6ef",
+                "size_in_bytes": 369
+            },
+            {
+                "_path": "lib/cmake/libevent/LibeventTargets-shared-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "1f6957ff63bfed882f15a3863d91f683f80e20258f11f8e09fa74ae4242b41f0",
+                "sha256_in_prefix": "1f6c2184474f7d35c877b97c2e87bdf094adc6bdce29662b8b53d94ab4082970",
+                "size_in_bytes": 3470
+            },
+            {
+                "_path": "lib/cmake/libevent/LibeventTargets-shared.cmake",
+                "path_type": "hardlink",
+                "sha256": "2ecc49ec998ac86e81222900a57675dd6a9348778fd507df7616b79721cc8279",
+                "sha256_in_prefix": "18d274378e05729834b011f80e331e7cc43d7a8c258729e9090804ac51742f70",
+                "size_in_bytes": 5684
+            },
+            {
+                "_path": "lib/libevent-2.1.7.dylib",
+                "path_type": "hardlink",
+                "sha256": "4fa668a8280756b5cee165b2050c7fc645abcdd416843250db22c046751dd518",
+                "sha256_in_prefix": "4fa668a8280756b5cee165b2050c7fc645abcdd416843250db22c046751dd518",
+                "size_in_bytes": 316640
+            },
+            {
+                "_path": "lib/libevent.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "4fa668a8280756b5cee165b2050c7fc645abcdd416843250db22c046751dd518",
+                "size_in_bytes": 316640
+            },
+            {
+                "_path": "lib/libevent_core-2.1.7.dylib",
+                "path_type": "hardlink",
+                "sha256": "dc117182dd32d864b665844597022889dbb2ee3d5765ee06af6000abc678dcc1",
+                "sha256_in_prefix": "dc117182dd32d864b665844597022889dbb2ee3d5765ee06af6000abc678dcc1",
+                "size_in_bytes": 199584
+            },
+            {
+                "_path": "lib/libevent_core.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "dc117182dd32d864b665844597022889dbb2ee3d5765ee06af6000abc678dcc1",
+                "size_in_bytes": 199584
+            },
+            {
+                "_path": "lib/libevent_extra-2.1.7.dylib",
+                "path_type": "hardlink",
+                "sha256": "7c27fe301b8ef6742aee086826e6b92f28e55e018a7444c793af923e91da2a88",
+                "sha256_in_prefix": "7c27fe301b8ef6742aee086826e6b92f28e55e018a7444c793af923e91da2a88",
+                "size_in_bytes": 159152
+            },
+            {
+                "_path": "lib/libevent_extra.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "7c27fe301b8ef6742aee086826e6b92f28e55e018a7444c793af923e91da2a88",
+                "size_in_bytes": 159152
+            },
+            {
+                "_path": "lib/libevent_openssl-2.1.7.dylib",
+                "path_type": "hardlink",
+                "sha256": "988c0f8c05bc28a76ed749c21cb410223f100fa74625f7a046c71ae8073c7624",
+                "sha256_in_prefix": "988c0f8c05bc28a76ed749c21cb410223f100fa74625f7a046c71ae8073c7624",
+                "size_in_bytes": 75440
+            },
+            {
+                "_path": "lib/libevent_openssl.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "988c0f8c05bc28a76ed749c21cb410223f100fa74625f7a046c71ae8073c7624",
+                "size_in_bytes": 75440
+            },
+            {
+                "_path": "lib/libevent_pthreads-2.1.7.dylib",
+                "path_type": "hardlink",
+                "sha256": "a7e6c737a4a4558e50fbe3c55281c72c0af4f53848a50d60bf7504bc6e0f93f0",
+                "sha256_in_prefix": "a7e6c737a4a4558e50fbe3c55281c72c0af4f53848a50d60bf7504bc6e0f93f0",
+                "size_in_bytes": 53056
+            },
+            {
+                "_path": "lib/libevent_pthreads.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "a7e6c737a4a4558e50fbe3c55281c72c0af4f53848a50d60bf7504bc6e0f93f0",
+                "size_in_bytes": 53056
+            },
+            {
+                "_path": "lib/pkgconfig/libevent.pc",
+                "path_type": "hardlink",
+                "sha256": "33f4bc85ce58b35de0544bb0fd2ddcb4fd6782d2dbfb7131ab6dafb88f3f4eca",
+                "sha256_in_prefix": "d3384e06bb705fb6263afe4df6ff0b9763aa32ab9d361866ab0048e2c8739658",
+                "size_in_bytes": 1299
+            },
+            {
+                "_path": "lib/pkgconfig/libevent_core.pc",
+                "path_type": "hardlink",
+                "sha256": "40616e91ecbd238b45b93a7d0ae0a5350d80f5d727c42a368245e950386c3d04",
+                "sha256_in_prefix": "eadc97d7ee84ea432b4ef9684d7dd2034f3a8972424237af8b0d6df2105b10ca",
+                "size_in_bytes": 1263
+            },
+            {
+                "_path": "lib/pkgconfig/libevent_extra.pc",
+                "path_type": "hardlink",
+                "sha256": "f99f83797393d1eaa782158c02110569b9ec8b8093201cce78fb423153b1f8a7",
+                "sha256_in_prefix": "35a4ffc392c9de745447dc12bf3a0523cbfb4e439dc0c6b3ca56b083b0eac5ea",
+                "size_in_bytes": 1266
+            },
+            {
+                "_path": "lib/pkgconfig/libevent_openssl.pc",
+                "path_type": "hardlink",
+                "sha256": "e4c168224e0b809e6627479eda9d3366f6e978a804d2347faee9393a39c6622c",
+                "sha256_in_prefix": "825fb608dc0ab217a289d6aa69f2967e0f4647ece8bceb196e74b773ba796c1d",
+                "size_in_bytes": 1879
+            },
+            {
+                "_path": "lib/pkgconfig/libevent_pthreads.pc",
+                "path_type": "hardlink",
+                "sha256": "da1750fff51def356a48271ab245f12c9cc0043452205d40a56382bf7e3eac43",
+                "sha256_in_prefix": "eb7625a3e45522a2f50b72577b1aa716cdfc0ea2237adb4c722dabcf3f4d6336",
+                "size_in_bytes": 1336
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "432495ff85bd3b1cb9eaf565d92eea73f190007d15b940578ca488dbf9413849",
+    "size": 369677,
+    "subdir": "osx-arm64",
+    "timestamp": 1793533837,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libevent-2.1.13-h4b5715a_0.conda",
+    "version": "2.1.13"
+}

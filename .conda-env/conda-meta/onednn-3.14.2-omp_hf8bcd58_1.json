@@ -1,0 +1,620 @@
+{
+    "arch": "arm64",
+    "build": "omp_hf8bcd58_1",
+    "build_number": 1,
+    "build_string": "omp_hf8bcd58_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "llvm-openmp >=21.1.8",
+        "__osx >=11.0",
+        "libcxx >=21"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/onednn-3.14.2-omp_hf8bcd58_1",
+    "files": [
+        "include/KleidiAIOps/kai/ops/bfloat.hpp",
+        "include/KleidiAIOps/kai/ops/conv/common.hpp",
+        "include/KleidiAIOps/kai/ops/conv/premultiply.hpp",
+        "include/KleidiAIOps/kai/ops/conv/winograd.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/convolution_parameters.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/gemm_arrays.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/gemm_common.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/kai_ops.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/kai_ops_local.hpp",
+        "include/KleidiAIOps/kai/ops/gemm/ndrange.hpp",
+        "include/KleidiAIOps/kai/ops/newgemm_lib.hpp",
+        "include/KleidiAIOps/kai/ops/perf.hpp",
+        "include/KleidiAIOps/kai/ops/profiler.hpp",
+        "include/dnnl.h",
+        "include/dnnl.hpp",
+        "include/dnnl_config.h",
+        "include/dnnl_debug.h",
+        "include/dnnl_ocl.h",
+        "include/dnnl_ocl.hpp",
+        "include/dnnl_sycl.h",
+        "include/dnnl_sycl.hpp",
+        "include/dnnl_sycl_types.h",
+        "include/dnnl_threadpool.h",
+        "include/dnnl_threadpool.hpp",
+        "include/dnnl_threadpool_iface.hpp",
+        "include/dnnl_types.h",
+        "include/dnnl_version.h",
+        "include/oneapi/dnnl/dnnl.h",
+        "include/oneapi/dnnl/dnnl.hpp",
+        "include/oneapi/dnnl/dnnl_common.h",
+        "include/oneapi/dnnl/dnnl_common.hpp",
+        "include/oneapi/dnnl/dnnl_common_types.h",
+        "include/oneapi/dnnl/dnnl_config.h",
+        "include/oneapi/dnnl/dnnl_debug.h",
+        "include/oneapi/dnnl/dnnl_graph.h",
+        "include/oneapi/dnnl/dnnl_graph.hpp",
+        "include/oneapi/dnnl/dnnl_graph_ocl.h",
+        "include/oneapi/dnnl/dnnl_graph_ocl.hpp",
+        "include/oneapi/dnnl/dnnl_graph_sycl.h",
+        "include/oneapi/dnnl/dnnl_graph_sycl.hpp",
+        "include/oneapi/dnnl/dnnl_graph_types.h",
+        "include/oneapi/dnnl/dnnl_ocl.h",
+        "include/oneapi/dnnl/dnnl_ocl.hpp",
+        "include/oneapi/dnnl/dnnl_ocl_types.h",
+        "include/oneapi/dnnl/dnnl_sycl.h",
+        "include/oneapi/dnnl/dnnl_sycl.hpp",
+        "include/oneapi/dnnl/dnnl_sycl_types.h",
+        "include/oneapi/dnnl/dnnl_threadpool.h",
+        "include/oneapi/dnnl/dnnl_threadpool.hpp",
+        "include/oneapi/dnnl/dnnl_threadpool_iface.hpp",
+        "include/oneapi/dnnl/dnnl_types.h",
+        "include/oneapi/dnnl/dnnl_ukernel.h",
+        "include/oneapi/dnnl/dnnl_ukernel.hpp",
+        "include/oneapi/dnnl/dnnl_ukernel_types.h",
+        "include/oneapi/dnnl/dnnl_version.h",
+        "include/oneapi/dnnl/dnnl_version_hash.h",
+        "include/oneapi/dnnl/dnnl_ze.h",
+        "include/oneapi/dnnl/dnnl_ze.hpp",
+        "lib/cmake/KleidiAIOps/KleidiAIOpsConfig.cmake",
+        "lib/cmake/KleidiAIOps/KleidiAIOpsConfigVersion.cmake",
+        "lib/cmake/KleidiAIOps/KleidiAIOpsTargets-release.cmake",
+        "lib/cmake/KleidiAIOps/KleidiAIOpsTargets.cmake",
+        "lib/cmake/dnnl/dnnl-config-version.cmake",
+        "lib/cmake/dnnl/dnnl-config.cmake",
+        "lib/cmake/dnnl/dnnl-targets-release.cmake",
+        "lib/cmake/dnnl/dnnl-targets.cmake",
+        "lib/libdnnl.3.14.dylib",
+        "lib/libdnnl.3.dylib",
+        "lib/libdnnl.dylib",
+        "lib/libkleidiai_ops.a",
+        "share/doc/dnnl/LICENSE",
+        "share/doc/dnnl/README",
+        "share/doc/dnnl/THIRD-PARTY-PROGRAMS"
+    ],
+    "fn": "onednn-3.14.2-omp_hf8bcd58_1.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/onednn-3.14.2-omp_hf8bcd58_1",
+        "type": 1
+    },
+    "md5": "264e5df183bbbfcf563e9a33e49a1e47",
+    "name": "onednn",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/onednn-3.14.2-omp_hf8bcd58_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/KleidiAIOps/kai/ops/bfloat.hpp",
+                "path_type": "hardlink",
+                "sha256": "1eda3f69d44c1347dd8701e0a80adc46516147b8eff816a418ea65c9d382b469",
+                "sha256_in_prefix": "1eda3f69d44c1347dd8701e0a80adc46516147b8eff816a418ea65c9d382b469",
+                "size_in_bytes": 1736
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/conv/common.hpp",
+                "path_type": "hardlink",
+                "sha256": "5add54e6fbcb66f34db4b21a70f7eae4ecf2a015d57f7f2d322111605d4581bc",
+                "sha256_in_prefix": "5add54e6fbcb66f34db4b21a70f7eae4ecf2a015d57f7f2d322111605d4581bc",
+                "size_in_bytes": 321
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/conv/premultiply.hpp",
+                "path_type": "hardlink",
+                "sha256": "70250d4e5860a6b09d3b9113890385b886b49d93c3a6184a002e3e3da399cd16",
+                "sha256_in_prefix": "70250d4e5860a6b09d3b9113890385b886b49d93c3a6184a002e3e3da399cd16",
+                "size_in_bytes": 2253
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/conv/winograd.hpp",
+                "path_type": "hardlink",
+                "sha256": "31e8ea06ccaebab2652e2d3cb167aab687e341d02ec06e16f66883bbd28fca45",
+                "sha256_in_prefix": "31e8ea06ccaebab2652e2d3cb167aab687e341d02ec06e16f66883bbd28fca45",
+                "size_in_bytes": 7071
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/convolution_parameters.hpp",
+                "path_type": "hardlink",
+                "sha256": "6dd885794c3c247d5ab8d6a933beec9eced6cef574ae1e8307ae11db63ff347c",
+                "sha256_in_prefix": "6dd885794c3c247d5ab8d6a933beec9eced6cef574ae1e8307ae11db63ff347c",
+                "size_in_bytes": 1586
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/gemm_arrays.hpp",
+                "path_type": "hardlink",
+                "sha256": "ef61529a1f51f1bad3e975e7fb9b7d71dc1a85d943b07f0280f0f78c2ee77fb9",
+                "sha256_in_prefix": "ef61529a1f51f1bad3e975e7fb9b7d71dc1a85d943b07f0280f0f78c2ee77fb9",
+                "size_in_bytes": 7213
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/gemm_common.hpp",
+                "path_type": "hardlink",
+                "sha256": "18c71b44f999f0b4d8da3d8a1a31b99de00724ee316084d63cfe25957f9ed9f9",
+                "sha256_in_prefix": "18c71b44f999f0b4d8da3d8a1a31b99de00724ee316084d63cfe25957f9ed9f9",
+                "size_in_bytes": 13221
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/kai_ops.hpp",
+                "path_type": "hardlink",
+                "sha256": "e594713eef4b650abe6ec116ec543b3cb1a036249abd18d8c2e2706cbe46449b",
+                "sha256_in_prefix": "e594713eef4b650abe6ec116ec543b3cb1a036249abd18d8c2e2706cbe46449b",
+                "size_in_bytes": 7771
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/kai_ops_local.hpp",
+                "path_type": "hardlink",
+                "sha256": "ad17488f99552c23b312f708e372f51a65e5bc3460173bc27133468b67d494fb",
+                "sha256_in_prefix": "ad17488f99552c23b312f708e372f51a65e5bc3460173bc27133468b67d494fb",
+                "size_in_bytes": 376
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/gemm/ndrange.hpp",
+                "path_type": "hardlink",
+                "sha256": "325aa68f38d3bbf02b15fd9e80ebb591e1a55d4e772e50fea1f9ed1d878fb0c3",
+                "sha256_in_prefix": "325aa68f38d3bbf02b15fd9e80ebb591e1a55d4e772e50fea1f9ed1d878fb0c3",
+                "size_in_bytes": 3796
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/newgemm_lib.hpp",
+                "path_type": "hardlink",
+                "sha256": "a96486aa4d22ed0c70d0253d573d9b494bd5af30e90d551f2079d7d1308b3907",
+                "sha256_in_prefix": "a96486aa4d22ed0c70d0253d573d9b494bd5af30e90d551f2079d7d1308b3907",
+                "size_in_bytes": 22731
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/perf.hpp",
+                "path_type": "hardlink",
+                "sha256": "e322b9b7d70ab56c524906399af889033c772076d9b62f6d517b7af77faa17a0",
+                "sha256_in_prefix": "e322b9b7d70ab56c524906399af889033c772076d9b62f6d517b7af77faa17a0",
+                "size_in_bytes": 360
+            },
+            {
+                "_path": "include/KleidiAIOps/kai/ops/profiler.hpp",
+                "path_type": "hardlink",
+                "sha256": "4d151ca8e589c79a51b16aeb5f4a3cf143043b432b88663d012b9c7bc6d330d3",
+                "sha256_in_prefix": "4d151ca8e589c79a51b16aeb5f4a3cf143043b432b88663d012b9c7bc6d330d3",
+                "size_in_bytes": 4536
+            },
+            {
+                "_path": "include/dnnl.h",
+                "path_type": "hardlink",
+                "sha256": "23e40186069086c288f70b397485a20b59a8fedce33194ea70e107d91fddaae4",
+                "sha256_in_prefix": "23e40186069086c288f70b397485a20b59a8fedce33194ea70e107d91fddaae4",
+                "size_in_bytes": 826
+            },
+            {
+                "_path": "include/dnnl.hpp",
+                "path_type": "hardlink",
+                "sha256": "ec4ce62ed9f2ee6ff8a515698726223efaec9f017a9387d271243ab7fbce06b0",
+                "sha256_in_prefix": "ec4ce62ed9f2ee6ff8a515698726223efaec9f017a9387d271243ab7fbce06b0",
+                "size_in_bytes": 834
+            },
+            {
+                "_path": "include/dnnl_config.h",
+                "path_type": "hardlink",
+                "sha256": "e20c44fd52d2411875663354d1bf35dd156c22a2d17f583def2f04ef262de921",
+                "sha256_in_prefix": "e20c44fd52d2411875663354d1bf35dd156c22a2d17f583def2f04ef262de921",
+                "size_in_bytes": 854
+            },
+            {
+                "_path": "include/dnnl_debug.h",
+                "path_type": "hardlink",
+                "sha256": "e78761ba95204d85d50d718d2a420765afc222ce6b35d19a0788f368a3a6b15f",
+                "sha256_in_prefix": "e78761ba95204d85d50d718d2a420765afc222ce6b35d19a0788f368a3a6b15f",
+                "size_in_bytes": 850
+            },
+            {
+                "_path": "include/dnnl_ocl.h",
+                "path_type": "hardlink",
+                "sha256": "cc4859a92c7e00c521fa57949f50d420aadee0f3a1051a1c9545f6d38c74627c",
+                "sha256_in_prefix": "cc4859a92c7e00c521fa57949f50d420aadee0f3a1051a1c9545f6d38c74627c",
+                "size_in_bytes": 842
+            },
+            {
+                "_path": "include/dnnl_ocl.hpp",
+                "path_type": "hardlink",
+                "sha256": "02d37ee18f309abbff15eec390e32adbe9591cd1f77192bdecaea0dd96e41335",
+                "sha256_in_prefix": "02d37ee18f309abbff15eec390e32adbe9591cd1f77192bdecaea0dd96e41335",
+                "size_in_bytes": 850
+            },
+            {
+                "_path": "include/dnnl_sycl.h",
+                "path_type": "hardlink",
+                "sha256": "84ff3050dda579362c3921f4cf11a1602a30ad62facb5ab310c271f3670c38b1",
+                "sha256_in_prefix": "84ff3050dda579362c3921f4cf11a1602a30ad62facb5ab310c271f3670c38b1",
+                "size_in_bytes": 846
+            },
+            {
+                "_path": "include/dnnl_sycl.hpp",
+                "path_type": "hardlink",
+                "sha256": "a95765d9c62c15cc8217836951101339577666c63d736416352bb003e95a0db9",
+                "sha256_in_prefix": "a95765d9c62c15cc8217836951101339577666c63d736416352bb003e95a0db9",
+                "size_in_bytes": 854
+            },
+            {
+                "_path": "include/dnnl_sycl_types.h",
+                "path_type": "hardlink",
+                "sha256": "c31d0bec569c3145b5c8b1a441d97adf76b0bf558888cca33e2b7c551d0cc51c",
+                "sha256_in_prefix": "c31d0bec569c3145b5c8b1a441d97adf76b0bf558888cca33e2b7c551d0cc51c",
+                "size_in_bytes": 870
+            },
+            {
+                "_path": "include/dnnl_threadpool.h",
+                "path_type": "hardlink",
+                "sha256": "a57b4dcc7a24909bbc70e8f560728fb30436947c9f9e55a66a167ac5215438d9",
+                "sha256_in_prefix": "a57b4dcc7a24909bbc70e8f560728fb30436947c9f9e55a66a167ac5215438d9",
+                "size_in_bytes": 870
+            },
+            {
+                "_path": "include/dnnl_threadpool.hpp",
+                "path_type": "hardlink",
+                "sha256": "31adba3da559d43fdd20a2ae482ebc2cdec09344988c946747d4c29af3a10b57",
+                "sha256_in_prefix": "31adba3da559d43fdd20a2ae482ebc2cdec09344988c946747d4c29af3a10b57",
+                "size_in_bytes": 878
+            },
+            {
+                "_path": "include/dnnl_threadpool_iface.hpp",
+                "path_type": "hardlink",
+                "sha256": "e9ce21151e523a35b991ee017ddae4973612b85407f5abfedea608b2d1efc9f1",
+                "sha256_in_prefix": "e9ce21151e523a35b991ee017ddae4973612b85407f5abfedea608b2d1efc9f1",
+                "size_in_bytes": 902
+            },
+            {
+                "_path": "include/dnnl_types.h",
+                "path_type": "hardlink",
+                "sha256": "9a3f84f76a37b6ada36267f89b9029c31179654a4e1d25b64dcc7561edbe0971",
+                "sha256_in_prefix": "9a3f84f76a37b6ada36267f89b9029c31179654a4e1d25b64dcc7561edbe0971",
+                "size_in_bytes": 850
+            },
+            {
+                "_path": "include/dnnl_version.h",
+                "path_type": "hardlink",
+                "sha256": "4cc9f3227313b00002c27c29e080a99199a21973610383c7364ac7304fc4f3ff",
+                "sha256_in_prefix": "4cc9f3227313b00002c27c29e080a99199a21973610383c7364ac7304fc4f3ff",
+                "size_in_bytes": 858
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl.h",
+                "path_type": "hardlink",
+                "sha256": "39996f65dcdc8589b41ba5f4dd69a426fffcdaf3cdda61eaf0e390fa627aa04c",
+                "sha256_in_prefix": "39996f65dcdc8589b41ba5f4dd69a426fffcdaf3cdda61eaf0e390fa627aa04c",
+                "size_in_bytes": 199269
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl.hpp",
+                "path_type": "hardlink",
+                "sha256": "9d104ec7c6f38aff7ed214f20246ec6b612c932c1184e41ff7e2a798f0955d97",
+                "sha256_in_prefix": "9d104ec7c6f38aff7ed214f20246ec6b612c932c1184e41ff7e2a798f0955d97",
+                "size_in_bytes": 666656
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_common.h",
+                "path_type": "hardlink",
+                "sha256": "30a54292ebb8d983e09b384525b147aab2d06d7876f1924c7160b3f33627d3a1",
+                "sha256_in_prefix": "30a54292ebb8d983e09b384525b147aab2d06d7876f1924c7160b3f33627d3a1",
+                "size_in_bytes": 6048
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_common.hpp",
+                "path_type": "hardlink",
+                "sha256": "a8609070be04dd7494572af1a39cb16007e70991af35ee5b3513f19b8f00c416",
+                "sha256_in_prefix": "a8609070be04dd7494572af1a39cb16007e70991af35ee5b3513f19b8f00c416",
+                "size_in_bytes": 15826
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_common_types.h",
+                "path_type": "hardlink",
+                "sha256": "f8855633d6a0931dfe33d33d6f393d3589f7ffc3f523f970fe30700bb848d3cd",
+                "sha256_in_prefix": "f8855633d6a0931dfe33d33d6f393d3589f7ffc3f523f970fe30700bb848d3cd",
+                "size_in_bytes": 8339
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_config.h",
+                "path_type": "hardlink",
+                "sha256": "6f47174930cece6aa0c592d56f320d24b5967ed2e0527ae3d0516c790b9d1a45",
+                "sha256_in_prefix": "6f47174930cece6aa0c592d56f320d24b5967ed2e0527ae3d0516c790b9d1a45",
+                "size_in_bytes": 6311
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_debug.h",
+                "path_type": "hardlink",
+                "sha256": "737255059373638b739f73b8ec82b72dcebc54c1f72e6d10827c8651f38c9601",
+                "sha256_in_prefix": "737255059373638b739f73b8ec82b72dcebc54c1f72e6d10827c8651f38c9601",
+                "size_in_bytes": 2343
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph.h",
+                "path_type": "hardlink",
+                "sha256": "09fbd5ea05c74aa528fc6916888d90721751c0260b7ccd29ba098544addf69c0",
+                "sha256_in_prefix": "09fbd5ea05c74aa528fc6916888d90721751c0260b7ccd29ba098544addf69c0",
+                "size_in_bytes": 36400
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph.hpp",
+                "path_type": "hardlink",
+                "sha256": "df9a0e0411b6abfa3bc9d1607e619352dd124ada2a06b34e22d269957ffd0468",
+                "sha256_in_prefix": "df9a0e0411b6abfa3bc9d1607e619352dd124ada2a06b34e22d269957ffd0468",
+                "size_in_bytes": 70249
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph_ocl.h",
+                "path_type": "hardlink",
+                "sha256": "755fbc5893f49f9548c770d4a0dfa9e8382b04cdb5795510d702ab5a51443089",
+                "sha256_in_prefix": "755fbc5893f49f9548c770d4a0dfa9e8382b04cdb5795510d702ab5a51443089",
+                "size_in_bytes": 6951
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph_ocl.hpp",
+                "path_type": "hardlink",
+                "sha256": "608a21ea43d4a1fb03b61d77aebd0825644b03777160aa7ca869afff2a07b264",
+                "sha256_in_prefix": "608a21ea43d4a1fb03b61d77aebd0825644b03777160aa7ca869afff2a07b264",
+                "size_in_bytes": 7026
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph_sycl.h",
+                "path_type": "hardlink",
+                "sha256": "f682c47c2c742c1376c1d8e46a1ea5d98aef6dda38fc8d3f803dab55818a5e22",
+                "sha256_in_prefix": "f682c47c2c742c1376c1d8e46a1ea5d98aef6dda38fc8d3f803dab55818a5e22",
+                "size_in_bytes": 4763
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph_sycl.hpp",
+                "path_type": "hardlink",
+                "sha256": "2f7739b4d47e1e45bfc1f832bd30781bbd5ba315a4bd080d44cb0311099f0ab6",
+                "sha256_in_prefix": "2f7739b4d47e1e45bfc1f832bd30781bbd5ba315a4bd080d44cb0311099f0ab6",
+                "size_in_bytes": 5813
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_graph_types.h",
+                "path_type": "hardlink",
+                "sha256": "942005a13ef29018a267bcf17dd51a235b5c5126c5aebb3e9bc85dc3dd308497",
+                "sha256_in_prefix": "942005a13ef29018a267bcf17dd51a235b5c5126c5aebb3e9bc85dc3dd308497",
+                "size_in_bytes": 17926
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ocl.h",
+                "path_type": "hardlink",
+                "sha256": "1bfd617890231d5dc12e603110535d3e9b4dd52bac73eb5ddb7677246964e3cd",
+                "sha256_in_prefix": "1bfd617890231d5dc12e603110535d3e9b4dd52bac73eb5ddb7677246964e3cd",
+                "size_in_bytes": 11678
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ocl.hpp",
+                "path_type": "hardlink",
+                "sha256": "22abd6ce1370fa8a7f0f24b54557b7d3cb5b57412dae52fbf18c6fb6a7840c54",
+                "sha256_in_prefix": "22abd6ce1370fa8a7f0f24b54557b7d3cb5b57412dae52fbf18c6fb6a7840c54",
+                "size_in_bytes": 15341
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ocl_types.h",
+                "path_type": "hardlink",
+                "sha256": "537a3c1c7c49250a94d3bbd7e132e2309de6a13b513ad0a11e254d8496c76669",
+                "sha256_in_prefix": "537a3c1c7c49250a94d3bbd7e132e2309de6a13b513ad0a11e254d8496c76669",
+                "size_in_bytes": 1342
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_sycl.h",
+                "path_type": "hardlink",
+                "sha256": "adacefd645c5e32c0d8e75ce07ee6cfe5f8c504a9bb83bca14c2510726de0525",
+                "sha256_in_prefix": "adacefd645c5e32c0d8e75ce07ee6cfe5f8c504a9bb83bca14c2510726de0525",
+                "size_in_bytes": 8338
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_sycl.hpp",
+                "path_type": "hardlink",
+                "sha256": "753fb601c29c004d10b3480105b8674163bad5607500981dea7bdd68b3c87a8e",
+                "sha256_in_prefix": "753fb601c29c004d10b3480105b8674163bad5607500981dea7bdd68b3c87a8e",
+                "size_in_bytes": 12864
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_sycl_types.h",
+                "path_type": "hardlink",
+                "sha256": "c560c2d4c8b2e18c58e14a8ad8b963a56ae79853800cbcc0674e058e67d0575a",
+                "sha256_in_prefix": "c560c2d4c8b2e18c58e14a8ad8b963a56ae79853800cbcc0674e058e67d0575a",
+                "size_in_bytes": 1349
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_threadpool.h",
+                "path_type": "hardlink",
+                "sha256": "7873de5d184647b414bdc886d463f7fdfbe900186df788b5eba7ee58b35327d0",
+                "sha256_in_prefix": "7873de5d184647b414bdc886d463f7fdfbe900186df788b5eba7ee58b35327d0",
+                "size_in_bytes": 4555
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_threadpool.hpp",
+                "path_type": "hardlink",
+                "sha256": "9bcecdd8c852a881990215a2d23a74d170211766a56dba8e9634ae6f8d1f4b3a",
+                "sha256_in_prefix": "9bcecdd8c852a881990215a2d23a74d170211766a56dba8e9634ae6f8d1f4b3a",
+                "size_in_bytes": 4346
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_threadpool_iface.hpp",
+                "path_type": "hardlink",
+                "sha256": "9530cf05064ad69f689b298d56af263d971125b8654880921752de1d3c8ebd8c",
+                "sha256_in_prefix": "9530cf05064ad69f689b298d56af263d971125b8654880921752de1d3c8ebd8c",
+                "size_in_bytes": 3964
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_types.h",
+                "path_type": "hardlink",
+                "sha256": "38c4c6d016f9a68ebe5dfbc1eef1c295d35d0d63771c992ba5acc52eaeba7332",
+                "sha256_in_prefix": "38c4c6d016f9a68ebe5dfbc1eef1c295d35d0d63771c992ba5acc52eaeba7332",
+                "size_in_bytes": 103106
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ukernel.h",
+                "path_type": "hardlink",
+                "sha256": "3f9ff2ff70ee2ea7d545730468f9d55331174ecaff6e9a82f9984764bbda3a3a",
+                "sha256_in_prefix": "3f9ff2ff70ee2ea7d545730468f9d55331174ecaff6e9a82f9984764bbda3a3a",
+                "size_in_bytes": 13829
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ukernel.hpp",
+                "path_type": "hardlink",
+                "sha256": "9fb5d78d850353df546d8ec5cecbf70d1d27edc019ad093b91fc498a81f656e4",
+                "sha256_in_prefix": "9fb5d78d850353df546d8ec5cecbf70d1d27edc019ad093b91fc498a81f656e4",
+                "size_in_bytes": 17788
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ukernel_types.h",
+                "path_type": "hardlink",
+                "sha256": "84ceddd17ef1769a57d9f6d69987ad29da816041335020b33ba26120ec902da9",
+                "sha256_in_prefix": "84ceddd17ef1769a57d9f6d69987ad29da816041335020b33ba26120ec902da9",
+                "size_in_bytes": 2707
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_version.h",
+                "path_type": "hardlink",
+                "sha256": "18e36db23ff688f13be70219dcc03837c65f48b6dcb8488f5172fa1500cffbf3",
+                "sha256_in_prefix": "18e36db23ff688f13be70219dcc03837c65f48b6dcb8488f5172fa1500cffbf3",
+                "size_in_bytes": 1008
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_version_hash.h",
+                "path_type": "hardlink",
+                "sha256": "07eab4cbb1bf0a1e06934e0b9ab3a2d10fafe9095a29ee2561c15d62328761c3",
+                "sha256_in_prefix": "07eab4cbb1bf0a1e06934e0b9ab3a2d10fafe9095a29ee2561c15d62328761c3",
+                "size_in_bytes": 1209
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ze.h",
+                "path_type": "hardlink",
+                "sha256": "51958ad82e873f7dc69e8b0ce95f18c5cfde438bfa93a6361d5bb9dd88a33269",
+                "sha256_in_prefix": "51958ad82e873f7dc69e8b0ce95f18c5cfde438bfa93a6361d5bb9dd88a33269",
+                "size_in_bytes": 9213
+            },
+            {
+                "_path": "include/oneapi/dnnl/dnnl_ze.hpp",
+                "path_type": "hardlink",
+                "sha256": "3ec018d06160ea7eef0d8a4a0527174c5978f3930db136116b3b0209ea49b402",
+                "sha256_in_prefix": "3ec018d06160ea7eef0d8a4a0527174c5978f3930db136116b3b0209ea49b402",
+                "size_in_bytes": 11947
+            },
+            {
+                "_path": "lib/cmake/KleidiAIOps/KleidiAIOpsConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "e3e74604b1bf53c6e1c6439970c1cb3e988eb35f1a42a37e199176f9742e6b25",
+                "sha256_in_prefix": "e3e74604b1bf53c6e1c6439970c1cb3e988eb35f1a42a37e199176f9742e6b25",
+                "size_in_bytes": 1278
+            },
+            {
+                "_path": "lib/cmake/KleidiAIOps/KleidiAIOpsConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "e14f04b28203bf5958e17981f19ede788bfeba4a2d9aac4abde42d1c0b6c07d4",
+                "sha256_in_prefix": "e14f04b28203bf5958e17981f19ede788bfeba4a2d9aac4abde42d1c0b6c07d4",
+                "size_in_bytes": 2762
+            },
+            {
+                "_path": "lib/cmake/KleidiAIOps/KleidiAIOpsTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "0dedf3c72d9ef295dc93389b1eddea918dba1210162893df19eaca43a3cfa92e",
+                "sha256_in_prefix": "0dedf3c72d9ef295dc93389b1eddea918dba1210162893df19eaca43a3cfa92e",
+                "size_in_bytes": 910
+            },
+            {
+                "_path": "lib/cmake/KleidiAIOps/KleidiAIOpsTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "006ae7e7e0d351ae4ff02308e3558f5a3bbe398240176b93a945b9b9dec84400",
+                "sha256_in_prefix": "006ae7e7e0d351ae4ff02308e3558f5a3bbe398240176b93a945b9b9dec84400",
+                "size_in_bytes": 4229
+            },
+            {
+                "_path": "lib/cmake/dnnl/dnnl-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "bab200d4ae8c8c5b203469fd1e7f202782baca07a1238b8af1960a12cd75a806",
+                "sha256_in_prefix": "bab200d4ae8c8c5b203469fd1e7f202782baca07a1238b8af1960a12cd75a806",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/dnnl/dnnl-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "c99ddcc8a9875fabddc4e3fa50f9370393f5957f3d2c8269643af06bd18d50fe",
+                "sha256_in_prefix": "c99ddcc8a9875fabddc4e3fa50f9370393f5957f3d2c8269643af06bd18d50fe",
+                "size_in_bytes": 3846
+            },
+            {
+                "_path": "lib/cmake/dnnl/dnnl-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "974e5c5ea1d9861cfb336e5ed9718c6c614e258acf2b80f6b3ca315844c9e532",
+                "sha256_in_prefix": "974e5c5ea1d9861cfb336e5ed9718c6c614e258acf2b80f6b3ca315844c9e532",
+                "size_in_bytes": 838
+            },
+            {
+                "_path": "lib/cmake/dnnl/dnnl-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "709143e03cab9b8913e44dd9059af57b38a0e5da428dded00e784f85267496c3",
+                "sha256_in_prefix": "709143e03cab9b8913e44dd9059af57b38a0e5da428dded00e784f85267496c3",
+                "size_in_bytes": 4098
+            },
+            {
+                "_path": "lib/libdnnl.3.14.dylib",
+                "path_type": "hardlink",
+                "sha256": "86537831fa89adacd8bfe327f119f95dd0c015f6da8639611846a1e3a6da6447",
+                "sha256_in_prefix": "86537831fa89adacd8bfe327f119f95dd0c015f6da8639611846a1e3a6da6447",
+                "size_in_bytes": 45716272
+            },
+            {
+                "_path": "lib/libdnnl.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "86537831fa89adacd8bfe327f119f95dd0c015f6da8639611846a1e3a6da6447",
+                "size_in_bytes": 18
+            },
+            {
+                "_path": "lib/libdnnl.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "86537831fa89adacd8bfe327f119f95dd0c015f6da8639611846a1e3a6da6447",
+                "size_in_bytes": 15
+            },
+            {
+                "_path": "lib/libkleidiai_ops.a",
+                "path_type": "hardlink",
+                "sha256": "5a800bd585e90d876f339520ccb0fab7eda5dabc645c2305a485d5ff6ed63183",
+                "sha256_in_prefix": "5a800bd585e90d876f339520ccb0fab7eda5dabc645c2305a485d5ff6ed63183",
+                "size_in_bytes": 7987792
+            },
+            {
+                "_path": "share/doc/dnnl/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "e9fc874fc09801b9acf3411ba72394098473704d832d713404b6c4861a086318",
+                "sha256_in_prefix": "e9fc874fc09801b9acf3411ba72394098473704d832d713404b6c4861a086318",
+                "size_in_bytes": 11607
+            },
+            {
+                "_path": "share/doc/dnnl/README",
+                "path_type": "hardlink",
+                "sha256": "5f225290fa4775a28301b05b8f0d288d4d2d0df8a9ddf2d081cdb1206fb891c7",
+                "sha256_in_prefix": "5f225290fa4775a28301b05b8f0d288d4d2d0df8a9ddf2d081cdb1206fb891c7",
+                "size_in_bytes": 5694
+            },
+            {
+                "_path": "share/doc/dnnl/THIRD-PARTY-PROGRAMS",
+                "path_type": "hardlink",
+                "sha256": "2387e4bd60d03deaaa739630759ec4fea0427a2c6771698bb99b490b9e1792c9",
+                "sha256_in_prefix": "2387e4bd60d03deaaa739630759ec4fea0427a2c6771698bb99b490b9e1792c9",
+                "size_in_bytes": 53414
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "e7f9b4a76576b44619c91afb7f4f32004e7a805d3e0691e4f28cf478d8e62270",
+    "size": 6957283,
+    "subdir": "osx-arm64",
+    "timestamp": 1794261198,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/onednn-3.14.2-omp_hf8bcd58_1.conda",
+    "version": "3.14.2"
+}

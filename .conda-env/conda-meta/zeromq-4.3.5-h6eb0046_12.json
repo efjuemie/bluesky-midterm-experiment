@@ -1,0 +1,118 @@
+{
+    "arch": "arm64",
+    "build": "h6eb0046_12",
+    "build_number": 12,
+    "build_string": "h6eb0046_12",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libcxx >=21",
+        "__osx >=11.0",
+        "libsodium >=1.0.22,<1.0.23.0a0",
+        "krb5 >=1.22.2,<1.23.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/zeromq-4.3.5-h6eb0046_12",
+    "files": [
+        "bin/curve_keygen",
+        "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+        "etc/conda/test-files/zeromq/0/tests/test_has.c",
+        "include/zmq.h",
+        "include/zmq_utils.h",
+        "lib/cmake/ZeroMQ/ZeroMQConfig.cmake",
+        "lib/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+        "lib/libzmq.5.dylib",
+        "lib/libzmq.dylib",
+        "lib/pkgconfig/libzmq.pc"
+    ],
+    "fn": "zeromq-4.3.5-h6eb0046_12.conda",
+    "license": "MPL-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/zeromq-4.3.5-h6eb0046_12",
+        "type": 1
+    },
+    "md5": "89102eac6e230f7636c40a1411223484",
+    "name": "zeromq",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/zeromq-4.3.5-h6eb0046_12.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/curve_keygen",
+                "path_type": "hardlink",
+                "sha256": "b0da4e88effbb8758b59121996e48ff903d7af4e2e5e4e24d77a304b8746276c",
+                "sha256_in_prefix": "b0da4e88effbb8758b59121996e48ff903d7af4e2e5e4e24d77a304b8746276c",
+                "size_in_bytes": 68336
+            },
+            {
+                "_path": "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+                "path_type": "hardlink",
+                "sha256": "d8497522b5c89d94b7c326b15c4c57eeac8b12136eb4d0c53c959bfa17342e8d",
+                "sha256_in_prefix": "d8497522b5c89d94b7c326b15c4c57eeac8b12136eb4d0c53c959bfa17342e8d",
+                "size_in_bytes": 764
+            },
+            {
+                "_path": "etc/conda/test-files/zeromq/0/tests/test_has.c",
+                "path_type": "hardlink",
+                "sha256": "525fc4e17c207bbc8beea84e6a98a9441216513a296d7bcf6618e9f1dd64c2ff",
+                "sha256_in_prefix": "525fc4e17c207bbc8beea84e6a98a9441216513a296d7bcf6618e9f1dd64c2ff",
+                "size_in_bytes": 457
+            },
+            {
+                "_path": "include/zmq.h",
+                "path_type": "hardlink",
+                "sha256": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a",
+                "sha256_in_prefix": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a",
+                "size_in_bytes": 29850
+            },
+            {
+                "_path": "include/zmq_utils.h",
+                "path_type": "hardlink",
+                "sha256": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713",
+                "sha256_in_prefix": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713",
+                "size_in_bytes": 1021
+            },
+            {
+                "_path": "lib/cmake/ZeroMQ/ZeroMQConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "14aad0a05f932c260ffbe47991de1f404eefa57cbf73754682e9cd3c25a66b63",
+                "sha256_in_prefix": "466a57b90f4b0cfae6ba015b8320d18650a0b3fb9dcf89e9f001625c878fcfd5",
+                "size_in_bytes": 1094
+            },
+            {
+                "_path": "lib/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "2a1246dfd3a98f6e4e0250bd41f9e960035d37974279cc7a57e9d69bf2a76252",
+                "sha256_in_prefix": "2a1246dfd3a98f6e4e0250bd41f9e960035d37974279cc7a57e9d69bf2a76252",
+                "size_in_bytes": 367
+            },
+            {
+                "_path": "lib/libzmq.5.dylib",
+                "path_type": "hardlink",
+                "sha256": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82",
+                "sha256_in_prefix": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82",
+                "size_in_bytes": 661984
+            },
+            {
+                "_path": "lib/libzmq.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82",
+                "size_in_bytes": 14
+            },
+            {
+                "_path": "lib/pkgconfig/libzmq.pc",
+                "path_type": "hardlink",
+                "sha256": "c87023ac5a14523c62eeefd5fb2c045c05aa2aabf6897411e3bd9213f8bf12da",
+                "sha256_in_prefix": "b1b3e72edcb0cff5f3c421d5e7a7a6af49ff493cf65f965a6891840d35df75fc",
+                "size_in_bytes": 522
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "4fe0cd73a686cc4466ca005166a5aa351dc665aa26166b68752d90930f214382",
+    "size": 244219,
+    "subdir": "osx-arm64",
+    "timestamp": 1789076600,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/zeromq-4.3.5-h6eb0046_12.conda",
+    "version": "4.3.5"
+}

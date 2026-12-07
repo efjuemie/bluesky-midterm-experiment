@@ -1,0 +1,380 @@
+{
+    "arch": "arm64",
+    "build": "hf699903_2",
+    "build_number": 2,
+    "build_string": "hf699903_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "fontconfig >=2.18.3,<3.0a0",
+        "fonts-conda-ecosystem",
+        "icu >=79.1,<80.0a0",
+        "libcxx >=21",
+        "libexpat >=2.9.0,<3.0a0",
+        "libfreetype >=2.14.3",
+        "libfreetype6 >=2.14.3",
+        "libglib >=2.90.0,<3.0a0",
+        "libpng >=1.6.59,<1.7.0a0",
+        "libzlib >=1.3.2,<2.0a0",
+        "pixman >=0.46.4,<1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/cairo-1.18.6-hf699903_2",
+    "files": [
+        "bin/cairo-trace",
+        "include/cairo/cairo-deprecated.h",
+        "include/cairo/cairo-features.h",
+        "include/cairo/cairo-ft.h",
+        "include/cairo/cairo-gobject.h",
+        "include/cairo/cairo-pdf.h",
+        "include/cairo/cairo-ps.h",
+        "include/cairo/cairo-quartz-image.h",
+        "include/cairo/cairo-quartz.h",
+        "include/cairo/cairo-script-interpreter.h",
+        "include/cairo/cairo-script.h",
+        "include/cairo/cairo-svg.h",
+        "include/cairo/cairo-tee.h",
+        "include/cairo/cairo-version.h",
+        "include/cairo/cairo.h",
+        "lib/cairo/libcairo-fdr.a",
+        "lib/cairo/libcairo-fdr.dylib",
+        "lib/cairo/libcairo-trace.a",
+        "lib/cairo/libcairo-trace.dylib",
+        "lib/libcairo-gobject.2.dylib",
+        "lib/libcairo-gobject.a",
+        "lib/libcairo-gobject.dylib",
+        "lib/libcairo-script-interpreter.2.dylib",
+        "lib/libcairo-script-interpreter.a",
+        "lib/libcairo-script-interpreter.dylib",
+        "lib/libcairo.2.dylib",
+        "lib/libcairo.a",
+        "lib/libcairo.dylib",
+        "lib/pkgconfig/cairo-fc.pc",
+        "lib/pkgconfig/cairo-ft.pc",
+        "lib/pkgconfig/cairo-gobject.pc",
+        "lib/pkgconfig/cairo-pdf.pc",
+        "lib/pkgconfig/cairo-png.pc",
+        "lib/pkgconfig/cairo-ps.pc",
+        "lib/pkgconfig/cairo-quartz-font.pc",
+        "lib/pkgconfig/cairo-quartz-image.pc",
+        "lib/pkgconfig/cairo-quartz.pc",
+        "lib/pkgconfig/cairo-script-interpreter.pc",
+        "lib/pkgconfig/cairo-script.pc",
+        "lib/pkgconfig/cairo-svg.pc",
+        "lib/pkgconfig/cairo-tee.pc",
+        "lib/pkgconfig/cairo.pc"
+    ],
+    "fn": "cairo-1.18.6-hf699903_2.conda",
+    "license": "LGPL-2.1-only OR MPL-1.1",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/cairo-1.18.6-hf699903_2",
+        "type": 1
+    },
+    "md5": "b15575949a9df3f2e66da5129b4ac0bd",
+    "name": "cairo",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/cairo-1.18.6-hf699903_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/cairo-trace",
+                "path_type": "hardlink",
+                "sha256": "ba6541b5873adf5714a191ee0e040a4ef848603f6e25d11307eddf70c0e008fb",
+                "sha256_in_prefix": "6ddb7d502debd7042cc31e146ad0874e8458bd9d8771397e0f8c9650a457b16e",
+                "size_in_bytes": 4470
+            },
+            {
+                "_path": "include/cairo/cairo-deprecated.h",
+                "path_type": "hardlink",
+                "sha256": "873654913917ec9623c0d6f4a940f8ea638c0954cd2c01471df570046bea2bbf",
+                "sha256_in_prefix": "873654913917ec9623c0d6f4a940f8ea638c0954cd2c01471df570046bea2bbf",
+                "size_in_bytes": 8698
+            },
+            {
+                "_path": "include/cairo/cairo-features.h",
+                "path_type": "hardlink",
+                "sha256": "f6e52ee109656a03f7a6d21356b9a47116c8eb8662f420387829721f5b0497d4",
+                "sha256_in_prefix": "f6e52ee109656a03f7a6d21356b9a47116c8eb8662f420387829721f5b0497d4",
+                "size_in_bytes": 722
+            },
+            {
+                "_path": "include/cairo/cairo-ft.h",
+                "path_type": "hardlink",
+                "sha256": "12052b31eb03c101bbc05681d9a360b6f314ecb435281edddada02b7a209f48a",
+                "sha256_in_prefix": "12052b31eb03c101bbc05681d9a360b6f314ecb435281edddada02b7a209f48a",
+                "size_in_bytes": 3721
+            },
+            {
+                "_path": "include/cairo/cairo-gobject.h",
+                "path_type": "hardlink",
+                "sha256": "b991fec459ac2ffee2b731a8d740649d89cce3806db837ac7eed5ba7292ac4c9",
+                "sha256_in_prefix": "b991fec459ac2ffee2b731a8d740649d89cce3806db837ac7eed5ba7292ac4c9",
+                "size_in_bytes": 6718
+            },
+            {
+                "_path": "include/cairo/cairo-pdf.h",
+                "path_type": "hardlink",
+                "sha256": "3c1beeb914e1742428d6991b1c629965d7583ee218e131159df5e203c050c0bc",
+                "sha256_in_prefix": "3c1beeb914e1742428d6991b1c629965d7583ee218e131159df5e203c050c0bc",
+                "size_in_bytes": 6059
+            },
+            {
+                "_path": "include/cairo/cairo-ps.h",
+                "path_type": "hardlink",
+                "sha256": "2ca71c761c807eb16fb97099ef0f8c6b877c61f49e3f568075eb762837b2f610",
+                "sha256_in_prefix": "2ca71c761c807eb16fb97099ef0f8c6b877c61f49e3f568075eb762837b2f610",
+                "size_in_bytes": 3632
+            },
+            {
+                "_path": "include/cairo/cairo-quartz-image.h",
+                "path_type": "hardlink",
+                "sha256": "b0f0d60feaf2c858c5ce4c9c2e54f3e2ad3120f748c07a0f5576ea341413a4ea",
+                "sha256_in_prefix": "b0f0d60feaf2c858c5ce4c9c2e54f3e2ad3120f748c07a0f5576ea341413a4ea",
+                "size_in_bytes": 2091
+            },
+            {
+                "_path": "include/cairo/cairo-quartz.h",
+                "path_type": "hardlink",
+                "sha256": "d84b3c0044f197a94b459a36b4e2bef3c2d99fdc40b5cd54bdcbd25cb166f8db",
+                "sha256_in_prefix": "d84b3c0044f197a94b459a36b4e2bef3c2d99fdc40b5cd54bdcbd25cb166f8db",
+                "size_in_bytes": 2649
+            },
+            {
+                "_path": "include/cairo/cairo-script-interpreter.h",
+                "path_type": "hardlink",
+                "sha256": "611668b45019a603304188280cb52a3ba1c8deb8c9802bc400c2da49ce3a5d06",
+                "sha256_in_prefix": "611668b45019a603304188280cb52a3ba1c8deb8c9802bc400c2da49ce3a5d06",
+                "size_in_bytes": 4059
+            },
+            {
+                "_path": "include/cairo/cairo-script.h",
+                "path_type": "hardlink",
+                "sha256": "03d8abe5e374e9b8b51598f1e1db29cc1f42cc5a52722338acaffe0218d9b6f2",
+                "sha256_in_prefix": "03d8abe5e374e9b8b51598f1e1db29cc1f42cc5a52722338acaffe0218d9b6f2",
+                "size_in_bytes": 3072
+            },
+            {
+                "_path": "include/cairo/cairo-svg.h",
+                "path_type": "hardlink",
+                "sha256": "0557cca0fd5ccb4712bc344e83d32eb59381d56206ba0622806bb708ea64e5e6",
+                "sha256_in_prefix": "0557cca0fd5ccb4712bc344e83d32eb59381d56206ba0622806bb708ea64e5e6",
+                "size_in_bytes": 4547
+            },
+            {
+                "_path": "include/cairo/cairo-tee.h",
+                "path_type": "hardlink",
+                "sha256": "137b1dd27971f2bd67dfbcd8e27d403e0fe4760d1296c044b075c8848d91bcfc",
+                "sha256_in_prefix": "137b1dd27971f2bd67dfbcd8e27d403e0fe4760d1296c044b075c8848d91bcfc",
+                "size_in_bytes": 2201
+            },
+            {
+                "_path": "include/cairo/cairo-version.h",
+                "path_type": "hardlink",
+                "sha256": "d4401074043e74de0e5f5eab572592ae3745b88ed38a1c8753a26425866a2d39",
+                "sha256_in_prefix": "d4401074043e74de0e5f5eab572592ae3745b88ed38a1c8753a26425866a2d39",
+                "size_in_bytes": 148
+            },
+            {
+                "_path": "include/cairo/cairo.h",
+                "path_type": "hardlink",
+                "sha256": "222b9974837a2074a6e8919dd41e8a1ea56ff985f06fc3d341aa92658c43b859",
+                "sha256_in_prefix": "222b9974837a2074a6e8919dd41e8a1ea56ff985f06fc3d341aa92658c43b859",
+                "size_in_bytes": 118306
+            },
+            {
+                "_path": "lib/cairo/libcairo-fdr.a",
+                "path_type": "hardlink",
+                "sha256": "72f03a42442e6728e753774c6f59af90a0c358ff764ce7a220eba03ea5302d13",
+                "sha256_in_prefix": "72f03a42442e6728e753774c6f59af90a0c358ff764ce7a220eba03ea5302d13",
+                "size_in_bytes": 21072
+            },
+            {
+                "_path": "lib/cairo/libcairo-fdr.dylib",
+                "path_type": "hardlink",
+                "sha256": "3eb30669272aa83ce600fa844d39b219951470fdd78998f0fd6a2a77821103b7",
+                "sha256_in_prefix": "3eb30669272aa83ce600fa844d39b219951470fdd78998f0fd6a2a77821103b7",
+                "size_in_bytes": 54544
+            },
+            {
+                "_path": "lib/cairo/libcairo-trace.a",
+                "path_type": "hardlink",
+                "sha256": "ec11494d65574f3809338c5ee2b614071c68f8f130d413da8dc9c2b592dce185",
+                "sha256_in_prefix": "ec11494d65574f3809338c5ee2b614071c68f8f130d413da8dc9c2b592dce185",
+                "size_in_bytes": 213576
+            },
+            {
+                "_path": "lib/cairo/libcairo-trace.dylib",
+                "path_type": "hardlink",
+                "sha256": "a25903af236d86952433892f452a5f4dbb139996c02ddc147e6ae1c1c5a22f94",
+                "sha256_in_prefix": "a25903af236d86952433892f452a5f4dbb139996c02ddc147e6ae1c1c5a22f94",
+                "size_in_bytes": 173264
+            },
+            {
+                "_path": "lib/libcairo-gobject.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "81efe471b689680c9d30895007944c63ab2be7df1bba8a4b107774748628b386",
+                "sha256_in_prefix": "81efe471b689680c9d30895007944c63ab2be7df1bba8a4b107774748628b386",
+                "size_in_bytes": 75872
+            },
+            {
+                "_path": "lib/libcairo-gobject.a",
+                "path_type": "hardlink",
+                "sha256": "b3f537a7601163f8edd42cea687f1698b57707d09014396a591b7c675c563567",
+                "sha256_in_prefix": "b3f537a7601163f8edd42cea687f1698b57707d09014396a591b7c675c563567",
+                "size_in_bytes": 43832
+            },
+            {
+                "_path": "lib/libcairo-gobject.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "81efe471b689680c9d30895007944c63ab2be7df1bba8a4b107774748628b386",
+                "size_in_bytes": 75872
+            },
+            {
+                "_path": "lib/libcairo-script-interpreter.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "095760c43d23bb9fa63356f83ab92e40101918527c548dfefbab3263d970e21f",
+                "sha256_in_prefix": "095760c43d23bb9fa63356f83ab92e40101918527c548dfefbab3263d970e21f",
+                "size_in_bytes": 176640
+            },
+            {
+                "_path": "lib/libcairo-script-interpreter.a",
+                "path_type": "hardlink",
+                "sha256": "4fc77d10ba854d5db9cda73555ff337a4878428d37592ed6132cf9d8409f6337",
+                "sha256_in_prefix": "4fc77d10ba854d5db9cda73555ff337a4878428d37592ed6132cf9d8409f6337",
+                "size_in_bytes": 178648
+            },
+            {
+                "_path": "lib/libcairo-script-interpreter.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "095760c43d23bb9fa63356f83ab92e40101918527c548dfefbab3263d970e21f",
+                "size_in_bytes": 176640
+            },
+            {
+                "_path": "lib/libcairo.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "3f49e0785e8f116ec41221213a245c6eb3658a007d73b9badcd2618ae66359e9",
+                "sha256_in_prefix": "3f49e0785e8f116ec41221213a245c6eb3658a007d73b9badcd2618ae66359e9",
+                "size_in_bytes": 1035360
+            },
+            {
+                "_path": "lib/libcairo.a",
+                "path_type": "hardlink",
+                "sha256": "f54dacadfc9dbceacc899b6fca1d9cc2835685532ca383bce2cb37df064e45cd",
+                "sha256_in_prefix": "f54dacadfc9dbceacc899b6fca1d9cc2835685532ca383bce2cb37df064e45cd",
+                "size_in_bytes": 1613520
+            },
+            {
+                "_path": "lib/libcairo.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "3f49e0785e8f116ec41221213a245c6eb3658a007d73b9badcd2618ae66359e9",
+                "size_in_bytes": 1035360
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-fc.pc",
+                "path_type": "hardlink",
+                "sha256": "576371f3944ec6420a00a04d5dd9b19fb58bc6e15d4aeb11adf15bcf8dfda566",
+                "sha256_in_prefix": "85e6d844fda4dfc4c3b9e924be0c38ca48843f53425b087c4fad219b60bcc128",
+                "size_in_bytes": 451
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-ft.pc",
+                "path_type": "hardlink",
+                "sha256": "de4183b30bf5b4f21e41a1904a4a3da7635843bdc736ffa3877e32a3deab0c9b",
+                "sha256_in_prefix": "e80d471dd73d4222f41d41b662d5c7dced737b96357b8bc5052702417c069fc1",
+                "size_in_bytes": 449
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-gobject.pc",
+                "path_type": "hardlink",
+                "sha256": "41611fddec8678cb8a8a3a6bfef402df8a176754ee91733c4a52679dd24ad98d",
+                "sha256_in_prefix": "094ee4433891d825f72373154cb8fe4adc4b2544f58a0dcd8f95e96b3f3d2511",
+                "size_in_bytes": 704
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-pdf.pc",
+                "path_type": "hardlink",
+                "sha256": "54b1404063daa1fe6e8f49bf8a54f4696bed4c9af1eb4451b04ab8b228d70434",
+                "sha256_in_prefix": "dd6d761c9dddfb5087fc97f0a53c54bd5ff3aea886797bd706fd24797643ff91",
+                "size_in_bytes": 431
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-png.pc",
+                "path_type": "hardlink",
+                "sha256": "27eeb6d73caf62215503f53e85ae7291876752ed8c629ec86454d61bdeba8381",
+                "sha256_in_prefix": "c26f760f02a4be8215c8b890d3d0b2585c007dc13bfe309cc05cdad7e916a6bd",
+                "size_in_bytes": 437
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-ps.pc",
+                "path_type": "hardlink",
+                "sha256": "81a75daf80263c1a889b949f5ec89620981dc72e6fcb6f82c47c7c8dc4324cfc",
+                "sha256_in_prefix": "1da7403ae9a92c0a3b28e292b4e849760ca75505ea1c0bf2b919e2493a2de7c0",
+                "size_in_bytes": 437
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-quartz-font.pc",
+                "path_type": "hardlink",
+                "sha256": "63bcfb098be6a31e68cdc7f90d12653be3a52699db373eec6b5ebe94e086e613",
+                "sha256_in_prefix": "d8ddf2c0c97fa659ddc581a848faa1aba374e2b92c26281f1852403946e331f1",
+                "size_in_bytes": 517
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-quartz-image.pc",
+                "path_type": "hardlink",
+                "sha256": "82d88fb211e2871f930d6759469de672b4497853dc637c9735597d279c38183a",
+                "sha256_in_prefix": "c8ebfbd26f430463b5528a637ba2120d6c088a99865182f724828fb0b9aaa854",
+                "size_in_bytes": 527
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-quartz.pc",
+                "path_type": "hardlink",
+                "sha256": "266255731af6505b2d100af79bc3b47125bb73265fcba4cd387286f4820e33b4",
+                "sha256_in_prefix": "76b7886bac50d4fba26a6e4d0d93ba2e175c8cd51943c1f609a9def2adc0690e",
+                "size_in_bytes": 515
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-script-interpreter.pc",
+                "path_type": "hardlink",
+                "sha256": "0632505e3e2b9aaec5e42e55b42a964022a1cc209865244173f60b3ee2652f20",
+                "sha256_in_prefix": "0a3c61b2f8d51a78b78155144666a5f478ca42ad8b9f3c2cd9b8e29a7bc67795",
+                "size_in_bytes": 703
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-script.pc",
+                "path_type": "hardlink",
+                "sha256": "34aaf7c7705fb70878b1ae89207abb07bd0520e06ee5a32ebf9db542025ca20a",
+                "sha256_in_prefix": "831d1390a230716b202625f7d1fc90b931784dc3c348df4e291a5d40394a1092",
+                "size_in_bytes": 437
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-svg.pc",
+                "path_type": "hardlink",
+                "sha256": "3c6fe63165af87ef8edd01c45442a226bae8b3f40cc439ee46a710b326539d0d",
+                "sha256_in_prefix": "a2114792bdd7158fbebe37745dfb9459b3090093cc2488eeb3643fc4615b5f7e",
+                "size_in_bytes": 443
+            },
+            {
+                "_path": "lib/pkgconfig/cairo-tee.pc",
+                "path_type": "hardlink",
+                "sha256": "41ca25c1301c60164874e377149fb9205e2f621d10bcbfa06546b0c1ce4113c7",
+                "sha256_in_prefix": "5b78c56856bc3be11a88c8fcaa63adcee6f6bacd3fd0bbd42286688e21c51277",
+                "size_in_bytes": 425
+            },
+            {
+                "_path": "lib/pkgconfig/cairo.pc",
+                "path_type": "hardlink",
+                "sha256": "1a39b8b8609d3125a29080c160d18bde73ea65fcf3c8bb2897e2363188a2c492",
+                "sha256_in_prefix": "87269a4ffbf2ce9899c9bd79f70d6d70ed994fd8597dcb86ae9a8d55a015cf5a",
+                "size_in_bytes": 634
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "190cc142c4fb9b5c05def1b75a460ff0346c44121467423f382ebe517da619f8",
+    "size": 841530,
+    "subdir": "osx-arm64",
+    "timestamp": 1793387373,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/cairo-1.18.6-hf699903_2.conda",
+    "version": "1.18.6"
+}

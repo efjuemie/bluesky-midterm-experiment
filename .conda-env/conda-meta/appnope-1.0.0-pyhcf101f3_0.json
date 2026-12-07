@@ -1,0 +1,130 @@
+{
+    "build": "pyhcf101f3_0",
+    "build_number": 0,
+    "build_string": "pyhcf101f3_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.10",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/appnope-1.0.0-pyhcf101f3_0",
+    "files": [
+        "lib/python3.11/site-packages/appnope/__init__.py",
+        "lib/python3.11/site-packages/appnope/_dummy.py",
+        "lib/python3.11/site-packages/appnope/_nope.py",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/appnope-1.0.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/appnope/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/appnope/__pycache__/_dummy.cpython-311.pyc",
+        "lib/python3.11/site-packages/appnope/__pycache__/_nope.cpython-311.pyc"
+    ],
+    "fn": "appnope-1.0.0-pyhcf101f3_0.conda",
+    "license": "BSD-2-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/appnope-1.0.0-pyhcf101f3_0",
+        "type": 1
+    },
+    "md5": "56d53a5e9740367f5f8cf83f995263c2",
+    "name": "appnope",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/appnope-1.0.0-pyhcf101f3_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/appnope/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "4401811309dad66f0ed92bbc12de914bd7830b41664e4ccf570d39371bf3f0e9",
+                "sha256_in_prefix": "4401811309dad66f0ed92bbc12de914bd7830b41664e4ccf570d39371bf3f0e9",
+                "size_in_bytes": 291
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope/_dummy.py",
+                "path_type": "hardlink",
+                "sha256": "be009677c1b7c3b69b97b58229a827de6705cf75f94e9c55537e4c9a6305c98d",
+                "sha256_in_prefix": "be009677c1b7c3b69b97b58229a827de6705cf75f94e9c55537e4c9a6305c98d",
+                "size_in_bytes": 564
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope/_nope.py",
+                "path_type": "hardlink",
+                "sha256": "9dbdb201b36a84cba0b5de679556ea52c409050288e697156234ffd02fbb327e",
+                "sha256_in_prefix": "9dbdb201b36a84cba0b5de679556ea52c409050288e697156234ffd02fbb327e",
+                "size_in_bytes": 3950
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "f085f8c5c4c4caafad42ade9ba040675991572d7bd5196c5df9ae450f436328e",
+                "sha256_in_prefix": "f085f8c5c4c4caafad42ade9ba040675991572d7bd5196c5df9ae450f436328e",
+                "size_in_bytes": 982
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "4165d12242d59495ab404bb567bb159d04c5c3c3b58da1f3d82af7e7ac2b2107",
+                "sha256_in_prefix": "4165d12242d59495ab404bb567bb159d04c5c3c3b58da1f3d82af7e7ac2b2107",
+                "size_in_bytes": 941
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "ccec20e2307acd7da453dd7437e70c6b08e2bc3ead3bc3445af135da37b56d59",
+                "sha256_in_prefix": "ccec20e2307acd7da453dd7437e70c6b08e2bc3ead3bc3445af135da37b56d59",
+                "size_in_bytes": 87
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "a35abf8a6d06b54767a8d46d7f1d8dd2dc9808e172abd790631a17181dd11420",
+                "sha256_in_prefix": "a35abf8a6d06b54767a8d46d7f1d8dd2dc9808e172abd790631a17181dd11420",
+                "size_in_bytes": 118
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope-1.0.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "0d32193e358c88e30be8ec37069cd41867d5f7db3273776fc7bd5c19517332c4",
+                "sha256_in_prefix": "0d32193e358c88e30be8ec37069cd41867d5f7db3273776fc7bd5c19517332c4",
+                "size_in_bytes": 1131
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope/__pycache__/_dummy.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/appnope/__pycache__/_nope.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "52bc705ba773214cb2f8f884ee0128d007fa7dfdcf19218c910465381b91cd6e",
+    "size": 12232,
+    "subdir": "noarch",
+    "timestamp": 1787337124,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/appnope-1.0.0-pyhcf101f3_0.conda",
+    "version": "1.0.0"
+}

@@ -1,0 +1,599 @@
+{
+    "arch": "arm64",
+    "build": "hd13ea3c_2",
+    "build_number": 2,
+    "build_string": "hd13ea3c_2",
+    "channel": "conda-forge",
+    "constrains": [
+        "cpp-opentelemetry-sdk 1.30.0*"
+    ],
+    "depends": [
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libcurl >=8.23.0,<9.0a0",
+        "libgrpc >=1.85.4,<1.86.0a0",
+        "libopentelemetry-cpp-headers 1.30.0 hce30654_2",
+        "libprotobuf >=7.35.1,<7.35.2.0a0",
+        "libzlib >=1.3.2,<2.0a0",
+        "nlohmann_json",
+        "prometheus-cpp >=1.3.0,<1.4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libopentelemetry-cpp-1.30.0-hd13ea3c_2",
+    "files": [
+        "lib/cmake/opentelemetry-cpp/component-definitions.cmake",
+        "lib/cmake/opentelemetry-cpp/find-package-support-functions.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-api-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-config-version.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-config.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_in_memory-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_in_memory-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_ostream-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_ostream-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_common-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_common-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_grpc-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_grpc-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_http-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_http-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_prometheus-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_prometheus-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_zipkin-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_zipkin-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_common-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http_curl-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http_curl-target.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-sdk-target-release.cmake",
+        "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-sdk-target.cmake",
+        "lib/cmake/opentelemetry-cpp/thirdparty-dependency-definitions.cmake",
+        "lib/libopentelemetry_common.dylib",
+        "lib/libopentelemetry_configuration_core.dylib",
+        "lib/libopentelemetry_configuration_logs_builders.dylib",
+        "lib/libopentelemetry_configuration_metrics_builders.dylib",
+        "lib/libopentelemetry_configuration_registry_factory.dylib",
+        "lib/libopentelemetry_configuration_trace_builders.dylib",
+        "lib/libopentelemetry_exporter_in_memory.dylib",
+        "lib/libopentelemetry_exporter_in_memory_metric.dylib",
+        "lib/libopentelemetry_exporter_ostream_logs.dylib",
+        "lib/libopentelemetry_exporter_ostream_logs_builder.dylib",
+        "lib/libopentelemetry_exporter_ostream_metrics.dylib",
+        "lib/libopentelemetry_exporter_ostream_metrics_builder.dylib",
+        "lib/libopentelemetry_exporter_ostream_span.dylib",
+        "lib/libopentelemetry_exporter_ostream_span_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_builder_utils.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_client.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_log.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_log_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_metric_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_grpc_metrics.dylib",
+        "lib/libopentelemetry_exporter_otlp_http.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_client.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_log.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_log_builder.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_metric.dylib",
+        "lib/libopentelemetry_exporter_otlp_http_metric_builder.dylib",
+        "lib/libopentelemetry_exporter_prometheus.dylib",
+        "lib/libopentelemetry_exporter_prometheus_builder.dylib",
+        "lib/libopentelemetry_exporter_zipkin_trace.dylib",
+        "lib/libopentelemetry_http_client_curl.dylib",
+        "lib/libopentelemetry_instrumentation_scope.dylib",
+        "lib/libopentelemetry_logs.dylib",
+        "lib/libopentelemetry_metrics.dylib",
+        "lib/libopentelemetry_otlp_common.dylib",
+        "lib/libopentelemetry_otlp_recordable.dylib",
+        "lib/libopentelemetry_proto.dylib",
+        "lib/libopentelemetry_proto_grpc.dylib",
+        "lib/libopentelemetry_resources.dylib",
+        "lib/libopentelemetry_trace.dylib",
+        "lib/libopentelemetry_version.dylib"
+    ],
+    "fn": "libopentelemetry-cpp-1.30.0-hd13ea3c_2.conda",
+    "license": "Apache-2.0",
+    "license_family": "APACHE",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libopentelemetry-cpp-1.30.0-hd13ea3c_2",
+        "type": 1
+    },
+    "md5": "5866b7db3dc4001dbc8851bc964c9758",
+    "name": "libopentelemetry-cpp",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libopentelemetry-cpp-1.30.0-hd13ea3c_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/component-definitions.cmake",
+                "path_type": "hardlink",
+                "sha256": "02241cfe9e6be5fbffc548e457a099ef270bbc4324556665dc9216b4687954c7",
+                "sha256_in_prefix": "02241cfe9e6be5fbffc548e457a099ef270bbc4324556665dc9216b4687954c7",
+                "size_in_bytes": 7779
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/find-package-support-functions.cmake",
+                "path_type": "hardlink",
+                "sha256": "8796e7b75965d112fa02129adcf5eed28c7efe3d11645ba031b6c9c8a6034736",
+                "sha256_in_prefix": "8796e7b75965d112fa02129adcf5eed28c7efe3d11645ba031b6c9c8a6034736",
+                "size_in_bytes": 8670
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-api-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "ed88a0084f31d5255b2c5b71bea79a6288f55fa5a176cb13af37dba4d630aeac",
+                "sha256_in_prefix": "ed88a0084f31d5255b2c5b71bea79a6288f55fa5a176cb13af37dba4d630aeac",
+                "size_in_bytes": 4285
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "b4fcf1413a5ee93dcb8ce63f909ab57fed0a6a38fc9c04ad09bad66c29dc4e44",
+                "sha256_in_prefix": "b4fcf1413a5ee93dcb8ce63f909ab57fed0a6a38fc9c04ad09bad66c29dc4e44",
+                "size_in_bytes": 3280
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "01196d0bbb3d3b418026a4eb456584a7ad7477e8356b9cd4c608a201c23f955d",
+                "sha256_in_prefix": "01196d0bbb3d3b418026a4eb456584a7ad7477e8356b9cd4c608a201c23f955d",
+                "size_in_bytes": 12812
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_in_memory-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "6c8cf0540c3ce5b553fe56ff6022428909bddc989386e757a38a4130f9eb2ffa",
+                "sha256_in_prefix": "6c8cf0540c3ce5b553fe56ff6022428909bddc989386e757a38a4130f9eb2ffa",
+                "size_in_bytes": 1793
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_in_memory-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "d124defc0c6dbe21083eb696b5e9887ab8dfcd09a44a185ce9e89f453b7817e4",
+                "sha256_in_prefix": "d124defc0c6dbe21083eb696b5e9887ab8dfcd09a44a185ce9e89f453b7817e4",
+                "size_in_bytes": 5528
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_ostream-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "a864c3f15b7cfcf467bb7dd91e2c184464c7c8b41bc47266b8c0dbeec88fe6bd",
+                "sha256_in_prefix": "a864c3f15b7cfcf467bb7dd91e2c184464c7c8b41bc47266b8c0dbeec88fe6bd",
+                "size_in_bytes": 5094
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_ostream-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "8e9fe285292811798e9596836e450fa4732f9120dcae92bd151d07227c753bfa",
+                "sha256_in_prefix": "8e9fe285292811798e9596836e450fa4732f9120dcae92bd151d07227c753bfa",
+                "size_in_bytes": 7386
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_common-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "71780143a013d55e2b70495976c671ae4133bef15b8d23ca829fc4117cacf246",
+                "sha256_in_prefix": "71780143a013d55e2b70495976c671ae4133bef15b8d23ca829fc4117cacf246",
+                "size_in_bytes": 2961
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_common-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "f8a5b8740e1a3ccc0c2a96b056da75531c5bad3318ba8d603244d6e742ac2b4c",
+                "sha256_in_prefix": "f8a5b8740e1a3ccc0c2a96b056da75531c5bad3318ba8d603244d6e742ac2b4c",
+                "size_in_bytes": 6433
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_grpc-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "40dac5028645744ad919bd0960877105611e026bd8b8b91a5e27f4485b9c7cbf",
+                "sha256_in_prefix": "40dac5028645744ad919bd0960877105611e026bd8b8b91a5e27f4485b9c7cbf",
+                "size_in_bytes": 6742
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_grpc-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "fffecedacf19368ce3ef1581fecaf6568013b820524909c8c93d75d293f90196",
+                "sha256_in_prefix": "fffecedacf19368ce3ef1581fecaf6568013b820524909c8c93d75d293f90196",
+                "size_in_bytes": 8166
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_http-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "e20481467252337ae9552dfbdc68adf27ebd97ce056b7d6cf76bcfa9f23847e9",
+                "sha256_in_prefix": "e20481467252337ae9552dfbdc68adf27ebd97ce056b7d6cf76bcfa9f23847e9",
+                "size_in_bytes": 5952
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_otlp_http-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "81b503cb892e6f338a3622fb010e53e00f10f9d009c7f30ed168bc6e6aa75a89",
+                "sha256_in_prefix": "81b503cb892e6f338a3622fb010e53e00f10f9d009c7f30ed168bc6e6aa75a89",
+                "size_in_bytes": 7884
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_prometheus-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "420d4d2694985537825e2b33aafcd18fd9c642c9f7d1816280c4ab09fb734f7a",
+                "sha256_in_prefix": "420d4d2694985537825e2b33aafcd18fd9c642c9f7d1816280c4ab09fb734f7a",
+                "size_in_bytes": 1944
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_prometheus-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "f590dd8bd93f3dc105bb788e8682496104eac9488a77586ad2323f79f0b599a6",
+                "sha256_in_prefix": "f590dd8bd93f3dc105bb788e8682496104eac9488a77586ad2323f79f0b599a6",
+                "size_in_bytes": 5595
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_zipkin-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "8b3c392f70f5fedb55511fe50f5277e88cbbc9e351f5634946179dc1a735989e",
+                "sha256_in_prefix": "8b3c392f70f5fedb55511fe50f5277e88cbbc9e351f5634946179dc1a735989e",
+                "size_in_bytes": 1069
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-exporters_zipkin-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "2590a33918b5eed5e75653e67be9e705d1cecd0979d7933b9bfb5e15bca67630",
+                "sha256_in_prefix": "2590a33918b5eed5e75653e67be9e705d1cecd0979d7933b9bfb5e15bca67630",
+                "size_in_bytes": 5194
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_common-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "1e23124d539c740940c510871eac9e6cb576b62f29c346cd7b513e69e4a19c12",
+                "sha256_in_prefix": "1e23124d539c740940c510871eac9e6cb576b62f29c346cd7b513e69e4a19c12",
+                "size_in_bytes": 5018
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "c41dfbab49795a72639d76e636c335f972164496fad9495b0932d0c98b90ec34",
+                "sha256_in_prefix": "c41dfbab49795a72639d76e636c335f972164496fad9495b0932d0c98b90ec34",
+                "size_in_bytes": 5062
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http_curl-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "8b3b8de428b73747a18abc2a663e62d3520164f8899de06cab87235b24e8af05",
+                "sha256_in_prefix": "8b3b8de428b73747a18abc2a663e62d3520164f8899de06cab87235b24e8af05",
+                "size_in_bytes": 1029
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-ext_http_curl-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "ca6cb9bd670c6ae50679629bab9951a953dacfbbf6237b5899179d4183e9a98d",
+                "sha256_in_prefix": "ca6cb9bd670c6ae50679629bab9951a953dacfbbf6237b5899179d4183e9a98d",
+                "size_in_bytes": 5126
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-sdk-target-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "9b0f616b415c5bc12c01486fdb8af56734e11bd10c7c5e25a52c952d4df796cc",
+                "sha256_in_prefix": "9b0f616b415c5bc12c01486fdb8af56734e11bd10c7c5e25a52c952d4df796cc",
+                "size_in_bytes": 8190
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/opentelemetry-cpp-sdk-target.cmake",
+                "path_type": "hardlink",
+                "sha256": "512f02fe98784b132215ec14eaf9f71f284da512167bb8a36add9e0c950d9b52",
+                "sha256_in_prefix": "512f02fe98784b132215ec14eaf9f71f284da512167bb8a36add9e0c950d9b52",
+                "size_in_bytes": 9439
+            },
+            {
+                "_path": "lib/cmake/opentelemetry-cpp/thirdparty-dependency-definitions.cmake",
+                "path_type": "hardlink",
+                "sha256": "69703169a90f9016cb7eae2067a0626656a8be10292a7b9791dde4eacefaa1b1",
+                "sha256_in_prefix": "69703169a90f9016cb7eae2067a0626656a8be10292a7b9791dde4eacefaa1b1",
+                "size_in_bytes": 1759
+            },
+            {
+                "_path": "lib/libopentelemetry_common.dylib",
+                "path_type": "hardlink",
+                "sha256": "b5427cee2f5305ce2e414716d7ea0b90b13bbf6c97322d36322fde7dbc9b1cba",
+                "sha256_in_prefix": "b5427cee2f5305ce2e414716d7ea0b90b13bbf6c97322d36322fde7dbc9b1cba",
+                "size_in_bytes": 87504
+            },
+            {
+                "_path": "lib/libopentelemetry_configuration_core.dylib",
+                "path_type": "hardlink",
+                "sha256": "e8bdbf375fc3a44a47a7e33c0ba4d99ceef12192a7d4587a4acfc2babdeaf33c",
+                "sha256_in_prefix": "e8bdbf375fc3a44a47a7e33c0ba4d99ceef12192a7d4587a4acfc2babdeaf33c",
+                "size_in_bytes": 356128
+            },
+            {
+                "_path": "lib/libopentelemetry_configuration_logs_builders.dylib",
+                "path_type": "hardlink",
+                "sha256": "dab5a9662c1294a0cfdf585b7d0cc08f038c7262a883e5944c588750496318e6",
+                "sha256_in_prefix": "dab5a9662c1294a0cfdf585b7d0cc08f038c7262a883e5944c588750496318e6",
+                "size_in_bytes": 103616
+            },
+            {
+                "_path": "lib/libopentelemetry_configuration_metrics_builders.dylib",
+                "path_type": "hardlink",
+                "sha256": "add18fa06e69322fa9e02ac20e60df3d26ef45ba22001c89f439be29a317da6f",
+                "sha256_in_prefix": "add18fa06e69322fa9e02ac20e60df3d26ef45ba22001c89f439be29a317da6f",
+                "size_in_bytes": 135584
+            },
+            {
+                "_path": "lib/libopentelemetry_configuration_registry_factory.dylib",
+                "path_type": "hardlink",
+                "sha256": "b51b379d529e3299504b48e5278a716e3325d4758fef8f7fcf0128ebc7384eea",
+                "sha256_in_prefix": "b51b379d529e3299504b48e5278a716e3325d4758fef8f7fcf0128ebc7384eea",
+                "size_in_bytes": 35888
+            },
+            {
+                "_path": "lib/libopentelemetry_configuration_trace_builders.dylib",
+                "path_type": "hardlink",
+                "sha256": "94108848a8f4fa1dc0bf6c2f65487f3ba88c6382a0e8b1766660132717034116",
+                "sha256_in_prefix": "94108848a8f4fa1dc0bf6c2f65487f3ba88c6382a0e8b1766660132717034116",
+                "size_in_bytes": 188944
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_in_memory.dylib",
+                "path_type": "hardlink",
+                "sha256": "7af2101ad092aadd4a542623fb9817a7a3db424913723eb2c41812617b59de9b",
+                "sha256_in_prefix": "7af2101ad092aadd4a542623fb9817a7a3db424913723eb2c41812617b59de9b",
+                "size_in_bytes": 81888
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_in_memory_metric.dylib",
+                "path_type": "hardlink",
+                "sha256": "e5dbbc90ade256328d7671bf382193073495f0481f525562cd8c1d6a1efac1a7",
+                "sha256_in_prefix": "e5dbbc90ade256328d7671bf382193073495f0481f525562cd8c1d6a1efac1a7",
+                "size_in_bytes": 97952
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_logs.dylib",
+                "path_type": "hardlink",
+                "sha256": "a115c170d811f4f281c173827098d6d563b92113e9820b1657d9d89a17edb74f",
+                "sha256_in_prefix": "a115c170d811f4f281c173827098d6d563b92113e9820b1657d9d89a17edb74f",
+                "size_in_bytes": 70528
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_logs_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "96df6384e752cd622cac3ee6968bc4ade084bd4e7b0fe5c39bb531af2498ff77",
+                "sha256_in_prefix": "96df6384e752cd622cac3ee6968bc4ade084bd4e7b0fe5c39bb531af2498ff77",
+                "size_in_bytes": 36928
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_metrics.dylib",
+                "path_type": "hardlink",
+                "sha256": "8bb90839c3baef7e9888f7115b729bc9d665ef636886f61ddff7aeeb22a000aa",
+                "sha256_in_prefix": "8bb90839c3baef7e9888f7115b729bc9d665ef636886f61ddff7aeeb22a000aa",
+                "size_in_bytes": 75424
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_metrics_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "405030578bcbffa24c731eba090e5b57b5ee73962e1d6c6a2c5199dc57d15577",
+                "sha256_in_prefix": "405030578bcbffa24c731eba090e5b57b5ee73962e1d6c6a2c5199dc57d15577",
+                "size_in_bytes": 42624
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_span.dylib",
+                "path_type": "hardlink",
+                "sha256": "23ea6607ed559b0fc9fa3d95524cfcf927bad2512fd05daa430d802072f6625d",
+                "sha256_in_prefix": "23ea6607ed559b0fc9fa3d95524cfcf927bad2512fd05daa430d802072f6625d",
+                "size_in_bytes": 89536
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_ostream_span_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "e302362fa833ab3273cce46187399c4597e5bd76d2352b4a3a409246829cd020",
+                "sha256_in_prefix": "e302362fa833ab3273cce46187399c4597e5bd76d2352b4a3a409246829cd020",
+                "size_in_bytes": 36816
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_builder_utils.dylib",
+                "path_type": "hardlink",
+                "sha256": "664aedd9d4783a6f5d7c476bdb093c0cd923f1b88dc18a6920abc5b79ef55df0",
+                "sha256_in_prefix": "664aedd9d4783a6f5d7c476bdb093c0cd923f1b88dc18a6920abc5b79ef55df0",
+                "size_in_bytes": 59840
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc.dylib",
+                "path_type": "hardlink",
+                "sha256": "9cf7227c9a53ae8fa5f274ea67b5424a9c3f9eac00f9ae969436ab58829f5729",
+                "sha256_in_prefix": "9cf7227c9a53ae8fa5f274ea67b5424a9c3f9eac00f9ae969436ab58829f5729",
+                "size_in_bytes": 81472
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "f43cd64720d8be657a311bc12307282565d99d0a6d385e7a019fefe418a41962",
+                "sha256_in_prefix": "f43cd64720d8be657a311bc12307282565d99d0a6d385e7a019fefe418a41962",
+                "size_in_bytes": 60272
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_client.dylib",
+                "path_type": "hardlink",
+                "sha256": "17e7c6b74ae6176fbb8498b330de7f5cceb8a85449387ec75f3f36916feab370",
+                "sha256_in_prefix": "17e7c6b74ae6176fbb8498b330de7f5cceb8a85449387ec75f3f36916feab370",
+                "size_in_bytes": 76080
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_log.dylib",
+                "path_type": "hardlink",
+                "sha256": "7e776fff5a19d1673b659578711ad68a107c2ac89650caae7702b894d397791a",
+                "sha256_in_prefix": "7e776fff5a19d1673b659578711ad68a107c2ac89650caae7702b894d397791a",
+                "size_in_bytes": 81680
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_log_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "6cfaf3eb47e00357c0b50688af9c219099ec22e3b84627aa044df4bd461ce164",
+                "sha256_in_prefix": "6cfaf3eb47e00357c0b50688af9c219099ec22e3b84627aa044df4bd461ce164",
+                "size_in_bytes": 60448
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_metric_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "5c2ce15ddf85001c4dcfc4cd8c5922ceca88616da664693a156eb60fdca9d7af",
+                "sha256_in_prefix": "5c2ce15ddf85001c4dcfc4cd8c5922ceca88616da664693a156eb60fdca9d7af",
+                "size_in_bytes": 60752
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_grpc_metrics.dylib",
+                "path_type": "hardlink",
+                "sha256": "d12a2ee015b3182331f37f399ebcbc3f75787c8380985b8fe712b7dee3eb1e1b",
+                "sha256_in_prefix": "d12a2ee015b3182331f37f399ebcbc3f75787c8380985b8fe712b7dee3eb1e1b",
+                "size_in_bytes": 80752
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http.dylib",
+                "path_type": "hardlink",
+                "sha256": "8b6565c958881498b5472f88bb77358b84ab59fe967b30046565693fbf0cacf0",
+                "sha256_in_prefix": "8b6565c958881498b5472f88bb77358b84ab59fe967b30046565693fbf0cacf0",
+                "size_in_bytes": 98288
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "d017f4aa4c100d9f8895223adde181f3f901cfad842902a2301d153a908d904e",
+                "sha256_in_prefix": "d017f4aa4c100d9f8895223adde181f3f901cfad842902a2301d153a908d904e",
+                "size_in_bytes": 38288
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_client.dylib",
+                "path_type": "hardlink",
+                "sha256": "86bf462f12393fa996c112f6e1366f832ee2acaa0d8c0acc49526b913fbf8e52",
+                "sha256_in_prefix": "86bf462f12393fa996c112f6e1366f832ee2acaa0d8c0acc49526b913fbf8e52",
+                "size_in_bytes": 169216
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_log.dylib",
+                "path_type": "hardlink",
+                "sha256": "5281df2d77e70c1ee78e2944b97918f30c57dea127867f36de2828adc58f786d",
+                "sha256_in_prefix": "5281df2d77e70c1ee78e2944b97918f30c57dea127867f36de2828adc58f786d",
+                "size_in_bytes": 99152
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_log_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "0cc1caf3528bb559829b1016cb680610e100cd8fe672e6a5e2d0038755b54813",
+                "sha256_in_prefix": "0cc1caf3528bb559829b1016cb680610e100cd8fe672e6a5e2d0038755b54813",
+                "size_in_bytes": 38496
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_metric.dylib",
+                "path_type": "hardlink",
+                "sha256": "17de089947405c11cec6e65ad26b896a881bbbcf39db0a9effb37310b6bb840f",
+                "sha256_in_prefix": "17de089947405c11cec6e65ad26b896a881bbbcf39db0a9effb37310b6bb840f",
+                "size_in_bytes": 97728
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_otlp_http_metric_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "830283065e46c605983ce5e1c1e7ada356d1527ab347f6aa9c8c99f561422334",
+                "sha256_in_prefix": "830283065e46c605983ce5e1c1e7ada356d1527ab347f6aa9c8c99f561422334",
+                "size_in_bytes": 43952
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_prometheus.dylib",
+                "path_type": "hardlink",
+                "sha256": "1f50e2f4b2833d62a1e9b2f3121fc04897530b4476ab927abcc6311df8b53577",
+                "sha256_in_prefix": "1f50e2f4b2833d62a1e9b2f3121fc04897530b4476ab927abcc6311df8b53577",
+                "size_in_bytes": 217856
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_prometheus_builder.dylib",
+                "path_type": "hardlink",
+                "sha256": "573ed63a38b22a6ffb74eb4441177aad2e1f2943fef9e14ae739168869d1317d",
+                "sha256_in_prefix": "573ed63a38b22a6ffb74eb4441177aad2e1f2943fef9e14ae739168869d1317d",
+                "size_in_bytes": 43376
+            },
+            {
+                "_path": "lib/libopentelemetry_exporter_zipkin_trace.dylib",
+                "path_type": "hardlink",
+                "sha256": "489806860dbb2f8b7252ebb24f8d70dfc61d833004f48f0cff3bfa05ebc041ab",
+                "sha256_in_prefix": "489806860dbb2f8b7252ebb24f8d70dfc61d833004f48f0cff3bfa05ebc041ab",
+                "size_in_bytes": 175120
+            },
+            {
+                "_path": "lib/libopentelemetry_http_client_curl.dylib",
+                "path_type": "hardlink",
+                "sha256": "6c9267eb12ddbe53a8b6f2256d9dbe3d785bc71b5a23c29ba96a63d09f0488e4",
+                "sha256_in_prefix": "6c9267eb12ddbe53a8b6f2256d9dbe3d785bc71b5a23c29ba96a63d09f0488e4",
+                "size_in_bytes": 197312
+            },
+            {
+                "_path": "lib/libopentelemetry_instrumentation_scope.dylib",
+                "path_type": "hardlink",
+                "sha256": "b588e6c6c6a044d5699ed86db84c1cc7136ae1d096817799d02e8f5c4a6bf7d0",
+                "sha256_in_prefix": "b588e6c6c6a044d5699ed86db84c1cc7136ae1d096817799d02e8f5c4a6bf7d0",
+                "size_in_bytes": 265744
+            },
+            {
+                "_path": "lib/libopentelemetry_logs.dylib",
+                "path_type": "hardlink",
+                "sha256": "61ac757aee73244827932651b94d9ade2c0b9ac567266c513969e33c21c5579b",
+                "sha256_in_prefix": "61ac757aee73244827932651b94d9ade2c0b9ac567266c513969e33c21c5579b",
+                "size_in_bytes": 223760
+            },
+            {
+                "_path": "lib/libopentelemetry_metrics.dylib",
+                "path_type": "hardlink",
+                "sha256": "e3ee353805a15e41627a534b9b8be23a18c71300c5aec18c2068d0eab73df347",
+                "sha256_in_prefix": "e3ee353805a15e41627a534b9b8be23a18c71300c5aec18c2068d0eab73df347",
+                "size_in_bytes": 621984
+            },
+            {
+                "_path": "lib/libopentelemetry_otlp_common.dylib",
+                "path_type": "hardlink",
+                "sha256": "1da6a5fd9c67ff668bdde6956802e12076a00c8c532d5a0a94ac67bc643c298b",
+                "sha256_in_prefix": "1da6a5fd9c67ff668bdde6956802e12076a00c8c532d5a0a94ac67bc643c298b",
+                "size_in_bytes": 84560
+            },
+            {
+                "_path": "lib/libopentelemetry_otlp_recordable.dylib",
+                "path_type": "hardlink",
+                "sha256": "7c81316ae5e36d558117442cb02e3925dc240b667aefedfae1076a41c3cffcc1",
+                "sha256_in_prefix": "7c81316ae5e36d558117442cb02e3925dc240b667aefedfae1076a41c3cffcc1",
+                "size_in_bytes": 154784
+            },
+            {
+                "_path": "lib/libopentelemetry_proto.dylib",
+                "path_type": "hardlink",
+                "sha256": "8b9ef679191bead03de148eb9f22ffd95bdf319afbc70cf823e29fb0fbec7551",
+                "sha256_in_prefix": "8b9ef679191bead03de148eb9f22ffd95bdf319afbc70cf823e29fb0fbec7551",
+                "size_in_bytes": 329120
+            },
+            {
+                "_path": "lib/libopentelemetry_proto_grpc.dylib",
+                "path_type": "hardlink",
+                "sha256": "0f0745809ef46b2241a5abcb74b2a63b024073b554101ec305cbd4138e534540",
+                "sha256_in_prefix": "2d22b9a03afbfa28de758422baec23f22c3b9477822ca46f0bb4f4fef450738c",
+                "size_in_bytes": 221664
+            },
+            {
+                "_path": "lib/libopentelemetry_resources.dylib",
+                "path_type": "hardlink",
+                "sha256": "5657e7cfc33729fd24ef5b2501f5091be342f4e0628e3f1ff67b39585c4711ae",
+                "sha256_in_prefix": "5657e7cfc33729fd24ef5b2501f5091be342f4e0628e3f1ff67b39585c4711ae",
+                "size_in_bytes": 76688
+            },
+            {
+                "_path": "lib/libopentelemetry_trace.dylib",
+                "path_type": "hardlink",
+                "sha256": "fae81baedadb6cb2e60bcc783b14e4725f928d07a0d3be45cc1899de053257b5",
+                "sha256_in_prefix": "fae81baedadb6cb2e60bcc783b14e4725f928d07a0d3be45cc1899de053257b5",
+                "size_in_bytes": 301120
+            },
+            {
+                "_path": "lib/libopentelemetry_version.dylib",
+                "path_type": "hardlink",
+                "sha256": "5939644c279faffc575efdc8048503eea6ea23d3847d831cd5c5ea49b2ad00c1",
+                "sha256_in_prefix": "5939644c279faffc575efdc8048503eea6ea23d3847d831cd5c5ea49b2ad00c1",
+                "size_in_bytes": 35184
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "c5aeb4d8684a1ff2991ec96e4ecf4672b61a70d3a0ebccf524a5b6c19e877531",
+    "size": 709515,
+    "subdir": "osx-arm64",
+    "timestamp": 1796423078,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libopentelemetry-cpp-1.30.0-hd13ea3c_2.conda",
+    "version": "1.30.0"
+}

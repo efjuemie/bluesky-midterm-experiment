@@ -1,0 +1,1589 @@
+{
+    "arch": "arm64",
+    "build": "py311hc588c55_2",
+    "build_number": 2,
+    "build_string": "py311hc588c55_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "texttable >=1.6.2",
+        "__osx >=11.0",
+        "libcxx >=21",
+        "python_abi 3.11.* *_cp311",
+        "igraph >=1.0.0,<1.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-igraph-1.0.0-py311hc588c55_2",
+    "files": [
+        "bin/igraph",
+        "etc/conda/test-files/python-igraph/1/tests/__init__.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_atlas.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_attributes.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_basic.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_bipartite.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_cliques.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_coloring.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_colortests.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_conversion.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_cycles.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_decomposition.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_edgeseq.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_flow.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_foreign.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_games.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_generators.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_homepage.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_indexing.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_isomorphism.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_iterators.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_layouts.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_matching.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_motifs.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_operators.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_rng.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_separators.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_spectral.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_structural.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_unicode_issues.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_vertexseq.py",
+        "etc/conda/test-files/python-igraph/1/tests/test_walks.py",
+        "etc/conda/test-files/python-igraph/1/tests/utils.py",
+        "include/python3.11/igraph/igraphmodule_api.h",
+        "lib/python3.11/site-packages/igraph/__init__.py",
+        "lib/python3.11/site-packages/igraph/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/adjacency.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/automorphisms.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/basic.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/bipartite.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/clustering.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/community.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/configuration.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/cut.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/datatypes.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/formula.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/layout.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/matching.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/rewiring.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/seq.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/sparse_matrix.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/statistics.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/structural.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/summary.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/__pycache__/version.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/_igraph.abi3.so",
+        "lib/python3.11/site-packages/igraph/adjacency.py",
+        "lib/python3.11/site-packages/igraph/app/__init__.py",
+        "lib/python3.11/site-packages/igraph/app/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/app/__pycache__/shell.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/app/shell.py",
+        "lib/python3.11/site-packages/igraph/automorphisms.py",
+        "lib/python3.11/site-packages/igraph/basic.py",
+        "lib/python3.11/site-packages/igraph/bipartite.py",
+        "lib/python3.11/site-packages/igraph/clustering.py",
+        "lib/python3.11/site-packages/igraph/community.py",
+        "lib/python3.11/site-packages/igraph/configuration.py",
+        "lib/python3.11/site-packages/igraph/cut.py",
+        "lib/python3.11/site-packages/igraph/datatypes.py",
+        "lib/python3.11/site-packages/igraph/drawing/__init__.py",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/baseclasses.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/colors.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/graph.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/metamagic.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/shapes.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/text.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/baseclasses.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__init__.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/base.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/coord.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/dendrogram.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/edge.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/graph.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/histogram.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/matrix.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/palette.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/plot.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/polygon.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/text.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/vertex.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/base.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/coord.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/dendrogram.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/edge.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/graph.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/histogram.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/matrix.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/palette.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/plot.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/polygon.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/text.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/utils.py",
+        "lib/python3.11/site-packages/igraph/drawing/cairo/vertex.py",
+        "lib/python3.11/site-packages/igraph/drawing/colors.py",
+        "lib/python3.11/site-packages/igraph/drawing/graph.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__init__.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/dendrogram.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/edge.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/graph.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/histogram.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/matrix.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/palette.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/polygon.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/vertex.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/dendrogram.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/edge.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/graph.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/histogram.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/matrix.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/palette.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/polygon.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/utils.py",
+        "lib/python3.11/site-packages/igraph/drawing/matplotlib/vertex.py",
+        "lib/python3.11/site-packages/igraph/drawing/metamagic.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__init__.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/edge.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/graph.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/polygon.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/vertex.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/edge.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/graph.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/polygon.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/utils.py",
+        "lib/python3.11/site-packages/igraph/drawing/plotly/vertex.py",
+        "lib/python3.11/site-packages/igraph/drawing/shapes.py",
+        "lib/python3.11/site-packages/igraph/drawing/text.py",
+        "lib/python3.11/site-packages/igraph/drawing/utils.py",
+        "lib/python3.11/site-packages/igraph/formula.py",
+        "lib/python3.11/site-packages/igraph/io/__init__.py",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/adjacency.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/bipartite.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/files.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/images.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/libraries.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/objects.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/random.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/io/adjacency.py",
+        "lib/python3.11/site-packages/igraph/io/bipartite.py",
+        "lib/python3.11/site-packages/igraph/io/files.py",
+        "lib/python3.11/site-packages/igraph/io/images.py",
+        "lib/python3.11/site-packages/igraph/io/libraries.py",
+        "lib/python3.11/site-packages/igraph/io/objects.py",
+        "lib/python3.11/site-packages/igraph/io/random.py",
+        "lib/python3.11/site-packages/igraph/io/utils.py",
+        "lib/python3.11/site-packages/igraph/layout.py",
+        "lib/python3.11/site-packages/igraph/matching.py",
+        "lib/python3.11/site-packages/igraph/operators/__init__.py",
+        "lib/python3.11/site-packages/igraph/operators/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/operators/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/operators/__pycache__/methods.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/operators/functions.py",
+        "lib/python3.11/site-packages/igraph/operators/methods.py",
+        "lib/python3.11/site-packages/igraph/remote/__init__.py",
+        "lib/python3.11/site-packages/igraph/remote/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/remote/__pycache__/gephi.cpython-311.pyc",
+        "lib/python3.11/site-packages/igraph/remote/gephi.py",
+        "lib/python3.11/site-packages/igraph/rewiring.py",
+        "lib/python3.11/site-packages/igraph/seq.py",
+        "lib/python3.11/site-packages/igraph/sparse_matrix.py",
+        "lib/python3.11/site-packages/igraph/statistics.py",
+        "lib/python3.11/site-packages/igraph/structural.py",
+        "lib/python3.11/site-packages/igraph/summary.py",
+        "lib/python3.11/site-packages/igraph/utils.py",
+        "lib/python3.11/site-packages/igraph/version.py",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/igraph-1.0.0.dist-info/top_level.txt"
+    ],
+    "fn": "python-igraph-1.0.0-py311hc588c55_2.conda",
+    "license": "GPL-2.0-or-later",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-igraph-1.0.0-py311hc588c55_2",
+        "type": 1
+    },
+    "md5": "14661781ee06dc2113222f6d443806ed",
+    "name": "python-igraph",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/python-igraph-1.0.0-py311hc588c55_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/igraph",
+                "path_type": "hardlink",
+                "sha256": "3a17e45d55dc01528d958366d50c0385bc633825917974318b16cfd9f90c6b6b",
+                "sha256_in_prefix": "67991ed9718c0992baf3da82ee8c7dfafe677263a4758a814c75fdeac18bce34",
+                "size_in_bytes": 413
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_atlas.py",
+                "path_type": "hardlink",
+                "sha256": "b705bda678f0651d5a01aef535d855e4b1596cb016e05c80103960f11100c8b4",
+                "sha256_in_prefix": "b705bda678f0651d5a01aef535d855e4b1596cb016e05c80103960f11100c8b4",
+                "size_in_bytes": 6787
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_attributes.py",
+                "path_type": "hardlink",
+                "sha256": "d855ff193d81d712e89e2b696dd7aa8ed01640864a03abf75d5045f0723506d7",
+                "sha256_in_prefix": "d855ff193d81d712e89e2b696dd7aa8ed01640864a03abf75d5045f0723506d7",
+                "size_in_bytes": 10645
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_basic.py",
+                "path_type": "hardlink",
+                "sha256": "087871ae95e1823e656540e655b25697a2701a410a79c8de003ddbc3ce26a43b",
+                "sha256_in_prefix": "087871ae95e1823e656540e655b25697a2701a410a79c8de003ddbc3ce26a43b",
+                "size_in_bytes": 38373
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_bipartite.py",
+                "path_type": "hardlink",
+                "sha256": "fed02694c8164a40c945ae87ca924a4436059bc7a344790f5ea016cd00d8e020",
+                "sha256_in_prefix": "fed02694c8164a40c945ae87ca924a4436059bc7a344790f5ea016cd00d8e020",
+                "size_in_bytes": 10277
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_cliques.py",
+                "path_type": "hardlink",
+                "sha256": "0b3216cccd31ca0b3cd81fb5d8b3cb7a3a0c8ab96fea5c37affde629eb16b3a2",
+                "sha256_in_prefix": "0b3216cccd31ca0b3cd81fb5d8b3cb7a3a0c8ab96fea5c37affde629eb16b3a2",
+                "size_in_bytes": 8864
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_coloring.py",
+                "path_type": "hardlink",
+                "sha256": "ef72db7f97dc3173437067323b732de102f4afd9354c4a4d4803d0969ec38f82",
+                "sha256_in_prefix": "ef72db7f97dc3173437067323b732de102f4afd9354c4a4d4803d0969ec38f82",
+                "size_in_bytes": 970
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_colortests.py",
+                "path_type": "hardlink",
+                "sha256": "04d7721d2c11d2f0430874efa9747c17c15edd58d12f1a909ee5da2105b51945",
+                "sha256_in_prefix": "04d7721d2c11d2f0430874efa9747c17c15edd58d12f1a909ee5da2105b51945",
+                "size_in_bytes": 4121
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_conversion.py",
+                "path_type": "hardlink",
+                "sha256": "dd6c445a49cf0a757047e15aa28312e72e8e4268732048e368b4a2d68cb07de4",
+                "sha256_in_prefix": "dd6c445a49cf0a757047e15aa28312e72e8e4268732048e368b4a2d68cb07de4",
+                "size_in_bytes": 7219
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_cycles.py",
+                "path_type": "hardlink",
+                "sha256": "116dca0fbdfe53954e05dcc93dc1a931f3ceb443eb83aa936c22212eda37ddc6",
+                "sha256_in_prefix": "116dca0fbdfe53954e05dcc93dc1a931f3ceb443eb83aa936c22212eda37ddc6",
+                "size_in_bytes": 5760
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_decomposition.py",
+                "path_type": "hardlink",
+                "sha256": "3abad8d746256cdc5948799cc006479ed20ed5b21dd73748e5f9f4d63fee0d02",
+                "sha256_in_prefix": "3abad8d746256cdc5948799cc006479ed20ed5b21dd73748e5f9f4d63fee0d02",
+                "size_in_bytes": 27722
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_edgeseq.py",
+                "path_type": "hardlink",
+                "sha256": "8140523dfcd435e45bd4a91fee7fc6db7dc6fa896e1ffffe45ba87bd9ce26b1b",
+                "sha256_in_prefix": "8140523dfcd435e45bd4a91fee7fc6db7dc6fa896e1ffffe45ba87bd9ce26b1b",
+                "size_in_bytes": 16747
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_flow.py",
+                "path_type": "hardlink",
+                "sha256": "42a21fa3c65619e412062f97a0419625856b67c79e4b4734449821f62c425928",
+                "sha256_in_prefix": "42a21fa3c65619e412062f97a0419625856b67c79e4b4734449821f62c425928",
+                "size_in_bytes": 10175
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_foreign.py",
+                "path_type": "hardlink",
+                "sha256": "91b9b024c41d3d09877d7f9037a9ef07f8eea5fb81cdf1188c7388a139af6ea6",
+                "sha256_in_prefix": "91b9b024c41d3d09877d7f9037a9ef07f8eea5fb81cdf1188c7388a139af6ea6",
+                "size_in_bytes": 28453
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_games.py",
+                "path_type": "hardlink",
+                "sha256": "82143a5c990279630194024cca95f10099022af5a5ce9ef2c762ff9b0e5c1257",
+                "sha256_in_prefix": "82143a5c990279630194024cca95f10099022af5a5ce9ef2c762ff9b0e5c1257",
+                "size_in_bytes": 7818
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_generators.py",
+                "path_type": "hardlink",
+                "sha256": "9e67ad93ea12d3d859d3905d5b371a3276868ea6791c12df034776fc6ea8a8bb",
+                "sha256_in_prefix": "9e67ad93ea12d3d859d3905d5b371a3276868ea6791c12df034776fc6ea8a8bb",
+                "size_in_bytes": 32259
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_homepage.py",
+                "path_type": "hardlink",
+                "sha256": "6dace838ac2e9bb2182675abc17f647eaaf373072160420efa6a04e598ce3c64",
+                "sha256_in_prefix": "6dace838ac2e9bb2182675abc17f647eaaf373072160420efa6a04e598ce3c64",
+                "size_in_bytes": 1526
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_indexing.py",
+                "path_type": "hardlink",
+                "sha256": "83e274f9a609bc1526b9a01d17bcab03ec430b537fe80f7accfc321643e128b5",
+                "sha256_in_prefix": "83e274f9a609bc1526b9a01d17bcab03ec430b537fe80f7accfc321643e128b5",
+                "size_in_bytes": 1938
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_isomorphism.py",
+                "path_type": "hardlink",
+                "sha256": "d15a2b22802d2390ffe01980876b4bad5a2f66e8322740780008ba63497c1571",
+                "sha256_in_prefix": "d15a2b22802d2390ffe01980876b4bad5a2f66e8322740780008ba63497c1571",
+                "size_in_bytes": 15443
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_iterators.py",
+                "path_type": "hardlink",
+                "sha256": "9bfeff6d858aa432df9e07e8d611a330cdc275cafb0d2b2c465226f0b2e69885",
+                "sha256_in_prefix": "9bfeff6d858aa432df9e07e8d611a330cdc275cafb0d2b2c465226f0b2e69885",
+                "size_in_bytes": 2018
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_layouts.py",
+                "path_type": "hardlink",
+                "sha256": "f04b030ac6e2e1293ce88c5fa1c412d91dc05bc98d866465108bf168523f053e",
+                "sha256_in_prefix": "f04b030ac6e2e1293ce88c5fa1c412d91dc05bc98d866465108bf168523f053e",
+                "size_in_bytes": 15386
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_matching.py",
+                "path_type": "hardlink",
+                "sha256": "7c2c6775163f8147a141d8ec0c35454e1c2471da2dbf885e78e5674ad7af3c57",
+                "sha256_in_prefix": "7c2c6775163f8147a141d8ec0c35454e1c2471da2dbf885e78e5674ad7af3c57",
+                "size_in_bytes": 3030
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_motifs.py",
+                "path_type": "hardlink",
+                "sha256": "9474dc32d62096eaf598da3ec5851449fcdd853e933ed17bada751c2b74b7685",
+                "sha256_in_prefix": "9474dc32d62096eaf598da3ec5851449fcdd853e933ed17bada751c2b74b7685",
+                "size_in_bytes": 2512
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_operators.py",
+                "path_type": "hardlink",
+                "sha256": "e366d79192a79dbf5f6fefc249c7225d1f52a844a47afa062dd66ad20b2bcc3e",
+                "sha256_in_prefix": "e366d79192a79dbf5f6fefc249c7225d1f52a844a47afa062dd66ad20b2bcc3e",
+                "size_in_bytes": 16370
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_rng.py",
+                "path_type": "hardlink",
+                "sha256": "64efead76f9c2248fd2073ebd88d8a7b919008dd8f8744c6e72fac84548721d2",
+                "sha256_in_prefix": "64efead76f9c2248fd2073ebd88d8a7b919008dd8f8744c6e72fac84548721d2",
+                "size_in_bytes": 1284
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_separators.py",
+                "path_type": "hardlink",
+                "sha256": "f5290235090df36e437acac65e6190f554f84111f36d483dd2edd93d56a30c75",
+                "sha256_in_prefix": "f5290235090df36e437acac65e6190f554f84111f36d483dd2edd93d56a30c75",
+                "size_in_bytes": 2681
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_spectral.py",
+                "path_type": "hardlink",
+                "sha256": "0e1b4ddc8819b159ca2bfb389e46420ef4795c257fc046cc4629869d3dcc8c8c",
+                "sha256_in_prefix": "0e1b4ddc8819b159ca2bfb389e46420ef4795c257fc046cc4629869d3dcc8c8c",
+                "size_in_bytes": 3247
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_structural.py",
+                "path_type": "hardlink",
+                "sha256": "367c3707658a69860e2ac5664e6efbcf25778aa0abb1eba0fa4bba070ad91dc5",
+                "sha256_in_prefix": "367c3707658a69860e2ac5664e6efbcf25778aa0abb1eba0fa4bba070ad91dc5",
+                "size_in_bytes": 42445
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_unicode_issues.py",
+                "path_type": "hardlink",
+                "sha256": "0bb827a3bdc17bd53c28b60359e3bb35ebfd18712c837f20d756b3a11cdc40ae",
+                "sha256_in_prefix": "0bb827a3bdc17bd53c28b60359e3bb35ebfd18712c837f20d756b3a11cdc40ae",
+                "size_in_bytes": 696
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_vertexseq.py",
+                "path_type": "hardlink",
+                "sha256": "c9eef896dd3b78f4eafe1824ef9f8a5c975c7512b3520713ed5f14a5a52d8c58",
+                "sha256_in_prefix": "c9eef896dd3b78f4eafe1824ef9f8a5c975c7512b3520713ed5f14a5a52d8c58",
+                "size_in_bytes": 14275
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/test_walks.py",
+                "path_type": "hardlink",
+                "sha256": "a18a90e9f2bc6def4a0aaa7c64ef3da055fcf1dfe8ce5d85a4a2e5c1b39f9e9f",
+                "sha256_in_prefix": "a18a90e9f2bc6def4a0aaa7c64ef3da055fcf1dfe8ce5d85a4a2e5c1b39f9e9f",
+                "size_in_bytes": 4444
+            },
+            {
+                "_path": "etc/conda/test-files/python-igraph/1/tests/utils.py",
+                "path_type": "hardlink",
+                "sha256": "397df221f0ffdba4f8e49feaa751e8ba68b357dba11e73b660c7aa9e3d2fddea",
+                "sha256_in_prefix": "397df221f0ffdba4f8e49feaa751e8ba68b357dba11e73b660c7aa9e3d2fddea",
+                "size_in_bytes": 1209
+            },
+            {
+                "_path": "include/python3.11/igraph/igraphmodule_api.h",
+                "path_type": "hardlink",
+                "sha256": "2010bab7d8a0626a547ee5445d91ce1e2f3f7538269717a5055935f6019b959d",
+                "sha256_in_prefix": "2010bab7d8a0626a547ee5445d91ce1e2f3f7538269717a5055935f6019b959d",
+                "size_in_bytes": 2220
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "3233e11d16443df7e07fb160c4e876a35f9ac913f82aba84ddfe93af31c1eb63",
+                "sha256_in_prefix": "3233e11d16443df7e07fb160c4e876a35f9ac913f82aba84ddfe93af31c1eb63",
+                "size_in_bytes": 41848
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a8290a98fc27d77bd5a3f14d27a8889a6b134ff37a5fbc7e416d1e57ec060230",
+                "sha256_in_prefix": "a8290a98fc27d77bd5a3f14d27a8889a6b134ff37a5fbc7e416d1e57ec060230",
+                "size_in_bytes": 42977
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/adjacency.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "04704dcb4d410f4f7823b22ea4aad439f39b3afb9cfaad49e16ad929067fa574",
+                "sha256_in_prefix": "04704dcb4d410f4f7823b22ea4aad439f39b3afb9cfaad49e16ad929067fa574",
+                "size_in_bytes": 9972
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/automorphisms.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9cf1f927e55bfaa176e110be53d256749fce2d190ebe681b71eeea375d4d18ee",
+                "sha256_in_prefix": "9cf1f927e55bfaa176e110be53d256749fce2d190ebe681b71eeea375d4d18ee",
+                "size_in_bytes": 1805
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/basic.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ce7538120d908fa0844dff9a5124eff9326cab0caf02f6b035cbf079d38c287c",
+                "sha256_in_prefix": "ce7538120d908fa0844dff9a5124eff9326cab0caf02f6b035cbf079d38c287c",
+                "size_in_bytes": 9424
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/bipartite.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "715f7398edb5ac03ac4b5be206f2e100413f3111140278fe9fd223f47c4b8b5e",
+                "sha256_in_prefix": "715f7398edb5ac03ac4b5be206f2e100413f3111140278fe9fd223f47c4b8b5e",
+                "size_in_bytes": 6002
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/clustering.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8b6c1077eab1edd43f6091464e963930e00a7633c4664d2cf300784c44854a8a",
+                "sha256_in_prefix": "8b6c1077eab1edd43f6091464e963930e00a7633c4664d2cf300784c44854a8a",
+                "size_in_bytes": 85821
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/community.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "7729b9b1e6f366323ae7cd0d93da531942ac3725fb7b936e6fde1e6aaf6b8749",
+                "sha256_in_prefix": "7729b9b1e6f366323ae7cd0d93da531942ac3725fb7b936e6fde1e6aaf6b8749",
+                "size_in_bytes": 31857
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/configuration.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a35b7cd986464729c85814ba796de1a297213298220f332580893e999cb92186",
+                "sha256_in_prefix": "a35b7cd986464729c85814ba796de1a297213298220f332580893e999cb92186",
+                "size_in_bytes": 18668
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/cut.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a37b33390cf4dd6ac2c4e153a9d98c5817606163adb134a7c2f972b9e3b64e0a",
+                "sha256_in_prefix": "a37b33390cf4dd6ac2c4e153a9d98c5817606163adb134a7c2f972b9e3b64e0a",
+                "size_in_bytes": 15023
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/datatypes.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "80661312062010027c39a0596ada154bcc57eea42945201ff6568292b2b308db",
+                "sha256_in_prefix": "80661312062010027c39a0596ada154bcc57eea42945201ff6568292b2b308db",
+                "size_in_bytes": 36430
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/formula.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1fb2a1f8978358d1d0e1708213f8e3725a542b1ad3b0594f06be40562f9ce0f3",
+                "sha256_in_prefix": "1fb2a1f8978358d1d0e1708213f8e3725a542b1ad3b0594f06be40562f9ce0f3",
+                "size_in_bytes": 9402
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/layout.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "26576ed1fe0b06281f976c35e6b01adc17972b203ac9dc53873c719012332ee8",
+                "sha256_in_prefix": "26576ed1fe0b06281f976c35e6b01adc17972b203ac9dc53873c719012332ee8",
+                "size_in_bytes": 40319
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/matching.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b86da98da4155470d39ffe55041d37854b57570f3bb44c09f78d2559abb800c4",
+                "sha256_in_prefix": "b86da98da4155470d39ffe55041d37854b57570f3bb44c09f78d2559abb800c4",
+                "size_in_bytes": 9096
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/rewiring.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "87d6cafd1da0ca59b4d98325f7bb12e107c6cc4d08e1e99532598e6fb3ff9365",
+                "sha256_in_prefix": "87d6cafd1da0ca59b4d98325f7bb12e107c6cc4d08e1e99532598e6fb3ff9365",
+                "size_in_bytes": 1522
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/seq.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9e619af168ec2bfaeb31b422e78d293cb61037826017b74dbe1e00b8b7f19aae",
+                "sha256_in_prefix": "9e619af168ec2bfaeb31b422e78d293cb61037826017b74dbe1e00b8b7f19aae",
+                "size_in_bytes": 32648
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/sparse_matrix.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "5fd56c38f98cda142b4e7c699eb51ec60a07bc373ec998975ac96a12358e0337",
+                "sha256_in_prefix": "5fd56c38f98cda142b4e7c699eb51ec60a07bc373ec998975ac96a12358e0337",
+                "size_in_bytes": 10379
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/statistics.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "18c0d660a186ed5b67160b33fa0c1ab902902dd5da5e581dd2a6889c3310a9b2",
+                "sha256_in_prefix": "18c0d660a186ed5b67160b33fa0c1ab902902dd5da5e581dd2a6889c3310a9b2",
+                "size_in_bytes": 30027
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/structural.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f802abe06b0c22f52eb2f9965f24c2f8d6f4cf40106411f4bc18c4e5206c0b9c",
+                "sha256_in_prefix": "f802abe06b0c22f52eb2f9965f24c2f8d6f4cf40106411f4bc18c4e5206c0b9c",
+                "size_in_bytes": 3806
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/summary.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "66de8248aabfb3480a8c98fc308569a24e9402a5e1b6759218580fa252e53d14",
+                "sha256_in_prefix": "66de8248aabfb3480a8c98fc308569a24e9402a5e1b6759218580fa252e53d14",
+                "size_in_bytes": 24563
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ec528304fdc032e7b2adf933f0068b161f9cde4c00530c02540ad73d1eae275f",
+                "sha256_in_prefix": "ec528304fdc032e7b2adf933f0068b161f9cde4c00530c02540ad73d1eae275f",
+                "size_in_bytes": 16883
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/__pycache__/version.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "935d3af7b6823cdb2d7f7d14428b4399ca754a84af5f76e41879f95ed587558d",
+                "sha256_in_prefix": "935d3af7b6823cdb2d7f7d14428b4399ca754a84af5f76e41879f95ed587558d",
+                "size_in_bytes": 770
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/_igraph.abi3.so",
+                "path_type": "hardlink",
+                "sha256": "4d89f95545ee54554d1699a5dbb23fdc530f96984433276fea3190670554ea16",
+                "sha256_in_prefix": "4d89f95545ee54554d1699a5dbb23fdc530f96984433276fea3190670554ea16",
+                "size_in_bytes": 674304
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/adjacency.py",
+                "path_type": "hardlink",
+                "sha256": "8c8b278ab14374f8c29bb1aaeac85173980cc59c8f4fc708d8b38ab83d4b3e03",
+                "sha256_in_prefix": "8c8b278ab14374f8c29bb1aaeac85173980cc59c8f4fc708d8b38ab83d4b3e03",
+                "size_in_bytes": 7238
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/app/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d528abc25d4314fe37f94aaa820da3b16b71e7eedf647cf886da54e41ea7d90b",
+                "sha256_in_prefix": "d528abc25d4314fe37f94aaa820da3b16b71e7eedf647cf886da54e41ea7d90b",
+                "size_in_bytes": 32
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/app/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "def080ba387d502ecec4cef9bb5cd8101c1bf6b4ebc05928353715f903ae2d37",
+                "sha256_in_prefix": "def080ba387d502ecec4cef9bb5cd8101c1bf6b4ebc05928353715f903ae2d37",
+                "size_in_bytes": 458
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/app/__pycache__/shell.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "06ee2aac3c5fb4e7474cf87f6f11cb82d3b85d95086f7c629846dc7ecc82b710",
+                "sha256_in_prefix": "06ee2aac3c5fb4e7474cf87f6f11cb82d3b85d95086f7c629846dc7ecc82b710",
+                "size_in_bytes": 26588
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/app/shell.py",
+                "path_type": "hardlink",
+                "sha256": "cdf47cf24277a98e60d3fe31af597645a4bdfcd383c1e86c976b13dc6bd3acaa",
+                "sha256_in_prefix": "cdf47cf24277a98e60d3fe31af597645a4bdfcd383c1e86c976b13dc6bd3acaa",
+                "size_in_bytes": 18327
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/automorphisms.py",
+                "path_type": "hardlink",
+                "sha256": "d879529fdcf9a6491fa1e3e90da4a56b3a18e2f507e340c618ef34ba6029f1d8",
+                "sha256_in_prefix": "d879529fdcf9a6491fa1e3e90da4a56b3a18e2f507e340c618ef34ba6029f1d8",
+                "size_in_bytes": 1506
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/basic.py",
+                "path_type": "hardlink",
+                "sha256": "c6a88cfcfe41b230be2339907bf693aab2f60d6b03ff1d5d6ae463047efcbaab",
+                "sha256_in_prefix": "c6a88cfcfe41b230be2339907bf693aab2f60d6b03ff1d5d6ae463047efcbaab",
+                "size_in_bytes": 7053
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/bipartite.py",
+                "path_type": "hardlink",
+                "sha256": "17302a856f4746334be8318241bce4fd512c74a3c1b8b1523529e45a02163eab",
+                "sha256_in_prefix": "17302a856f4746334be8318241bce4fd512c74a3c1b8b1523529e45a02163eab",
+                "size_in_bytes": 5337
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/clustering.py",
+                "path_type": "hardlink",
+                "sha256": "3e71f93eb26a98a37e77014a36dfa04c41c34b92d661f7a60c351b9b5fee7004",
+                "sha256_in_prefix": "3e71f93eb26a98a37e77014a36dfa04c41c34b92d661f7a60c351b9b5fee7004",
+                "size_in_bytes": 63439
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/community.py",
+                "path_type": "hardlink",
+                "sha256": "29896475c142a8f1685089097d067f43c2ebd90f125ee6402e5f1511d45aadc6",
+                "sha256_in_prefix": "29896475c142a8f1685089097d067f43c2ebd90f125ee6402e5f1511d45aadc6",
+                "size_in_bytes": 29095
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/configuration.py",
+                "path_type": "hardlink",
+                "sha256": "98e3f924ac83d6b3bac6a3a50efe82b00d075c541c3e419495f67235b1f9bf52",
+                "sha256_in_prefix": "98e3f924ac83d6b3bac6a3a50efe82b00d075c541c3e419495f67235b1f9bf52",
+                "size_in_bytes": 14748
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/cut.py",
+                "path_type": "hardlink",
+                "sha256": "128ba380377bbd7b65aafcc7a24e2976a8555a7c8060c7c8f10f9483cac58c1a",
+                "sha256_in_prefix": "128ba380377bbd7b65aafcc7a24e2976a8555a7c8060c7c8f10f9483cac58c1a",
+                "size_in_bytes": 11437
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/datatypes.py",
+                "path_type": "hardlink",
+                "sha256": "9b47a120e5a05c22a313783a04ef77edf5a1247fa5b22011680c424bafd412da",
+                "sha256_in_prefix": "9b47a120e5a05c22a313783a04ef77edf5a1247fa5b22011680c424bafd412da",
+                "size_in_bytes": 21737
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "2ddf3f68549ec4522577eee168392183d8d68da6650499b5a68fe1c8129e2e41",
+                "sha256_in_prefix": "2ddf3f68549ec4522577eee168392183d8d68da6650499b5a68fe1c8129e2e41",
+                "size_in_bytes": 12774
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "333a6d9c556a84a136f2febe3dcdc5a472951693bdfb376bcc978324fe00526b",
+                "sha256_in_prefix": "333a6d9c556a84a136f2febe3dcdc5a472951693bdfb376bcc978324fe00526b",
+                "size_in_bytes": 13211
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/baseclasses.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1ce0e2a4ab511b629494c6a3d85c8ed5f398f1ab1f7b8a1fa3135eb52e6261bf",
+                "sha256_in_prefix": "1ce0e2a4ab511b629494c6a3d85c8ed5f398f1ab1f7b8a1fa3135eb52e6261bf",
+                "size_in_bytes": 16868
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/colors.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "0a1fc0a0a804bf48cc7567bab7e73e0a376dc4d20a79edd8d65e3ff731b22a45",
+                "sha256_in_prefix": "0a1fc0a0a804bf48cc7567bab7e73e0a376dc4d20a79edd8d65e3ff731b22a45",
+                "size_in_bytes": 78454
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/graph.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "384273057dfc3ec8e9f4348b48b67e0e6498510570d0225ff8707bcac9c8f629",
+                "sha256_in_prefix": "384273057dfc3ec8e9f4348b48b67e0e6498510570d0225ff8707bcac9c8f629",
+                "size_in_bytes": 30771
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/metamagic.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f86922d4bda744e480db30993a8dbe515cf4a14c2588da4b2fdc0b81e9c20875",
+                "sha256_in_prefix": "f86922d4bda744e480db30993a8dbe515cf4a14c2588da4b2fdc0b81e9c20875",
+                "size_in_bytes": 17541
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/shapes.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "43274fbc35d5c8f4c6baf0593799e80e1a989569fe376f70f99786e9eb07709c",
+                "sha256_in_prefix": "43274fbc35d5c8f4c6baf0593799e80e1a989569fe376f70f99786e9eb07709c",
+                "size_in_bytes": 18030
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/text.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "cfec8fe41d1bb81b8cf80ce2514d835c8525b2ced7a8d6cd5cc87af80725ebad",
+                "sha256_in_prefix": "cfec8fe41d1bb81b8cf80ce2514d835c8525b2ced7a8d6cd5cc87af80725ebad",
+                "size_in_bytes": 936
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "86d1758ee5f81ae29d859e27ecd5fdd9eae5b2ea13b7d7fd90509483a81548bd",
+                "sha256_in_prefix": "86d1758ee5f81ae29d859e27ecd5fdd9eae5b2ea13b7d7fd90509483a81548bd",
+                "size_in_bytes": 35421
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/baseclasses.py",
+                "path_type": "hardlink",
+                "sha256": "d17a8e2eaf40cde56463ccda41db8446c7a2f20a8e774b570e536c98abcab33b",
+                "sha256_in_prefix": "d17a8e2eaf40cde56463ccda41db8446c7a2f20a8e774b570e536c98abcab33b",
+                "size_in_bytes": 14218
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5d2d886c16fdaf1fe70d1a14fe2ab070ede0a1bb7d192a2b7ee0731115b4182a",
+                "sha256_in_prefix": "5d2d886c16fdaf1fe70d1a14fe2ab070ede0a1bb7d192a2b7ee0731115b4182a",
+                "size_in_bytes": 54
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4d7842faa54152cc4f5c282d6bcd4d66923e15db32397337cfa411de1045f943",
+                "sha256_in_prefix": "4d7842faa54152cc4f5c282d6bcd4d66923e15db32397337cfa411de1045f943",
+                "size_in_bytes": 497
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/base.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "43daa93f1d8c536626caed623549df34c5d085ebdfea2b73f64a41ab9fdaf9fa",
+                "sha256_in_prefix": "43daa93f1d8c536626caed623549df34c5d085ebdfea2b73f64a41ab9fdaf9fa",
+                "size_in_bytes": 4544
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/coord.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "0d6909836003d41d62fbc79778aa2de47fe9fedf42e67e9415d8f1df6d5b7e64",
+                "sha256_in_prefix": "0d6909836003d41d62fbc79778aa2de47fe9fedf42e67e9415d8f1df6d5b7e64",
+                "size_in_bytes": 6381
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/dendrogram.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1eca93620f98eb085f6687ca9d067e83037986ecc2e82381ffb4b54659be605b",
+                "sha256_in_prefix": "1eca93620f98eb085f6687ca9d067e83037986ecc2e82381ffb4b54659be605b",
+                "size_in_bytes": 13312
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/edge.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c0e74b7da4adfcddc8bf50be3b4987e983b52f4bd379c46eff6aaeac56015a97",
+                "sha256_in_prefix": "c0e74b7da4adfcddc8bf50be3b4987e983b52f4bd379c46eff6aaeac56015a97",
+                "size_in_bytes": 16101
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/graph.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4a3149511f348805c1adaad77724e90488cc0b8b8bfcd8f20c40c3dbd9b8e504",
+                "sha256_in_prefix": "4a3149511f348805c1adaad77724e90488cc0b8b8bfcd8f20c40c3dbd9b8e504",
+                "size_in_bytes": 19374
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/histogram.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "62a03f4f1611c28ac4b5bf34201d8f20626637c5fbc76189533d4275e22611fe",
+                "sha256_in_prefix": "62a03f4f1611c28ac4b5bf34201d8f20626637c5fbc76189533d4275e22611fe",
+                "size_in_bytes": 3147
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/matrix.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "67dd1008cc5e8f6440a8b5bcac24ed3b6662808626503a62ceb5382acdb928fc",
+                "sha256_in_prefix": "67dd1008cc5e8f6440a8b5bcac24ed3b6662808626503a62ceb5382acdb928fc",
+                "size_in_bytes": 13411
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/palette.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8429a4289a5b49153da3b91980fc9db9a4b3a2c46d6aa5ca7974fdc8f9220cf2",
+                "sha256_in_prefix": "8429a4289a5b49153da3b91980fc9db9a4b3a2c46d6aa5ca7974fdc8f9220cf2",
+                "size_in_bytes": 3066
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/plot.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f67d79b26997d0a361bb8edf028c9c6127308462764010e6fde4e3450a472ae9",
+                "sha256_in_prefix": "f67d79b26997d0a361bb8edf028c9c6127308462764010e6fde4e3450a472ae9",
+                "size_in_bytes": 17604
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/polygon.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "7bbe91dac75220a65edb32e7d5fbc81ac55c4dfa157f94e1d22119fdfa4db446",
+                "sha256_in_prefix": "7bbe91dac75220a65edb32e7d5fbc81ac55c4dfa157f94e1d22119fdfa4db446",
+                "size_in_bytes": 4203
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/text.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e3c71c54b4d997d5682fbfce3cb7d7fdb65d56b2fac87f82b78edc4635860b14",
+                "sha256_in_prefix": "e3c71c54b4d997d5682fbfce3cb7d7fdb65d56b2fac87f82b78edc4635860b14",
+                "size_in_bytes": 17484
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a11df00b15d52229a54fe0b7cbbf801971ac627a66a26a4bfaecbd69ab93a4d9",
+                "sha256_in_prefix": "a11df00b15d52229a54fe0b7cbbf801971ac627a66a26a4bfaecbd69ab93a4d9",
+                "size_in_bytes": 1377
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/__pycache__/vertex.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "0bdc17123b3518268dd1858632c02acc68d27b3bb387f3c047fe45295ef86588",
+                "sha256_in_prefix": "0bdc17123b3518268dd1858632c02acc68d27b3bb387f3c047fe45295ef86588",
+                "size_in_bytes": 5108
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/base.py",
+                "path_type": "hardlink",
+                "sha256": "0f844b0a2106d70fbdde10e65f0ce152c105b9a4187cbbe11f1bb8223aa61a71",
+                "sha256_in_prefix": "0f844b0a2106d70fbdde10e65f0ce152c105b9a4187cbbe11f1bb8223aa61a71",
+                "size_in_bytes": 2874
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/coord.py",
+                "path_type": "hardlink",
+                "sha256": "88c8a4591194512b7767f76c15ce473bf8bac96d37adeec9cae257210c490d95",
+                "sha256_in_prefix": "88c8a4591194512b7767f76c15ce473bf8bac96d37adeec9cae257210c490d95",
+                "size_in_bytes": 3605
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/dendrogram.py",
+                "path_type": "hardlink",
+                "sha256": "a2b8d0b8893ada5f211d60fd90b304229d4d9013bfc9e5399ba9a7b06f3460a9",
+                "sha256_in_prefix": "a2b8d0b8893ada5f211d60fd90b304229d4d9013bfc9e5399ba9a7b06f3460a9",
+                "size_in_bytes": 9736
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/edge.py",
+                "path_type": "hardlink",
+                "sha256": "a94021962435621b214ab4242aefa83da286e6fab3acb6d91b1c524e9d332860",
+                "sha256_in_prefix": "a94021962435621b214ab4242aefa83da286e6fab3acb6d91b1c524e9d332860",
+                "size_in_bytes": 12437
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/graph.py",
+                "path_type": "hardlink",
+                "sha256": "2d38d518fe7f4f839d35ef953949535eb3554157959372177d2c6fa9931ec202",
+                "sha256_in_prefix": "2d38d518fe7f4f839d35ef953949535eb3554157959372177d2c6fa9931ec202",
+                "size_in_bytes": 17776
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/histogram.py",
+                "path_type": "hardlink",
+                "sha256": "cf542f7c0dc6096ed3e3e75a45ca0ac4be981c30c0cd638ae68a3963f5a6a278",
+                "sha256_in_prefix": "cf542f7c0dc6096ed3e3e75a45ca0ac4be981c30c0cd638ae68a3963f5a6a278",
+                "size_in_bytes": 1762
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/matrix.py",
+                "path_type": "hardlink",
+                "sha256": "20d342164069fa70ec179af225d78939a6f64f376ba159a4006cdf2f033adf76",
+                "sha256_in_prefix": "20d342164069fa70ec179af225d78939a6f64f376ba159a4006cdf2f033adf76",
+                "size_in_bytes": 10456
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/palette.py",
+                "path_type": "hardlink",
+                "sha256": "96a5254b04845472aadad96507010b1ebc902dcb99e843091f745c0f381637ad",
+                "sha256_in_prefix": "96a5254b04845472aadad96507010b1ebc902dcb99e843091f745c0f381637ad",
+                "size_in_bytes": 1596
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/plot.py",
+                "path_type": "hardlink",
+                "sha256": "44ee3564091363a223877350e38f30ddc72af7ef20a4561864bfd2febeab641a",
+                "sha256_in_prefix": "44ee3564091363a223877350e38f30ddc72af7ef20a4561864bfd2febeab641a",
+                "size_in_bytes": 14240
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/polygon.py",
+                "path_type": "hardlink",
+                "sha256": "0914189dcf56b46300a2b7eda6ceb56eff4121c0e80dcb6820627222d1cb27bc",
+                "sha256_in_prefix": "0914189dcf56b46300a2b7eda6ceb56eff4121c0e80dcb6820627222d1cb27bc",
+                "size_in_bytes": 3311
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/text.py",
+                "path_type": "hardlink",
+                "sha256": "a07a5c0b0cb0bd1c9a6a91d3dd63ab24559646c070d934f92d1052a434ce222e",
+                "sha256_in_prefix": "a07a5c0b0cb0bd1c9a6a91d3dd63ab24559646c070d934f92d1052a434ce222e",
+                "size_in_bytes": 12960
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/utils.py",
+                "path_type": "hardlink",
+                "sha256": "c58f3076d52a8ffbdc02b8dc3d2aa78f87a3eee1574180ede618a1afa31ecd59",
+                "sha256_in_prefix": "c58f3076d52a8ffbdc02b8dc3d2aa78f87a3eee1574180ede618a1afa31ecd59",
+                "size_in_bytes": 818
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/cairo/vertex.py",
+                "path_type": "hardlink",
+                "sha256": "da74ffd9f1a9b0e297404088beb2318665a11932ce937a820fc9af7b65e72a16",
+                "sha256_in_prefix": "da74ffd9f1a9b0e297404088beb2318665a11932ce937a820fc9af7b65e72a16",
+                "size_in_bytes": 3226
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/colors.py",
+                "path_type": "hardlink",
+                "sha256": "73eebf540de02ee66b40fd468b509df9b343c5cd307eed257c59cbd0947242bb",
+                "sha256_in_prefix": "73eebf540de02ee66b40fd468b509df9b343c5cd307eed257c59cbd0947242bb",
+                "size_in_bytes": 92276
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/graph.py",
+                "path_type": "hardlink",
+                "sha256": "d39f8623a1caec9cc83c7de50e293c7517834e6ea473f91fc876eac341bc5df4",
+                "sha256_in_prefix": "d39f8623a1caec9cc83c7de50e293c7517834e6ea473f91fc876eac341bc5df4",
+                "size_in_bytes": 24725
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "be34f73c7b6532bd71ec4177b5d3be03221650d727abf00586dbcf05819408b6",
+                "sha256_in_prefix": "be34f73c7b6532bd71ec4177b5d3be03221650d727abf00586dbcf05819408b6",
+                "size_in_bytes": 434
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/dendrogram.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "824232b34b9cc3a1d27d747cf73f2202eacbefc8fa3247af091b0103366a7c5a",
+                "sha256_in_prefix": "824232b34b9cc3a1d27d747cf73f2202eacbefc8fa3247af091b0103366a7c5a",
+                "size_in_bytes": 7173
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/edge.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4a67fb3b6225e8d1510f88a5459243e17a526f7294c0622f9e28a936657ca839",
+                "sha256_in_prefix": "4a67fb3b6225e8d1510f88a5459243e17a526f7294c0622f9e28a936657ca839",
+                "size_in_bytes": 25572
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/graph.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "010f9c40a68b8ab6793f5b0b70f0fa3a1184846c3087265507bef40685453a89",
+                "sha256_in_prefix": "010f9c40a68b8ab6793f5b0b70f0fa3a1184846c3087265507bef40685453a89",
+                "size_in_bytes": 35542
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/histogram.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "142f284ecd1d8d6f5b17e1402ac69e2463a75193038dc6f7a4ac3d6b5da9d0a0",
+                "sha256_in_prefix": "142f284ecd1d8d6f5b17e1402ac69e2463a75193038dc6f7a4ac3d6b5da9d0a0",
+                "size_in_bytes": 2572
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/matrix.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b016212658c42dbb6c21209118911e79073d92a75c4b015a31a4751f35201237",
+                "sha256_in_prefix": "b016212658c42dbb6c21209118911e79073d92a75c4b015a31a4751f35201237",
+                "size_in_bytes": 1714
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/palette.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "02bba669e7df17f09fa76889cfc0313566c775fc09cdfcfba31b7e08e6cea3b8",
+                "sha256_in_prefix": "02bba669e7df17f09fa76889cfc0313566c775fc09cdfcfba31b7e08e6cea3b8",
+                "size_in_bytes": 3031
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/polygon.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "377e1e4cda20ab379c36ad117f4b2ed7a75a5f7cb0b645feaf6bf82e47af84f8",
+                "sha256_in_prefix": "377e1e4cda20ab379c36ad117f4b2ed7a75a5f7cb0b645feaf6bf82e47af84f8",
+                "size_in_bytes": 7888
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "40ac1a5592e67bd0e6488cdf91e6a1f07b99ace471b503fc43570f1340fe905a",
+                "sha256_in_prefix": "40ac1a5592e67bd0e6488cdf91e6a1f07b99ace471b503fc43570f1340fe905a",
+                "size_in_bytes": 1374
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/__pycache__/vertex.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "78765704c0d93948b51bf3126b45dea444a2d5b29e9c6c5d46e1588eeb28d5ef",
+                "sha256_in_prefix": "78765704c0d93948b51bf3126b45dea444a2d5b29e9c6c5d46e1588eeb28d5ef",
+                "size_in_bytes": 8134
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/dendrogram.py",
+                "path_type": "hardlink",
+                "sha256": "7e4cf756fc53e9602cd10dc5b91641c7e304b7a7981ebb6ed6b778133139f577",
+                "sha256_in_prefix": "7e4cf756fc53e9602cd10dc5b91641c7e304b7a7981ebb6ed6b778133139f577",
+                "size_in_bytes": 5989
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/edge.py",
+                "path_type": "hardlink",
+                "sha256": "4fe51b06cc128e9582982ff0077fb5b8d597ed09a0d96990d0a497a6c6c8eb20",
+                "sha256_in_prefix": "4fe51b06cc128e9582982ff0077fb5b8d597ed09a0d96990d0a497a6c6c8eb20",
+                "size_in_bytes": 20409
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/graph.py",
+                "path_type": "hardlink",
+                "sha256": "bbee424630511f39b8fbf24dc54abeded9f75641dd5861d691a6f161d18a29b8",
+                "sha256_in_prefix": "bbee424630511f39b8fbf24dc54abeded9f75641dd5861d691a6f161d18a29b8",
+                "size_in_bytes": 28591
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/histogram.py",
+                "path_type": "hardlink",
+                "sha256": "ac75a126e91903254631dd1f4d10cdae0d01cf9a9d73d97b68ff02dbaaa912ac",
+                "sha256_in_prefix": "ac75a126e91903254631dd1f4d10cdae0d01cf9a9d73d97b68ff02dbaaa912ac",
+                "size_in_bytes": 1068
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/matrix.py",
+                "path_type": "hardlink",
+                "sha256": "bf9ec66d9ca89dc2aa01a7ea3fd1ecfa3e50daf9d2ab97285e4409dcdac40ed3",
+                "sha256_in_prefix": "bf9ec66d9ca89dc2aa01a7ea3fd1ecfa3e50daf9d2ab97285e4409dcdac40ed3",
+                "size_in_bytes": 762
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/palette.py",
+                "path_type": "hardlink",
+                "sha256": "f81bf8d230f535902658c48461a4265f5a3111a8b78e2e75fe54aa93beb31156",
+                "sha256_in_prefix": "f81bf8d230f535902658c48461a4265f5a3111a8b78e2e75fe54aa93beb31156",
+                "size_in_bytes": 1409
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/polygon.py",
+                "path_type": "hardlink",
+                "sha256": "ef439c181a6b3cfa49d1fad6cbd347046740889836cbf79be56cf775b6e40d3d",
+                "sha256_in_prefix": "ef439c181a6b3cfa49d1fad6cbd347046740889836cbf79be56cf775b6e40d3d",
+                "size_in_bytes": 4853
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/utils.py",
+                "path_type": "hardlink",
+                "sha256": "443e672242b521461678af94d4a34bdd4057a54065b69c5082276f9fa1435ff3",
+                "sha256_in_prefix": "443e672242b521461678af94d4a34bdd4057a54065b69c5082276f9fa1435ff3",
+                "size_in_bytes": 701
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/matplotlib/vertex.py",
+                "path_type": "hardlink",
+                "sha256": "e3c670349529f8fce77b5aa05de41b924a4017eeb231f564c1652ac427ddbe54",
+                "sha256_in_prefix": "e3c670349529f8fce77b5aa05de41b924a4017eeb231f564c1652ac427ddbe54",
+                "size_in_bytes": 4995
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/metamagic.py",
+                "path_type": "hardlink",
+                "sha256": "7eae2711d853a319008b8bdc1854644b6c39f2f43cede363dfb17b697d004aa5",
+                "sha256_in_prefix": "7eae2711d853a319008b8bdc1854644b6c39f2f43cede363dfb17b697d004aa5",
+                "size_in_bytes": 13871
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f3cf9ff74129d63aea50dab4f3d21d46a280245b1707bbeb8a187114a89d1c1a",
+                "sha256_in_prefix": "f3cf9ff74129d63aea50dab4f3d21d46a280245b1707bbeb8a187114a89d1c1a",
+                "size_in_bytes": 430
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/edge.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3244ed2da534c1bf98a983786398513700a7950d917d9e3a6c78447e35dff1ed",
+                "sha256_in_prefix": "3244ed2da534c1bf98a983786398513700a7950d917d9e3a6c78447e35dff1ed",
+                "size_in_bytes": 10358
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/graph.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "22a2e04fffd1f8d78df31553235ae9ee2bbf1a24e36330dd41fca30113fa5898",
+                "sha256_in_prefix": "22a2e04fffd1f8d78df31553235ae9ee2bbf1a24e36330dd41fca30113fa5898",
+                "size_in_bytes": 12225
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/polygon.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a01c11e0891ed08528fa2335c2b7e0345e6f66dbdc8712b819d47076ac4e606e",
+                "sha256_in_prefix": "a01c11e0891ed08528fa2335c2b7e0345e6f66dbdc8712b819d47076ac4e606e",
+                "size_in_bytes": 4726
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "240b51cff08ee82dceebb9959dc375ac8e4e84786c6c7f30e61cf5878d7ad143",
+                "sha256_in_prefix": "240b51cff08ee82dceebb9959dc375ac8e4e84786c6c7f30e61cf5878d7ad143",
+                "size_in_bytes": 4164
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/__pycache__/vertex.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "663d964c6c78afd71342897ed2020cf37b93fcabcc757bdd8799d2da7b2c7a33",
+                "sha256_in_prefix": "663d964c6c78afd71342897ed2020cf37b93fcabcc757bdd8799d2da7b2c7a33",
+                "size_in_bytes": 4261
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/edge.py",
+                "path_type": "hardlink",
+                "sha256": "ced4c4f259645d14aab5e160d10ab1d5c31365b49fba3ba3780f13a1725d4f5f",
+                "sha256_in_prefix": "ced4c4f259645d14aab5e160d10ab1d5c31365b49fba3ba3780f13a1725d4f5f",
+                "size_in_bytes": 9524
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/graph.py",
+                "path_type": "hardlink",
+                "sha256": "96d31547bfd345aa6bdcea3c157063fd40595885c825830286dcc3c66fc363c0",
+                "sha256_in_prefix": "96d31547bfd345aa6bdcea3c157063fd40595885c825830286dcc3c66fc363c0",
+                "size_in_bytes": 10493
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/polygon.py",
+                "path_type": "hardlink",
+                "sha256": "956841e5476c76adc1c13d1aa8f2da3e4a5f71e3d62bb32b168bc5d2619acbba",
+                "sha256_in_prefix": "956841e5476c76adc1c13d1aa8f2da3e4a5f71e3d62bb32b168bc5d2619acbba",
+                "size_in_bytes": 3740
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/utils.py",
+                "path_type": "hardlink",
+                "sha256": "3999894345715866ee19180b3a86682a48b5ee0b6de1f34ab6aee36285b63dfd",
+                "sha256_in_prefix": "3999894345715866ee19180b3a86682a48b5ee0b6de1f34ab6aee36285b63dfd",
+                "size_in_bytes": 1907
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/plotly/vertex.py",
+                "path_type": "hardlink",
+                "sha256": "e1ac7810f11a3ff5f39ad698d1f539f6d9b066d278c49c23eda11b48fe724536",
+                "sha256_in_prefix": "e1ac7810f11a3ff5f39ad698d1f539f6d9b066d278c49c23eda11b48fe724536",
+                "size_in_bytes": 2742
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/shapes.py",
+                "path_type": "hardlink",
+                "sha256": "fdf21ef61788af1e6c50c52938faf1c05b15c122fa27f150a04f89ee8a7df75f",
+                "sha256_in_prefix": "fdf21ef61788af1e6c50c52938faf1c05b15c122fa27f150a04f89ee8a7df75f",
+                "size_in_bytes": 14249
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/text.py",
+                "path_type": "hardlink",
+                "sha256": "be196dec6847916b280d5e25c11a133e2b6a827300d12af43541ae46b8bb6bc4",
+                "sha256_in_prefix": "be196dec6847916b280d5e25c11a133e2b6a827300d12af43541ae46b8bb6bc4",
+                "size_in_bytes": 325
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/drawing/utils.py",
+                "path_type": "hardlink",
+                "sha256": "7f88bc62b7937ca61180747d58af279da20e08a510578efdbf1fe5657e49b92a",
+                "sha256_in_prefix": "7f88bc62b7937ca61180747d58af279da20e08a510578efdbf1fe5657e49b92a",
+                "size_in_bytes": 24184
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/formula.py",
+                "path_type": "hardlink",
+                "sha256": "9033cbd409a5303ff5e310e71924cf0249b1c26cd03d807740d46daab4bddb3d",
+                "sha256_in_prefix": "9033cbd409a5303ff5e310e71924cf0249b1c26cd03d807740d46daab4bddb3d",
+                "size_in_bytes": 8056
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "4ed9c1da90f72301566976d9c239481c63beefeafd90de7f547827e31529952b",
+                "sha256_in_prefix": "4ed9c1da90f72301566976d9c239481c63beefeafd90de7f547827e31529952b",
+                "size_in_bytes": 998
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c935a0b37fb51ba52301783089abdd6a1caf9528bb5e78a5b06735f4860c2fe3",
+                "sha256_in_prefix": "c935a0b37fb51ba52301783089abdd6a1caf9528bb5e78a5b06735f4860c2fe3",
+                "size_in_bytes": 1361
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/adjacency.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "78a20fbef73721aa7b33cbb822e96cfc6f0bed7cf8d94036e0f89a54816919ce",
+                "sha256_in_prefix": "78a20fbef73721aa7b33cbb822e96cfc6f0bed7cf8d94036e0f89a54816919ce",
+                "size_in_bytes": 6844
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/bipartite.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "599a72f8848e3035e64b2112575cdde0bcbf7085be586e05cb46479475056bae",
+                "sha256_in_prefix": "599a72f8848e3035e64b2112575cdde0bcbf7085be586e05cb46479475056bae",
+                "size_in_bytes": 7934
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/files.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ebc00e17e4bc536e92f5bc3d3a6d7930ff8c1928750817f5d844764b56a752ff",
+                "sha256_in_prefix": "ebc00e17e4bc536e92f5bc3d3a6d7930ff8c1928750817f5d844764b56a752ff",
+                "size_in_bytes": 21158
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/images.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "cfb611634501b9319ca73e65a2743ed181ecc641edfaae8478f3fca60e327810",
+                "sha256_in_prefix": "cfb611634501b9319ca73e65a2743ed181ecc641edfaae8478f3fca60e327810",
+                "size_in_bytes": 17548
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/libraries.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9cbaef37e134599db0ce4f169439b0e06c59e604697bc98a2d1d818c99d8587f",
+                "sha256_in_prefix": "9cbaef37e134599db0ce4f169439b0e06c59e604697bc98a2d1d818c99d8587f",
+                "size_in_bytes": 14549
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/objects.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3871aab7b65cd4a0f64c9973cf02bd242e6b9dc63d2f6c49d4d647aeeed0f402",
+                "sha256_in_prefix": "3871aab7b65cd4a0f64c9973cf02bd242e6b9dc63d2f6c49d4d647aeeed0f402",
+                "size_in_bytes": 41177
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/random.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c99f27971a336d4d277ed6beab5069b95403ff10f4ee913635990afb8f5b93ee",
+                "sha256_in_prefix": "c99f27971a336d4d277ed6beab5069b95403ff10f4ee913635990afb8f5b93ee",
+                "size_in_bytes": 1230
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9cc6c0392dcb2e6fe5c6e1b7f3bd1de198e294d94552fc3f46842749da4b98eb",
+                "sha256_in_prefix": "9cc6c0392dcb2e6fe5c6e1b7f3bd1de198e294d94552fc3f46842749da4b98eb",
+                "size_in_bytes": 1457
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/adjacency.py",
+                "path_type": "hardlink",
+                "sha256": "88b96ecbe1a21576855247fa5f1fecf1ae730f92fd1954e988aeef9e7652c229",
+                "sha256_in_prefix": "88b96ecbe1a21576855247fa5f1fecf1ae730f92fd1954e988aeef9e7652c229",
+                "size_in_bytes": 5794
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/bipartite.py",
+                "path_type": "hardlink",
+                "sha256": "ea9f80850fa34f73dcb96f38a26f10564ad37a0f4028cd040687b6479fe8deea",
+                "sha256_in_prefix": "ea9f80850fa34f73dcb96f38a26f10564ad37a0f4028cd040687b6479fe8deea",
+                "size_in_bytes": 6818
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/files.py",
+                "path_type": "hardlink",
+                "sha256": "b943f6115bd36e051d8691f98a51536937c9426b650997f4a6e8703cae6118b9",
+                "sha256_in_prefix": "b943f6115bd36e051d8691f98a51536937c9426b650997f4a6e8703cae6118b9",
+                "size_in_bytes": 16642
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/images.py",
+                "path_type": "hardlink",
+                "sha256": "f77f4f02df8a2f2797bb4aa7cff3c0c344ffe76854b4d20951d048ab331b6d3b",
+                "sha256_in_prefix": "f77f4f02df8a2f2797bb4aa7cff3c0c344ffe76854b4d20951d048ab331b6d3b",
+                "size_in_bytes": 13019
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/libraries.py",
+                "path_type": "hardlink",
+                "sha256": "95037156589fb5a1840545598590718a5a9054a5ee3d3f13f4c250755f8b0ba4",
+                "sha256_in_prefix": "95037156589fb5a1840545598590718a5a9054a5ee3d3f13f4c250755f8b0ba4",
+                "size_in_bytes": 9900
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/objects.py",
+                "path_type": "hardlink",
+                "sha256": "0b214bc51ef219181a0e49ce8ab13740ae14b5d1121718b4849341ffb83f9112",
+                "sha256_in_prefix": "0b214bc51ef219181a0e49ce8ab13740ae14b5d1121718b4849341ffb83f9112",
+                "size_in_bytes": 32425
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/random.py",
+                "path_type": "hardlink",
+                "sha256": "424a7d0a04fdbec7886d1fa041f0f52ea0479fa3e590b9d70d09192efed61ce5",
+                "sha256_in_prefix": "424a7d0a04fdbec7886d1fa041f0f52ea0479fa3e590b9d70d09192efed61ce5",
+                "size_in_bytes": 652
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/io/utils.py",
+                "path_type": "hardlink",
+                "sha256": "04e480e3ed63457e9a56aa974dfbb98a36cd0ff053218d59ca3bad2840feb388",
+                "sha256_in_prefix": "04e480e3ed63457e9a56aa974dfbb98a36cd0ff053218d59ca3bad2840feb388",
+                "size_in_bytes": 732
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/layout.py",
+                "path_type": "hardlink",
+                "sha256": "affd6870fffc7bf5d4a8ea00ed2920cc14091f3f1e62d0c513a7b3fffb08495d",
+                "sha256_in_prefix": "affd6870fffc7bf5d4a8ea00ed2920cc14091f3f1e62d0c513a7b3fffb08495d",
+                "size_in_bytes": 29575
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/matching.py",
+                "path_type": "hardlink",
+                "sha256": "8b450913ef3556f9246068e77db7fd436f2deb49a1455dc2fb7f6db40ca2affa",
+                "sha256_in_prefix": "8b450913ef3556f9246068e77db7fd436f2deb49a1455dc2fb7f6db40ca2affa",
+                "size_in_bytes": 6036
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "c787d4a46cdb006f8f37eb8d90044b63675aff1d081ae511529cb23362400e30",
+                "sha256_in_prefix": "c787d4a46cdb006f8f37eb8d90044b63675aff1d081ae511529cb23362400e30",
+                "size_in_bytes": 800
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c50a0a98a4750d1840f2f88cc72269b35f4af48f0337c0cf9d369b079fdab954",
+                "sha256_in_prefix": "c50a0a98a4750d1840f2f88cc72269b35f4af48f0337c0cf9d369b079fdab954",
+                "size_in_bytes": 1207
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/__pycache__/functions.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "013caaffbbb5a6a49c23fc55cff1bba1470d785fa4d7e98e0d2beb88e5b00c5b",
+                "sha256_in_prefix": "013caaffbbb5a6a49c23fc55cff1bba1470d785fa4d7e98e0d2beb88e5b00c5b",
+                "size_in_bytes": 23503
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/__pycache__/methods.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f80cbd4f7c9737f82314a78c82fbc3909e355d4db157bffa19565ad8f80a9ae5",
+                "sha256_in_prefix": "f80cbd4f7c9737f82314a78c82fbc3909e355d4db157bffa19565ad8f80a9ae5",
+                "size_in_bytes": 10882
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/functions.py",
+                "path_type": "hardlink",
+                "sha256": "15ecba5a863b65b77bce966356aa66e78e06afc6b14d8f9fb41da556fd301bd9",
+                "sha256_in_prefix": "15ecba5a863b65b77bce966356aa66e78e06afc6b14d8f9fb41da556fd301bd9",
+                "size_in_bytes": 18571
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/operators/methods.py",
+                "path_type": "hardlink",
+                "sha256": "035de9d1102fd6500c121618480409dd1e92164f78c58952111ddc4ddb60c5ac",
+                "sha256_in_prefix": "035de9d1102fd6500c121618480409dd1e92164f78c58952111ddc4ddb60c5ac",
+                "size_in_bytes": 7443
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/remote/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "72a0c771bd0b2f318f495708629f589538a5bdbdd224417d0af63e21df08cdc5",
+                "sha256_in_prefix": "72a0c771bd0b2f318f495708629f589538a5bdbdd224417d0af63e21df08cdc5",
+                "size_in_bytes": 69
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/remote/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "547a19f0f60c511ca01c662a84b1f14db5ff6c9d27e450f7f3041d9739502e1a",
+                "sha256_in_prefix": "547a19f0f60c511ca01c662a84b1f14db5ff6c9d27e450f7f3041d9739502e1a",
+                "size_in_bytes": 498
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/remote/__pycache__/gephi.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "99c22ee49197030487fcc870408ea6a5862fbeaa1a6a96939c785017b4c5f508",
+                "sha256_in_prefix": "99c22ee49197030487fcc870408ea6a5862fbeaa1a6a96939c785017b4c5f508",
+                "size_in_bytes": 14292
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/remote/gephi.py",
+                "path_type": "hardlink",
+                "sha256": "36b2baa6ab4dbc59f9fbf3fc7469cdbeaa65d089c05ceaba6999661819a4c321",
+                "sha256_in_prefix": "36b2baa6ab4dbc59f9fbf3fc7469cdbeaa65d089c05ceaba6999661819a4c321",
+                "size_in_bytes": 10486
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/rewiring.py",
+                "path_type": "hardlink",
+                "sha256": "298f9d26abc16d0273bebcd55b1c71e79196486d41de8ac999d44e4390e5221e",
+                "sha256_in_prefix": "298f9d26abc16d0273bebcd55b1c71e79196486d41de8ac999d44e4390e5221e",
+                "size_in_bytes": 932
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/seq.py",
+                "path_type": "hardlink",
+                "sha256": "629e04d4c8b343638e583a1d1458eca839fa4cf3fefcd5db063e71750fd1cbe4",
+                "sha256_in_prefix": "629e04d4c8b343638e583a1d1458eca839fa4cf3fefcd5db063e71750fd1cbe4",
+                "size_in_bytes": 30795
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/sparse_matrix.py",
+                "path_type": "hardlink",
+                "sha256": "d9428e9e6cb0f6150257d8ee2b26bb469dbfb23b7e08085236dcbf9ca170c662",
+                "sha256_in_prefix": "d9428e9e6cb0f6150257d8ee2b26bb469dbfb23b7e08085236dcbf9ca170c662",
+                "size_in_bytes": 7539
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/statistics.py",
+                "path_type": "hardlink",
+                "sha256": "5e3906eeaea9681d883ae6ef5a8b98fe32fbf1ed09f965f413f1fd5f738fdd88",
+                "sha256_in_prefix": "5e3906eeaea9681d883ae6ef5a8b98fe32fbf1ed09f965f413f1fd5f738fdd88",
+                "size_in_bytes": 21709
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/structural.py",
+                "path_type": "hardlink",
+                "sha256": "6d1f913a41def6b8ecf89b4ba81476b18e7db97646674deb989d1fae5ca964e2",
+                "sha256_in_prefix": "6d1f913a41def6b8ecf89b4ba81476b18e7db97646674deb989d1fae5ca964e2",
+                "size_in_bytes": 2852
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/summary.py",
+                "path_type": "hardlink",
+                "sha256": "acbf1eb935d7fc29820a5686696ea4ae68c611d3fdacf7d819a1f607fa1c34df",
+                "sha256_in_prefix": "acbf1eb935d7fc29820a5686696ea4ae68c611d3fdacf7d819a1f607fa1c34df",
+                "size_in_bytes": 14318
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/utils.py",
+                "path_type": "hardlink",
+                "sha256": "624a12d7fa3d1ee91e580dbc8a7298183c746d2401b6a38b0294b5c2834ffcb3",
+                "sha256_in_prefix": "624a12d7fa3d1ee91e580dbc8a7298183c746d2401b6a38b0294b5c2834ffcb3",
+                "size_in_bytes": 11485
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph/version.py",
+                "path_type": "hardlink",
+                "sha256": "2aa9d86b55a1526faa6ef69c45c7cb82a2ba1a4248daf1b72d335db256bccf88",
+                "sha256_in_prefix": "2aa9d86b55a1526faa6ef69c45c7cb82a2ba1a4248daf1b72d335db256bccf88",
+                "size_in_bytes": 95
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "588ea6dd9bb407db8f37e974f646de12e204ac87f2d81e0e1f41a8bb49487685",
+                "sha256_in_prefix": "588ea6dd9bb407db8f37e974f646de12e204ac87f2d81e0e1f41a8bb49487685",
+                "size_in_bytes": 4359
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "6998a281b7dac6fced2cdcae0079074f3917acd59a76d409d66054b7ddcf5633",
+                "sha256_in_prefix": "6998a281b7dac6fced2cdcae0079074f3917acd59a76d409d66054b7ddcf5633",
+                "size_in_bytes": 11353
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "061d386126f6a4f1ac64e5df80b1730d7d30090b2b9dfa141afeb8c6770f1949",
+                "sha256_in_prefix": "061d386126f6a4f1ac64e5df80b1730d7d30090b2b9dfa141afeb8c6770f1949",
+                "size_in_bytes": 107
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "d205e3df7588f08c545728198d569c8801ef4d46ecc21a8a70e8b4d4d7cf83fa",
+                "sha256_in_prefix": "d205e3df7588f08c545728198d569c8801ef4d46ecc21a8a70e8b4d4d7cf83fa",
+                "size_in_bytes": 125
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "875002fae0dfaf5e14720a591498514b1e2ce958fe2cc41051703834a810565e",
+                "sha256_in_prefix": "875002fae0dfaf5e14720a591498514b1e2ce958fe2cc41051703834a810565e",
+                "size_in_bytes": 49
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+                "sha256_in_prefix": "ab15fd526bd8dd18a9e77ebc139656bf4d33e97fc7238cd11bf60e2b9b8666c6",
+                "size_in_bytes": 17987
+            },
+            {
+                "_path": "lib/python3.11/site-packages/igraph-1.0.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "5356cffc774705ac7f223ae4a38cc20cfbb84e8043950b7c11e995f87182205c",
+                "sha256_in_prefix": "5356cffc774705ac7f223ae4a38cc20cfbb84e8043950b7c11e995f87182205c",
+                "size_in_bytes": 7
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "python-igraph",
+    "sha256": "9c7da68365078132f09ebeb807e08d737f75eb08ba9294cfd8ba8530ac9a7ba2",
+    "size": 691374,
+    "subdir": "osx-arm64",
+    "timestamp": 1793568985,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/python-igraph-1.0.0-py311hc588c55_2.conda",
+    "version": "1.0.0"
+}

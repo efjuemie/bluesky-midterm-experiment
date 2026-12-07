@@ -1,0 +1,105 @@
+{
+    "arch": "arm64",
+    "build": "h29223de_0",
+    "build_number": 0,
+    "build_string": "h29223de_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "libev >=4.33,<5.0a0",
+        "__osx >=11.0",
+        "libcxx >=21",
+        "c-ares >=1.34.9,<2.0a0",
+        "libev >=4.33,<4.34.0a0",
+        "openssl >=3.5.9,<4.0a0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-h29223de_0",
+    "files": [
+        "bin/nghttp",
+        "bin/nghttpd",
+        "bin/nghttpx",
+        "include/nghttp2/nghttp2.h",
+        "include/nghttp2/nghttp2ver.h",
+        "lib/libnghttp2.14.dylib",
+        "lib/libnghttp2.dylib",
+        "lib/pkgconfig/libnghttp2.pc"
+    ],
+    "fn": "libnghttp2-1.71.0-h29223de_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-h29223de_0",
+        "type": 1
+    },
+    "md5": "a8f77fc66cd70f2c883764a318fa2f26",
+    "name": "libnghttp2",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-h29223de_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/nghttp",
+                "path_type": "hardlink",
+                "sha256": "bb444646a698daedea91becc4e86c6c655cc5cde6adcf4837cf24aa46ee26892",
+                "sha256_in_prefix": "bb444646a698daedea91becc4e86c6c655cc5cde6adcf4837cf24aa46ee26892",
+                "size_in_bytes": 472144
+            },
+            {
+                "_path": "bin/nghttpd",
+                "path_type": "hardlink",
+                "sha256": "552b967bdcb103ff5ac0bedb19b5fc6a9704cf43950c5d1f42133ad77b9d9aea",
+                "sha256_in_prefix": "552b967bdcb103ff5ac0bedb19b5fc6a9704cf43950c5d1f42133ad77b9d9aea",
+                "size_in_bytes": 458000
+            },
+            {
+                "_path": "bin/nghttpx",
+                "path_type": "hardlink",
+                "sha256": "b157f10fb431d3dd087786a5c247a7f6ee3bfff14f5d95fde1c74ade3aab4f54",
+                "sha256_in_prefix": "b157f10fb431d3dd087786a5c247a7f6ee3bfff14f5d95fde1c74ade3aab4f54",
+                "size_in_bytes": 1349264
+            },
+            {
+                "_path": "include/nghttp2/nghttp2.h",
+                "path_type": "hardlink",
+                "sha256": "5793bb37d7e191a75a168e02a6db21ab05e32a875c151db4d1a56bb7443e71c7",
+                "sha256_in_prefix": "5793bb37d7e191a75a168e02a6db21ab05e32a875c151db4d1a56bb7443e71c7",
+                "size_in_bytes": 243408
+            },
+            {
+                "_path": "include/nghttp2/nghttp2ver.h",
+                "path_type": "hardlink",
+                "sha256": "ab64e33684784106427a6c0bd1b0afa5aee3a6b349f77f75337fda139d7d2662",
+                "sha256_in_prefix": "ab64e33684784106427a6c0bd1b0afa5aee3a6b349f77f75337fda139d7d2662",
+                "size_in_bytes": 1605
+            },
+            {
+                "_path": "lib/libnghttp2.14.dylib",
+                "path_type": "hardlink",
+                "sha256": "1d69d29a67705eae90676046c00ccf400f981529b5f95190ae23aeb08d7440ad",
+                "sha256_in_prefix": "1d69d29a67705eae90676046c00ccf400f981529b5f95190ae23aeb08d7440ad",
+                "size_in_bytes": 212448
+            },
+            {
+                "_path": "lib/libnghttp2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "1d69d29a67705eae90676046c00ccf400f981529b5f95190ae23aeb08d7440ad",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "lib/pkgconfig/libnghttp2.pc",
+                "path_type": "hardlink",
+                "sha256": "40507fce38b5c814888e8c7c292e483c68f107cda2d5d169796ff4bed2d5ce3b",
+                "sha256_in_prefix": "a5d894366e2ed7a933ef83503514280c9b9c95b1d8c5b3c4115fa2021a85a8c4",
+                "size_in_bytes": 1633
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "d533256cdb91c676b106728e8437a5d96e9c02dc6a99b948f1b04b04a92620c2",
+    "size": 671516,
+    "subdir": "osx-arm64",
+    "timestamp": 1793628217,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-h29223de_0.conda",
+    "version": "1.71.0"
+}

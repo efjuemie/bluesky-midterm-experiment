@@ -1,0 +1,3143 @@
+{
+    "build": "pyh3138b34_2",
+    "build_number": 2,
+    "build_string": "pyh3138b34_2",
+    "channel": "conda-forge",
+    "constrains": [
+        "numpy >=1.16.0",
+        "pyarrow >=7.0.0",
+        "fastexcel >=0.9",
+        "openpyxl >=3.0.0",
+        "xlsx2csv >=0.8.0",
+        "connectorx >=0.3.2",
+        "deltalake >=1.0.0",
+        "pyiceberg >=0.7.1",
+        "altair >=5.4.0",
+        "great_tables >=0.8.0",
+        "polars-runtime-32 2.2.0",
+        "polars-runtime-64 2.2.0",
+        "polars-runtime-compat 2.2.0"
+    ],
+    "depends": [
+        "polars-runtime-32 2.2.0",
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/polars-2.2.0-pyh3138b34_2",
+    "files": [
+        "lib/python3.11/site-packages/polars/__init__.py",
+        "lib/python3.11/site-packages/polars/_cpu_check.py",
+        "lib/python3.11/site-packages/polars/_dependencies.py",
+        "lib/python3.11/site-packages/polars/_plr.py",
+        "lib/python3.11/site-packages/polars/_plr.pyi",
+        "lib/python3.11/site-packages/polars/_reexport.py",
+        "lib/python3.11/site-packages/polars/_typing.py",
+        "lib/python3.11/site-packages/polars/_utils/__init__.py",
+        "lib/python3.11/site-packages/polars/_utils/async_.py",
+        "lib/python3.11/site-packages/polars/_utils/cache.py",
+        "lib/python3.11/site-packages/polars/_utils/cloud.py",
+        "lib/python3.11/site-packages/polars/_utils/constants.py",
+        "lib/python3.11/site-packages/polars/_utils/construction/__init__.py",
+        "lib/python3.11/site-packages/polars/_utils/construction/dataframe.py",
+        "lib/python3.11/site-packages/polars/_utils/construction/other.py",
+        "lib/python3.11/site-packages/polars/_utils/construction/series.py",
+        "lib/python3.11/site-packages/polars/_utils/construction/utils.py",
+        "lib/python3.11/site-packages/polars/_utils/convert.py",
+        "lib/python3.11/site-packages/polars/_utils/deprecation.py",
+        "lib/python3.11/site-packages/polars/_utils/expired.py",
+        "lib/python3.11/site-packages/polars/_utils/getitem.py",
+        "lib/python3.11/site-packages/polars/_utils/logging.py",
+        "lib/python3.11/site-packages/polars/_utils/monitoring.py",
+        "lib/python3.11/site-packages/polars/_utils/nest_asyncio.py",
+        "lib/python3.11/site-packages/polars/_utils/parquet.py",
+        "lib/python3.11/site-packages/polars/_utils/parse/__init__.py",
+        "lib/python3.11/site-packages/polars/_utils/parse/expr.py",
+        "lib/python3.11/site-packages/polars/_utils/polars_version.py",
+        "lib/python3.11/site-packages/polars/_utils/pycapsule.py",
+        "lib/python3.11/site-packages/polars/_utils/reduce_balanced.py",
+        "lib/python3.11/site-packages/polars/_utils/serde.py",
+        "lib/python3.11/site-packages/polars/_utils/slice.py",
+        "lib/python3.11/site-packages/polars/_utils/threading.py",
+        "lib/python3.11/site-packages/polars/_utils/udfs.py",
+        "lib/python3.11/site-packages/polars/_utils/unstable.py",
+        "lib/python3.11/site-packages/polars/_utils/various.py",
+        "lib/python3.11/site-packages/polars/_utils/wrap.py",
+        "lib/python3.11/site-packages/polars/_warnings.py",
+        "lib/python3.11/site-packages/polars/api.py",
+        "lib/python3.11/site-packages/polars/catalog/__init__.py",
+        "lib/python3.11/site-packages/polars/catalog/unity/__init__.py",
+        "lib/python3.11/site-packages/polars/catalog/unity/client.py",
+        "lib/python3.11/site-packages/polars/catalog/unity/models.py",
+        "lib/python3.11/site-packages/polars/config.py",
+        "lib/python3.11/site-packages/polars/convert/__init__.py",
+        "lib/python3.11/site-packages/polars/convert/general.py",
+        "lib/python3.11/site-packages/polars/convert/normalize.py",
+        "lib/python3.11/site-packages/polars/dataframe/__init__.py",
+        "lib/python3.11/site-packages/polars/dataframe/_html.py",
+        "lib/python3.11/site-packages/polars/dataframe/frame.py",
+        "lib/python3.11/site-packages/polars/dataframe/group_by.py",
+        "lib/python3.11/site-packages/polars/dataframe/plotting.py",
+        "lib/python3.11/site-packages/polars/datatype_expr/__init__.py",
+        "lib/python3.11/site-packages/polars/datatype_expr/array.py",
+        "lib/python3.11/site-packages/polars/datatype_expr/datatype_expr.py",
+        "lib/python3.11/site-packages/polars/datatype_expr/list.py",
+        "lib/python3.11/site-packages/polars/datatype_expr/struct.py",
+        "lib/python3.11/site-packages/polars/datatypes/__init__.py",
+        "lib/python3.11/site-packages/polars/datatypes/_parse.py",
+        "lib/python3.11/site-packages/polars/datatypes/_utils.py",
+        "lib/python3.11/site-packages/polars/datatypes/classes.py",
+        "lib/python3.11/site-packages/polars/datatypes/constants.py",
+        "lib/python3.11/site-packages/polars/datatypes/constructor.py",
+        "lib/python3.11/site-packages/polars/datatypes/convert.py",
+        "lib/python3.11/site-packages/polars/datatypes/extension.py",
+        "lib/python3.11/site-packages/polars/datatypes/group.py",
+        "lib/python3.11/site-packages/polars/exceptions.py",
+        "lib/python3.11/site-packages/polars/expr/__init__.py",
+        "lib/python3.11/site-packages/polars/expr/array.py",
+        "lib/python3.11/site-packages/polars/expr/binary.py",
+        "lib/python3.11/site-packages/polars/expr/categorical.py",
+        "lib/python3.11/site-packages/polars/expr/datetime.py",
+        "lib/python3.11/site-packages/polars/expr/expr.py",
+        "lib/python3.11/site-packages/polars/expr/ext.py",
+        "lib/python3.11/site-packages/polars/expr/list.py",
+        "lib/python3.11/site-packages/polars/expr/map.py",
+        "lib/python3.11/site-packages/polars/expr/meta.py",
+        "lib/python3.11/site-packages/polars/expr/name.py",
+        "lib/python3.11/site-packages/polars/expr/string.py",
+        "lib/python3.11/site-packages/polars/expr/struct.py",
+        "lib/python3.11/site-packages/polars/expr/whenthen.py",
+        "lib/python3.11/site-packages/polars/functions/__init__.py",
+        "lib/python3.11/site-packages/polars/functions/aggregation/__init__.py",
+        "lib/python3.11/site-packages/polars/functions/aggregation/horizontal.py",
+        "lib/python3.11/site-packages/polars/functions/aggregation/vertical.py",
+        "lib/python3.11/site-packages/polars/functions/as_datatype.py",
+        "lib/python3.11/site-packages/polars/functions/business.py",
+        "lib/python3.11/site-packages/polars/functions/col.py",
+        "lib/python3.11/site-packages/polars/functions/datatype.py",
+        "lib/python3.11/site-packages/polars/functions/eager.py",
+        "lib/python3.11/site-packages/polars/functions/escape_regex.py",
+        "lib/python3.11/site-packages/polars/functions/lazy.py",
+        "lib/python3.11/site-packages/polars/functions/len.py",
+        "lib/python3.11/site-packages/polars/functions/lit.py",
+        "lib/python3.11/site-packages/polars/functions/random.py",
+        "lib/python3.11/site-packages/polars/functions/range/__init__.py",
+        "lib/python3.11/site-packages/polars/functions/range/_utils.py",
+        "lib/python3.11/site-packages/polars/functions/range/date_range.py",
+        "lib/python3.11/site-packages/polars/functions/range/datetime_range.py",
+        "lib/python3.11/site-packages/polars/functions/range/int_range.py",
+        "lib/python3.11/site-packages/polars/functions/range/linear_space.py",
+        "lib/python3.11/site-packages/polars/functions/range/time_range.py",
+        "lib/python3.11/site-packages/polars/functions/repeat.py",
+        "lib/python3.11/site-packages/polars/functions/whenthen.py",
+        "lib/python3.11/site-packages/polars/interchange/__init__.py",
+        "lib/python3.11/site-packages/polars/interchange/protocol.py",
+        "lib/python3.11/site-packages/polars/io/__init__.py",
+        "lib/python3.11/site-packages/polars/io/_expand_paths.py",
+        "lib/python3.11/site-packages/polars/io/_utils.py",
+        "lib/python3.11/site-packages/polars/io/arrow_c_stream.py",
+        "lib/python3.11/site-packages/polars/io/avro.py",
+        "lib/python3.11/site-packages/polars/io/clipboard.py",
+        "lib/python3.11/site-packages/polars/io/cloud/__init__.py",
+        "lib/python3.11/site-packages/polars/io/cloud/_utils.py",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__init__.py",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/_builder.py",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/_providers.py",
+        "lib/python3.11/site-packages/polars/io/csv/__init__.py",
+        "lib/python3.11/site-packages/polars/io/csv/_utils.py",
+        "lib/python3.11/site-packages/polars/io/csv/functions.py",
+        "lib/python3.11/site-packages/polars/io/database/__init__.py",
+        "lib/python3.11/site-packages/polars/io/database/_arrow_registry.py",
+        "lib/python3.11/site-packages/polars/io/database/_cursor_proxies.py",
+        "lib/python3.11/site-packages/polars/io/database/_executor.py",
+        "lib/python3.11/site-packages/polars/io/database/_inference.py",
+        "lib/python3.11/site-packages/polars/io/database/_scan.py",
+        "lib/python3.11/site-packages/polars/io/database/_utils.py",
+        "lib/python3.11/site-packages/polars/io/database/functions.py",
+        "lib/python3.11/site-packages/polars/io/delta/__init__.py",
+        "lib/python3.11/site-packages/polars/io/delta/_dataset.py",
+        "lib/python3.11/site-packages/polars/io/delta/_sink.py",
+        "lib/python3.11/site-packages/polars/io/delta/_utils.py",
+        "lib/python3.11/site-packages/polars/io/delta/functions.py",
+        "lib/python3.11/site-packages/polars/io/external_reader/__init__.py",
+        "lib/python3.11/site-packages/polars/io/external_reader/_external_reader.py",
+        "lib/python3.11/site-packages/polars/io/external_reader/api.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/__init__.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_add_files.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_cache.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_catalog_resolver.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_credentials.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_dataset.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_delete.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_maintenance.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_metadata_tables.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_partition_evolution.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_plugin.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_refs.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_sink.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_sort_order.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_time_travel.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/_utils.py",
+        "lib/python3.11/site-packages/polars/io/iceberg/functions.py",
+        "lib/python3.11/site-packages/polars/io/ipc/__init__.py",
+        "lib/python3.11/site-packages/polars/io/ipc/functions.py",
+        "lib/python3.11/site-packages/polars/io/json/__init__.py",
+        "lib/python3.11/site-packages/polars/io/json/read.py",
+        "lib/python3.11/site-packages/polars/io/lance/__init__.py",
+        "lib/python3.11/site-packages/polars/io/lance/_reader.py",
+        "lib/python3.11/site-packages/polars/io/lance/_scan_resolver.py",
+        "lib/python3.11/site-packages/polars/io/lance/api.py",
+        "lib/python3.11/site-packages/polars/io/lines.py",
+        "lib/python3.11/site-packages/polars/io/ndjson.py",
+        "lib/python3.11/site-packages/polars/io/parquet/__init__.py",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/__init__.py",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/_kms.py",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/_properties.py",
+        "lib/python3.11/site-packages/polars/io/parquet/functions.py",
+        "lib/python3.11/site-packages/polars/io/partition.py",
+        "lib/python3.11/site-packages/polars/io/plugins.py",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__init__.py",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/anonymous_scan.py",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/functions.py",
+        "lib/python3.11/site-packages/polars/io/scan_options/__init__.py",
+        "lib/python3.11/site-packages/polars/io/scan_options/_options.py",
+        "lib/python3.11/site-packages/polars/io/scan_options/cast_options.py",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/__init__.py",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/_utils.py",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/_write_utils.py",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/functions.py",
+        "lib/python3.11/site-packages/polars/lazyframe/__init__.py",
+        "lib/python3.11/site-packages/polars/lazyframe/engine.py",
+        "lib/python3.11/site-packages/polars/lazyframe/engine_config.py",
+        "lib/python3.11/site-packages/polars/lazyframe/engine_remote.py",
+        "lib/python3.11/site-packages/polars/lazyframe/frame.py",
+        "lib/python3.11/site-packages/polars/lazyframe/group_by.py",
+        "lib/python3.11/site-packages/polars/lazyframe/in_process.py",
+        "lib/python3.11/site-packages/polars/lazyframe/opt_flags.py",
+        "lib/python3.11/site-packages/polars/lazyframe/query_result.py",
+        "lib/python3.11/site-packages/polars/lazyframe/resolver/__init__.py",
+        "lib/python3.11/site-packages/polars/lazyframe/resolver/_resolver.py",
+        "lib/python3.11/site-packages/polars/lazyframe/sink_plan.py",
+        "lib/python3.11/site-packages/polars/meta/__init__.py",
+        "lib/python3.11/site-packages/polars/meta/build.py",
+        "lib/python3.11/site-packages/polars/meta/index_type.py",
+        "lib/python3.11/site-packages/polars/meta/thread_pool.py",
+        "lib/python3.11/site-packages/polars/meta/versions.py",
+        "lib/python3.11/site-packages/polars/ml/__init__.py",
+        "lib/python3.11/site-packages/polars/ml/torch.py",
+        "lib/python3.11/site-packages/polars/ml/utilities.py",
+        "lib/python3.11/site-packages/polars/plugins.py",
+        "lib/python3.11/site-packages/polars/py.typed",
+        "lib/python3.11/site-packages/polars/schema.py",
+        "lib/python3.11/site-packages/polars/selectors.py",
+        "lib/python3.11/site-packages/polars/series/__init__.py",
+        "lib/python3.11/site-packages/polars/series/array.py",
+        "lib/python3.11/site-packages/polars/series/binary.py",
+        "lib/python3.11/site-packages/polars/series/categorical.py",
+        "lib/python3.11/site-packages/polars/series/datetime.py",
+        "lib/python3.11/site-packages/polars/series/ext.py",
+        "lib/python3.11/site-packages/polars/series/list.py",
+        "lib/python3.11/site-packages/polars/series/map.py",
+        "lib/python3.11/site-packages/polars/series/plotting.py",
+        "lib/python3.11/site-packages/polars/series/series.py",
+        "lib/python3.11/site-packages/polars/series/string.py",
+        "lib/python3.11/site-packages/polars/series/struct.py",
+        "lib/python3.11/site-packages/polars/series/utils.py",
+        "lib/python3.11/site-packages/polars/sql/__init__.py",
+        "lib/python3.11/site-packages/polars/sql/context.py",
+        "lib/python3.11/site-packages/polars/sql/functions.py",
+        "lib/python3.11/site-packages/polars/string_cache.py",
+        "lib/python3.11/site-packages/polars/testing/__init__.py",
+        "lib/python3.11/site-packages/polars/testing/asserts/__init__.py",
+        "lib/python3.11/site-packages/polars/testing/asserts/frame.py",
+        "lib/python3.11/site-packages/polars/testing/asserts/schema.py",
+        "lib/python3.11/site-packages/polars/testing/asserts/series.py",
+        "lib/python3.11/site-packages/polars/testing/asserts/utils.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/__init__.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/profiles.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__init__.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/_utils.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/core.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/data.py",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/dtype.py",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/polars-2.2.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/polars/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_cpu_check.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_dependencies.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_plr.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_reexport.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_typing.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/async_.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/cache.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/cloud.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/constants.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/dataframe.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/other.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/series.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/convert.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/deprecation.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/expired.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/getitem.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/logging.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/monitoring.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/nest_asyncio.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/parquet.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/parse/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/parse/__pycache__/expr.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/polars_version.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/pycapsule.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/reduce_balanced.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/serde.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/slice.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/threading.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/udfs.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/unstable.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/various.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/_utils/__pycache__/wrap.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/_warnings.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/api.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/catalog/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/client.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/models.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/config.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/convert/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/convert/__pycache__/general.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/convert/__pycache__/normalize.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/dataframe/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/dataframe/__pycache__/_html.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/dataframe/__pycache__/frame.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/dataframe/__pycache__/group_by.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/dataframe/__pycache__/plotting.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/array.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/datatype_expr.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/list.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/struct.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/_parse.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/classes.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/constants.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/constructor.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/convert.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/extension.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/datatypes/__pycache__/group.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/exceptions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/array.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/binary.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/categorical.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/datetime.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/expr.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/ext.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/list.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/map.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/meta.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/name.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/string.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/struct.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/expr/__pycache__/whenthen.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/horizontal.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/vertical.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/as_datatype.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/business.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/col.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/datatype.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/eager.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/escape_regex.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/lazy.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/len.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/lit.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/random.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/date_range.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/datetime_range.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/int_range.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/linear_space.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/range/__pycache__/time_range.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/repeat.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/functions/__pycache__/whenthen.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/interchange/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/interchange/__pycache__/protocol.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/_expand_paths.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/arrow_c_stream.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/avro.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/clipboard.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/cloud/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/cloud/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/_builder.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/_providers.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/csv/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/csv/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/csv/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_arrow_registry.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_cursor_proxies.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_executor.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_inference.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_scan.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/database/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/delta/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/delta/__pycache__/_dataset.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/delta/__pycache__/_sink.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/delta/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/delta/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/_external_reader.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/api.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_add_files.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_cache.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_catalog_resolver.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_credentials.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_dataset.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_delete.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_maintenance.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_metadata_tables.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_partition_evolution.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_plugin.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_refs.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_sink.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_sort_order.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_time_travel.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/ipc/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/ipc/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/json/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/json/__pycache__/read.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/lance/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/lance/__pycache__/_reader.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/lance/__pycache__/_scan_resolver.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/lance/__pycache__/api.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/lines.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/ndjson.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/parquet/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/_kms.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/_properties.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/parquet/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/partition.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/__pycache__/plugins.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/anonymous_scan.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/_options.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/cast_options.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/_write_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine_config.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine_remote.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/frame.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/group_by.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/in_process.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/opt_flags.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/query_result.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/resolver/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/resolver/__pycache__/_resolver.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/lazyframe/__pycache__/sink_plan.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/meta/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/meta/__pycache__/build.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/meta/__pycache__/index_type.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/meta/__pycache__/thread_pool.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/meta/__pycache__/versions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/ml/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/ml/__pycache__/torch.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/ml/__pycache__/utilities.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/plugins.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/schema.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/selectors.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/array.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/binary.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/categorical.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/datetime.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/ext.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/list.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/map.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/plotting.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/series.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/string.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/struct.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/series/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/sql/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/sql/__pycache__/context.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/sql/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/__pycache__/string_cache.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/frame.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/schema.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/series.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/__pycache__/profiles.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/core.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/data.cpython-311.pyc",
+        "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/dtype.cpython-311.pyc"
+    ],
+    "fn": "polars-2.2.0-pyh3138b34_2.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/polars-2.2.0-pyh3138b34_2",
+        "type": 1
+    },
+    "md5": "8be194145b50be7bfefe1fef1990ef0a",
+    "name": "polars",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/polars-2.2.0-pyh3138b34_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/polars/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e1d959984b6baa00436896db63117ddee4cb010fdc51113c440610eea4ffd3a8",
+                "sha256_in_prefix": "e1d959984b6baa00436896db63117ddee4cb010fdc51113c440610eea4ffd3a8",
+                "size_in_bytes": 12537
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_cpu_check.py",
+                "path_type": "hardlink",
+                "sha256": "54cdaf87454a4c8aa95cb0778339b6332aab51509d2a12dde0ec52c5ff84a4cb",
+                "sha256_in_prefix": "54cdaf87454a4c8aa95cb0778339b6332aab51509d2a12dde0ec52c5ff84a4cb",
+                "size_in_bytes": 10143
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_dependencies.py",
+                "path_type": "hardlink",
+                "sha256": "b844707eb57d7ea1c1e0e63e9b2dddc25c85561665ce97c54e510e97f72ac4b0",
+                "sha256_in_prefix": "b844707eb57d7ea1c1e0e63e9b2dddc25c85561665ce97c54e510e97f72ac4b0",
+                "size_in_bytes": 11886
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_plr.py",
+                "path_type": "hardlink",
+                "sha256": "004cf2e702e8f7cc628c62afd5c81e27868179c53eba104173dda334f591961f",
+                "sha256_in_prefix": "004cf2e702e8f7cc628c62afd5c81e27868179c53eba104173dda334f591961f",
+                "size_in_bytes": 3191
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_plr.pyi",
+                "path_type": "hardlink",
+                "sha256": "acad9fa261ac5f5f8907611b103fe0f47dbc8f7e8ad223974cf3894f8baae258",
+                "sha256_in_prefix": "acad9fa261ac5f5f8907611b103fe0f47dbc8f7e8ad223974cf3894f8baae258",
+                "size_in_bytes": 107879
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_reexport.py",
+                "path_type": "hardlink",
+                "sha256": "a71fe1faf9be3168466ddbda396b14412dabc96f4ba3bbcf4dccf0108e9e6686",
+                "sha256_in_prefix": "a71fe1faf9be3168466ddbda396b14412dabc96f4ba3bbcf4dccf0108e9e6686",
+                "size_in_bytes": 555
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_typing.py",
+                "path_type": "hardlink",
+                "sha256": "f33b34ff09d9233944d47d00fe24292e434e2522944cd95be3ee4c43568f27d9",
+                "sha256_in_prefix": "f33b34ff09d9233944d47d00fe24292e434e2522944cd95be3ee4c43568f27d9",
+                "size_in_bytes": 19665
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d64407d1f7fa1a11c447d76ae6b975ec382baa4bcd9af68d8237c7f77d0f1ba2",
+                "sha256_in_prefix": "d64407d1f7fa1a11c447d76ae6b975ec382baa4bcd9af68d8237c7f77d0f1ba2",
+                "size_in_bytes": 621
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/async_.py",
+                "path_type": "hardlink",
+                "sha256": "36f5a0a0ad8f3f2b29a49b859b47082dfb9db064266c19d15faf62898fb217c9",
+                "sha256_in_prefix": "36f5a0a0ad8f3f2b29a49b859b47082dfb9db064266c19d15faf62898fb217c9",
+                "size_in_bytes": 3466
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/cache.py",
+                "path_type": "hardlink",
+                "sha256": "c811d14cac574392e0d40b62745f2284a29984963db209b9bbb36db640141283",
+                "sha256_in_prefix": "c811d14cac574392e0d40b62745f2284a29984963db209b9bbb36db640141283",
+                "size_in_bytes": 5840
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/cloud.py",
+                "path_type": "hardlink",
+                "sha256": "ca5ab754430a93011c7f6e0da4a4227b4718bdf777978ce0eb3b35e3fb8cab3c",
+                "sha256_in_prefix": "ca5ab754430a93011c7f6e0da4a4227b4718bdf777978ce0eb3b35e3fb8cab3c",
+                "size_in_bytes": 1243
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/constants.py",
+                "path_type": "hardlink",
+                "sha256": "e9750d8f8c2f643606f44c2d35b1db9de8959d9ecbdba4bf7eb948c6093f020c",
+                "sha256_in_prefix": "e9750d8f8c2f643606f44c2d35b1db9de8959d9ecbdba4bf7eb948c6093f020c",
+                "size_in_bytes": 806
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "dbb0f03991bdd2df59bdadacbc523b23272b00199eb1e30743dcf6cac7c3e448",
+                "sha256_in_prefix": "dbb0f03991bdd2df59bdadacbc523b23272b00199eb1e30743dcf6cac7c3e448",
+                "size_in_bytes": 1006
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/dataframe.py",
+                "path_type": "hardlink",
+                "sha256": "3523d2aba29d68afd6ebff4526208022dcbcfc959910c217681d4f1967b06ea0",
+                "sha256_in_prefix": "3523d2aba29d68afd6ebff4526208022dcbcfc959910c217681d4f1967b06ea0",
+                "size_in_bytes": 50465
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/other.py",
+                "path_type": "hardlink",
+                "sha256": "193b214afbc9756b31fb162a6055363fb7ac1f6722bfd5367318dc5cab6caa4a",
+                "sha256_in_prefix": "193b214afbc9756b31fb162a6055363fb7ac1f6722bfd5367318dc5cab6caa4a",
+                "size_in_bytes": 4574
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/series.py",
+                "path_type": "hardlink",
+                "sha256": "5a273d56e266ce313e29f8e77ce9494f391971241db62eff33eef86c16cb3537",
+                "sha256_in_prefix": "5a273d56e266ce313e29f8e77ce9494f391971241db62eff33eef86c16cb3537",
+                "size_in_bytes": 20977
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/utils.py",
+                "path_type": "hardlink",
+                "sha256": "f251f3bf338454b3cb74e5bceafeab0ff09f1b32c8829b11fe07e0cafd688ba8",
+                "sha256_in_prefix": "f251f3bf338454b3cb74e5bceafeab0ff09f1b32c8829b11fe07e0cafd688ba8",
+                "size_in_bytes": 4341
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/convert.py",
+                "path_type": "hardlink",
+                "sha256": "4cc076c55d8010373a4367f34e807917770a6a7aaffd147d5e6b056dc173c940",
+                "sha256_in_prefix": "4cc076c55d8010373a4367f34e807917770a6a7aaffd147d5e6b056dc173c940",
+                "size_in_bytes": 6848
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/deprecation.py",
+                "path_type": "hardlink",
+                "sha256": "a6190160867c751208d73ebfed702f0935b74cb66ba53a92126e7d9644d756fa",
+                "sha256_in_prefix": "a6190160867c751208d73ebfed702f0935b74cb66ba53a92126e7d9644d756fa",
+                "size_in_bytes": 12398
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/expired.py",
+                "path_type": "hardlink",
+                "sha256": "03f94bcd6cc82de0121be1f070e5a440ce1fd5951a951d9cc7a8231b09941894",
+                "sha256_in_prefix": "03f94bcd6cc82de0121be1f070e5a440ce1fd5951a951d9cc7a8231b09941894",
+                "size_in_bytes": 5265
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/getitem.py",
+                "path_type": "hardlink",
+                "sha256": "f43d04746a44386ae962cfefda301d7e4fb52782c8598ea5a7a1484eb3d3b1ab",
+                "sha256_in_prefix": "f43d04746a44386ae962cfefda301d7e4fb52782c8598ea5a7a1484eb3d3b1ab",
+                "size_in_bytes": 15182
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/logging.py",
+                "path_type": "hardlink",
+                "sha256": "f02aec3323874655692258e3aae6f71a114ce8b4f37dcc52a453b91a4123334a",
+                "sha256_in_prefix": "f02aec3323874655692258e3aae6f71a114ce8b4f37dcc52a453b91a4123334a",
+                "size_in_bytes": 525
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/monitoring.py",
+                "path_type": "hardlink",
+                "sha256": "d3551322e35a3e8d6535376a18908fad6b26f7c823465e9f03365737cf0d6315",
+                "sha256_in_prefix": "d3551322e35a3e8d6535376a18908fad6b26f7c823465e9f03365737cf0d6315",
+                "size_in_bytes": 1264
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/nest_asyncio.py",
+                "path_type": "hardlink",
+                "sha256": "130ce778dcff2c2fe01430ccdd8c4ee17805ebab2c1d05a1a1078d0c48d2b9a6",
+                "sha256_in_prefix": "130ce778dcff2c2fe01430ccdd8c4ee17805ebab2c1d05a1a1078d0c48d2b9a6",
+                "size_in_bytes": 15057
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/parquet.py",
+                "path_type": "hardlink",
+                "sha256": "5186ab9424f4dff99fcd0d604b3fd9628c7c9646b947396886058862eee2ff71",
+                "sha256_in_prefix": "5186ab9424f4dff99fcd0d604b3fd9628c7c9646b947396886058862eee2ff71",
+                "size_in_bytes": 480
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/parse/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "182a28153a04635a28f2d2d2bf327ad205e6db45fa5b2135df4191d4485bee8b",
+                "sha256_in_prefix": "182a28153a04635a28f2d2d2bf327ad205e6db45fa5b2135df4191d4485bee8b",
+                "size_in_bytes": 599
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/parse/expr.py",
+                "path_type": "hardlink",
+                "sha256": "69dbfda6d639bfe548fc4bc269dd1b34ca087db0e42dc2565f369205f1a38ae0",
+                "sha256_in_prefix": "69dbfda6d639bfe548fc4bc269dd1b34ca087db0e42dc2565f369205f1a38ae0",
+                "size_in_bytes": 10611
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/polars_version.py",
+                "path_type": "hardlink",
+                "sha256": "73907a4988e6c7f8d56305f360e1828c3793a5b8c854c20030e67b8dea22876d",
+                "sha256_in_prefix": "73907a4988e6c7f8d56305f360e1828c3793a5b8c854c20030e67b8dea22876d",
+                "size_in_bytes": 829
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/pycapsule.py",
+                "path_type": "hardlink",
+                "sha256": "3188ac388a83b7d9340c91f4946e91373a739da3e2c4b73e0571de69e7cbdd24",
+                "sha256_in_prefix": "3188ac388a83b7d9340c91f4946e91373a739da3e2c4b73e0571de69e7cbdd24",
+                "size_in_bytes": 1925
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/reduce_balanced.py",
+                "path_type": "hardlink",
+                "sha256": "9cb52eb81c47cf4009f15f54b5897d4be31d319fe51502f6050180e9355aacd4",
+                "sha256_in_prefix": "9cb52eb81c47cf4009f15f54b5897d4be31d319fe51502f6050180e9355aacd4",
+                "size_in_bytes": 883
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/serde.py",
+                "path_type": "hardlink",
+                "sha256": "20e1e405ad351d6828f7dd734c7c5520c660028f026466c14478637377ecf1f8",
+                "sha256_in_prefix": "20e1e405ad351d6828f7dd734c7c5520c660028f026466c14478637377ecf1f8",
+                "size_in_bytes": 1826
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/slice.py",
+                "path_type": "hardlink",
+                "sha256": "c822e8645649623894b80defa1a12124250bb0da9de5a306b0f6a6b771c0312a",
+                "sha256_in_prefix": "c822e8645649623894b80defa1a12124250bb0da9de5a306b0f6a6b771c0312a",
+                "size_in_bytes": 8025
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/threading.py",
+                "path_type": "hardlink",
+                "sha256": "0ffebd507e338294d357f3c28a8b9efa5c35158a481e7ffd2daebdbb70ac9521",
+                "sha256_in_prefix": "0ffebd507e338294d357f3c28a8b9efa5c35158a481e7ffd2daebdbb70ac9521",
+                "size_in_bytes": 1287
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/udfs.py",
+                "path_type": "hardlink",
+                "sha256": "7bfb6c4f96f04ad565498d996de5c309fef143e637e2b6cb915bc3144e704cea",
+                "sha256_in_prefix": "7bfb6c4f96f04ad565498d996de5c309fef143e637e2b6cb915bc3144e704cea",
+                "size_in_bytes": 52090
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/unstable.py",
+                "path_type": "hardlink",
+                "sha256": "68f1b693c42c344708e528d40dda6946ba20f939ebae55affdac0108839bb6de",
+                "sha256_in_prefix": "68f1b693c42c344708e528d40dda6946ba20f939ebae55affdac0108839bb6de",
+                "size_in_bytes": 1647
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/various.py",
+                "path_type": "hardlink",
+                "sha256": "f96c9df30372a1c5d0243af123438d98d6552e15fcc525a19ab0fc754b88993d",
+                "sha256_in_prefix": "f96c9df30372a1c5d0243af123438d98d6552e15fcc525a19ab0fc754b88993d",
+                "size_in_bytes": 24831
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/wrap.py",
+                "path_type": "hardlink",
+                "sha256": "cb940094990822882e18322e087a628a194f9b3eee959ea43e74724134ca449d",
+                "sha256_in_prefix": "cb940094990822882e18322e087a628a194f9b3eee959ea43e74724134ca449d",
+                "size_in_bytes": 577
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_warnings.py",
+                "path_type": "hardlink",
+                "sha256": "f6f226574a9a7dfd9fc7484f156a1caf0f762c80a6e24ebc3be645c7d031c279",
+                "sha256_in_prefix": "f6f226574a9a7dfd9fc7484f156a1caf0f762c80a6e24ebc3be645c7d031c279",
+                "size_in_bytes": 1971
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/api.py",
+                "path_type": "hardlink",
+                "sha256": "ca121141ece826a05602f1222113b72b805f75c739a2056da49b787b5ee19ad3",
+                "sha256_in_prefix": "ca121141ece826a05602f1222113b72b805f75c739a2056da49b787b5ee19ad3",
+                "size_in_bytes": 13465
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "1fddf497841c2bf15865ed29bdd84049b1d48770baa6c689471f2ee81836b9a5",
+                "sha256_in_prefix": "1fddf497841c2bf15865ed29bdd84049b1d48770baa6c689471f2ee81836b9a5",
+                "size_in_bytes": 342
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/client.py",
+                "path_type": "hardlink",
+                "sha256": "51edda1f8ef64f085573b4f08811f895270ef05cd94ac7a920c76893d6cfc553",
+                "sha256_in_prefix": "51edda1f8ef64f085573b4f08811f895270ef05cd94ac7a920c76893d6cfc553",
+                "size_in_bytes": 26076
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/models.py",
+                "path_type": "hardlink",
+                "sha256": "a9df8ee5b1a6d5ba891b0f6ac4b1e7bfad2274a8079e8e2eb5a74519dd454ded",
+                "sha256_in_prefix": "a9df8ee5b1a6d5ba891b0f6ac4b1e7bfad2274a8079e8e2eb5a74519dd454ded",
+                "size_in_bytes": 3667
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/config.py",
+                "path_type": "hardlink",
+                "sha256": "c55a90d1053558f255219caba86453b16434388db9a3d074dd6e6760346d5303",
+                "sha256_in_prefix": "c55a90d1053558f255219caba86453b16434388db9a3d074dd6e6760346d5303",
+                "size_in_bytes": 67299
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "1194e54986954f2eb014a4cff2cea5dffccb6479bfaa9f1861d43ebc57074322",
+                "sha256_in_prefix": "1194e54986954f2eb014a4cff2cea5dffccb6479bfaa9f1861d43ebc57074322",
+                "size_in_bytes": 444
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/general.py",
+                "path_type": "hardlink",
+                "sha256": "b61511dfe01c05114a53a7a8d1aac588f514451afcc57fc7e00b624ea34e3eda",
+                "sha256_in_prefix": "b61511dfe01c05114a53a7a8d1aac588f514451afcc57fc7e00b624ea34e3eda",
+                "size_in_bytes": 41636
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/normalize.py",
+                "path_type": "hardlink",
+                "sha256": "835e10d4c190735b70295541d74b4f76a56312022591ed400851916dc37f6723",
+                "sha256_in_prefix": "835e10d4c190735b70295541d74b4f76a56312022591ed400851916dc37f6723",
+                "size_in_bytes": 9119
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d58266314d3302f44ed3f1f15cedf70e161b1162d3656dfed0fa529a3ab6aad4",
+                "sha256_in_prefix": "d58266314d3302f44ed3f1f15cedf70e161b1162d3656dfed0fa529a3ab6aad4",
+                "size_in_bytes": 77
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/_html.py",
+                "path_type": "hardlink",
+                "sha256": "29fbaf3533103c06562c8536d1dd920339aa737a80f04cf643f5e32afe661a63",
+                "sha256_in_prefix": "29fbaf3533103c06562c8536d1dd920339aa737a80f04cf643f5e32afe661a63",
+                "size_in_bytes": 6113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/frame.py",
+                "path_type": "hardlink",
+                "sha256": "83362a96270c509b4ec3cd2a241d7009a145804f7b0075cd843d931a4e0c1126",
+                "sha256_in_prefix": "83362a96270c509b4ec3cd2a241d7009a145804f7b0075cd843d931a4e0c1126",
+                "size_in_bytes": 519042
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/group_by.py",
+                "path_type": "hardlink",
+                "sha256": "a38f6cc630503fed83d462e04ee335d468f26b107d5334b533f514ed12e27d40",
+                "sha256_in_prefix": "a38f6cc630503fed83d462e04ee335d468f26b107d5334b533f514ed12e27d40",
+                "size_in_bytes": 47842
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/plotting.py",
+                "path_type": "hardlink",
+                "sha256": "d556e66b4cbe399078e7bca4ba129f9b09826ec5fdf60f0b584155efeed9adc7",
+                "sha256_in_prefix": "d556e66b4cbe399078e7bca4ba129f9b09826ec5fdf60f0b584155efeed9adc7",
+                "size_in_bytes": 7793
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "2d380182c9a11289aa84838787e599e3dbb761c45a1239cc99b2774aae004c82",
+                "sha256_in_prefix": "2d380182c9a11289aa84838787e599e3dbb761c45a1239cc99b2774aae004c82",
+                "size_in_bytes": 95
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/array.py",
+                "path_type": "hardlink",
+                "sha256": "e5c5ea75315f317ddf9ad1b72a51090b9aba8281b62c5fa2802baff0a0b3ca7e",
+                "sha256_in_prefix": "e5c5ea75315f317ddf9ad1b72a51090b9aba8281b62c5fa2802baff0a0b3ca7e",
+                "size_in_bytes": 1573
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/datatype_expr.py",
+                "path_type": "hardlink",
+                "sha256": "96f072a23bbfca5c2af98f5cd033f80b537023b7f6ef032a93a41ad52d7ad466",
+                "sha256_in_prefix": "96f072a23bbfca5c2af98f5cd033f80b537023b7f6ef032a93a41ad52d7ad466",
+                "size_in_bytes": 10160
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/list.py",
+                "path_type": "hardlink",
+                "sha256": "82f966c43a80252ddd96f7c14d18771a34491854ae432dd9dbbd7aed546283b5",
+                "sha256_in_prefix": "82f966c43a80252ddd96f7c14d18771a34491854ae432dd9dbbd7aed546283b5",
+                "size_in_bytes": 496
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/struct.py",
+                "path_type": "hardlink",
+                "sha256": "0993073d6b5c646773cdb2101eb58e252388ea38e67cfa704c518cba42d27697",
+                "sha256_in_prefix": "0993073d6b5c646773cdb2101eb58e252388ea38e67cfa704c518cba42d27697",
+                "size_in_bytes": 2094
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "822f55e8ca2f2134d23ad9d7bb30f38d00e5675eb54fc388b17743a516e5dfe8",
+                "sha256_in_prefix": "822f55e8ca2f2134d23ad9d7bb30f38d00e5675eb54fc388b17743a516e5dfe8",
+                "size_in_bytes": 2298
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/_parse.py",
+                "path_type": "hardlink",
+                "sha256": "fcefa5408a4b8e1aeecd6867ca96cf7ee2de870156727ef7899bd60288789f40",
+                "sha256_in_prefix": "fcefa5408a4b8e1aeecd6867ca96cf7ee2de870156727ef7899bd60288789f40",
+                "size_in_bytes": 5583
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "4d2f4c6a16d276c5169e97365e1cc9b041660dd264021ae6972d15ec5947e3da",
+                "sha256_in_prefix": "4d2f4c6a16d276c5169e97365e1cc9b041660dd264021ae6972d15ec5947e3da",
+                "size_in_bytes": 1702
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/classes.py",
+                "path_type": "hardlink",
+                "sha256": "969d06e454d6a2a0f0577d7b9751e8ff501749a8889ea8c386f6303f26fb76cc",
+                "sha256_in_prefix": "969d06e454d6a2a0f0577d7b9751e8ff501749a8889ea8c386f6303f26fb76cc",
+                "size_in_bytes": 45914
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/constants.py",
+                "path_type": "hardlink",
+                "sha256": "540da4ff58236306b6f6eb20b400a24928798c9d5fc077b2e8b9dda3bbaef959",
+                "sha256_in_prefix": "540da4ff58236306b6f6eb20b400a24928798c9d5fc077b2e8b9dda3bbaef959",
+                "size_in_bytes": 308
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/constructor.py",
+                "path_type": "hardlink",
+                "sha256": "90a6c20aa2a293d68db072b53e6f27b5c8a117c1d8a87ceda331b9a638d0dd2c",
+                "sha256_in_prefix": "90a6c20aa2a293d68db072b53e6f27b5c8a117c1d8a87ceda331b9a638d0dd2c",
+                "size_in_bytes": 6040
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/convert.py",
+                "path_type": "hardlink",
+                "sha256": "b2674cc12c586974f55a2f0baa975778465c6241c162a831d75fd6dd6e094606",
+                "sha256_in_prefix": "b2674cc12c586974f55a2f0baa975778465c6241c162a831d75fd6dd6e094606",
+                "size_in_bytes": 11212
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/extension.py",
+                "path_type": "hardlink",
+                "sha256": "172667c1d329fa79cb4fa7ae2ec8a2ded20a6aded2905f2945bf986509bf0984",
+                "sha256_in_prefix": "172667c1d329fa79cb4fa7ae2ec8a2ded20a6aded2905f2945bf986509bf0984",
+                "size_in_bytes": 2409
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/group.py",
+                "path_type": "hardlink",
+                "sha256": "fd6ad280ebb3c6295880b1a587469f300179fc4f9203ceea3188878b46e96fca",
+                "sha256_in_prefix": "fd6ad280ebb3c6295880b1a587469f300179fc4f9203ceea3188878b46e96fca",
+                "size_in_bytes": 3035
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/exceptions.py",
+                "path_type": "hardlink",
+                "sha256": "d3c9d344ce952b0118677a5c2bb721333355ffc5135b4a03eebb52feaaab869c",
+                "sha256_in_prefix": "d3c9d344ce952b0118677a5c2bb721333355ffc5135b4a03eebb52feaaab869c",
+                "size_in_bytes": 9657
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d7aa471aa22fd53ebd9d6e5ed8003eb2cc3216876f32075fefa7cd1c2354f247",
+                "sha256_in_prefix": "d7aa471aa22fd53ebd9d6e5ed8003eb2cc3216876f32075fefa7cd1c2354f247",
+                "size_in_bytes": 111
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/array.py",
+                "path_type": "hardlink",
+                "sha256": "24602c64ce4db5e7f469159f88897735ddda1f51b74e8191e30f5294bc265ec2",
+                "sha256_in_prefix": "24602c64ce4db5e7f469159f88897735ddda1f51b74e8191e30f5294bc265ec2",
+                "size_in_bytes": 48290
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/binary.py",
+                "path_type": "hardlink",
+                "sha256": "1faaa7e8ff0df27f1f50a2d8ea88da5e595ceb3db149f8296b8d8059b6c4afe5",
+                "sha256_in_prefix": "1faaa7e8ff0df27f1f50a2d8ea88da5e595ceb3db149f8296b8d8059b6c4afe5",
+                "size_in_bytes": 27433
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/categorical.py",
+                "path_type": "hardlink",
+                "sha256": "1df8af349016a3c419cd79cc3e7b869591d4dd7857bd0a2282ff82a0475ed108",
+                "sha256_in_prefix": "1df8af349016a3c419cd79cc3e7b869591d4dd7857bd0a2282ff82a0475ed108",
+                "size_in_bytes": 12536
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/datetime.py",
+                "path_type": "hardlink",
+                "sha256": "15119c9f8facefd87ad329b27c6ee6bc2da2519b6e881c77f71686d2fc382354",
+                "sha256_in_prefix": "15119c9f8facefd87ad329b27c6ee6bc2da2519b6e881c77f71686d2fc382354",
+                "size_in_bytes": 117015
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/expr.py",
+                "path_type": "hardlink",
+                "sha256": "edf5786031acd081054945e66e2ea0b03417972775ef0ca562260ed8a0c826a8",
+                "sha256_in_prefix": "edf5786031acd081054945e66e2ea0b03417972775ef0ca562260ed8a0c826a8",
+                "size_in_bytes": 481898
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/ext.py",
+                "path_type": "hardlink",
+                "sha256": "dcc6bb6418fd5888d4fb4320210919d8a2074cc6d1654ded0d11bdb17bbf8d7d",
+                "sha256_in_prefix": "dcc6bb6418fd5888d4fb4320210919d8a2074cc6d1654ded0d11bdb17bbf8d7d",
+                "size_in_bytes": 1669
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/list.py",
+                "path_type": "hardlink",
+                "sha256": "566e85925d67b6dba1f9548d6beddd72d727f395afd62ba44b354d5b9d79c43b",
+                "sha256_in_prefix": "566e85925d67b6dba1f9548d6beddd72d727f395afd62ba44b354d5b9d79c43b",
+                "size_in_bytes": 67620
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/map.py",
+                "path_type": "hardlink",
+                "sha256": "f3d2c9f9b78388ba0f849d3a86eea6bba81f8084d9719d76e177843d1a4ef7d9",
+                "sha256_in_prefix": "f3d2c9f9b78388ba0f849d3a86eea6bba81f8084d9719d76e177843d1a4ef7d9",
+                "size_in_bytes": 7219
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/meta.py",
+                "path_type": "hardlink",
+                "sha256": "50cef5ce45d7082b3ccadb236431bd93c4574dd1396c3acfe1c5221f42a609ec",
+                "sha256_in_prefix": "50cef5ce45d7082b3ccadb236431bd93c4574dd1396c3acfe1c5221f42a609ec",
+                "size_in_bytes": 18804
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/name.py",
+                "path_type": "hardlink",
+                "sha256": "0ca10c8bccfed28acfbbc4bd42c93e94230c8101ce7e1ca0a1ca270f0bbc9857",
+                "sha256_in_prefix": "0ca10c8bccfed28acfbbc4bd42c93e94230c8101ce7e1ca0a1ca270f0bbc9857",
+                "size_in_bytes": 17962
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/string.py",
+                "path_type": "hardlink",
+                "sha256": "70c482d3e847cbe263f470bb8df67f34f11a1d5c5a57b94f97c64826e242a4bc",
+                "sha256_in_prefix": "70c482d3e847cbe263f470bb8df67f34f11a1d5c5a57b94f97c64826e242a4bc",
+                "size_in_bytes": 141180
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/struct.py",
+                "path_type": "hardlink",
+                "sha256": "fc90ed2848decf5bbe117766fd8a1c08c9af8ae9ab7a1b48a668ace217bd46d0",
+                "sha256_in_prefix": "fc90ed2848decf5bbe117766fd8a1c08c9af8ae9ab7a1b48a668ace217bd46d0",
+                "size_in_bytes": 18949
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/whenthen.py",
+                "path_type": "hardlink",
+                "sha256": "f72a73281275ba94b602dfeccb3f992dc5eb84b1bb1bf7d0efde5605d3d6ae59",
+                "sha256_in_prefix": "f72a73281275ba94b602dfeccb3f992dc5eb84b1bb1bf7d0efde5605d3d6ae59",
+                "size_in_bytes": 7379
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "346d6c57a7e7c4faaf6882e8b8e756e4de1bf4a13f3f2ebeaa33292fa1de7a22",
+                "sha256_in_prefix": "346d6c57a7e7c4faaf6882e8b8e756e4de1bf4a13f3f2ebeaa33292fa1de7a22",
+                "size_in_bytes": 3774
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "90afb73dc5a9467ce9bfbc4ca341e9f5485df1356c75bf31800354565f266866",
+                "sha256_in_prefix": "90afb73dc5a9467ce9bfbc4ca341e9f5485df1356c75bf31800354565f266866",
+                "size_in_bytes": 557
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/horizontal.py",
+                "path_type": "hardlink",
+                "sha256": "89d02b03580d5a748edc7186ef6b4bc55b558f5ecf6db24a030afde213832ac9",
+                "sha256_in_prefix": "89d02b03580d5a748edc7186ef6b4bc55b558f5ecf6db24a030afde213832ac9",
+                "size_in_bytes": 10630
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/vertical.py",
+                "path_type": "hardlink",
+                "sha256": "021ac7119d71cc14a30fef56303f6fbd5ea21e3ee19d2304eac853e66f38b528",
+                "sha256_in_prefix": "021ac7119d71cc14a30fef56303f6fbd5ea21e3ee19d2304eac853e66f38b528",
+                "size_in_bytes": 7911
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/as_datatype.py",
+                "path_type": "hardlink",
+                "sha256": "6c643b14277b3e647d15271e716c802e90141d9ac0611437b676fed4fa20071e",
+                "sha256_in_prefix": "6c643b14277b3e647d15271e716c802e90141d9ac0611437b676fed4fa20071e",
+                "size_in_bytes": 38501
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/business.py",
+                "path_type": "hardlink",
+                "sha256": "cda32546487b18f21416ccb1027a9128e68cd8a6a8f05d0eba2a8d2d96e830ea",
+                "sha256_in_prefix": "cda32546487b18f21416ccb1027a9128e68cd8a6a8f05d0eba2a8d2d96e830ea",
+                "size_in_bytes": 6267
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/col.py",
+                "path_type": "hardlink",
+                "sha256": "2ec0536ff0695cc532d34139cb20e4876ddff46ca982d932e9a004f3adbc5f32",
+                "sha256_in_prefix": "2ec0536ff0695cc532d34139cb20e4876ddff46ca982d932e9a004f3adbc5f32",
+                "size_in_bytes": 13672
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/datatype.py",
+                "path_type": "hardlink",
+                "sha256": "315f5cca9f49a40aa03fe653927bfbd903c0bdfee78ee78e0d1021f62cc52f00",
+                "sha256_in_prefix": "315f5cca9f49a40aa03fe653927bfbd903c0bdfee78ee78e0d1021f62cc52f00",
+                "size_in_bytes": 3613
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/eager.py",
+                "path_type": "hardlink",
+                "sha256": "1e8d25a93a4a8f8bea1fa037cc5e95318e4419c0ef52dabcc9b4bb0ca867e169",
+                "sha256_in_prefix": "1e8d25a93a4a8f8bea1fa037cc5e95318e4419c0ef52dabcc9b4bb0ca867e169",
+                "size_in_bytes": 44555
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/escape_regex.py",
+                "path_type": "hardlink",
+                "sha256": "965ccab19ba50fbdb568bd008307d8da867692e1b5600d82f89bc647f1a20bd7",
+                "sha256_in_prefix": "965ccab19ba50fbdb568bd008307d8da867692e1b5600d82f89bc647f1a20bd7",
+                "size_in_bytes": 806
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/lazy.py",
+                "path_type": "hardlink",
+                "sha256": "7c516f3d2c6c31f83680aedc8233ade4e01460a7ad9fc2128ebdf398bc868af7",
+                "sha256_in_prefix": "7c516f3d2c6c31f83680aedc8233ade4e01460a7ad9fc2128ebdf398bc868af7",
+                "size_in_bytes": 86483
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/len.py",
+                "path_type": "hardlink",
+                "sha256": "9b8e784a4122b15dcbd6513b338ca0f09360abe508ba2bc49a1c0934da59d6d3",
+                "sha256_in_prefix": "9b8e784a4122b15dcbd6513b338ca0f09360abe508ba2bc49a1c0934da59d6d3",
+                "size_in_bytes": 1823
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/lit.py",
+                "path_type": "hardlink",
+                "sha256": "0cc03eab9eae35e0d66aa0a833bf9f51b938cc6204f692cb87ed2f70224e683e",
+                "sha256_in_prefix": "0cc03eab9eae35e0d66aa0a833bf9f51b938cc6204f692cb87ed2f70224e683e",
+                "size_in_bytes": 8594
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/random.py",
+                "path_type": "hardlink",
+                "sha256": "75986c5ca9905e9280954ec30a219b91d881679d9c15f18a00d9f033568b137a",
+                "sha256_in_prefix": "75986c5ca9905e9280954ec30a219b91d881679d9c15f18a00d9f033568b137a",
+                "size_in_bytes": 528
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "6733957a792a25179eb2b335450de5f3d554fa3ea833aa51f7329c18eb67250c",
+                "sha256_in_prefix": "6733957a792a25179eb2b335450de5f3d554fa3ea833aa51f7329c18eb67250c",
+                "size_in_bytes": 597
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "b5f190138b37cbeaf48c46df93eb89264e8f147e629b2784b03a345ba75a50e8",
+                "sha256_in_prefix": "b5f190138b37cbeaf48c46df93eb89264e8f147e629b2784b03a345ba75a50e8",
+                "size_in_bytes": 447
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/date_range.py",
+                "path_type": "hardlink",
+                "sha256": "d0fa3cb143eac8a3c8761f91203bac9f664812bce4d27cf44ed30f1a99092cfc",
+                "sha256_in_prefix": "d0fa3cb143eac8a3c8761f91203bac9f664812bce4d27cf44ed30f1a99092cfc",
+                "size_in_bytes": 9163
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/datetime_range.py",
+                "path_type": "hardlink",
+                "sha256": "fc7036a5062b53c2a214b98a7fa8fddd2a72d588b0c6e686b96a0f4ac910674a",
+                "sha256_in_prefix": "fc7036a5062b53c2a214b98a7fa8fddd2a72d588b0c6e686b96a0f4ac910674a",
+                "size_in_bytes": 11761
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/int_range.py",
+                "path_type": "hardlink",
+                "sha256": "01a9b4f94d25a8ad483d4800e22a419cd8b65e1c57f51813a9fe34cdd34ed2de",
+                "sha256_in_prefix": "01a9b4f94d25a8ad483d4800e22a419cd8b65e1c57f51813a9fe34cdd34ed2de",
+                "size_in_bytes": 8960
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/linear_space.py",
+                "path_type": "hardlink",
+                "sha256": "aab5dc1f4b1d48ba4add587c25d6a0b55905c20dccddaeba8cb9466b731ec0cb",
+                "sha256_in_prefix": "aab5dc1f4b1d48ba4add587c25d6a0b55905c20dccddaeba8cb9466b731ec0cb",
+                "size_in_bytes": 9588
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/time_range.py",
+                "path_type": "hardlink",
+                "sha256": "6c57f438d47d3f3c00ac055d57673bcad0703bd8954703eef216bc3c15a873bb",
+                "sha256_in_prefix": "6c57f438d47d3f3c00ac055d57673bcad0703bd8954703eef216bc3c15a873bb",
+                "size_in_bytes": 8374
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/repeat.py",
+                "path_type": "hardlink",
+                "sha256": "d52b8b305814047021e6cb4632d5620d5aaf02bf6dacb977199abfaa316ee019",
+                "sha256_in_prefix": "d52b8b305814047021e6cb4632d5620d5aaf02bf6dacb977199abfaa316ee019",
+                "size_in_bytes": 6616
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/whenthen.py",
+                "path_type": "hardlink",
+                "sha256": "3d9fadeb3e800f9e728598ac42008779e114a323fafe392a1b6090fc00e8c220",
+                "sha256_in_prefix": "3d9fadeb3e800f9e728598ac42008779e114a323fafe392a1b6090fc00e8c220",
+                "size_in_bytes": 13791
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/interchange/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a898be470f76e1b51fcf68495a3b58618e48e1d2dc8b862af8622a7036beb33c",
+                "sha256_in_prefix": "a898be470f76e1b51fcf68495a3b58618e48e1d2dc8b862af8622a7036beb33c",
+                "size_in_bytes": 144
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/interchange/protocol.py",
+                "path_type": "hardlink",
+                "sha256": "7c301452be5d30cc4461e6469c658b77cfd1532365f119159d292c0f30847328",
+                "sha256_in_prefix": "7c301452be5d30cc4461e6469c658b77cfd1532365f119159d292c0f30847328",
+                "size_in_bytes": 1705
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "aaa2db19deaf42c258c477c813f5298f41e748e1a930cd842953e28de5a29108",
+                "sha256_in_prefix": "aaa2db19deaf42c258c477c813f5298f41e748e1a930cd842953e28de5a29108",
+                "size_in_bytes": 1987
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/_expand_paths.py",
+                "path_type": "hardlink",
+                "sha256": "c77aeee664b612a08134827916fec491a88ea421b9d710fba640dc51c3ef1a53",
+                "sha256_in_prefix": "c77aeee664b612a08134827916fec491a88ea421b9d710fba640dc51c3ef1a53",
+                "size_in_bytes": 1951
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "e89fbae16885d3bc63c1b1a68f84ce1977acd0baece6d9a249f7700c982f2c48",
+                "sha256_in_prefix": "e89fbae16885d3bc63c1b1a68f84ce1977acd0baece6d9a249f7700c982f2c48",
+                "size_in_bytes": 12175
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/arrow_c_stream.py",
+                "path_type": "hardlink",
+                "sha256": "99f39f9d879d547332f6571c1bca7c47cf18adad56b04e9a4ece7d4ae7ac775b",
+                "sha256_in_prefix": "99f39f9d879d547332f6571c1bca7c47cf18adad56b04e9a4ece7d4ae7ac775b",
+                "size_in_bytes": 3215
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/avro.py",
+                "path_type": "hardlink",
+                "sha256": "f5959488b0a926a7ef57f5e95eb65d1d3ca6601efebe9eccfa2a2e9373e66735",
+                "sha256_in_prefix": "f5959488b0a926a7ef57f5e95eb65d1d3ca6601efebe9eccfa2a2e9373e66735",
+                "size_in_bytes": 1719
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/clipboard.py",
+                "path_type": "hardlink",
+                "sha256": "31d067cef450500e393b20acc24616e784370371151a592776a237987a93739f",
+                "sha256_in_prefix": "31d067cef450500e393b20acc24616e784370371151a592776a237987a93739f",
+                "size_in_bytes": 1040
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "174e05c12590cdc63a91eb1abcaa444f414d9807c51aa796871f3b6d2e9b0a36",
+                "sha256_in_prefix": "174e05c12590cdc63a91eb1abcaa444f414d9807c51aa796871f3b6d2e9b0a36",
+                "size_in_bytes": 444
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "43b936dbb154cf98d90e7b9344c3ab36e91c9e7738ce039961ad473f72a5caaf",
+                "sha256_in_prefix": "43b936dbb154cf98d90e7b9344c3ab36e91c9e7738ce039961ad473f72a5caaf",
+                "size_in_bytes": 2555
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "174e05c12590cdc63a91eb1abcaa444f414d9807c51aa796871f3b6d2e9b0a36",
+                "sha256_in_prefix": "174e05c12590cdc63a91eb1abcaa444f414d9807c51aa796871f3b6d2e9b0a36",
+                "size_in_bytes": 444
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/_builder.py",
+                "path_type": "hardlink",
+                "sha256": "c490ad027bdec27a3deb34073e47be823a59074df96ff759362ee30acd7792f1",
+                "sha256_in_prefix": "c490ad027bdec27a3deb34073e47be823a59074df96ff759362ee30acd7792f1",
+                "size_in_bytes": 22771
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/_providers.py",
+                "path_type": "hardlink",
+                "sha256": "7b4a71646c3768af4abca79f9898f012a3356a138632f9bde3e2864791502ee8",
+                "sha256_in_prefix": "7b4a71646c3768af4abca79f9898f012a3356a138632f9bde3e2864791502ee8",
+                "size_in_bytes": 21199
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "0fc383120c8c19a6a83a3154441fd8e2970c86d713b83415a367f81e99f11ecd",
+                "sha256_in_prefix": "0fc383120c8c19a6a83a3154441fd8e2970c86d713b83415a367f81e99f11ecd",
+                "size_in_bytes": 102
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "75c48be05004530e2ca3333af610149b857f4599c3bbfce16a7c6acb7684a50d",
+                "sha256_in_prefix": "75c48be05004530e2ca3333af610149b857f4599c3bbfce16a7c6acb7684a50d",
+                "size_in_bytes": 1157
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/functions.py",
+                "path_type": "hardlink",
+                "sha256": "6f5178907a706e8a2ce45f77bb593d8f7a801615550bc1df2805c1e3dd434a81",
+                "sha256_in_prefix": "6f5178907a706e8a2ce45f77bb593d8f7a801615550bc1df2805c1e3dd434a81",
+                "size_in_bytes": 38153
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "18f456aa48cd64ce083a016323f397fdd85e7518a57afc5530e9e574b85e9b26",
+                "sha256_in_prefix": "18f456aa48cd64ce083a016323f397fdd85e7518a57afc5530e9e574b85e9b26",
+                "size_in_bytes": 241
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_arrow_registry.py",
+                "path_type": "hardlink",
+                "sha256": "dee64cb251c7371aab4115d961a571b91ee6e0baac17f11d7df70cc47a126861",
+                "sha256_in_prefix": "dee64cb251c7371aab4115d961a571b91ee6e0baac17f11d7df70cc47a126861",
+                "size_in_bytes": 3459
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_cursor_proxies.py",
+                "path_type": "hardlink",
+                "sha256": "c71ed80338211c7f18d76ed848af8461d7705bf03051b7aa1449a4f8904bacd8",
+                "sha256_in_prefix": "c71ed80338211c7f18d76ed848af8461d7705bf03051b7aa1449a4f8904bacd8",
+                "size_in_bytes": 6644
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_executor.py",
+                "path_type": "hardlink",
+                "sha256": "5276fb6c0f7eb425a984a19bb41e9577c9d3be737bb17a5cf6de92971a8b1d74",
+                "sha256_in_prefix": "5276fb6c0f7eb425a984a19bb41e9577c9d3be737bb17a5cf6de92971a8b1d74",
+                "size_in_bytes": 36721
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_inference.py",
+                "path_type": "hardlink",
+                "sha256": "13d110c9edf4a30e36542f8c2695db0dcd30b6c12e46fe195a55defa823517b2",
+                "sha256_in_prefix": "13d110c9edf4a30e36542f8c2695db0dcd30b6c12e46fe195a55defa823517b2",
+                "size_in_bytes": 10234
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_scan.py",
+                "path_type": "hardlink",
+                "sha256": "537395db9ecd35f368a08b3c7e4c0c0685335fda8273be4e4f87d3698426e069",
+                "sha256_in_prefix": "537395db9ecd35f368a08b3c7e4c0c0685335fda8273be4e4f87d3698426e069",
+                "size_in_bytes": 41831
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "6eec65cc9e3da0ca8e2eba7bd22cb34750fa227cc1d46bc51e8c1617d8555e1b",
+                "sha256_in_prefix": "6eec65cc9e3da0ca8e2eba7bd22cb34750fa227cc1d46bc51e8c1617d8555e1b",
+                "size_in_bytes": 11081
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/functions.py",
+                "path_type": "hardlink",
+                "sha256": "c4cc094b0af598ced729b4fec23bb96c854c8a5ef84990696956640ece8774f2",
+                "sha256_in_prefix": "c4cc094b0af598ced729b4fec23bb96c854c8a5ef84990696956640ece8774f2",
+                "size_in_bytes": 22291
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "22b9173f24c566037859d33a6b7c048c5cad1c9dbfb70a675636fbfc51cc2e03",
+                "sha256_in_prefix": "22b9173f24c566037859d33a6b7c048c5cad1c9dbfb70a675636fbfc51cc2e03",
+                "size_in_bytes": 112
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/_dataset.py",
+                "path_type": "hardlink",
+                "sha256": "f0dbd641f23c4fbe18fb9b0ad2a8045241422e0a009e0ae333448c36c70e3eb7",
+                "sha256_in_prefix": "f0dbd641f23c4fbe18fb9b0ad2a8045241422e0a009e0ae333448c36c70e3eb7",
+                "size_in_bytes": 17581
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/_sink.py",
+                "path_type": "hardlink",
+                "sha256": "0aa82f6006342318a2c5c80c084478cbfa4487e7c78cd6e0770a5df094397015",
+                "sha256_in_prefix": "0aa82f6006342318a2c5c80c084478cbfa4487e7c78cd6e0770a5df094397015",
+                "size_in_bytes": 49277
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "e2d658516fc4f506c815cea6a75e845ea20e1c976ef4245440ce9ffc671aa6cd",
+                "sha256_in_prefix": "e2d658516fc4f506c815cea6a75e845ea20e1c976ef4245440ce9ffc671aa6cd",
+                "size_in_bytes": 8360
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/functions.py",
+                "path_type": "hardlink",
+                "sha256": "2f69a10d22f02cbf8b504f09c33d8ea1cfafb440324f8195de25475d3777a0cd",
+                "sha256_in_prefix": "2f69a10d22f02cbf8b504f09c33d8ea1cfafb440324f8195de25475d3777a0cd",
+                "size_in_bytes": 12672
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "cadb6fa882a1f8e2c85105239023f0b654997c42f4cb004c33c20ea340fd29aa",
+                "sha256_in_prefix": "cadb6fa882a1f8e2c85105239023f0b654997c42f4cb004c33c20ea340fd29aa",
+                "size_in_bytes": 364
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/_external_reader.py",
+                "path_type": "hardlink",
+                "sha256": "4a94283860a7e05ff731727352edf4419ae26dcfc4f592c6b8767a845c31c33b",
+                "sha256_in_prefix": "4a94283860a7e05ff731727352edf4419ae26dcfc4f592c6b8767a845c31c33b",
+                "size_in_bytes": 5253
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/api.py",
+                "path_type": "hardlink",
+                "sha256": "5b3a823122a27f392a2cac02fc6c9625d2ed81ea82697ca987949068387e03ae",
+                "sha256_in_prefix": "5b3a823122a27f392a2cac02fc6c9625d2ed81ea82697ca987949068387e03ae",
+                "size_in_bytes": 1097
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "2f9b13d90946097cd7fc85ffae906a065de81bb7f318db0cd3b987d5f7d97c4d",
+                "sha256_in_prefix": "2f9b13d90946097cd7fc85ffae906a065de81bb7f318db0cd3b987d5f7d97c4d",
+                "size_in_bytes": 214
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_add_files.py",
+                "path_type": "hardlink",
+                "sha256": "0173cb924dbf59f639d31325bd95b422814c4e22c7f9d24b8ece9139c53adb22",
+                "sha256_in_prefix": "0173cb924dbf59f639d31325bd95b422814c4e22c7f9d24b8ece9139c53adb22",
+                "size_in_bytes": 35473
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_cache.py",
+                "path_type": "hardlink",
+                "sha256": "6fc5a15f76e17a43a967d5fd830f9a9de9d16f895a405f66732ef5c65f03d35f",
+                "sha256_in_prefix": "6fc5a15f76e17a43a967d5fd830f9a9de9d16f895a405f66732ef5c65f03d35f",
+                "size_in_bytes": 19977
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_catalog_resolver.py",
+                "path_type": "hardlink",
+                "sha256": "3813bf3b82cea2a53a8276570a0ee2387c92d677da4d364587744669a403024a",
+                "sha256_in_prefix": "3813bf3b82cea2a53a8276570a0ee2387c92d677da4d364587744669a403024a",
+                "size_in_bytes": 3726
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_credentials.py",
+                "path_type": "hardlink",
+                "sha256": "df00695b8c0ceeaa13884587b39db7644edc60af1025b26f13e18d41fef02e88",
+                "sha256_in_prefix": "df00695b8c0ceeaa13884587b39db7644edc60af1025b26f13e18d41fef02e88",
+                "size_in_bytes": 12996
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_dataset.py",
+                "path_type": "hardlink",
+                "sha256": "acc6c95dab7d9c461a0b6d3e082ae9ac9ffb0f6598bf8b497d6b73e74a612778",
+                "sha256_in_prefix": "acc6c95dab7d9c461a0b6d3e082ae9ac9ffb0f6598bf8b497d6b73e74a612778",
+                "size_in_bytes": 49640
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_delete.py",
+                "path_type": "hardlink",
+                "sha256": "d2b27dab37d9639dbd828185a30f998c21e2369e67cb600fa6d6171df6f0818b",
+                "sha256_in_prefix": "d2b27dab37d9639dbd828185a30f998c21e2369e67cb600fa6d6171df6f0818b",
+                "size_in_bytes": 23491
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_maintenance.py",
+                "path_type": "hardlink",
+                "sha256": "5c69b3a4b2bbf88142dfaf6324aab4bd4b41bec9900a557a550d887ee04d8676",
+                "sha256_in_prefix": "5c69b3a4b2bbf88142dfaf6324aab4bd4b41bec9900a557a550d887ee04d8676",
+                "size_in_bytes": 35449
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_metadata_tables.py",
+                "path_type": "hardlink",
+                "sha256": "f113ff62ccafc99e0b0af005e7fd554c307fb2925632815f3058f1d8df7df36b",
+                "sha256_in_prefix": "f113ff62ccafc99e0b0af005e7fd554c307fb2925632815f3058f1d8df7df36b",
+                "size_in_bytes": 6265
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_partition_evolution.py",
+                "path_type": "hardlink",
+                "sha256": "efae33062f70b6860d0eda89f17c5abc7a49761a8fced60df3c0da8e0d275c29",
+                "sha256_in_prefix": "efae33062f70b6860d0eda89f17c5abc7a49761a8fced60df3c0da8e0d275c29",
+                "size_in_bytes": 15423
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_plugin.py",
+                "path_type": "hardlink",
+                "sha256": "55394203c20d9fe3fb9faf1de25a0a7c6444a25e65eb07fc8b36c901a8ef35f2",
+                "sha256_in_prefix": "55394203c20d9fe3fb9faf1de25a0a7c6444a25e65eb07fc8b36c901a8ef35f2",
+                "size_in_bytes": 23357
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_refs.py",
+                "path_type": "hardlink",
+                "sha256": "7a2202a9a7339eec6a64abf7f1825462438e06848086b89ace82b233e2beb248",
+                "sha256_in_prefix": "7a2202a9a7339eec6a64abf7f1825462438e06848086b89ace82b233e2beb248",
+                "size_in_bytes": 4711
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_sink.py",
+                "path_type": "hardlink",
+                "sha256": "8bff4b20b9d56e8fba356ac65cdd01fbc32b89fa40d85205b8089e7fb863a4f1",
+                "sha256_in_prefix": "8bff4b20b9d56e8fba356ac65cdd01fbc32b89fa40d85205b8089e7fb863a4f1",
+                "size_in_bytes": 87100
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_sort_order.py",
+                "path_type": "hardlink",
+                "sha256": "e7a678ba37ccb7beb0eb7e50362f64daee54c7f2cfc94b1df89aa4594df8bfb6",
+                "sha256_in_prefix": "e7a678ba37ccb7beb0eb7e50362f64daee54c7f2cfc94b1df89aa4594df8bfb6",
+                "size_in_bytes": 3567
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_time_travel.py",
+                "path_type": "hardlink",
+                "sha256": "8e635be1c4445b32bed45458facfc3b84117fa2df44fe26dddf761bbaf6f49a2",
+                "sha256_in_prefix": "8e635be1c4445b32bed45458facfc3b84117fa2df44fe26dddf761bbaf6f49a2",
+                "size_in_bytes": 4600
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "71de1dc19b2a2c05c6b2e15f9d3a7dc957ca8bb5a4e2021c3c57614719610d85",
+                "sha256_in_prefix": "71de1dc19b2a2c05c6b2e15f9d3a7dc957ca8bb5a4e2021c3c57614719610d85",
+                "size_in_bytes": 56557
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/functions.py",
+                "path_type": "hardlink",
+                "sha256": "120f6c0ebd3ac0dde2c8f15d96a9cd626fbaf1393fee1b9159e9e81f183c6ceb",
+                "sha256_in_prefix": "120f6c0ebd3ac0dde2c8f15d96a9cd626fbaf1393fee1b9159e9e81f183c6ceb",
+                "size_in_bytes": 17002
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/ipc/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5e60972157899836d9bb2b0f2d4f40822962fb3f4ac2493b189fb0db4b29a4dc",
+                "sha256_in_prefix": "5e60972157899836d9bb2b0f2d4f40822962fb3f4ac2493b189fb0db4b29a4dc",
+                "size_in_bytes": 182
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/ipc/functions.py",
+                "path_type": "hardlink",
+                "sha256": "7bf4ae2ecabc5f28be07680ffa5165c8f3e70b237e80abe29a44ae1d3c220c0a",
+                "sha256_in_prefix": "7bf4ae2ecabc5f28be07680ffa5165c8f3e70b237e80abe29a44ae1d3c220c0a",
+                "size_in_bytes": 17293
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/json/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "de60b66ad4c40f02f1d5595dd4d8f36117b2dfb3709b70a758226f878878bd7e",
+                "sha256_in_prefix": "de60b66ad4c40f02f1d5595dd4d8f36117b2dfb3709b70a758226f878878bd7e",
+                "size_in_bytes": 67
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/json/read.py",
+                "path_type": "hardlink",
+                "sha256": "4daced237c2b5d8965543b3d88aa184529081349f814915d3bd03abbda6f8194",
+                "sha256_in_prefix": "4daced237c2b5d8965543b3d88aa184529081349f814915d3bd03abbda6f8194",
+                "size_in_bytes": 3719
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "3940df1bbe1587eaf70a6fbf7087f6a189a4dab38b864ce2febf7fb592b4dd81",
+                "sha256_in_prefix": "3940df1bbe1587eaf70a6fbf7087f6a189a4dab38b864ce2febf7fb592b4dd81",
+                "size_in_bytes": 76
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/_reader.py",
+                "path_type": "hardlink",
+                "sha256": "29e2194d6d91b8a921090e9617504c42392104e5dbb855c90ce975ab46d62462",
+                "sha256_in_prefix": "29e2194d6d91b8a921090e9617504c42392104e5dbb855c90ce975ab46d62462",
+                "size_in_bytes": 12292
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/_scan_resolver.py",
+                "path_type": "hardlink",
+                "sha256": "82ed7ee7ecee605ba0ee9f60395b7f106512a0b013fbbb0875be225c76d17ae2",
+                "sha256_in_prefix": "82ed7ee7ecee605ba0ee9f60395b7f106512a0b013fbbb0875be225c76d17ae2",
+                "size_in_bytes": 8887
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/api.py",
+                "path_type": "hardlink",
+                "sha256": "341c1e1f3be7b833b85c67dbe6ddf3866efdca90051c9fde6448118a5fd870ba",
+                "sha256_in_prefix": "341c1e1f3be7b833b85c67dbe6ddf3866efdca90051c9fde6448118a5fd870ba",
+                "size_in_bytes": 3189
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lines.py",
+                "path_type": "hardlink",
+                "sha256": "f642a14e2bb42099f06588e4204be1eb6497d5095a640a701a22922861bfae5b",
+                "sha256_in_prefix": "f642a14e2bb42099f06588e4204be1eb6497d5095a640a701a22922861bfae5b",
+                "size_in_bytes": 7922
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/ndjson.py",
+                "path_type": "hardlink",
+                "sha256": "f9ac5f741df3892cb3f0b692189c109e145a236fa7a2c101d94624dd8a4a642f",
+                "sha256_in_prefix": "f9ac5f741df3892cb3f0b692189c109e145a236fa7a2c101d94624dd8a4a642f",
+                "size_in_bytes": 13755
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "836e46b660b7691654a16bf7cd555a1147ae5ec2094504cd7f6961afb5810adc",
+                "sha256_in_prefix": "836e46b660b7691654a16bf7cd555a1147ae5ec2094504cd7f6961afb5810adc",
+                "size_in_bytes": 424
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e58a58971ee427d6807ab1e7cde787d33c4f4bb7fa81cf589740281994675746",
+                "sha256_in_prefix": "e58a58971ee427d6807ab1e7cde787d33c4f4bb7fa81cf589740281994675746",
+                "size_in_bytes": 696
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/_kms.py",
+                "path_type": "hardlink",
+                "sha256": "db3df0d33d1e9f32605774ba697f5216f086eb15a1e1a6d4713633f548444d8c",
+                "sha256_in_prefix": "db3df0d33d1e9f32605774ba697f5216f086eb15a1e1a6d4713633f548444d8c",
+                "size_in_bytes": 20959
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/_properties.py",
+                "path_type": "hardlink",
+                "sha256": "45e31421d3adf3250966a381dfd2192de776e15a07ee4b5a72ab268f85bb4a1c",
+                "sha256_in_prefix": "45e31421d3adf3250966a381dfd2192de776e15a07ee4b5a72ab268f85bb4a1c",
+                "size_in_bytes": 6833
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/functions.py",
+                "path_type": "hardlink",
+                "sha256": "342dbae357e87a0e2737f1f9a705b654f2eec2bbe661f4af6ba4c03cdf1301e3",
+                "sha256_in_prefix": "342dbae357e87a0e2737f1f9a705b654f2eec2bbe661f4af6ba4c03cdf1301e3",
+                "size_in_bytes": 29900
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/partition.py",
+                "path_type": "hardlink",
+                "sha256": "20eba654c7a5179931636b4dadbc8863dfb060e6dcf6a57a27c891994fadf9d0",
+                "sha256_in_prefix": "20eba654c7a5179931636b4dadbc8863dfb060e6dcf6a57a27c891994fadf9d0",
+                "size_in_bytes": 6399
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/plugins.py",
+                "path_type": "hardlink",
+                "sha256": "4f479ddb17a9fea414381640e55f2016f92a5fee12b757663859caad1de63a09",
+                "sha256_in_prefix": "4f479ddb17a9fea414381640e55f2016f92a5fee12b757663859caad1de63a09",
+                "size_in_bytes": 7864
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "8c4096765ccb4f1551cc65f4b86885dcf895120f2f8fdc7a0ca143dd2684e4e6",
+                "sha256_in_prefix": "8c4096765ccb4f1551cc65f4b86885dcf895120f2f8fdc7a0ca143dd2684e4e6",
+                "size_in_bytes": 112
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/anonymous_scan.py",
+                "path_type": "hardlink",
+                "sha256": "3234af55c5d142d36f11790ba6fb09b23d03357a07848f732ed15e96bf9253ba",
+                "sha256_in_prefix": "3234af55c5d142d36f11790ba6fb09b23d03357a07848f732ed15e96bf9253ba",
+                "size_in_bytes": 3934
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/functions.py",
+                "path_type": "hardlink",
+                "sha256": "0f06eceae9e3c7c53b0c8430e418ef6acf31e77520759d8edf070ba7f97db149",
+                "sha256_in_prefix": "0f06eceae9e3c7c53b0c8430e418ef6acf31e77520759d8edf070ba7f97db149",
+                "size_in_bytes": 2692
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "0a3cbca2c2e671609dc23f27f51471ad8b04c8f4ab2bd570d2ecd507debd6316",
+                "sha256_in_prefix": "0a3cbca2c2e671609dc23f27f51471ad8b04c8f4ab2bd570d2ecd507debd6316",
+                "size_in_bytes": 102
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/_options.py",
+                "path_type": "hardlink",
+                "sha256": "70f558d897e017adb2dcb4335aa96e211930e257af3e36e993e26cc936296b35",
+                "sha256_in_prefix": "70f558d897e017adb2dcb4335aa96e211930e257af3e36e993e26cc936296b35",
+                "size_in_bytes": 2058
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/cast_options.py",
+                "path_type": "hardlink",
+                "sha256": "6f7cb7e31dc52a4dae57cf61268e05c554023965564055b643e56e6e99204396",
+                "sha256_in_prefix": "6f7cb7e31dc52a4dae57cf61268e05c554023965564055b643e56e6e99204396",
+                "size_in_bytes": 6125
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "bc1f91880f59a7cf5b0314e6a72b6bb89d3c5e94f3177f4077c1ccc771f33c74",
+                "sha256_in_prefix": "bc1f91880f59a7cf5b0314e6a72b6bb89d3c5e94f3177f4077c1ccc771f33c74",
+                "size_in_bytes": 114
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "ea20ca2509502f48d556a20eb45ccf44b40c73977dae19140cdcbf9c166ed8b2",
+                "sha256_in_prefix": "ea20ca2509502f48d556a20eb45ccf44b40c73977dae19140cdcbf9c166ed8b2",
+                "size_in_bytes": 1272
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/_write_utils.py",
+                "path_type": "hardlink",
+                "sha256": "584d21a352f3b653284c5a472afd17aae0811e3baad725d83b7f709563e51028",
+                "sha256_in_prefix": "584d21a352f3b653284c5a472afd17aae0811e3baad725d83b7f709563e51028",
+                "size_in_bytes": 23250
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/functions.py",
+                "path_type": "hardlink",
+                "sha256": "cb43919fb1e5af78c5a7ab226a3eeaad2d01c332e53fc8faa2ca3395e0fcd492",
+                "sha256_in_prefix": "cb43919fb1e5af78c5a7ab226a3eeaad2d01c332e53fc8faa2ca3395e0fcd492",
+                "size_in_bytes": 50225
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "875f9bde2be1b3f9159366284895adc05dd5ee37229a346eb557d9a5993dec52",
+                "sha256_in_prefix": "875f9bde2be1b3f9159366284895adc05dd5ee37229a346eb557d9a5993dec52",
+                "size_in_bytes": 515
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/engine.py",
+                "path_type": "hardlink",
+                "sha256": "e1906a2c368d69b0b208913a18a9b5fa6b3cb2b700220f2af8360f07b972d2d9",
+                "sha256_in_prefix": "e1906a2c368d69b0b208913a18a9b5fa6b3cb2b700220f2af8360f07b972d2d9",
+                "size_in_bytes": 27113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/engine_config.py",
+                "path_type": "hardlink",
+                "sha256": "e80da9938d58e8d0982a07874cbc29fd47db9d3a51f72b585752ee225dab2eee",
+                "sha256_in_prefix": "e80da9938d58e8d0982a07874cbc29fd47db9d3a51f72b585752ee225dab2eee",
+                "size_in_bytes": 2863
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/engine_remote.py",
+                "path_type": "hardlink",
+                "sha256": "e84bc3734bd053afe2b81faf5b31b8f5fb90174bd4e720146488df6fb5c103c4",
+                "sha256_in_prefix": "e84bc3734bd053afe2b81faf5b31b8f5fb90174bd4e720146488df6fb5c103c4",
+                "size_in_bytes": 14000
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/frame.py",
+                "path_type": "hardlink",
+                "sha256": "59013f207c757a2ecea88e1f62e5986d178a8b661710dcec88bced61ad1e664b",
+                "sha256_in_prefix": "59013f207c757a2ecea88e1f62e5986d178a8b661710dcec88bced61ad1e664b",
+                "size_in_bytes": 384656
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/group_by.py",
+                "path_type": "hardlink",
+                "sha256": "02d2ec065faada7dcd8e194fc6b2e038dff5ef6319986112aa751956bed53a76",
+                "sha256_in_prefix": "02d2ec065faada7dcd8e194fc6b2e038dff5ef6319986112aa751956bed53a76",
+                "size_in_bytes": 28219
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/in_process.py",
+                "path_type": "hardlink",
+                "sha256": "8d744439722f99a2b2ffcaa6876995f1d8b60807fb2d2b984fd786e3afda2133",
+                "sha256_in_prefix": "8d744439722f99a2b2ffcaa6876995f1d8b60807fb2d2b984fd786e3afda2133",
+                "size_in_bytes": 1133
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/opt_flags.py",
+                "path_type": "hardlink",
+                "sha256": "0c8b127d66abe9e2f603715455a7009bec2ea0121e83d6dea32d1558f731e5b8",
+                "sha256_in_prefix": "0c8b127d66abe9e2f603715455a7009bec2ea0121e83d6dea32d1558f731e5b8",
+                "size_in_bytes": 12955
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/query_result.py",
+                "path_type": "hardlink",
+                "sha256": "11cbcae95218d4662598d38750f785f08f0a12e07b5eff085801a817352463a6",
+                "sha256_in_prefix": "11cbcae95218d4662598d38750f785f08f0a12e07b5eff085801a817352463a6",
+                "size_in_bytes": 2575
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/resolver/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5b33386b6826540a1d6c7111473cdc1deaeb69639ace07f93f84a080c93288b9",
+                "sha256_in_prefix": "5b33386b6826540a1d6c7111473cdc1deaeb69639ace07f93f84a080c93288b9",
+                "size_in_bytes": 207
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/resolver/_resolver.py",
+                "path_type": "hardlink",
+                "sha256": "b08d32f21bf0a8064a2ec18a63b258fbfb6d68d1089db9d63d7b79245b717f28",
+                "sha256_in_prefix": "b08d32f21bf0a8064a2ec18a63b258fbfb6d68d1089db9d63d7b79245b717f28",
+                "size_in_bytes": 4181
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/sink_plan.py",
+                "path_type": "hardlink",
+                "sha256": "b4650192ea506f113f6b0dd3e805a098fc73be645692ce13fb235e35119a7bde",
+                "sha256_in_prefix": "b4650192ea506f113f6b0dd3e805a098fc73be645692ce13fb235e35119a7bde",
+                "size_in_bytes": 11949
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "1f6a6b048f90a90b7770706ab114d4c94741d8cd71567b36661607da07c7c63b",
+                "sha256_in_prefix": "1f6a6b048f90a90b7770706ab114d4c94741d8cd71567b36661607da07c7c63b",
+                "size_in_bytes": 410
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/build.py",
+                "path_type": "hardlink",
+                "sha256": "fcbc1c09ff98aaa62c82715e79d45e10ff56b0da632d56268c831913fd418619",
+                "sha256_in_prefix": "fcbc1c09ff98aaa62c82715e79d45e10ff56b0da632d56268c831913fd418619",
+                "size_in_bytes": 732
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/index_type.py",
+                "path_type": "hardlink",
+                "sha256": "fa2c418cd45b7ab8222259a81ca467c8fa0d75ca8a48d88f321ea5eff748825c",
+                "sha256_in_prefix": "fa2c418cd45b7ab8222259a81ca467c8fa0d75ca8a48d88f321ea5eff748825c",
+                "size_in_bytes": 602
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/thread_pool.py",
+                "path_type": "hardlink",
+                "sha256": "38750c182317f4557dedaf87a34fb9a201c9f7eb5471cfb7bc036e58ac646802",
+                "sha256_in_prefix": "38750c182317f4557dedaf87a34fb9a201c9f7eb5471cfb7bc036e58ac646802",
+                "size_in_bytes": 884
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/versions.py",
+                "path_type": "hardlink",
+                "sha256": "a7cb7ded2cf7e1e25ee25892e2446d03d61b223c5e1861347f2d1853a1406ee7",
+                "sha256_in_prefix": "a7cb7ded2cf7e1e25ee25892e2446d03d61b223c5e1861347f2d1853a1406ee7",
+                "size_in_bytes": 6315
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/torch.py",
+                "path_type": "hardlink",
+                "sha256": "0ea85a38bc2e3b2365f8fb5fba1a021fa4efd4fd8e6b0af54bba29a504741133",
+                "sha256_in_prefix": "0ea85a38bc2e3b2365f8fb5fba1a021fa4efd4fd8e6b0af54bba29a504741133",
+                "size_in_bytes": 6775
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/utilities.py",
+                "path_type": "hardlink",
+                "sha256": "0c7817c4dc667bad9bde99a51d19b8a825d149d60c0c6a34570f3489116206f5",
+                "sha256_in_prefix": "0c7817c4dc667bad9bde99a51d19b8a825d149d60c0c6a34570f3489116206f5",
+                "size_in_bytes": 970
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/plugins.py",
+                "path_type": "hardlink",
+                "sha256": "d8517d15dce1f84cd92dbdda91a2d209fc479175f5f63a446de97c36559b7b6f",
+                "sha256_in_prefix": "d8517d15dce1f84cd92dbdda91a2d209fc479175f5f63a446de97c36559b7b6f",
+                "size_in_bytes": 5405
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/schema.py",
+                "path_type": "hardlink",
+                "sha256": "0ccdbd837fc1e3729b01ee3b6d8ec9fba49287e09bf529d6af02ad073ec27678",
+                "sha256_in_prefix": "0ccdbd837fc1e3729b01ee3b6d8ec9fba49287e09bf529d6af02ad073ec27678",
+                "size_in_bytes": 10111
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/selectors.py",
+                "path_type": "hardlink",
+                "sha256": "ec419b997f9049f530a2f5e43817199df2fec57e8a660f7683966656e1dfc8c8",
+                "sha256_in_prefix": "ec419b997f9049f530a2f5e43817199df2fec57e8a660f7683966656e1dfc8c8",
+                "size_in_bytes": 102611
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3aa7e35a611660297eebfadaf00a2198184ea4355239d1e25e46b57dd1ad4a2",
+                "sha256_in_prefix": "e3aa7e35a611660297eebfadaf00a2198184ea4355239d1e25e46b57dd1ad4a2",
+                "size_in_bytes": 69
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/array.py",
+                "path_type": "hardlink",
+                "sha256": "999fceed197468cc5e9009129325ee9939198c7bf439c24bbad247b8bcd2794a",
+                "sha256_in_prefix": "999fceed197468cc5e9009129325ee9939198c7bf439c24bbad247b8bcd2794a",
+                "size_in_bytes": 25796
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/binary.py",
+                "path_type": "hardlink",
+                "sha256": "8709e04fd9ae0d14f8648438ea1dc4798f7a54bbf4ba37a7be37acd360f217f1",
+                "sha256_in_prefix": "8709e04fd9ae0d14f8648438ea1dc4798f7a54bbf4ba37a7be37acd360f217f1",
+                "size_in_bytes": 12342
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/categorical.py",
+                "path_type": "hardlink",
+                "sha256": "a8f3aa316ae42e424e8ef6d66841c1a664954e0b88834ffb5f701aae802d02d0",
+                "sha256_in_prefix": "a8f3aa316ae42e424e8ef6d66841c1a664954e0b88834ffb5f701aae802d02d0",
+                "size_in_bytes": 6921
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/datetime.py",
+                "path_type": "hardlink",
+                "sha256": "14a1a9f749d4f776698a7f626de4cb7055ce0bff294a8f4a55f6f9c3dee3bfa2",
+                "sha256_in_prefix": "14a1a9f749d4f776698a7f626de4cb7055ce0bff294a8f4a55f6f9c3dee3bfa2",
+                "size_in_bytes": 64647
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/ext.py",
+                "path_type": "hardlink",
+                "sha256": "cec581aedb349fe0a4bfd660db21e64b1359b7eacc0887fc8ef81163f55fcafb",
+                "sha256_in_prefix": "cec581aedb349fe0a4bfd660db21e64b1359b7eacc0887fc8ef81163f55fcafb",
+                "size_in_bytes": 1525
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/list.py",
+                "path_type": "hardlink",
+                "sha256": "6eedad4203ac0ba23fddd5fe6bfe4d0decbf7e3a2c59e707b18eff0312eb002f",
+                "sha256_in_prefix": "6eedad4203ac0ba23fddd5fe6bfe4d0decbf7e3a2c59e707b18eff0312eb002f",
+                "size_in_bytes": 31332
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/map.py",
+                "path_type": "hardlink",
+                "sha256": "9d30c10ce888845968dffb5784d644ac7f2c05b0cacd34ed72bf18ae09292a43",
+                "sha256_in_prefix": "9d30c10ce888845968dffb5784d644ac7f2c05b0cacd34ed72bf18ae09292a43",
+                "size_in_bytes": 4379
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/plotting.py",
+                "path_type": "hardlink",
+                "sha256": "77f89aa02f19456681607bb50a5bf9cdcdf614112b475c51144d525de34c231d",
+                "sha256_in_prefix": "77f89aa02f19456681607bb50a5bf9cdcdf614112b475c51144d525de34c231d",
+                "size_in_bytes": 6538
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/series.py",
+                "path_type": "hardlink",
+                "sha256": "c2cd9846ec2bab5972e1f59283c1acce7d827e1115db07365eeb8331f5083924",
+                "sha256_in_prefix": "c2cd9846ec2bab5972e1f59283c1acce7d827e1115db07365eeb8331f5083924",
+                "size_in_bytes": 304207
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/string.py",
+                "path_type": "hardlink",
+                "sha256": "70a7df3029676b3229f05e434ab385fe3c13fdb06b8c59cecb923c743198e6f9",
+                "sha256_in_prefix": "70a7df3029676b3229f05e434ab385fe3c13fdb06b8c59cecb923c743198e6f9",
+                "size_in_bytes": 72524
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/struct.py",
+                "path_type": "hardlink",
+                "sha256": "47845bc2a25078fa7c07a6941c51584d21806827b996fa3fc5a876cf9568f1a8",
+                "sha256_in_prefix": "47845bc2a25078fa7c07a6941c51584d21806827b996fa3fc5a876cf9568f1a8",
+                "size_in_bytes": 5984
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/utils.py",
+                "path_type": "hardlink",
+                "sha256": "1bdd58f5be4d46ef96dd484eb17725464f325b5561e29eca7e1abba701f4704f",
+                "sha256_in_prefix": "1bdd58f5be4d46ef96dd484eb17725464f325b5561e29eca7e1abba701f4704f",
+                "size_in_bytes": 8433
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "163cb514f161e312a8be18d49ba953924249b350f1fb606852755485f7673477",
+                "sha256_in_prefix": "163cb514f161e312a8be18d49ba953924249b350f1fb606852755485f7673477",
+                "size_in_bytes": 123
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/context.py",
+                "path_type": "hardlink",
+                "sha256": "0b24befb58aee94d6e218abc4bc73ba8bab19f2f5f9ee3b9540efbefe5bffd8a",
+                "sha256_in_prefix": "0b24befb58aee94d6e218abc4bc73ba8bab19f2f5f9ee3b9540efbefe5bffd8a",
+                "size_in_bytes": 119628
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/functions.py",
+                "path_type": "hardlink",
+                "sha256": "0f57db4f92fe20a8a19891920b939be069e7ecb07262cf55769b1f34a0277116",
+                "sha256_in_prefix": "0f57db4f92fe20a8a19891920b939be069e7ecb07262cf55769b1f34a0277116",
+                "size_in_bytes": 5256
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/string_cache.py",
+                "path_type": "hardlink",
+                "sha256": "e64eec3384f21f1d32576b1052c893b80f9377dbc591122e0ca2f26b13439797",
+                "sha256_in_prefix": "e64eec3384f21f1d32576b1052c893b80f9377dbc591122e0ca2f26b13439797",
+                "size_in_bytes": 1824
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "340b246bd53aee6c4027677bfe9d3a1eea5d27cac88a7c2aee72f40416d99fc0",
+                "sha256_in_prefix": "340b246bd53aee6c4027677bfe9d3a1eea5d27cac88a7c2aee72f40416d99fc0",
+                "size_in_bytes": 326
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "5716791550d51ddabe21a4e9794d45ef961d5d57447274ab2d907d4d914e2728",
+                "sha256_in_prefix": "5716791550d51ddabe21a4e9794d45ef961d5d57447274ab2d907d4d914e2728",
+                "size_in_bytes": 402
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/frame.py",
+                "path_type": "hardlink",
+                "sha256": "51fdb7a91c8c7e245b1c521b39a706ab31cd9ff57101e0e256c63f947e23eea8",
+                "sha256_in_prefix": "51fdb7a91c8c7e245b1c521b39a706ab31cd9ff57101e0e256c63f947e23eea8",
+                "size_in_bytes": 7351
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/schema.py",
+                "path_type": "hardlink",
+                "sha256": "312a56c77d82b023764c03a357a9ffda4b6827c9522a782ab7464ddb25886a96",
+                "sha256_in_prefix": "312a56c77d82b023764c03a357a9ffda4b6827c9522a782ab7464ddb25886a96",
+                "size_in_bytes": 1821
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/series.py",
+                "path_type": "hardlink",
+                "sha256": "e64d2718d15ef899773a57aaa215b739061d9ac287b9e5cf82490b78f14e0f69",
+                "sha256_in_prefix": "e64d2718d15ef899773a57aaa215b739061d9ac287b9e5cf82490b78f14e0f69",
+                "size_in_bytes": 6555
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/utils.py",
+                "path_type": "hardlink",
+                "sha256": "8f383c6a1aab320437c0a5425a1374aee2596291a8b723f05b75d3a8c7bf45db",
+                "sha256_in_prefix": "8f383c6a1aab320437c0a5425a1374aee2596291a8b723f05b75d3a8c7bf45db",
+                "size_in_bytes": 398
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "d0332fadb15de4b5557108e9389cad11ce17c53e74fa7f53299e139b43a058ed",
+                "sha256_in_prefix": "d0332fadb15de4b5557108e9389cad11ce17c53e74fa7f53299e139b43a058ed",
+                "size_in_bytes": 629
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/profiles.py",
+                "path_type": "hardlink",
+                "sha256": "7cccc3cb6406e2a2636235ed7186fd2e258c106420f3dd4a77c4014dba89d25c",
+                "sha256_in_prefix": "7cccc3cb6406e2a2636235ed7186fd2e258c106420f3dd4a77c4014dba89d25c",
+                "size_in_bytes": 3675
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "a923742d5e4efb8e1f51f8176ff4d53383874e85c019bf4fcbf38dc199357e61",
+                "sha256_in_prefix": "a923742d5e4efb8e1f51f8176ff4d53383874e85c019bf4fcbf38dc199357e61",
+                "size_in_bytes": 342
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "71e9f5db212fe94552949cc34bbdb5fd4dfa09e5567aa3f245b4dbce12285820",
+                "sha256_in_prefix": "71e9f5db212fe94552949cc34bbdb5fd4dfa09e5567aa3f245b4dbce12285820",
+                "size_in_bytes": 397
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/core.py",
+                "path_type": "hardlink",
+                "sha256": "8857d3a2ea1e68ac50efd9d068c91a661e878c8fe635d2c399a3714000a96a27",
+                "sha256_in_prefix": "8857d3a2ea1e68ac50efd9d068c91a661e878c8fe635d2c399a3714000a96a27",
+                "size_in_bytes": 18566
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/data.py",
+                "path_type": "hardlink",
+                "sha256": "06f54b24213175172ba38d40911a30cea15769628e6db9d9ff5ff4e07f5e3387",
+                "sha256_in_prefix": "06f54b24213175172ba38d40911a30cea15769628e6db9d9ff5ff4e07f5e3387",
+                "size_in_bytes": 15632
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/dtype.py",
+                "path_type": "hardlink",
+                "sha256": "f4f19143615a7aed8c96f16fe63b85cc30285bb394d172e570153021d8e7278c",
+                "sha256_in_prefix": "f4f19143615a7aed8c96f16fe63b85cc30285bb394d172e570153021d8e7278c",
+                "size_in_bytes": 15122
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "5f6eb9d048160523d8e90feecc17be9bb4f9a004c509c6d54deae27a4ebd4c35",
+                "sha256_in_prefix": "5f6eb9d048160523d8e90feecc17be9bb4f9a004c509c6d54deae27a4ebd4c35",
+                "size_in_bytes": 12386
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "151e66ef89766b1fa6c95856b49dd702d84f3d8278be39a2898df22c3ba66d51",
+                "sha256_in_prefix": "151e66ef89766b1fa6c95856b49dd702d84f3d8278be39a2898df22c3ba66d51",
+                "size_in_bytes": 34058
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "c003b5741a8e2d4eacf44aeeeb350fc4481831e2f933c2c9044689f1ba95bce1",
+                "sha256_in_prefix": "c003b5741a8e2d4eacf44aeeeb350fc4481831e2f933c2c9044689f1ba95bce1",
+                "size_in_bytes": 140
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4",
+                "sha256_in_prefix": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4",
+                "size_in_bytes": 1145
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars-2.2.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "bc8ce054d7314696cc309b448d3c66ffb4d51f2effbfa6adaf7bfe478a70efc9",
+                "sha256_in_prefix": "bc8ce054d7314696cc309b448d3c66ffb4d51f2effbfa6adaf7bfe478a70efc9",
+                "size_in_bytes": 7
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_cpu_check.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_dependencies.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_plr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_reexport.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_typing.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/async_.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/cache.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/cloud.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/constants.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/dataframe.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/other.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/series.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/construction/__pycache__/utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/convert.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/deprecation.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/expired.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/getitem.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/logging.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/monitoring.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/nest_asyncio.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/parquet.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/parse/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/parse/__pycache__/expr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/polars_version.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/pycapsule.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/reduce_balanced.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/serde.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/slice.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/threading.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/udfs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/unstable.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/various.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/_utils/__pycache__/wrap.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/_warnings.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/api.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/client.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/catalog/unity/__pycache__/models.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/config.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/__pycache__/general.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/convert/__pycache__/normalize.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__pycache__/_html.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__pycache__/frame.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__pycache__/group_by.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/dataframe/__pycache__/plotting.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/array.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/datatype_expr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/list.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatype_expr/__pycache__/struct.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/_parse.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/classes.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/constants.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/constructor.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/convert.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/extension.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/datatypes/__pycache__/group.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/exceptions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/array.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/binary.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/categorical.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/datetime.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/expr.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/ext.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/list.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/map.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/meta.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/name.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/string.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/struct.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/expr/__pycache__/whenthen.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/horizontal.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/aggregation/__pycache__/vertical.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/as_datatype.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/business.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/col.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/datatype.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/eager.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/escape_regex.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/lazy.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/len.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/lit.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/random.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/date_range.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/datetime_range.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/int_range.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/linear_space.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/range/__pycache__/time_range.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/repeat.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/functions/__pycache__/whenthen.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/interchange/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/interchange/__pycache__/protocol.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/_expand_paths.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/arrow_c_stream.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/avro.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/clipboard.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/_builder.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/cloud/credential_provider/__pycache__/_providers.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/csv/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_arrow_registry.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_cursor_proxies.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_executor.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_inference.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_scan.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/database/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__pycache__/_dataset.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__pycache__/_sink.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/delta/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/_external_reader.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/external_reader/__pycache__/api.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_add_files.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_cache.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_catalog_resolver.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_credentials.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_dataset.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_delete.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_maintenance.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_metadata_tables.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_partition_evolution.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_plugin.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_refs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_sink.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_sort_order.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_time_travel.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/iceberg/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/ipc/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/ipc/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/json/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/json/__pycache__/read.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/__pycache__/_reader.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/__pycache__/_scan_resolver.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/lance/__pycache__/api.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/lines.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/ndjson.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/_kms.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/encryption/__pycache__/_properties.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/parquet/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/partition.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/__pycache__/plugins.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/anonymous_scan.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/pyarrow_dataset/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/_options.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/scan_options/__pycache__/cast_options.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/_write_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/io/spreadsheet/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine_config.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/engine_remote.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/frame.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/group_by.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/in_process.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/opt_flags.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/query_result.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/resolver/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/resolver/__pycache__/_resolver.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/lazyframe/__pycache__/sink_plan.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__pycache__/build.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__pycache__/index_type.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__pycache__/thread_pool.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/meta/__pycache__/versions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/__pycache__/torch.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/ml/__pycache__/utilities.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/plugins.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/schema.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/selectors.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/array.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/binary.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/categorical.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/datetime.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/ext.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/list.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/map.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/plotting.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/series.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/string.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/struct.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/series/__pycache__/utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/__pycache__/context.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/sql/__pycache__/functions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/__pycache__/string_cache.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/frame.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/schema.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/series.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/asserts/__pycache__/utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/__pycache__/profiles.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/core.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/data.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars/testing/parametric/strategies/__pycache__/dtype.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "polars",
+    "sha256": "2e241d01095b3db128d740ad2b037bf0368a9343a18240f98694c65c11d39eb3",
+    "size": 686026,
+    "subdir": "noarch",
+    "timestamp": 1796476539,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/polars-2.2.0-pyh3138b34_2.conda",
+    "version": "2.2.0"
+}

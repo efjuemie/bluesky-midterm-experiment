@@ -1,0 +1,138 @@
+{
+    "arch": "arm64",
+    "build": "py311hd264aba_2",
+    "build_number": 2,
+    "build_string": "py311hd264aba_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "__osx >=11.0",
+        "libcxx >=22",
+        "_python_abi3_support 1.*",
+        "cpython >=3.11"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/polars-runtime-32-2.2.0-py311hd264aba_2",
+    "files": [
+        "lib/python3.11/site-packages/_polars_runtime_32/__init__.py",
+        "lib/python3.11/site-packages/_polars_runtime_32/_polars_runtime.abi3.so",
+        "lib/python3.11/site-packages/_polars_runtime_32/build_feature_flags.py",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/sboms/polars-runtime-32.cyclonedx.json",
+        "lib/python3.11/site-packages/_polars_runtime_32/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/_polars_runtime_32/__pycache__/build_feature_flags.cpython-311.pyc"
+    ],
+    "fn": "polars-runtime-32-2.2.0-py311hd264aba_2.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/polars-runtime-32-2.2.0-py311hd264aba_2",
+        "type": 1
+    },
+    "md5": "052625c09cd58d34bb20d7a276f80df9",
+    "name": "polars-runtime-32",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/polars-runtime-32-2.2.0-py311hd264aba_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/_polars_runtime_32/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "be04528f9d4fd9df3b056df19c7dd56fbf0e89bacb7691723678e44691845cf4",
+                "sha256_in_prefix": "be04528f9d4fd9df3b056df19c7dd56fbf0e89bacb7691723678e44691845cf4",
+                "size_in_bytes": 167
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_polars_runtime_32/_polars_runtime.abi3.so",
+                "path_type": "hardlink",
+                "sha256": "2473a86ed0d8d150f528d2f0ee71409aae8460b8613428a05f2844f9e777f089",
+                "sha256_in_prefix": "2473a86ed0d8d150f528d2f0ee71409aae8460b8613428a05f2844f9e777f089",
+                "size_in_bytes": 112838288
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_polars_runtime_32/build_feature_flags.py",
+                "path_type": "hardlink",
+                "sha256": "97d62de36d92d802f49bbb1359ff592ba5e826bfb97f4fdfe12f523f0c647a54",
+                "sha256_in_prefix": "97d62de36d92d802f49bbb1359ff592ba5e826bfb97f4fdfe12f523f0c647a54",
+                "size_in_bytes": 25
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "25e55b73834d7085c9335ee763f8d32d1662d94a10ec26079cb76066178d32b5",
+                "sha256_in_prefix": "25e55b73834d7085c9335ee763f8d32d1662d94a10ec26079cb76066178d32b5",
+                "size_in_bytes": 1466
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "d9f919e323f83918ae9d906676d6e183857b38cf1a355d4431afe7b7c9c2223b",
+                "sha256_in_prefix": "d9f919e323f83918ae9d906676d6e183857b38cf1a355d4431afe7b7c9c2223b",
+                "size_in_bytes": 1200
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "7d39b8b6f1fe8983fc49cc94c3df2ddf2d56a771bfbe0cdcade78d8151e9cc48",
+                "sha256_in_prefix": "7d39b8b6f1fe8983fc49cc94c3df2ddf2d56a771bfbe0cdcade78d8151e9cc48",
+                "size_in_bytes": 104
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "a6480126ab2bcf6cc6afe293c5087477271539f7084bed52a41989ad9515b419",
+                "sha256_in_prefix": "a6480126ab2bcf6cc6afe293c5087477271539f7084bed52a41989ad9515b419",
+                "size_in_bytes": 127
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4",
+                "sha256_in_prefix": "8296022372dc83cc8ef234b3d4889ef8f8b1779754a78bebf13d2c5178a6b4c4",
+                "size_in_bytes": 1145
+            },
+            {
+                "_path": "lib/python3.11/site-packages/polars_runtime_32-2.2.0.dist-info/sboms/polars-runtime-32.cyclonedx.json",
+                "path_type": "hardlink",
+                "sha256": "9f53fa5bb7347af40d08bf48bd07bc0df45fb70c25fd91c9654119e0e6bd609f",
+                "sha256_in_prefix": "9f53fa5bb7347af40d08bf48bd07bc0df45fb70c25fd91c9654119e0e6bd609f",
+                "size_in_bytes": 490505
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_polars_runtime_32/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/_polars_runtime_32/__pycache__/build_feature_flags.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "6e65ba5bac1dbfe2b965ecd460ee3fadaba115110b43f7293748401032c5fe49",
+    "size": 32671996,
+    "subdir": "osx-arm64",
+    "timestamp": 1796476607,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/polars-runtime-32-2.2.0-py311hd264aba_2.conda",
+    "version": "2.2.0"
+}

@@ -1,0 +1,172 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_0",
+    "build_number": 0,
+    "build_string": "pyhd8ed1ab_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "ca-certificates >=2026.11.20",
+        "python >=3.10"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/certifi-2026.11.20-pyhd8ed1ab_0",
+    "files": [
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/METADATA",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/RECORD",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/WHEEL",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/certifi/__init__.py",
+        "lib/python3.11/site-packages/certifi/__main__.py",
+        "lib/python3.11/site-packages/certifi/core.py",
+        "lib/python3.11/site-packages/certifi/py.typed",
+        "lib/python3.11/site-packages/certifi/tests/__init__.py",
+        "lib/python3.11/site-packages/certifi/tests/test_certify.py",
+        "lib/python3.11/site-packages/certifi/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/certifi/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/certifi/__pycache__/core.cpython-311.pyc",
+        "lib/python3.11/site-packages/certifi/tests/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/certifi/tests/__pycache__/test_certify.cpython-311.pyc"
+    ],
+    "fn": "certifi-2026.11.20-pyhd8ed1ab_0.conda",
+    "license": "ISC",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/certifi-2026.11.20-pyhd8ed1ab_0",
+        "type": 1
+    },
+    "md5": "b2f5cabdd5426f1f88a3efe00cde8909",
+    "name": "certifi",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/certifi-2026.11.20-pyhd8ed1ab_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+                "sha256_in_prefix": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553",
+                "size_in_bytes": 2526
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "d6ebec21d46ca3d5360fa2a1e1658789866b8b1ffac29b90c009f5136cc52738",
+                "sha256_in_prefix": "d6ebec21d46ca3d5360fa2a1e1658789866b8b1ffac29b90c009f5136cc52738",
+                "size_in_bytes": 1422
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "sha256_in_prefix": "61532836a2b3111b7ec23519c09df7c41180c27165fb872a6d8913b566b88ad1",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "5fa8a6483994244803e1218553c20ce856eddc065c9c63c0ce7e64b12e9c84fd",
+                "sha256_in_prefix": "5fa8a6483994244803e1218553c20ce856eddc065c9c63c0ce7e64b12e9c84fd",
+                "size_in_bytes": 111
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+                "sha256_in_prefix": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+                "size_in_bytes": 989
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi-2026.11.20.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "28cbb8bd409fb232eb90f6d235d81d7a44bea552730402453bffe723c345ebe5",
+                "sha256_in_prefix": "28cbb8bd409fb232eb90f6d235d81d7a44bea552730402453bffe723c345ebe5",
+                "size_in_bytes": 8
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "fa4be7dc3e98e7cb80a2210b696a489f50757eadfdd0a02e7a74342a30879353",
+                "sha256_in_prefix": "fa4be7dc3e98e7cb80a2210b696a489f50757eadfdd0a02e7a74342a30879353",
+                "size_in_bytes": 94
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "c410688fdd394d45812d118034e71fee88ba7beddd30fe1c1281bd3b232cd758",
+                "sha256_in_prefix": "c410688fdd394d45812d118034e71fee88ba7beddd30fe1c1281bd3b232cd758",
+                "size_in_bytes": 243
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/core.py",
+                "path_type": "hardlink",
+                "sha256": "3984f7f5c258b08ef961c238d78bbf143ea534d65b1857fe6d81d5b1f72ae95c",
+                "sha256_in_prefix": "3984f7f5c258b08ef961c238d78bbf143ea534d65b1857fe6d81d5b1f72ae95c",
+                "size_in_bytes": 598
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/tests/test_certify.py",
+                "path_type": "hardlink",
+                "sha256": "7c179d1edf37f7e912b133663735fb46c6338d5d0e5f8915d11c3bc287d227b8",
+                "sha256_in_prefix": "7c179d1edf37f7e912b133663735fb46c6338d5d0e5f8915d11c3bc287d227b8",
+                "size_in_bytes": 467
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/__pycache__/core.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/tests/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/certifi/tests/__pycache__/test_certify.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "60d65913b729133a61c3dd0497155703d7549ee0032e845757629f7c364d28fd",
+    "size": 13845,
+    "subdir": "noarch",
+    "timestamp": 1795250605,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/certifi-2026.11.20-pyhd8ed1ab_0.conda",
+    "version": "2026.11.20"
+}

@@ -1,0 +1,344 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0",
+    "files": [
+        "etc/conda/test-files/idna/1/tests/__init__.py",
+        "etc/conda/test-files/idna/1/tests/fuzz_idna_api.py",
+        "etc/conda/test-files/idna/1/tests/fuzz_idna_codec.py",
+        "etc/conda/test-files/idna/1/tests/test_idna.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_cli.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_codec.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_compat.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_concurrency.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_errors.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_fuzz_targets.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_properties.py",
+        "etc/conda/test-files/idna/1/tests/test_idna_uts46.py",
+        "etc/conda/test-files/idna/1/tests/test_intranges.py",
+        "lib/python3.11/site-packages/idna/__init__.py",
+        "lib/python3.11/site-packages/idna/__main__.py",
+        "lib/python3.11/site-packages/idna/cli.py",
+        "lib/python3.11/site-packages/idna/codec.py",
+        "lib/python3.11/site-packages/idna/compat.py",
+        "lib/python3.11/site-packages/idna/core.py",
+        "lib/python3.11/site-packages/idna/idnadata.py",
+        "lib/python3.11/site-packages/idna/intranges.py",
+        "lib/python3.11/site-packages/idna/package_data.py",
+        "lib/python3.11/site-packages/idna/py.typed",
+        "lib/python3.11/site-packages/idna/uts46data.py",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/METADATA",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/RECORD",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/WHEEL",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/idna-3.21.dist-info/licenses/LICENSE.md",
+        "lib/python3.11/site-packages/idna/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/cli.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/codec.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/compat.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/core.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/idnadata.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/intranges.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/package_data.cpython-311.pyc",
+        "lib/python3.11/site-packages/idna/__pycache__/uts46data.cpython-311.pyc",
+        "bin/idna"
+    ],
+    "fn": "idna-3.21-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "c2d55b698425d36ce568b03a8398ced5",
+    "name": "idna",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/fuzz_idna_api.py",
+                "path_type": "hardlink",
+                "sha256": "4d1e219e3ff823b68ef0fc587855f13fd7fe14847ceb150adf7782f65c9a1320",
+                "sha256_in_prefix": "4d1e219e3ff823b68ef0fc587855f13fd7fe14847ceb150adf7782f65c9a1320",
+                "size_in_bytes": 4964
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/fuzz_idna_codec.py",
+                "path_type": "hardlink",
+                "sha256": "ec04c5a41be46259ede8a7ae3384b83c2a17b8a4698fb8b5b4d792f52cd9125a",
+                "sha256_in_prefix": "ec04c5a41be46259ede8a7ae3384b83c2a17b8a4698fb8b5b4d792f52cd9125a",
+                "size_in_bytes": 3598
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna.py",
+                "path_type": "hardlink",
+                "sha256": "963b6082681b36d6348dcbebf92e4f2b198f38ca7ab361ff66bb5ccbbe4c8022",
+                "sha256_in_prefix": "963b6082681b36d6348dcbebf92e4f2b198f38ca7ab361ff66bb5ccbbe4c8022",
+                "size_in_bytes": 29549
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_cli.py",
+                "path_type": "hardlink",
+                "sha256": "ef01f79aa6df045424b982702216033781e86c5eb1b6ab0f88d8d53a243858de",
+                "sha256_in_prefix": "ef01f79aa6df045424b982702216033781e86c5eb1b6ab0f88d8d53a243858de",
+                "size_in_bytes": 12425
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_codec.py",
+                "path_type": "hardlink",
+                "sha256": "c5ce5b791dd7df61d91691fde4e7edd8903d6442f5f7f32c8ceb3070e1535781",
+                "sha256_in_prefix": "c5ce5b791dd7df61d91691fde4e7edd8903d6442f5f7f32c8ceb3070e1535781",
+                "size_in_bytes": 7921
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_compat.py",
+                "path_type": "hardlink",
+                "sha256": "2d5461490688f49bc57e9d8bc9e1d123b54d4179ed66b90632b8146c76015b05",
+                "sha256_in_prefix": "2d5461490688f49bc57e9d8bc9e1d123b54d4179ed66b90632b8146c76015b05",
+                "size_in_bytes": 580
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_concurrency.py",
+                "path_type": "hardlink",
+                "sha256": "4cbfa1755148464392ef1a1e9a1083ce2c5aa42b780fa25b35a30d418ca48262",
+                "sha256_in_prefix": "4cbfa1755148464392ef1a1e9a1083ce2c5aa42b780fa25b35a30d418ca48262",
+                "size_in_bytes": 2807
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_errors.py",
+                "path_type": "hardlink",
+                "sha256": "2f77744adf3435397bcac0cffa5c752f2adf3e4bb18ea79661ad25f9a63ecf9c",
+                "sha256_in_prefix": "2f77744adf3435397bcac0cffa5c752f2adf3e4bb18ea79661ad25f9a63ecf9c",
+                "size_in_bytes": 8988
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_fuzz_targets.py",
+                "path_type": "hardlink",
+                "sha256": "aa60368ce06e39c06f6ef3fb68adda5ea28073a957548d4edab965471e37617f",
+                "sha256_in_prefix": "aa60368ce06e39c06f6ef3fb68adda5ea28073a957548d4edab965471e37617f",
+                "size_in_bytes": 3982
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_properties.py",
+                "path_type": "hardlink",
+                "sha256": "df0bacca11c1907cc58020026962121a728dd1bfa166292bf7ed4132a944d6b4",
+                "sha256_in_prefix": "df0bacca11c1907cc58020026962121a728dd1bfa166292bf7ed4132a944d6b4",
+                "size_in_bytes": 12286
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_idna_uts46.py",
+                "path_type": "hardlink",
+                "sha256": "29984ac2e330eb5ca367e8ac658c9554c1870b60787d975c8ccece1a1d98a7a1",
+                "sha256_in_prefix": "29984ac2e330eb5ca367e8ac658c9554c1870b60787d975c8ccece1a1d98a7a1",
+                "size_in_bytes": 1460528
+            },
+            {
+                "_path": "etc/conda/test-files/idna/1/tests/test_intranges.py",
+                "path_type": "hardlink",
+                "sha256": "726c8a72e8500d6101a4091a9c5d2548064e5bec4734d4839c197118867c7bc6",
+                "sha256_in_prefix": "726c8a72e8500d6101a4091a9c5d2548064e5bec4734d4839c197118867c7bc6",
+                "size_in_bytes": 2119
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "8514c3ed53136a3596ebdf512fa487bbdd7da5a99adcaed82e0363d2c306d3af",
+                "sha256_in_prefix": "8514c3ed53136a3596ebdf512fa487bbdd7da5a99adcaed82e0363d2c306d3af",
+                "size_in_bytes": 944
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c",
+                "sha256_in_prefix": "e0930aeba5a3e2e2d94ca6c5fac4f72c0c4eb2be9bba283becf98e909091471c",
+                "size_in_bytes": 83
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/cli.py",
+                "path_type": "hardlink",
+                "sha256": "2e01972a25e67afdfba5d824013c01e808893916539c0db33f72f37c42b8896a",
+                "sha256_in_prefix": "2e01972a25e67afdfba5d824013c01e808893916539c0db33f72f37c42b8896a",
+                "size_in_bytes": 4245
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/codec.py",
+                "path_type": "hardlink",
+                "sha256": "03607033fd23643796270ba4ce0b16fed225a704debdb278ac33185bdc191e4d",
+                "sha256_in_prefix": "03607033fd23643796270ba4ce0b16fed225a704debdb278ac33185bdc191e4d",
+                "size_in_bytes": 8401
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/compat.py",
+                "path_type": "hardlink",
+                "sha256": "4ff7995ce52dd1be5381ae7a70fc9b42ef420982b41532b599d88f6fdea76bc0",
+                "sha256_in_prefix": "4ff7995ce52dd1be5381ae7a70fc9b42ef420982b41532b599d88f6fdea76bc0",
+                "size_in_bytes": 1376
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/core.py",
+                "path_type": "hardlink",
+                "sha256": "57ccaff0be0f12f01919385dd00b3c341660e7f774ed21624833fde67024394e",
+                "sha256_in_prefix": "57ccaff0be0f12f01919385dd00b3c341660e7f774ed21624833fde67024394e",
+                "size_in_bytes": 32915
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/idnadata.py",
+                "path_type": "hardlink",
+                "sha256": "23a9a8c1d15de9c634d0bf213d779810f485083fe1b0f7e09044ad04a69cc7eb",
+                "sha256_in_prefix": "23a9a8c1d15de9c634d0bf213d779810f485083fe1b0f7e09044ad04a69cc7eb",
+                "size_in_bytes": 45763
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/intranges.py",
+                "path_type": "hardlink",
+                "sha256": "838f6c70b4a4a89b4084b98e3836bb8551eb8928e66fad2d893b04a287097412",
+                "sha256_in_prefix": "838f6c70b4a4a89b4084b98e3836bb8551eb8928e66fad2d893b04a287097412",
+                "size_in_bytes": 1851
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/package_data.py",
+                "path_type": "hardlink",
+                "sha256": "f7c0f09f5748c273aeb4314e85ba0f8f1d39e09b8a45e8dfbe26fbf16d00bc19",
+                "sha256_in_prefix": "f7c0f09f5748c273aeb4314e85ba0f8f1d39e09b8a45e8dfbe26fbf16d00bc19",
+                "size_in_bytes": 21
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/uts46data.py",
+                "path_type": "hardlink",
+                "sha256": "770e849bfa156c71828a89440a57fe9aea70735f103ae4616ee4f682e13d6c00",
+                "sha256_in_prefix": "770e849bfa156c71828a89440a57fe9aea70735f103ae4616ee4f682e13d6c00",
+                "size_in_bytes": 237174
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "d139d2b2726f277fe22152598eb8ff622e31d723a5afe021308d50e6cbb62647",
+                "sha256_in_prefix": "d139d2b2726f277fe22152598eb8ff622e31d723a5afe021308d50e6cbb62647",
+                "size_in_bytes": 7159
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "a6c18cb431382d332e968db4a4e018d5ba68e8ac6aa860f145959eb8e079f73d",
+                "sha256_in_prefix": "a6c18cb431382d332e968db4a4e018d5ba68e8ac6aa860f145959eb8e079f73d",
+                "size_in_bytes": 1961
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "sha256_in_prefix": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "884f37c8a7d11655eb532d85b26944c5200ccf13ba35d631fd1955446ba86fb1",
+                "sha256_in_prefix": "884f37c8a7d11655eb532d85b26944c5200ccf13ba35d631fd1955446ba86fb1",
+                "size_in_bytes": 124
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "ec7de718e1daa778e72c4e5eeeaed8c2bf55abc6b107b5888f9f82ff8376be1c",
+                "sha256_in_prefix": "ec7de718e1daa778e72c4e5eeeaed8c2bf55abc6b107b5888f9f82ff8376be1c",
+                "size_in_bytes": 38
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna-3.21.dist-info/licenses/LICENSE.md",
+                "path_type": "hardlink",
+                "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+                "sha256_in_prefix": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+                "size_in_bytes": 1541
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/cli.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/codec.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/compat.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/core.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/idnadata.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/intranges.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/package_data.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/idna/__pycache__/uts46data.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "bin/idna",
+                "path_type": "unix_python_entry_point"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "ec6a2dfb061a2a486adf44cf5d1af2dfd80459f2ad55d91c8ce1fe6957f8178f",
+    "size": 178905,
+    "subdir": "noarch",
+    "timestamp": 1796396768,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda",
+    "version": "3.21"
+}

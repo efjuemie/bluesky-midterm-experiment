@@ -1,0 +1,728 @@
+{
+    "arch": "arm64",
+    "build": "py311h03f1474_2",
+    "build_number": 2,
+    "build_string": "py311h03f1474_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "libcxx >=22",
+        "__osx >=11.0",
+        "python_abi 3.11.* *_cp311",
+        "zstd >=1.6.0,<1.7.0a0",
+        "libzlib >=1.3.2,<2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/llvmlite-0.50.0-py311h03f1474_2",
+    "files": [
+        "lib/python3.11/site-packages/llvmlite/__init__.py",
+        "lib/python3.11/site-packages/llvmlite/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/__pycache__/_version.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/__pycache__/utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/_version.py",
+        "lib/python3.11/site-packages/llvmlite/binding/__init__.py",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/analysis.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/common.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/config.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/context.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/dylib.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/executionengine.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/ffi.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/initfini.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/linker.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/module.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/newpassmanagers.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/object_file.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/options.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/orcjit.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/targets.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/typeref.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/__pycache__/value.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/binding/analysis.py",
+        "lib/python3.11/site-packages/llvmlite/binding/common.py",
+        "lib/python3.11/site-packages/llvmlite/binding/config.py",
+        "lib/python3.11/site-packages/llvmlite/binding/context.py",
+        "lib/python3.11/site-packages/llvmlite/binding/dylib.py",
+        "lib/python3.11/site-packages/llvmlite/binding/executionengine.py",
+        "lib/python3.11/site-packages/llvmlite/binding/ffi.py",
+        "lib/python3.11/site-packages/llvmlite/binding/initfini.py",
+        "lib/python3.11/site-packages/llvmlite/binding/libllvmlite.dylib",
+        "lib/python3.11/site-packages/llvmlite/binding/linker.py",
+        "lib/python3.11/site-packages/llvmlite/binding/module.py",
+        "lib/python3.11/site-packages/llvmlite/binding/newpassmanagers.py",
+        "lib/python3.11/site-packages/llvmlite/binding/object_file.py",
+        "lib/python3.11/site-packages/llvmlite/binding/options.py",
+        "lib/python3.11/site-packages/llvmlite/binding/orcjit.py",
+        "lib/python3.11/site-packages/llvmlite/binding/targets.py",
+        "lib/python3.11/site-packages/llvmlite/binding/typeref.py",
+        "lib/python3.11/site-packages/llvmlite/binding/value.py",
+        "lib/python3.11/site-packages/llvmlite/ir/__init__.py",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/builder.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/context.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/instructions.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/module.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/transforms.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/types.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/__pycache__/values.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/ir/_utils.py",
+        "lib/python3.11/site-packages/llvmlite/ir/builder.py",
+        "lib/python3.11/site-packages/llvmlite/ir/context.py",
+        "lib/python3.11/site-packages/llvmlite/ir/instructions.py",
+        "lib/python3.11/site-packages/llvmlite/ir/module.py",
+        "lib/python3.11/site-packages/llvmlite/ir/transforms.py",
+        "lib/python3.11/site-packages/llvmlite/ir/types.py",
+        "lib/python3.11/site-packages/llvmlite/ir/values.py",
+        "lib/python3.11/site-packages/llvmlite/tests/__init__.py",
+        "lib/python3.11/site-packages/llvmlite/tests/__main__.py",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/customize.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/refprune_proto.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_binding.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_ir.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_refprune.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_valuerepr.cpython-311.pyc",
+        "lib/python3.11/site-packages/llvmlite/tests/customize.py",
+        "lib/python3.11/site-packages/llvmlite/tests/refprune_proto.py",
+        "lib/python3.11/site-packages/llvmlite/tests/test_binding.py",
+        "lib/python3.11/site-packages/llvmlite/tests/test_ir.py",
+        "lib/python3.11/site-packages/llvmlite/tests/test_refprune.py",
+        "lib/python3.11/site-packages/llvmlite/tests/test_valuerepr.py",
+        "lib/python3.11/site-packages/llvmlite/utils.py",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/licenses/LICENSE.thirdparty",
+        "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/top_level.txt"
+    ],
+    "fn": "llvmlite-0.50.0-py311h03f1474_2.conda",
+    "license": "BSD-2-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/llvmlite-0.50.0-py311h03f1474_2",
+        "type": 1
+    },
+    "md5": "d1f479fde8113a154408228f576e4dd5",
+    "name": "llvmlite",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/llvmlite-0.50.0-py311h03f1474_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "fd4c05b036b6c225f1d562f1d17515d9692b3d9a50c235d3478b0f48d4369c33",
+                "sha256_in_prefix": "fd4c05b036b6c225f1d562f1d17515d9692b3d9a50c235d3478b0f48d4369c33",
+                "size_in_bytes": 461
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b2de2974493deda271446ef3a2e6463a4c824beb6bcb3d2f18980cfd7f4f9dff",
+                "sha256_in_prefix": "b2de2974493deda271446ef3a2e6463a4c824beb6bcb3d2f18980cfd7f4f9dff",
+                "size_in_bytes": 936
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/__pycache__/_version.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9860a0f3ca5e26a2785ef6d5580e8a9cbfec59a3f570ba6ebf3fa9bb95acdd5c",
+                "sha256_in_prefix": "9860a0f3ca5e26a2785ef6d5580e8a9cbfec59a3f570ba6ebf3fa9bb95acdd5c",
+                "size_in_bytes": 729
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/__pycache__/utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "fffb9a4670a24fdb231a892e9c9f82728f817fd11084b33dba0d8150fb67ff02",
+                "sha256_in_prefix": "fffb9a4670a24fdb231a892e9c9f82728f817fd11084b33dba0d8150fb67ff02",
+                "size_in_bytes": 1320
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/_version.py",
+                "path_type": "hardlink",
+                "sha256": "ff3bf1402b358cb2896d2862b57159b8d3c7927afaffcac5023f8748fa564231",
+                "sha256_in_prefix": "ff3bf1402b358cb2896d2862b57159b8d3c7927afaffcac5023f8748fa564231",
+                "size_in_bytes": 418
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "14056bee02f37a978429bdba3625b959e400d42d269a546452b29d98faae6d47",
+                "sha256_in_prefix": "14056bee02f37a978429bdba3625b959e400d42d269a546452b29d98faae6d47",
+                "size_in_bytes": 404
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b65209cf40418167072b5993827ea13c38ac69fefde0c4fe7f7c7bff6f22d7f3",
+                "sha256_in_prefix": "b65209cf40418167072b5993827ea13c38ac69fefde0c4fe7f7c7bff6f22d7f3",
+                "size_in_bytes": 942
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/analysis.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b4b3de3d702827003595f5e33f011803da2b591095b52a20bab96bb1381cf74c",
+                "sha256_in_prefix": "b4b3de3d702827003595f5e33f011803da2b591095b52a20bab96bb1381cf74c",
+                "size_in_bytes": 3519
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/common.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2118629076de311c8aaf48c1cd0ce59c88c333eabf5c242775cf554b29571e20",
+                "sha256_in_prefix": "2118629076de311c8aaf48c1cd0ce59c88c333eabf5c242775cf554b29571e20",
+                "size_in_bytes": 1647
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/config.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2f49821535a27d66470791279b2963366c94ba69d98c63028f7ccc21b8afc099",
+                "sha256_in_prefix": "2f49821535a27d66470791279b2963366c94ba69d98c63028f7ccc21b8afc099",
+                "size_in_bytes": 6138
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/context.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "bceba2669ebcc741e49445bb3f232e6c7abd95fea6ae7aaee215bcb4fbea893e",
+                "sha256_in_prefix": "bceba2669ebcc741e49445bb3f232e6c7abd95fea6ae7aaee215bcb4fbea893e",
+                "size_in_bytes": 2474
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/dylib.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1dacc9112e38ee7c4f77282e22bfce35bbc35ed57c77fba754380d11816671f6",
+                "sha256_in_prefix": "1dacc9112e38ee7c4f77282e22bfce35bbc35ed57c77fba754380d11816671f6",
+                "size_in_bytes": 2579
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/executionengine.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "7f5b844368843e6e6a801b5bbeaa90235eccec4af2e45edff99de9d7b14eb235",
+                "sha256_in_prefix": "7f5b844368843e6e6a801b5bbeaa90235eccec4af2e45edff99de9d7b14eb235",
+                "size_in_bytes": 15930
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/ffi.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a77a6e0898ee327bd325d04d307ec5c8c5d4a3746db5a0d404fc23377f4ef56f",
+                "sha256_in_prefix": "a77a6e0898ee327bd325d04d307ec5c8c5d4a3746db5a0d404fc23377f4ef56f",
+                "size_in_bytes": 21685
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/initfini.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e865896da3881396d5c24231800f6176758c4076aff7a93d5599d5e670acf61c",
+                "sha256_in_prefix": "e865896da3881396d5c24231800f6176758c4076aff7a93d5599d5e670acf61c",
+                "size_in_bytes": 4098
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/linker.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1a1c6eb2e32adbfb54b0fbccb9a6324951e396ca17d379d1ac844f07be322143",
+                "sha256_in_prefix": "1a1c6eb2e32adbfb54b0fbccb9a6324951e396ca17d379d1ac844f07be322143",
+                "size_in_bytes": 1460
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/module.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b9310625aeef2a31f9dc27bd975e6b4203deeac4a8f1eff6f791dcfcab8f5a64",
+                "sha256_in_prefix": "b9310625aeef2a31f9dc27bd975e6b4203deeac4a8f1eff6f791dcfcab8f5a64",
+                "size_in_bytes": 20057
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/newpassmanagers.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "c12ffe02015547a07c254a91b3936a65a8f8ca166f9c2c2e38764bc07e0400bb",
+                "sha256_in_prefix": "c12ffe02015547a07c254a91b3936a65a8f8ca166f9c2c2e38764bc07e0400bb",
+                "size_in_bytes": 53240
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/object_file.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3a6733205eb9d2e5dff642fb909ad5e931c1e60d2dad4a95f487e90235b717fc",
+                "sha256_in_prefix": "3a6733205eb9d2e5dff642fb909ad5e931c1e60d2dad4a95f487e90235b717fc",
+                "size_in_bytes": 6300
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/options.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6ed405e1677d533e83e0f06d8ef58847eee2e617474d6fe024b9a8d588e35d23",
+                "sha256_in_prefix": "6ed405e1677d533e83e0f06d8ef58847eee2e617474d6fe024b9a8d588e35d23",
+                "size_in_bytes": 1208
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/orcjit.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "450423a7d54b700731d2a2cc09bff4337cfaf3e680fed333d6f7cf281b957749",
+                "sha256_in_prefix": "450423a7d54b700731d2a2cc09bff4337cfaf3e680fed333d6f7cf281b957749",
+                "size_in_bytes": 18515
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/targets.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9ec2f80d9cce39adc0ce18e6fbcec1265bd8227325a6cac9f5c12b077ecaae23",
+                "sha256_in_prefix": "9ec2f80d9cce39adc0ce18e6fbcec1265bd8227325a6cac9f5c12b077ecaae23",
+                "size_in_bytes": 23995
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/typeref.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "21ae3c38740b77879c5b119447657e263c68ca3267a54dfa1cc836dc3b8ada50",
+                "sha256_in_prefix": "21ae3c38740b77879c5b119447657e263c68ca3267a54dfa1cc836dc3b8ada50",
+                "size_in_bytes": 13756
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/__pycache__/value.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "92ab729703f8bce61187a5d7d94e9e52683cc3b7134fd077ddf94a79b0939c10",
+                "sha256_in_prefix": "92ab729703f8bce61187a5d7d94e9e52683cc3b7134fd077ddf94a79b0939c10",
+                "size_in_bytes": 32834
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/analysis.py",
+                "path_type": "hardlink",
+                "sha256": "05b09c000198d062c01147a4e99a201e404098503d92fa52ef7df75f222b6e17",
+                "sha256_in_prefix": "05b09c000198d062c01147a4e99a201e404098503d92fa52ef7df75f222b6e17",
+                "size_in_bytes": 2253
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/common.py",
+                "path_type": "hardlink",
+                "sha256": "7824a79d8e2c72d81ea95c03bfd3eb1fa8e9308e399c93e6033e2b7e36cfb1ff",
+                "sha256_in_prefix": "7824a79d8e2c72d81ea95c03bfd3eb1fa8e9308e399c93e6033e2b7e36cfb1ff",
+                "size_in_bytes": 742
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/config.py",
+                "path_type": "hardlink",
+                "sha256": "a3d5117b245b71640b647ccda3048b9a82fa86cbd97e23a6f18f2e8a32ad78db",
+                "sha256_in_prefix": "a3d5117b245b71640b647ccda3048b9a82fa86cbd97e23a6f18f2e8a32ad78db",
+                "size_in_bytes": 4473
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/context.py",
+                "path_type": "hardlink",
+                "sha256": "d2e109c22e2ed32e69a77807b9b9a6258bf04f5cf72358e6cc0072abe0d59ef2",
+                "sha256_in_prefix": "d2e109c22e2ed32e69a77807b9b9a6258bf04f5cf72358e6cc0072abe0d59ef2",
+                "size_in_bytes": 675
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/dylib.py",
+                "path_type": "hardlink",
+                "sha256": "ca97e290e60a8964198bc874d0b84b057c263e527977ceb22ce527d35a438e63",
+                "sha256_in_prefix": "ca97e290e60a8964198bc874d0b84b057c263e527977ceb22ce527d35a438e63",
+                "size_in_bytes": 1300
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/executionengine.py",
+                "path_type": "hardlink",
+                "sha256": "0824daa4f11e187f7b88ab15b0f4855f441195175d4e353f4b9f31ac72f5f5b4",
+                "sha256_in_prefix": "0824daa4f11e187f7b88ab15b0f4855f441195175d4e353f4b9f31ac72f5f5b4",
+                "size_in_bytes": 11030
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/ffi.py",
+                "path_type": "hardlink",
+                "sha256": "c2198789befc574a94c69a10cfb3bb3ad837dcbd57ba95692dbaead3dbf608ea",
+                "sha256_in_prefix": "c2198789befc574a94c69a10cfb3bb3ad837dcbd57ba95692dbaead3dbf608ea",
+                "size_in_bytes": 13163
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/initfini.py",
+                "path_type": "hardlink",
+                "sha256": "fe8f3b641b485439a437e414da9ca95512ae18e13a5e8907396cac2425fd63f2",
+                "sha256_in_prefix": "fe8f3b641b485439a437e414da9ca95512ae18e13a5e8907396cac2425fd63f2",
+                "size_in_bytes": 2163
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/libllvmlite.dylib",
+                "path_type": "hardlink",
+                "sha256": "394d5406a821d9ddb3b45ba79a75901f4c0612184296494a4468c6ea5ab910cd",
+                "sha256_in_prefix": "394d5406a821d9ddb3b45ba79a75901f4c0612184296494a4468c6ea5ab910cd",
+                "size_in_bytes": 127233760
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/linker.py",
+                "path_type": "hardlink",
+                "sha256": "3386c0928c55014831a9a8b94b4fe20874b911c3513c15fff7395d56a14b57dd",
+                "sha256_in_prefix": "3386c0928c55014831a9a8b94b4fe20874b911c3513c15fff7395d56a14b57dd",
+                "size_in_bytes": 489
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/module.py",
+                "path_type": "hardlink",
+                "sha256": "65ff4672e08415fd71b4e98ffa35ea2ad25b8f874ef25f5ad8d10f293c2c8a62",
+                "sha256_in_prefix": "65ff4672e08415fd71b4e98ffa35ea2ad25b8f874ef25f5ad8d10f293c2c8a62",
+                "size_in_bytes": 11174
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/newpassmanagers.py",
+                "path_type": "hardlink",
+                "sha256": "cd06fbd615e11beb46fdb5dca116211848bf84d596afa368f906745f0a67066b",
+                "sha256_in_prefix": "cd06fbd615e11beb46fdb5dca116211848bf84d596afa368f906745f0a67066b",
+                "size_in_bytes": 33531
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/object_file.py",
+                "path_type": "hardlink",
+                "sha256": "a99313022ea071542ad9edca8211cdc551f722fcebef3c433de71f899d518b2f",
+                "sha256_in_prefix": "a99313022ea071542ad9edca8211cdc551f722fcebef3c433de71f899d518b2f",
+                "size_in_bytes": 2664
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/options.py",
+                "path_type": "hardlink",
+                "sha256": "6831f848587a559d756a0b5424ef6f0318558509081800722bd20729eb917002",
+                "sha256_in_prefix": "6831f848587a559d756a0b5424ef6f0318558509081800722bd20729eb917002",
+                "size_in_bytes": 509
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/orcjit.py",
+                "path_type": "hardlink",
+                "sha256": "1d45832a2731ad82b9b36b6b76b33f2849a47efc227eb3f813d3319826fc2523",
+                "sha256_in_prefix": "1d45832a2731ad82b9b36b6b76b33f2849a47efc227eb3f813d3319826fc2523",
+                "size_in_bytes": 11856
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/targets.py",
+                "path_type": "hardlink",
+                "sha256": "3f8602910214930da9b9a2ff25b749c9ac0fb31815b4467b5697b62832c8f4a4",
+                "sha256_in_prefix": "3f8602910214930da9b9a2ff25b749c9ac0fb31815b4467b5697b62832c8f4a4",
+                "size_in_bytes": 15369
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/typeref.py",
+                "path_type": "hardlink",
+                "sha256": "92a83be7bccc7d36b22b3ce36a39477818f3c81efb07dc2d37d5f3613e71cf1f",
+                "sha256_in_prefix": "92a83be7bccc7d36b22b3ce36a39477818f3c81efb07dc2d37d5f3613e71cf1f",
+                "size_in_bytes": 7805
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/binding/value.py",
+                "path_type": "hardlink",
+                "sha256": "195b1270e50c712c7dbeb22ad8b42204f96c7e32071ac6dcb842f27fcc274a74",
+                "sha256_in_prefix": "195b1270e50c712c7dbeb22ad8b42204f96c7e32071ac6dcb842f27fcc274a74",
+                "size_in_bytes": 19477
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "acd3edacf2ec86c3c960ee067a058053eae96e9898a34c54f8241bdebb7426d1",
+                "sha256_in_prefix": "acd3edacf2ec86c3c960ee067a058053eae96e9898a34c54f8241bdebb7426d1",
+                "size_in_bytes": 258
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "309e4c7f8f929539022fa8a2fa466fe7a4e972be6551e02562d85810efd1320f",
+                "sha256_in_prefix": "309e4c7f8f929539022fa8a2fa466fe7a4e972be6551e02562d85810efd1320f",
+                "size_in_bytes": 777
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/_utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2454e0a1b3473046c7c50346ee35cc3be945f3f7d8f6975bee3437d558396439",
+                "sha256_in_prefix": "2454e0a1b3473046c7c50346ee35cc3be945f3f7d8f6975bee3437d558396439",
+                "size_in_bytes": 5360
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/builder.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "9ed8499570b642e936ffd9a987dd0069f7e36fb12af75007f31d0064b52ef215",
+                "sha256_in_prefix": "9ed8499570b642e936ffd9a987dd0069f7e36fb12af75007f31d0064b52ef215",
+                "size_in_bytes": 53759
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/context.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8b6581e3210ac6ff4c65c5249d7a4bab06893f506c25bc3661edd443b389d438",
+                "sha256_in_prefix": "8b6581e3210ac6ff4c65c5249d7a4bab06893f506c25bc3661edd443b389d438",
+                "size_in_bytes": 1542
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/instructions.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6c56fe51b065ec356db6314f7fda39280fbf949addc25eabff1f63bf2b635302",
+                "sha256_in_prefix": "6c56fe51b065ec356db6314f7fda39280fbf949addc25eabff1f63bf2b635302",
+                "size_in_bytes": 63095
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/module.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "992cc6422b3f256d9d259dea2a050055722ef41c45bdb4b32ba920add707916e",
+                "sha256_in_prefix": "992cc6422b3f256d9d259dea2a050055722ef41c45bdb4b32ba920add707916e",
+                "size_in_bytes": 15245
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/transforms.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2e48ac67aa8b65222ab8767b6891c10e29e7794a4ac9fba34f8d52e5e94a95e9",
+                "sha256_in_prefix": "2e48ac67aa8b65222ab8767b6891c10e29e7794a4ac9fba34f8d52e5e94a95e9",
+                "size_in_bytes": 4432
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/types.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "499ee3e63f4b00b9bb8a29400488bcf1053201a9d7bdf7000b9be8a197c30908",
+                "sha256_in_prefix": "499ee3e63f4b00b9bb8a29400488bcf1053201a9d7bdf7000b9be8a197c30908",
+                "size_in_bytes": 40665
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/__pycache__/values.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8f43905a6f2e27150594ce2b3290d6665b2130c5b449b73b2d414cf9306b0948",
+                "sha256_in_prefix": "8f43905a6f2e27150594ce2b3290d6665b2130c5b449b73b2d414cf9306b0948",
+                "size_in_bytes": 65518
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/_utils.py",
+                "path_type": "hardlink",
+                "sha256": "9a4a7210c950f671cc716981301b099b84b5e98d017efc417f96ebb1d3262a2a",
+                "sha256_in_prefix": "9a4a7210c950f671cc716981301b099b84b5e98d017efc417f96ebb1d3262a2a",
+                "size_in_bytes": 2001
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/builder.py",
+                "path_type": "hardlink",
+                "sha256": "1c970797849cba9ff191f940275a05b23cd433472a06f522d889184d52b0aa2e",
+                "sha256_in_prefix": "1c970797849cba9ff191f940275a05b23cd433472a06f522d889184d52b0aa2e",
+                "size_in_bytes": 33916
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/context.py",
+                "path_type": "hardlink",
+                "sha256": "b4814b3351436ad72dae0378e63addc5bc483d08e041344b1a82269027607150",
+                "sha256_in_prefix": "b4814b3351436ad72dae0378e63addc5bc483d08e041344b1a82269027607150",
+                "size_in_bytes": 540
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/instructions.py",
+                "path_type": "hardlink",
+                "sha256": "93400736d3aaf0f8795a585bdb3db2187a0a676fdf3317dd018597aa202934ff",
+                "sha256_in_prefix": "93400736d3aaf0f8795a585bdb3db2187a0a676fdf3317dd018597aa202934ff",
+                "size_in_bytes": 33051
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/module.py",
+                "path_type": "hardlink",
+                "sha256": "fb970383103cddaf6f1ac0014c9c7d0b2c5a96c1f7f57f225b712d7780f4bab3",
+                "sha256_in_prefix": "fb970383103cddaf6f1ac0014c9c7d0b2c5a96c1f7f57f225b712d7780f4bab3",
+                "size_in_bytes": 9472
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/transforms.py",
+                "path_type": "hardlink",
+                "sha256": "a55efda41db49b837f1cb981124b30e5554ff1cc727fb01818309b4b513b7ce4",
+                "sha256_in_prefix": "a55efda41db49b837f1cb981124b30e5554ff1cc727fb01818309b4b513b7ce4",
+                "size_in_bytes": 1552
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/types.py",
+                "path_type": "hardlink",
+                "sha256": "0efe6957ae3c32803ff21196d2504e8e1fbe2a7f26d3399db0c7edbc71d5d72b",
+                "sha256_in_prefix": "0efe6957ae3c32803ff21196d2504e8e1fbe2a7f26d3399db0c7edbc71d5d72b",
+                "size_in_bytes": 20079
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/ir/values.py",
+                "path_type": "hardlink",
+                "sha256": "bfe6f9a13ddb47165898f6b554d19636ca9ee16d0e4ba58ca9b58a1ab0467b98",
+                "sha256_in_prefix": "bfe6f9a13ddb47165898f6b554d19636ca9ee16d0e4ba58ca9b58a1ab0467b98",
+                "size_in_bytes": 34259
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "4c11c43ac12afbd33dac5f789c44b61f179f03eec6630344d3463b813907ac3f",
+                "sha256_in_prefix": "4c11c43ac12afbd33dac5f789c44b61f179f03eec6630344d3463b813907ac3f",
+                "size_in_bytes": 1378
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "d74fce9f5acb8f8097d71b0127d4db8d42ef352a7f2b4aa4f54d4de9acd44d4c",
+                "sha256_in_prefix": "d74fce9f5acb8f8097d71b0127d4db8d42ef352a7f2b4aa4f54d4de9acd44d4c",
+                "size_in_bytes": 40
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1a202768a2b0c919191e70371c2b7d3af39b36c3ccabe273b20db91dc8fc102c",
+                "sha256_in_prefix": "1a202768a2b0c919191e70371c2b7d3af39b36c3ccabe273b20db91dc8fc102c",
+                "size_in_bytes": 2493
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "309c84b9e614572d611b7a802e6e880a61c9b436bd9831315e8fc200aa582b92",
+                "sha256_in_prefix": "309c84b9e614572d611b7a802e6e880a61c9b436bd9831315e8fc200aa582b92",
+                "size_in_bytes": 509
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/customize.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e64990644a4eae7fd824de30f4c66900cf89f778ccf5378ee6bbd5f7c1af3da5",
+                "sha256_in_prefix": "e64990644a4eae7fd824de30f4c66900cf89f778ccf5378ee6bbd5f7c1af3da5",
+                "size_in_bytes": 20334
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/refprune_proto.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "15d841b687482caeb7b0b0f422ce3c5565737409c755d0209dd904a79c663ba8",
+                "sha256_in_prefix": "15d841b687482caeb7b0b0f422ce3c5565737409c755d0209dd904a79c663ba8",
+                "size_in_bytes": 13165
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_binding.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6e54c71451a042f873a02f15e00c895b15d61afdf8d5945526f020c5f5ef4ff7",
+                "sha256_in_prefix": "6e54c71451a042f873a02f15e00c895b15d61afdf8d5945526f020c5f5ef4ff7",
+                "size_in_bytes": 197558
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_ir.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e50dd93a0565ce99dff3243a316b4b6f22b33e7a07dcef63d94b5a3abb054c21",
+                "sha256_in_prefix": "e50dd93a0565ce99dff3243a316b4b6f22b33e7a07dcef63d94b5a3abb054c21",
+                "size_in_bytes": 222872
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_refprune.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3640044179672945e1da03e5a8a93aef8f80ec6919dac8f7afab2bfc15db53ac",
+                "sha256_in_prefix": "3640044179672945e1da03e5a8a93aef8f80ec6919dac8f7afab2bfc15db53ac",
+                "size_in_bytes": 25338
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/__pycache__/test_valuerepr.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b3d8db6598f7e5776e1c7ab71b257958cb0423400d648cd4e59fae7380a8213e",
+                "sha256_in_prefix": "b3d8db6598f7e5776e1c7ab71b257958cb0423400d648cd4e59fae7380a8213e",
+                "size_in_bytes": 5516
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/customize.py",
+                "path_type": "hardlink",
+                "sha256": "f3901fd60c99e6bb575c8deaa5e4dcd835ccae01138efee1acb37eef703b1618",
+                "sha256_in_prefix": "f3901fd60c99e6bb575c8deaa5e4dcd835ccae01138efee1acb37eef703b1618",
+                "size_in_bytes": 13268
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/refprune_proto.py",
+                "path_type": "hardlink",
+                "sha256": "c37851b6477856d71fa076246648d9260cce2425ba4f1a2b2be245a21c4d64c1",
+                "sha256_in_prefix": "c37851b6477856d71fa076246648d9260cce2425ba4f1a2b2be245a21c4d64c1",
+                "size_in_bytes": 8702
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/test_binding.py",
+                "path_type": "hardlink",
+                "sha256": "3311b3008d91d38603b4d6bbf26e878448ae39e754168f85ceaef8a492e5f0be",
+                "sha256_in_prefix": "3311b3008d91d38603b4d6bbf26e878448ae39e754168f85ceaef8a492e5f0be",
+                "size_in_bytes": 117162
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/test_ir.py",
+                "path_type": "hardlink",
+                "sha256": "036e6516c4ec6bd5d4ead3eea8578e587d7880e8c8e3484f7c9eb6e8119e08e6",
+                "sha256_in_prefix": "036e6516c4ec6bd5d4ead3eea8578e587d7880e8c8e3484f7c9eb6e8119e08e6",
+                "size_in_bytes": 126196
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/test_refprune.py",
+                "path_type": "hardlink",
+                "sha256": "f0a167473a8e6e7b00542aef4fcf04bfead821dcd039357fb3b90d62b5708534",
+                "sha256_in_prefix": "f0a167473a8e6e7b00542aef4fcf04bfead821dcd039357fb3b90d62b5708534",
+                "size_in_bytes": 15646
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/tests/test_valuerepr.py",
+                "path_type": "hardlink",
+                "sha256": "e7b31a1b39c9527a827f47ad6a39ce0a8051b9ee7e9e6153c756ddb3fe5ab651",
+                "sha256_in_prefix": "e7b31a1b39c9527a827f47ad6a39ce0a8051b9ee7e9e6153c756ddb3fe5ab651",
+                "size_in_bytes": 1989
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite/utils.py",
+                "path_type": "hardlink",
+                "sha256": "07082b03625a61a6621d169fb21a19047898481b24250306fcad85da36d6dbec",
+                "sha256_in_prefix": "07082b03625a61a6621d169fb21a19047898481b24250306fcad85da36d6dbec",
+                "size_in_bytes": 695
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "8f1269fc707c42d99b010322f95da3fc46a9ad3c542080fa0bc6d9deab6a9c05",
+                "sha256_in_prefix": "8f1269fc707c42d99b010322f95da3fc46a9ad3c542080fa0bc6d9deab6a9c05",
+                "size_in_bytes": 5055
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "b8da18e46b35319feb301ab4155133ad513e124b476bbe6c77df35a871a24e90",
+                "sha256_in_prefix": "b8da18e46b35319feb301ab4155133ad513e124b476bbe6c77df35a871a24e90",
+                "size_in_bytes": 6176
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "sha256_in_prefix": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "89c4ab031bc758ae3f7befb62af8b6687e5de1ea3b1e8c0fb83b77e82ef163a7",
+                "sha256_in_prefix": "89c4ab031bc758ae3f7befb62af8b6687e5de1ea3b1e8c0fb83b77e82ef163a7",
+                "size_in_bytes": 120
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "5d0772f4dc4cb16e6bee2419bfa57c0a129808400e341b87fd9f87cbe6a5963d",
+                "sha256_in_prefix": "5d0772f4dc4cb16e6bee2419bfa57c0a129808400e341b87fd9f87cbe6a5963d",
+                "size_in_bytes": 1285
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/licenses/LICENSE.thirdparty",
+                "path_type": "hardlink",
+                "sha256": "dc527293cfc2e4b4d59042e0b204667162845d8548651932f5a9d2f4adfc928b",
+                "sha256_in_prefix": "dc527293cfc2e4b4d59042e0b204667162845d8548651932f5a9d2f4adfc928b",
+                "size_in_bytes": 12561
+            },
+            {
+                "_path": "lib/python3.11/site-packages/llvmlite-0.50.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "5898bc1aaf768c0db0bff695d4eb21a7d899fb331ae3729c9b0f349167866060",
+                "sha256_in_prefix": "5898bc1aaf768c0db0bff695d4eb21a7d899fb331ae3729c9b0f349167866060",
+                "size_in_bytes": 9
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "c97267253357c041f7f40333088c14ca92afa65f390ee357931993ceb907b56b",
+    "size": 30455589,
+    "subdir": "osx-arm64",
+    "timestamp": 1796051467,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvmlite-0.50.0-py311h03f1474_2.conda",
+    "version": "0.50.0"
+}

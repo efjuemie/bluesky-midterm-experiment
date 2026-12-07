@@ -1,0 +1,57 @@
+{
+    "arch": "arm64",
+    "build": "he907333_4",
+    "build_number": 4,
+    "build_string": "he907333_4",
+    "channel": "conda-forge",
+    "constrains": [
+        "re2 2025.11.05.*"
+    ],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libcxx >=21"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libre2-11-2025.11.05-he907333_4",
+    "files": [
+        "lib/libre2.11.0.0.dylib",
+        "lib/libre2.11.dylib"
+    ],
+    "fn": "libre2-11-2025.11.05-he907333_4.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libre2-11-2025.11.05-he907333_4",
+        "type": 1
+    },
+    "md5": "d879d707e2989744054adbb9c8228d41",
+    "name": "libre2-11",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libre2-11-2025.11.05-he907333_4.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/libre2.11.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "0bae77d349e4cb5c7532a0a873e4d285965cb18d2c86b4a4914cef3734f16dca",
+                "sha256_in_prefix": "0bae77d349e4cb5c7532a0a873e4d285965cb18d2c86b4a4914cef3734f16dca",
+                "size_in_bytes": 481696
+            },
+            {
+                "_path": "lib/libre2.11.dylib",
+                "path_type": "hardlink",
+                "sha256": "d6664e6591772e3f44e46a0506a5c3bd6b7ff67f1fbc7346daf4245021ae2771",
+                "sha256_in_prefix": "d6664e6591772e3f44e46a0506a5c3bd6b7ff67f1fbc7346daf4245021ae2771",
+                "size_in_bytes": 481680
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "ab409c96ba918bbb1f3db9488a9edb4a17c305b88611edb163940c30615bcecf",
+    "size": 165572,
+    "subdir": "osx-arm64",
+    "timestamp": 1794259644,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libre2-11-2025.11.05-he907333_4.conda",
+    "version": "2025.11.05"
+}

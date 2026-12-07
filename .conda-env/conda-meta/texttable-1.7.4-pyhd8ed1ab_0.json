@@ -1,0 +1,114 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_0",
+    "build_number": 0,
+    "build_string": "pyhd8ed1ab_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/texttable-1.7.4-pyhd8ed1ab_0",
+    "files": [
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/METADATA",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/RECORD",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/WHEEL",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/texttable-1.7.4.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/texttable.py",
+        "lib/python3.11/site-packages/__pycache__/texttable.cpython-311.pyc"
+    ],
+    "fn": "texttable-1.7.4-pyhd8ed1ab_0.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/texttable-1.7.4-pyhd8ed1ab_0",
+        "type": 1
+    },
+    "md5": "c8a695cb25533a09c1715cfdb3719ad8",
+    "name": "texttable",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/texttable-1.7.4-pyhd8ed1ab_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "58345d0ab2c10b9e826070e6ed8929f133e8590a484a252d7fbcae58c07e8fb2",
+                "sha256_in_prefix": "58345d0ab2c10b9e826070e6ed8929f133e8590a484a252d7fbcae58c07e8fb2",
+                "size_in_bytes": 10327
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "6044e691249fadb232de66f3a95b0530a7a69a794c583d4d9e6125f419bc9da6",
+                "sha256_in_prefix": "6044e691249fadb232de66f3a95b0530a7a69a794c583d4d9e6125f419bc9da6",
+                "size_in_bytes": 802
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e",
+                "sha256_in_prefix": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "995859b43fe7e63be8cb733e3b49cac0951f54471d57c8ac0024837895f72b08",
+                "sha256_in_prefix": "995859b43fe7e63be8cb733e3b49cac0951f54471d57c8ac0024837895f72b08",
+                "size_in_bytes": 105
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "4ba7bdab54504a3bc44eb33ecca873a26a63ab902822101a87bb46235da63594",
+                "sha256_in_prefix": "4ba7bdab54504a3bc44eb33ecca873a26a63ab902822101a87bb46235da63594",
+                "size_in_bytes": 1083
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable-1.7.4.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "dbb032aaf498f32c23b2b78cda94733d7d32f96cde953835a96527a074ec1a20",
+                "sha256_in_prefix": "dbb032aaf498f32c23b2b78cda94733d7d32f96cde953835a96527a074ec1a20",
+                "size_in_bytes": 10
+            },
+            {
+                "_path": "lib/python3.11/site-packages/texttable.py",
+                "path_type": "hardlink",
+                "sha256": "28cdaaa0c0dc0f38db9d71c2926565e9e2a428bffdc20570d2e0ee6f3e1e2abd",
+                "sha256_in_prefix": "28cdaaa0c0dc0f38db9d71c2926565e9e2a428bffdc20570d2e0ee6f3e1e2abd",
+                "size_in_bytes": 23172
+            },
+            {
+                "_path": "lib/python3.11/site-packages/__pycache__/texttable.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "b6b144b56f4cc84da60ea0780da562efe6e43dd7ccb7da95d76224d24cd2b5a0",
+    "size": 17167,
+    "subdir": "noarch",
+    "timestamp": 1795857917,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/texttable-1.7.4-pyhd8ed1ab_0.conda",
+    "version": "1.7.4"
+}

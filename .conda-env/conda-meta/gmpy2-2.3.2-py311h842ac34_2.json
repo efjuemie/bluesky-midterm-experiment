@@ -1,0 +1,280 @@
+{
+    "arch": "arm64",
+    "build": "py311h842ac34_2",
+    "build_number": 2,
+    "build_string": "py311h842ac34_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "__osx >=11.0",
+        "gmp >=6.3.0,<7.0a0",
+        "mpc >=1.4.1,<2.0a0",
+        "mpfr >=4.2.2,<5.0a0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gmpy2-2.3.2-py311h842ac34_2",
+    "files": [
+        "etc/conda/test-files/gmpy2/1/test/conftest.py",
+        "etc/conda/test-files/gmpy2/1/test/supportclasses.py",
+        "etc/conda/test-files/gmpy2/1/test/test_consts.py",
+        "etc/conda/test-files/gmpy2/1/test/test_context.py",
+        "etc/conda/test-files/gmpy2/1/test/test_functions.py",
+        "etc/conda/test-files/gmpy2/1/test/test_generic.py",
+        "etc/conda/test-files/gmpy2/1/test/test_misc.py",
+        "etc/conda/test-files/gmpy2/1/test/test_mpc.py",
+        "etc/conda/test-files/gmpy2/1/test/test_mpfr.py",
+        "etc/conda/test-files/gmpy2/1/test/test_mpq.py",
+        "etc/conda/test-files/gmpy2/1/test/test_mpz.py",
+        "etc/conda/test-files/gmpy2/1/test/test_xmpz.py",
+        "lib/python3.11/site-packages/gmpy2/__init__.pxd",
+        "lib/python3.11/site-packages/gmpy2/__init__.py",
+        "lib/python3.11/site-packages/gmpy2/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/gmpy2/gmp.h",
+        "lib/python3.11/site-packages/gmpy2/gmpy2.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/gmpy2/gmpy2.h",
+        "lib/python3.11/site-packages/gmpy2/gmpy2.pxd",
+        "lib/python3.11/site-packages/gmpy2/mpc.h",
+        "lib/python3.11/site-packages/gmpy2/mpfr.h",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/METADATA",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/RECORD",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/WHEEL",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/licenses/COPYING",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/licenses/COPYING.LESSER",
+        "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/top_level.txt"
+    ],
+    "fn": "gmpy2-2.3.2-py311h842ac34_2.conda",
+    "license": "LGPL-3.0-or-later",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gmpy2-2.3.2-py311h842ac34_2",
+        "type": 1
+    },
+    "md5": "c9249ba23d2fccfbd75644e19d0a141f",
+    "name": "gmpy2",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/gmpy2-2.3.2-py311h842ac34_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/conftest.py",
+                "path_type": "hardlink",
+                "sha256": "22c1ab2f1f92b88c6b8599271c2c1c2a403afed5acfb4582cb04b90361b37c55",
+                "sha256_in_prefix": "22c1ab2f1f92b88c6b8599271c2c1c2a403afed5acfb4582cb04b90361b37c55",
+                "size_in_bytes": 440
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/supportclasses.py",
+                "path_type": "hardlink",
+                "sha256": "9dc423875ab4f28e4f9f68184990444ed21c1233f26303bbe0a41a24b79c70c4",
+                "sha256_in_prefix": "9dc423875ab4f28e4f9f68184990444ed21c1233f26303bbe0a41a24b79c70c4",
+                "size_in_bytes": 929
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_consts.py",
+                "path_type": "hardlink",
+                "sha256": "09c1fdd949481ed34245c7998804d6805d5a5091f2346bad68b18272e1b67210",
+                "sha256_in_prefix": "09c1fdd949481ed34245c7998804d6805d5a5091f2346bad68b18272e1b67210",
+                "size_in_bytes": 2467
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_context.py",
+                "path_type": "hardlink",
+                "sha256": "5f02626a2750de95f2de7fd9ddbde05143d21a7b2c61d5611e9d0447b33a2f68",
+                "sha256_in_prefix": "5f02626a2750de95f2de7fd9ddbde05143d21a7b2c61d5611e9d0447b33a2f68",
+                "size_in_bytes": 10085
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_functions.py",
+                "path_type": "hardlink",
+                "sha256": "4cd3077b227d638d43da83fd522b4bd88db4a8d29b9dfa0d8cb0e58c113bbd5f",
+                "sha256_in_prefix": "4cd3077b227d638d43da83fd522b4bd88db4a8d29b9dfa0d8cb0e58c113bbd5f",
+                "size_in_bytes": 56915
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_generic.py",
+                "path_type": "hardlink",
+                "sha256": "71606c369e9514e3c1c94678595e14ce671ade71460ec2facfc5e5ad37495edd",
+                "sha256_in_prefix": "71606c369e9514e3c1c94678595e14ce671ade71460ec2facfc5e5ad37495edd",
+                "size_in_bytes": 9762
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_misc.py",
+                "path_type": "hardlink",
+                "sha256": "46f97ec3fd158f5867a26844a8631b07e92a68b881f124b005dcdec39332e5fd",
+                "sha256_in_prefix": "46f97ec3fd158f5867a26844a8631b07e92a68b881f124b005dcdec39332e5fd",
+                "size_in_bytes": 1277
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_mpc.py",
+                "path_type": "hardlink",
+                "sha256": "150a6a13e1e5306962d686dda5fba25898f41347f0fd6094b1e1f831f96bbedd",
+                "sha256_in_prefix": "150a6a13e1e5306962d686dda5fba25898f41347f0fd6094b1e1f831f96bbedd",
+                "size_in_bytes": 17388
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_mpfr.py",
+                "path_type": "hardlink",
+                "sha256": "f5b7e3a595b86e1fb6669b047c08e2148c3a1efff2f5524a76aa1d093847337a",
+                "sha256_in_prefix": "f5b7e3a595b86e1fb6669b047c08e2148c3a1efff2f5524a76aa1d093847337a",
+                "size_in_bytes": 32456
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_mpq.py",
+                "path_type": "hardlink",
+                "sha256": "79bbdd100e872ffb93a13a4126c66901d5d237bdc1873c79eb10e5f107f43f44",
+                "sha256_in_prefix": "79bbdd100e872ffb93a13a4126c66901d5d237bdc1873c79eb10e5f107f43f44",
+                "size_in_bytes": 21958
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_mpz.py",
+                "path_type": "hardlink",
+                "sha256": "f3126c7f75b2e1242f3b3acf29974961f41b1b6ad5016eda60f41c4975580da3",
+                "sha256_in_prefix": "f3126c7f75b2e1242f3b3acf29974961f41b1b6ad5016eda60f41c4975580da3",
+                "size_in_bytes": 51039
+            },
+            {
+                "_path": "etc/conda/test-files/gmpy2/1/test/test_xmpz.py",
+                "path_type": "hardlink",
+                "sha256": "ccc3ee301d928552ff0378e6867ad3e0e957ea2c669febb86eee310488ec1c79",
+                "sha256_in_prefix": "ccc3ee301d928552ff0378e6867ad3e0e957ea2c669febb86eee310488ec1c79",
+                "size_in_bytes": 7310
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/__init__.pxd",
+                "path_type": "hardlink",
+                "sha256": "de9ed5a04d31e6b5b1381d783bca4210e0a547a037dd543ed66cb068d78e7e53",
+                "sha256_in_prefix": "de9ed5a04d31e6b5b1381d783bca4210e0a547a037dd543ed66cb068d78e7e53",
+                "size_in_bytes": 27
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "3d4f21a0e9d6d32c935e3d39ef4be23a9a7d0ea56344ebbb0b8dca4f5651e8a2",
+                "sha256_in_prefix": "3d4f21a0e9d6d32c935e3d39ef4be23a9a7d0ea56344ebbb0b8dca4f5651e8a2",
+                "size_in_bytes": 412
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2fa19468d2e470558c1b1d92b8378ec5cb1c2c0f6d09612d645c2e640190747c",
+                "sha256_in_prefix": "2fa19468d2e470558c1b1d92b8378ec5cb1c2c0f6d09612d645c2e640190747c",
+                "size_in_bytes": 748
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/gmp.h",
+                "path_type": "hardlink",
+                "sha256": "5ded6be61fad9ecf020dfc1f2a09fd2a2249627f696f31469fdcb9fd5164f3d8",
+                "sha256_in_prefix": "5ded6be61fad9ecf020dfc1f2a09fd2a2249627f696f31469fdcb9fd5164f3d8",
+                "size_in_bytes": 84221
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/gmpy2.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "95939876a33234c41369db9dea13625b0b2f0c3f03d84a8a9b3d6dbce90110e6",
+                "sha256_in_prefix": "95939876a33234c41369db9dea13625b0b2f0c3f03d84a8a9b3d6dbce90110e6",
+                "size_in_bytes": 560080
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/gmpy2.h",
+                "path_type": "hardlink",
+                "sha256": "0f9c38e2c4983d14b05c802b9846831137452fd7e7e753006ca66a9ad987e7f6",
+                "sha256_in_prefix": "0f9c38e2c4983d14b05c802b9846831137452fd7e7e753006ca66a9ad987e7f6",
+                "size_in_bytes": 18669
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/gmpy2.pxd",
+                "path_type": "hardlink",
+                "sha256": "f36a87076d4fd08e64f11bc915fcefb66a3e17248b8c09f670f07702395eb8e2",
+                "sha256_in_prefix": "f36a87076d4fd08e64f11bc915fcefb66a3e17248b8c09f670f07702395eb8e2",
+                "size_in_bytes": 4681
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/mpc.h",
+                "path_type": "hardlink",
+                "sha256": "7a0674cb65cf62d035a44a2946c92d4647ef0a42771ee354723d6e443da0aa51",
+                "sha256_in_prefix": "7a0674cb65cf62d035a44a2946c92d4647ef0a42771ee354723d6e443da0aa51",
+                "size_in_bytes": 17692
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2/mpfr.h",
+                "path_type": "hardlink",
+                "sha256": "588c2bd606cba060afb49cd024f9119e996089a341a99d1dc7e0367622335a13",
+                "sha256_in_prefix": "588c2bd606cba060afb49cd024f9119e996089a341a99d1dc7e0367622335a13",
+                "size_in_bytes": 57588
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "b4413e68c4a7a97ac11ea85f71364042145cad21d65042633bcc89617de28664",
+                "sha256_in_prefix": "b4413e68c4a7a97ac11ea85f71364042145cad21d65042633bcc89617de28664",
+                "size_in_bytes": 2731
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "3dc2967f428557495e3148736d312019c658602e545deee7ce1d236170bddaf5",
+                "sha256_in_prefix": "3dc2967f428557495e3148736d312019c658602e545deee7ce1d236170bddaf5",
+                "size_in_bytes": 1403
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "sha256_in_prefix": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "9301a9b3adbe49b756898728ecb48f0063ae7d6228d8346d10ebd50afccc9b61",
+                "sha256_in_prefix": "9301a9b3adbe49b756898728ecb48f0063ae7d6228d8346d10ebd50afccc9b61",
+                "size_in_bytes": 117
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/licenses/COPYING",
+                "path_type": "hardlink",
+                "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+                "sha256_in_prefix": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+                "size_in_bytes": 35147
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/licenses/COPYING.LESSER",
+                "path_type": "hardlink",
+                "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+                "sha256_in_prefix": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+                "size_in_bytes": 7651
+            },
+            {
+                "_path": "lib/python3.11/site-packages/gmpy2-2.3.2.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "4a6e8660420bb413e4fe08f3d2c9e04e3c792669f879bb7179b7644153898114",
+                "sha256_in_prefix": "4a6e8660420bb413e4fe08f3d2c9e04e3c792669f879bb7179b7644153898114",
+                "size_in_bytes": 6
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "0c9b08a35d7d7e73f1bdbad56293126dbd23ee2ec5e88e188eff4acc3499eaf7",
+    "size": 252961,
+    "subdir": "osx-arm64",
+    "timestamp": 1795317188,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/gmpy2-2.3.2-py311h842ac34_2.conda",
+    "version": "2.3.2"
+}

@@ -1,0 +1,105 @@
+{
+    "arch": "arm64",
+    "build": "h2c531f0_11_cpu",
+    "build_number": 11,
+    "build_string": "h2c531f0_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libarrow-compute 26.0.1 h5f17654_11_cpu",
+        "libcxx >=21",
+        "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+        "libprotobuf >=7.35.1,<7.35.2.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-acero-26.0.1-h2c531f0_11_cpu",
+    "files": [
+        "lib/cmake/ArrowAcero/ArrowAceroConfig.cmake",
+        "lib/cmake/ArrowAcero/ArrowAceroConfigVersion.cmake",
+        "lib/cmake/ArrowAcero/ArrowAceroTargets-release.cmake",
+        "lib/cmake/ArrowAcero/ArrowAceroTargets.cmake",
+        "lib/libarrow_acero.2600.1.0.dylib",
+        "lib/libarrow_acero.2600.dylib",
+        "lib/libarrow_acero.dylib",
+        "lib/pkgconfig/arrow-acero.pc"
+    ],
+    "fn": "libarrow-acero-26.0.1-h2c531f0_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-acero-26.0.1-h2c531f0_11_cpu",
+        "type": 1
+    },
+    "md5": "c0655b0482b6ed9187ea00a0623dac37",
+    "name": "libarrow-acero",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-acero-26.0.1-h2c531f0_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/ArrowAcero/ArrowAceroConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "b1e562dc69f824c953be61f4e5b6f85aa0b1441583daaf2b04c20e78c0ad2d5c",
+                "sha256_in_prefix": "b1e562dc69f824c953be61f4e5b6f85aa0b1441583daaf2b04c20e78c0ad2d5c",
+                "size_in_bytes": 2456
+            },
+            {
+                "_path": "lib/cmake/ArrowAcero/ArrowAceroConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/ArrowAcero/ArrowAceroTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "82c15e8dca8fc0621dbe3a82f49f77e7aaa4730f9b3e5e06e71e5a2be28d5bcb",
+                "sha256_in_prefix": "82c15e8dca8fc0621dbe3a82f49f77e7aaa4730f9b3e5e06e71e5a2be28d5bcb",
+                "size_in_bytes": 1240
+            },
+            {
+                "_path": "lib/cmake/ArrowAcero/ArrowAceroTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "264a04bf167ed16769cc76c6ca824d84ff2ebe78dc5e1d4fbf84c44dd6cb5d9c",
+                "sha256_in_prefix": "264a04bf167ed16769cc76c6ca824d84ff2ebe78dc5e1d4fbf84c44dd6cb5d9c",
+                "size_in_bytes": 4271
+            },
+            {
+                "_path": "lib/libarrow_acero.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "d42a962f19db1bf62e82f224b2727a36e301e63a6b288fed896b9d013298b835",
+                "sha256_in_prefix": "d42a962f19db1bf62e82f224b2727a36e301e63a6b288fed896b9d013298b835",
+                "size_in_bytes": 2065584
+            },
+            {
+                "_path": "lib/libarrow_acero.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d42a962f19db1bf62e82f224b2727a36e301e63a6b288fed896b9d013298b835",
+                "size_in_bytes": 2065584
+            },
+            {
+                "_path": "lib/libarrow_acero.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d42a962f19db1bf62e82f224b2727a36e301e63a6b288fed896b9d013298b835",
+                "size_in_bytes": 2065584
+            },
+            {
+                "_path": "lib/pkgconfig/arrow-acero.pc",
+                "path_type": "hardlink",
+                "sha256": "33ce6e36cc02a06c06934f39bac9ae1aa7f882b7d59473be3fdb67dbe7abaeb6",
+                "sha256_in_prefix": "77c906a67c511e10869b9aaeb3bb31e16bdbb51f25b4d87c6c7963f4d0c69ca2",
+                "size_in_bytes": 1270
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "f1d10cf0d647eea69842b4d005016321b69b6a0c3c7a1aa0ad7732dd2d5ee01e",
+    "size": 523504,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158630,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-acero-26.0.1-h2c531f0_11_cpu.conda",
+    "version": "26.0.1"
+}

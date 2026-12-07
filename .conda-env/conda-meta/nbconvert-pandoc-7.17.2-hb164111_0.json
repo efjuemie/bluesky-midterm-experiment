@@ -1,0 +1,44 @@
+{
+    "build": "hb164111_0",
+    "build_number": 0,
+    "build_string": "hb164111_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "nbconvert-core ==7.17.2 pyh5ded981_0",
+        "pandoc"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nbconvert-pandoc-7.17.2-hb164111_0",
+    "files": [
+        "etc/conda/test-files/nbconvert-pandoc/1/check_pandoc.py"
+    ],
+    "fn": "nbconvert-pandoc-7.17.2-hb164111_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nbconvert-pandoc-7.17.2-hb164111_0",
+        "type": 1
+    },
+    "md5": "168e689e7850c03639b2255bbd42e787",
+    "name": "nbconvert-pandoc",
+    "noarch": "generic",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/nbconvert-pandoc-7.17.2-hb164111_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/nbconvert-pandoc/1/check_pandoc.py",
+                "path_type": "hardlink",
+                "sha256": "486480f54ad5abb3b3b4e29b0608662c901a431eaa2e4f2e59f8391c7ef31b7f",
+                "sha256_in_prefix": "486480f54ad5abb3b3b4e29b0608662c901a431eaa2e4f2e59f8391c7ef31b7f",
+                "size_in_bytes": 526
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "058f4fb5c3a4829758bab06d9e87377c535febd529b57f488611ee8116263341",
+    "size": 5829,
+    "subdir": "noarch",
+    "timestamp": 1791807053,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/nbconvert-pandoc-7.17.2-hb164111_0.conda",
+    "version": "7.17.2"
+}

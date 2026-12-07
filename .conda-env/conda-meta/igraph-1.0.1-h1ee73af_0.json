@@ -1,0 +1,804 @@
+{
+    "arch": "arm64",
+    "build": "h1ee73af_0",
+    "build_number": 0,
+    "build_string": "h1ee73af_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "arpack >=3.9.1,<3.10.0a0 nompi_*",
+        "glpk >=5.0,<6.0a0",
+        "gmp >=6.3.0,<7.0a0",
+        "libblas >=3.9.0,<4.0a0",
+        "libcxx >=19",
+        "liblapack >=3.9.0,<4.0a0",
+        "libxml2",
+        "libxml2-16 >=2.14.6",
+        "libxml2-devel"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/igraph-1.0.1-h1ee73af_0",
+    "files": [
+        "include/igraph/igraph.h",
+        "include/igraph/igraph_adjlist.h",
+        "include/igraph/igraph_arpack.h",
+        "include/igraph/igraph_attributes.h",
+        "include/igraph/igraph_bipartite.h",
+        "include/igraph/igraph_bitset.h",
+        "include/igraph/igraph_bitset_list.h",
+        "include/igraph/igraph_blas.h",
+        "include/igraph/igraph_centrality.h",
+        "include/igraph/igraph_cliques.h",
+        "include/igraph/igraph_cocitation.h",
+        "include/igraph/igraph_cohesive_blocks.h",
+        "include/igraph/igraph_coloring.h",
+        "include/igraph/igraph_community.h",
+        "include/igraph/igraph_complex.h",
+        "include/igraph/igraph_components.h",
+        "include/igraph/igraph_config.h",
+        "include/igraph/igraph_constants.h",
+        "include/igraph/igraph_constructors.h",
+        "include/igraph/igraph_conversion.h",
+        "include/igraph/igraph_cycles.h",
+        "include/igraph/igraph_datatype.h",
+        "include/igraph/igraph_decls.h",
+        "include/igraph/igraph_dqueue.h",
+        "include/igraph/igraph_dqueue_pmt.h",
+        "include/igraph/igraph_eigen.h",
+        "include/igraph/igraph_embedding.h",
+        "include/igraph/igraph_epidemics.h",
+        "include/igraph/igraph_error.h",
+        "include/igraph/igraph_eulerian.h",
+        "include/igraph/igraph_export.h",
+        "include/igraph/igraph_flow.h",
+        "include/igraph/igraph_foreign.h",
+        "include/igraph/igraph_games.h",
+        "include/igraph/igraph_graph_list.h",
+        "include/igraph/igraph_graphicality.h",
+        "include/igraph/igraph_graphlets.h",
+        "include/igraph/igraph_heap.h",
+        "include/igraph/igraph_heap_pmt.h",
+        "include/igraph/igraph_hrg.h",
+        "include/igraph/igraph_interface.h",
+        "include/igraph/igraph_interrupt.h",
+        "include/igraph/igraph_isomorphism.h",
+        "include/igraph/igraph_iterators.h",
+        "include/igraph/igraph_lapack.h",
+        "include/igraph/igraph_layout.h",
+        "include/igraph/igraph_lsap.h",
+        "include/igraph/igraph_matching.h",
+        "include/igraph/igraph_matrix.h",
+        "include/igraph/igraph_matrix_list.h",
+        "include/igraph/igraph_matrix_pmt.h",
+        "include/igraph/igraph_memory.h",
+        "include/igraph/igraph_mixing.h",
+        "include/igraph/igraph_motifs.h",
+        "include/igraph/igraph_neighborhood.h",
+        "include/igraph/igraph_nongraph.h",
+        "include/igraph/igraph_operators.h",
+        "include/igraph/igraph_paths.h",
+        "include/igraph/igraph_pmt.h",
+        "include/igraph/igraph_pmt_off.h",
+        "include/igraph/igraph_progress.h",
+        "include/igraph/igraph_psumtree.h",
+        "include/igraph/igraph_qsort.h",
+        "include/igraph/igraph_random.h",
+        "include/igraph/igraph_reachability.h",
+        "include/igraph/igraph_sampling.h",
+        "include/igraph/igraph_scan.h",
+        "include/igraph/igraph_separators.h",
+        "include/igraph/igraph_setup.h",
+        "include/igraph/igraph_sparsemat.h",
+        "include/igraph/igraph_spatial.h",
+        "include/igraph/igraph_stack.h",
+        "include/igraph/igraph_stack_pmt.h",
+        "include/igraph/igraph_statusbar.h",
+        "include/igraph/igraph_structural.h",
+        "include/igraph/igraph_strvector.h",
+        "include/igraph/igraph_threading.h",
+        "include/igraph/igraph_transitivity.h",
+        "include/igraph/igraph_typed_list_pmt.h",
+        "include/igraph/igraph_types.h",
+        "include/igraph/igraph_vector.h",
+        "include/igraph/igraph_vector_list.h",
+        "include/igraph/igraph_vector_pmt.h",
+        "include/igraph/igraph_vector_ptr.h",
+        "include/igraph/igraph_vector_type.h",
+        "include/igraph/igraph_version.h",
+        "include/igraph/igraph_visitor.h",
+        "lib/cmake/igraph/igraph-config-version.cmake",
+        "lib/cmake/igraph/igraph-config.cmake",
+        "lib/cmake/igraph/igraph-targets-release.cmake",
+        "lib/cmake/igraph/igraph-targets.cmake",
+        "lib/libigraph.4.0.1.dylib",
+        "lib/libigraph.4.dylib",
+        "lib/libigraph.dylib",
+        "lib/pkgconfig/igraph.pc"
+    ],
+    "fn": "igraph-1.0.1-h1ee73af_0.conda",
+    "license": "GPL-2.0-or-later",
+    "license_family": "GPL",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/igraph-1.0.1-h1ee73af_0",
+        "type": 1
+    },
+    "md5": "ddae6d97b79ae06b3bc56673b73ccf14",
+    "name": "igraph",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/igraph-1.0.1-h1ee73af_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/igraph/igraph.h",
+                "path_type": "hardlink",
+                "sha256": "543b5caa801fb67caf6678620641d3a5b74454c115fc07e31ca228704b26747c",
+                "sha256_in_prefix": "543b5caa801fb67caf6678620641d3a5b74454c115fc07e31ca228704b26747c",
+                "size_in_bytes": 2864
+            },
+            {
+                "_path": "include/igraph/igraph_adjlist.h",
+                "path_type": "hardlink",
+                "sha256": "23550aa713c47bc4c15d6e268b26e71202eb4be141466a2115d76644a83bf6cb",
+                "sha256_in_prefix": "23550aa713c47bc4c15d6e268b26e71202eb4be141466a2115d76644a83bf6cb",
+                "size_in_bytes": 9490
+            },
+            {
+                "_path": "include/igraph/igraph_arpack.h",
+                "path_type": "hardlink",
+                "sha256": "13e7a6721192467ebcdcd7a9d3410a3220f4f20df673e66d5df268089c88e149",
+                "sha256_in_prefix": "13e7a6721192467ebcdcd7a9d3410a3220f4f20df673e66d5df268089c88e149",
+                "size_in_bytes": 17461
+            },
+            {
+                "_path": "include/igraph/igraph_attributes.h",
+                "path_type": "hardlink",
+                "sha256": "94ab63f8ca11df2f3a8385c53f06b5a26621267b5b5979963cad7804066924ee",
+                "sha256_in_prefix": "94ab63f8ca11df2f3a8385c53f06b5a26621267b5b5979963cad7804066924ee",
+                "size_in_bytes": 42450
+            },
+            {
+                "_path": "include/igraph/igraph_bipartite.h",
+                "path_type": "hardlink",
+                "sha256": "a8d9bf2ead34c8fc6b708a2663f3e862c1b420996b86a1879c59550b0e1603de",
+                "sha256_in_prefix": "a8d9bf2ead34c8fc6b708a2663f3e862c1b420996b86a1879c59550b0e1603de",
+                "size_in_bytes": 4845
+            },
+            {
+                "_path": "include/igraph/igraph_bitset.h",
+                "path_type": "hardlink",
+                "sha256": "b2076b774d6cf5525ffea08bed9dcf0e50d8e025b67f95d386780e6769088f7c",
+                "sha256_in_prefix": "b2076b774d6cf5525ffea08bed9dcf0e50d8e025b67f95d386780e6769088f7c",
+                "size_in_bytes": 9918
+            },
+            {
+                "_path": "include/igraph/igraph_bitset_list.h",
+                "path_type": "hardlink",
+                "sha256": "153f514b1e9946a0da2017ef26000edab9248b358a9a7fca0ab31e71a34e131d",
+                "sha256_in_prefix": "153f514b1e9946a0da2017ef26000edab9248b358a9a7fca0ab31e71a34e131d",
+                "size_in_bytes": 1450
+            },
+            {
+                "_path": "include/igraph/igraph_blas.h",
+                "path_type": "hardlink",
+                "sha256": "9c258aff6b3659890c020873cace592724fd5606df28379282e5d1228ca27fba",
+                "sha256_in_prefix": "9c258aff6b3659890c020873cace592724fd5606df28379282e5d1228ca27fba",
+                "size_in_bytes": 2928
+            },
+            {
+                "_path": "include/igraph/igraph_centrality.h",
+                "path_type": "hardlink",
+                "sha256": "62c7b2f0865d7e67ff9353546cf314c60842679c21fb9daa88aa0d81a9db72e4",
+                "sha256_in_prefix": "62c7b2f0865d7e67ff9353546cf314c60842679c21fb9daa88aa0d81a9db72e4",
+                "size_in_bytes": 11189
+            },
+            {
+                "_path": "include/igraph/igraph_cliques.h",
+                "path_type": "hardlink",
+                "sha256": "d6e3ffa7ef13d9a6157cfd1c1ba20d9a325cc4c19afe5d6520ce629786edee46",
+                "sha256_in_prefix": "d6e3ffa7ef13d9a6157cfd1c1ba20d9a325cc4c19afe5d6520ce629786edee46",
+                "size_in_bytes": 5378
+            },
+            {
+                "_path": "include/igraph/igraph_cocitation.h",
+                "path_type": "hardlink",
+                "sha256": "90b8dce88330245707e2ff52c18e8a93e9e53a4bcc3193994b007ed6b5e74351",
+                "sha256_in_prefix": "90b8dce88330245707e2ff52c18e8a93e9e53a4bcc3193994b007ed6b5e74351",
+                "size_in_bytes": 3179
+            },
+            {
+                "_path": "include/igraph/igraph_cohesive_blocks.h",
+                "path_type": "hardlink",
+                "sha256": "d1199836025d38cf642ba5a96c2614bc2f846222b15644ab7574ef6659b81daa",
+                "sha256_in_prefix": "d1199836025d38cf642ba5a96c2614bc2f846222b15644ab7574ef6659b81daa",
+                "size_in_bytes": 1360
+            },
+            {
+                "_path": "include/igraph/igraph_coloring.h",
+                "path_type": "hardlink",
+                "sha256": "246823e2432484f21dc70776260b99b4f5b31bb535ecc95d8fd6b62195511e94",
+                "sha256_in_prefix": "246823e2432484f21dc70776260b99b4f5b31bb535ecc95d8fd6b62195511e94",
+                "size_in_bytes": 2475
+            },
+            {
+                "_path": "include/igraph/igraph_community.h",
+                "path_type": "hardlink",
+                "sha256": "23409a27d140067e821f174a7c29b9a4a91173f74ba845322f88c4a733e01c25",
+                "sha256_in_prefix": "23409a27d140067e821f174a7c29b9a4a91173f74ba845322f88c4a733e01c25",
+                "size_in_bytes": 15241
+            },
+            {
+                "_path": "include/igraph/igraph_complex.h",
+                "path_type": "hardlink",
+                "sha256": "1dcd2ac5cd6ee335d3167f9ec8e077e4521abb420960bbc4091365c0f11ce841",
+                "sha256_in_prefix": "1dcd2ac5cd6ee335d3167f9ec8e077e4521abb420960bbc4091365c0f11ce841",
+                "size_in_bytes": 6455
+            },
+            {
+                "_path": "include/igraph/igraph_components.h",
+                "path_type": "hardlink",
+                "sha256": "16ad7be95ea785cf0bf6e2f580e79a603d15512237261dc98ca9390d339e2d28",
+                "sha256_in_prefix": "16ad7be95ea785cf0bf6e2f580e79a603d15512237261dc98ca9390d339e2d28",
+                "size_in_bytes": 3452
+            },
+            {
+                "_path": "include/igraph/igraph_config.h",
+                "path_type": "hardlink",
+                "sha256": "e7c232c34c3c8592fbd864c621a620f904f1b38bb6f8a6473857a42a47c33af4",
+                "sha256_in_prefix": "e7c232c34c3c8592fbd864c621a620f904f1b38bb6f8a6473857a42a47c33af4",
+                "size_in_bytes": 1580
+            },
+            {
+                "_path": "include/igraph/igraph_constants.h",
+                "path_type": "hardlink",
+                "sha256": "396fcee446d5b280d9e45d5ff9051d358e20c30ca21470b91f46b8df36e8c506",
+                "sha256_in_prefix": "396fcee446d5b280d9e45d5ff9051d358e20c30ca21470b91f46b8df36e8c506",
+                "size_in_bytes": 10633
+            },
+            {
+                "_path": "include/igraph/igraph_constructors.h",
+                "path_type": "hardlink",
+                "sha256": "ab5cf7fced3d50e6f24f3bcad8e5d0262d056a9aad961a63bb6e4acd4455319e",
+                "sha256_in_prefix": "ab5cf7fced3d50e6f24f3bcad8e5d0262d056a9aad961a63bb6e4acd4455319e",
+                "size_in_bytes": 7046
+            },
+            {
+                "_path": "include/igraph/igraph_conversion.h",
+                "path_type": "hardlink",
+                "sha256": "bfe2a77cd866f5a7ee553085c2e44d43614a32c3584509c9546fe349ea3fcca1",
+                "sha256_in_prefix": "bfe2a77cd866f5a7ee553085c2e44d43614a32c3584509c9546fe349ea3fcca1",
+                "size_in_bytes": 2554
+            },
+            {
+                "_path": "include/igraph/igraph_cycles.h",
+                "path_type": "hardlink",
+                "sha256": "4886b715027fcf97478b5585c95142a74270df26af2e2ca7388983b50d23c3bc",
+                "sha256_in_prefix": "4886b715027fcf97478b5585c95142a74270df26af2e2ca7388983b50d23c3bc",
+                "size_in_bytes": 3964
+            },
+            {
+                "_path": "include/igraph/igraph_datatype.h",
+                "path_type": "hardlink",
+                "sha256": "f9a6c0813c8220174355d8ef5dbac49953bc34b3582b17897580447947004451",
+                "sha256_in_prefix": "f9a6c0813c8220174355d8ef5dbac49953bc34b3582b17897580447947004451",
+                "size_in_bytes": 4781
+            },
+            {
+                "_path": "include/igraph/igraph_decls.h",
+                "path_type": "hardlink",
+                "sha256": "80f28ba8d715614f009f80627da95e6065d8acd636667d396788dd202bcb42f9",
+                "sha256_in_prefix": "80f28ba8d715614f009f80627da95e6065d8acd636667d396788dd202bcb42f9",
+                "size_in_bytes": 3416
+            },
+            {
+                "_path": "include/igraph/igraph_dqueue.h",
+                "path_type": "hardlink",
+                "sha256": "b4f17ea7dbef1bb18da4e23a4b4f02a828b0b48548b004f8858507e3d826045c",
+                "sha256_in_prefix": "b4f17ea7dbef1bb18da4e23a4b4f02a828b0b48548b004f8858507e3d826045c",
+                "size_in_bytes": 1975
+            },
+            {
+                "_path": "include/igraph/igraph_dqueue_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "b64e2acd18ccf42d84d37ab1f4657c147589e5972059089cff24da28ecd20b59",
+                "sha256_in_prefix": "b64e2acd18ccf42d84d37ab1f4657c147589e5972059089cff24da28ecd20b59",
+                "size_in_bytes": 2267
+            },
+            {
+                "_path": "include/igraph/igraph_eigen.h",
+                "path_type": "hardlink",
+                "sha256": "10cec0b4cbc0546386e6c2edc3a1865b749d3bedf7fe73ea47fa58ac136a94a9",
+                "sha256_in_prefix": "10cec0b4cbc0546386e6c2edc3a1865b749d3bedf7fe73ea47fa58ac136a94a9",
+                "size_in_bytes": 4013
+            },
+            {
+                "_path": "include/igraph/igraph_embedding.h",
+                "path_type": "hardlink",
+                "sha256": "edccb6beaa03348f0409cf7b7986f44761ff10f1d64b039163f72b3730ee3f14",
+                "sha256_in_prefix": "edccb6beaa03348f0409cf7b7986f44761ff10f1d64b039163f72b3730ee3f14",
+                "size_in_bytes": 2885
+            },
+            {
+                "_path": "include/igraph/igraph_epidemics.h",
+                "path_type": "hardlink",
+                "sha256": "ad264a864b031866ee9d07ff19d12d680d81ea741cc34bb010baaa2a304ae638",
+                "sha256_in_prefix": "ad264a864b031866ee9d07ff19d12d680d81ea741cc34bb010baaa2a304ae638",
+                "size_in_bytes": 2189
+            },
+            {
+                "_path": "include/igraph/igraph_error.h",
+                "path_type": "hardlink",
+                "sha256": "c413293be714aa013a743a174c542df0b683f74ac33a5166a576d6fb15c103fa",
+                "sha256_in_prefix": "c413293be714aa013a743a174c542df0b683f74ac33a5166a576d6fb15c103fa",
+                "size_in_bytes": 36660
+            },
+            {
+                "_path": "include/igraph/igraph_eulerian.h",
+                "path_type": "hardlink",
+                "sha256": "03464eed6c98b4a2e669186affac70f3319a63a464574d47ba79c4f8c7774fb1",
+                "sha256_in_prefix": "03464eed6c98b4a2e669186affac70f3319a63a464574d47ba79c4f8c7774fb1",
+                "size_in_bytes": 1331
+            },
+            {
+                "_path": "include/igraph/igraph_export.h",
+                "path_type": "hardlink",
+                "sha256": "6a9e457e0d84a0ef6ae625aa8c974f32d49a86ad0ea21a89b5cf927eee81ad9d",
+                "sha256_in_prefix": "6a9e457e0d84a0ef6ae625aa8c974f32d49a86ad0ea21a89b5cf927eee81ad9d",
+                "size_in_bytes": 1070
+            },
+            {
+                "_path": "include/igraph/igraph_flow.h",
+                "path_type": "hardlink",
+                "sha256": "2e60f06dba5287d1db510c43cc5dd990926311b8113e12b499218ee5784a7323",
+                "sha256_in_prefix": "2e60f06dba5287d1db510c43cc5dd990926311b8113e12b499218ee5784a7323",
+                "size_in_bytes": 7968
+            },
+            {
+                "_path": "include/igraph/igraph_foreign.h",
+                "path_type": "hardlink",
+                "sha256": "0e1bb2f6331aa0e4fddd400de6e09ef7127342962feb91bc288858e151997e59",
+                "sha256_in_prefix": "0e1bb2f6331aa0e4fddd400de6e09ef7127342962feb91bc288858e151997e59",
+                "size_in_bytes": 5241
+            },
+            {
+                "_path": "include/igraph/igraph_games.h",
+                "path_type": "hardlink",
+                "sha256": "af7e0cf1fb7506809e1cc92d0640c03db26cbd90b00fc59cdb15543450a2d8ff",
+                "sha256_in_prefix": "af7e0cf1fb7506809e1cc92d0640c03db26cbd90b00fc59cdb15543450a2d8ff",
+                "size_in_bytes": 13239
+            },
+            {
+                "_path": "include/igraph/igraph_graph_list.h",
+                "path_type": "hardlink",
+                "sha256": "846af572f027161b329fdeb2e565a8b5698da38e994f873103cf295ec19e1bab",
+                "sha256_in_prefix": "846af572f027161b329fdeb2e565a8b5698da38e994f873103cf295ec19e1bab",
+                "size_in_bytes": 1805
+            },
+            {
+                "_path": "include/igraph/igraph_graphicality.h",
+                "path_type": "hardlink",
+                "sha256": "be288ec97e28e374858153a23098f0ad98ee1259b0c174784d7ae10e297f4636",
+                "sha256_in_prefix": "be288ec97e28e374858153a23098f0ad98ee1259b0c174784d7ae10e297f4636",
+                "size_in_bytes": 2653
+            },
+            {
+                "_path": "include/igraph/igraph_graphlets.h",
+                "path_type": "hardlink",
+                "sha256": "faa1d7151fd03ee4441d156684f0de1dc8fbf2ea46d8cf813132dbfdb595d7ea",
+                "sha256_in_prefix": "faa1d7151fd03ee4441d156684f0de1dc8fbf2ea46d8cf813132dbfdb595d7ea",
+                "size_in_bytes": 1973
+            },
+            {
+                "_path": "include/igraph/igraph_heap.h",
+                "path_type": "hardlink",
+                "sha256": "5744fd83e9304b8366066eb91bf937dc1788ab340632ed7842fc28b631113440",
+                "sha256_in_prefix": "5744fd83e9304b8366066eb91bf937dc1788ab340632ed7842fc28b631113440",
+                "size_in_bytes": 2040
+            },
+            {
+                "_path": "include/igraph/igraph_heap_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "ebd085900c842e01216535d8c58ca988ed6bf78f10585ee70684c88c7e5084f0",
+                "sha256_in_prefix": "ebd085900c842e01216535d8c58ca988ed6bf78f10585ee70684c88c7e5084f0",
+                "size_in_bytes": 1810
+            },
+            {
+                "_path": "include/igraph/igraph_hrg.h",
+                "path_type": "hardlink",
+                "sha256": "fe3d21a8e2ac5190bae22dede179c348ed8977d169f23d919ffbb3a8ef307731",
+                "sha256_in_prefix": "fe3d21a8e2ac5190bae22dede179c348ed8977d169f23d919ffbb3a8ef307731",
+                "size_in_bytes": 4740
+            },
+            {
+                "_path": "include/igraph/igraph_interface.h",
+                "path_type": "hardlink",
+                "sha256": "5696459e0021653af8de889b1241f0e8845889e16763bca3a79709dcc9f4b055",
+                "sha256_in_prefix": "5696459e0021653af8de889b1241f0e8845889e16763bca3a79709dcc9f4b055",
+                "size_in_bytes": 7005
+            },
+            {
+                "_path": "include/igraph/igraph_interrupt.h",
+                "path_type": "hardlink",
+                "sha256": "d3d653c69c45138bedad81ba14b40960b61781178baaafe1c9c195fe8954363d",
+                "sha256_in_prefix": "d3d653c69c45138bedad81ba14b40960b61781178baaafe1c9c195fe8954363d",
+                "size_in_bytes": 4708
+            },
+            {
+                "_path": "include/igraph/igraph_isomorphism.h",
+                "path_type": "hardlink",
+                "sha256": "f31a3004ea6ff14963100ff997801aaca98001d369315493272eb1f648d4bc79",
+                "sha256_in_prefix": "f31a3004ea6ff14963100ff997801aaca98001d369315493272eb1f648d4bc79",
+                "size_in_bytes": 14656
+            },
+            {
+                "_path": "include/igraph/igraph_iterators.h",
+                "path_type": "hardlink",
+                "sha256": "0b7e085910796ed63319962ccb1de82b76d8613ebdc2dbb0ae382ae2cc62b9a0",
+                "sha256_in_prefix": "0b7e085910796ed63319962ccb1de82b76d8613ebdc2dbb0ae382ae2cc62b9a0",
+                "size_in_bytes": 14228
+            },
+            {
+                "_path": "include/igraph/igraph_lapack.h",
+                "path_type": "hardlink",
+                "sha256": "adb9588cae4f60c1bf9d22f7bfdd759a32d3b5f8f5dd5d9f0879d56fdc34c51c",
+                "sha256_in_prefix": "adb9588cae4f60c1bf9d22f7bfdd759a32d3b5f8f5dd5d9f0879d56fdc34c51c",
+                "size_in_bytes": 4684
+            },
+            {
+                "_path": "include/igraph/igraph_layout.h",
+                "path_type": "hardlink",
+                "sha256": "a1ddb1373798bc52703388a211cb15a0715b129601b34a1b1e7ccbb9435b4fa9",
+                "sha256_in_prefix": "a1ddb1373798bc52703388a211cb15a0715b129601b34a1b1e7ccbb9435b4fa9",
+                "size_in_bytes": 16277
+            },
+            {
+                "_path": "include/igraph/igraph_lsap.h",
+                "path_type": "hardlink",
+                "sha256": "b7ab158b72a5e3bd86340800d0fdb1b8dcec3a47259fb327023fb9f3248db20c",
+                "sha256_in_prefix": "b7ab158b72a5e3bd86340800d0fdb1b8dcec3a47259fb327023fb9f3248db20c",
+                "size_in_bytes": 1110
+            },
+            {
+                "_path": "include/igraph/igraph_matching.h",
+                "path_type": "hardlink",
+                "sha256": "f8889aadb34e2eb762176efece2f380cdd17655566dd0a96b988a8d05889efd6",
+                "sha256_in_prefix": "f8889aadb34e2eb762176efece2f380cdd17655566dd0a96b988a8d05889efd6",
+                "size_in_bytes": 2084
+            },
+            {
+                "_path": "include/igraph/igraph_matrix.h",
+                "path_type": "hardlink",
+                "sha256": "16b12f6e2c74055314d88ee80d00ab39ef3b1d23ceaae56787fb36809b0f2e09",
+                "sha256_in_prefix": "16b12f6e2c74055314d88ee80d00ab39ef3b1d23ceaae56787fb36809b0f2e09",
+                "size_in_bytes": 3062
+            },
+            {
+                "_path": "include/igraph/igraph_matrix_list.h",
+                "path_type": "hardlink",
+                "sha256": "5095a2dc283945138a7d628bfe980204ad9c940d56ad38762586cc83db059868",
+                "sha256_in_prefix": "5095a2dc283945138a7d628bfe980204ad9c940d56ad38762586cc83db059868",
+                "size_in_bytes": 1792
+            },
+            {
+                "_path": "include/igraph/igraph_matrix_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "fa53896a31772666137136db89496117bda0f86668e55ebb302452aa5a3d3d5a",
+                "sha256_in_prefix": "fa53896a31772666137136db89496117bda0f86668e55ebb302452aa5a3d3d5a",
+                "size_in_bytes": 13330
+            },
+            {
+                "_path": "include/igraph/igraph_memory.h",
+                "path_type": "hardlink",
+                "sha256": "7b64e6ac6768bd10caebe5ad890af498c66b292c09308c6f5e24b8ad07950cf7",
+                "sha256_in_prefix": "7b64e6ac6768bd10caebe5ad890af498c66b292c09308c6f5e24b8ad07950cf7",
+                "size_in_bytes": 1709
+            },
+            {
+                "_path": "include/igraph/igraph_mixing.h",
+                "path_type": "hardlink",
+                "sha256": "e3c28527895d41fe94e86baaa78eea9b43e45d0338d4f17393f64a34fe6777f1",
+                "sha256_in_prefix": "e3c28527895d41fe94e86baaa78eea9b43e45d0338d4f17393f64a34fe6777f1",
+                "size_in_bytes": 2596
+            },
+            {
+                "_path": "include/igraph/igraph_motifs.h",
+                "path_type": "hardlink",
+                "sha256": "78443c1f9f303e5d5e8756417a6e1c9f11733df13b3f08ccfdc63f64982295fc",
+                "sha256_in_prefix": "78443c1f9f303e5d5e8756417a6e1c9f11733df13b3f08ccfdc63f64982295fc",
+                "size_in_bytes": 4504
+            },
+            {
+                "_path": "include/igraph/igraph_neighborhood.h",
+                "path_type": "hardlink",
+                "sha256": "a154d9ab8dad19fe2f1c7bf22bfcdb8d12bcec33e05f3ee03f5a457c2f44c7de",
+                "sha256_in_prefix": "a154d9ab8dad19fe2f1c7bf22bfcdb8d12bcec33e05f3ee03f5a457c2f44c7de",
+                "size_in_bytes": 1892
+            },
+            {
+                "_path": "include/igraph/igraph_nongraph.h",
+                "path_type": "hardlink",
+                "sha256": "d122987c8bb1e314d032b068112322d35ca2284076b241adfdb935b1becd0e29",
+                "sha256_in_prefix": "d122987c8bb1e314d032b068112322d35ca2284076b241adfdb935b1becd0e29",
+                "size_in_bytes": 3986
+            },
+            {
+                "_path": "include/igraph/igraph_operators.h",
+                "path_type": "hardlink",
+                "sha256": "ea966ee1211da83b804a481f393398f3011547341ba74cc4e67a571b7b382f92",
+                "sha256_in_prefix": "ea966ee1211da83b804a481f393398f3011547341ba74cc4e67a571b7b382f92",
+                "size_in_bytes": 6637
+            },
+            {
+                "_path": "include/igraph/igraph_paths.h",
+                "path_type": "hardlink",
+                "sha256": "fd44d49f8299fbbdaf5519155070fdcf66a51277beaca99b40f9b68d9ff4efe2",
+                "sha256_in_prefix": "fd44d49f8299fbbdaf5519155070fdcf66a51277beaca99b40f9b68d9ff4efe2",
+                "size_in_bytes": 16604
+            },
+            {
+                "_path": "include/igraph/igraph_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "77c16aa1b53d2da490868e6a8361ab71a878b34856f3b7d1bdc5953f13c39920",
+                "sha256_in_prefix": "77c16aa1b53d2da490868e6a8361ab71a878b34856f3b7d1bdc5953f13c39920",
+                "size_in_bytes": 7272
+            },
+            {
+                "_path": "include/igraph/igraph_pmt_off.h",
+                "path_type": "hardlink",
+                "sha256": "6f3194c6bd0634649f1fa9c33da795bf50ba67170a0e862e0bfd4efaf2176a5f",
+                "sha256_in_prefix": "6f3194c6bd0634649f1fa9c33da795bf50ba67170a0e862e0bfd4efaf2176a5f",
+                "size_in_bytes": 2517
+            },
+            {
+                "_path": "include/igraph/igraph_progress.h",
+                "path_type": "hardlink",
+                "sha256": "84158cf304ae24febb03664d71cc580df40eed04b2467a9c9ec30da4c6250330",
+                "sha256_in_prefix": "84158cf304ae24febb03664d71cc580df40eed04b2467a9c9ec30da4c6250330",
+                "size_in_bytes": 7659
+            },
+            {
+                "_path": "include/igraph/igraph_psumtree.h",
+                "path_type": "hardlink",
+                "sha256": "93211a6214fcd030a074348ca3bcc48767eea72bdc22be14e0929e1485c2a19f",
+                "sha256_in_prefix": "93211a6214fcd030a074348ca3bcc48767eea72bdc22be14e0929e1485c2a19f",
+                "size_in_bytes": 1893
+            },
+            {
+                "_path": "include/igraph/igraph_qsort.h",
+                "path_type": "hardlink",
+                "sha256": "42e5c503322ef7cd0d3ca9189d5b3e375b86568399245050e5d9200a08065708",
+                "sha256_in_prefix": "42e5c503322ef7cd0d3ca9189d5b3e375b86568399245050e5d9200a08065708",
+                "size_in_bytes": 1208
+            },
+            {
+                "_path": "include/igraph/igraph_random.h",
+                "path_type": "hardlink",
+                "sha256": "8a1dcdb9558411f0e6300aa1c4d4a01f0bbf8d278460d2fecc515e983bc6be57",
+                "sha256_in_prefix": "8a1dcdb9558411f0e6300aa1c4d4a01f0bbf8d278460d2fecc515e983bc6be57",
+                "size_in_bytes": 6737
+            },
+            {
+                "_path": "include/igraph/igraph_reachability.h",
+                "path_type": "hardlink",
+                "sha256": "150f799a88ba487f2fd348a70ddffd486738111952e03fa98c4433d7c58bee46",
+                "sha256_in_prefix": "150f799a88ba487f2fd348a70ddffd486738111952e03fa98c4433d7c58bee46",
+                "size_in_bytes": 1635
+            },
+            {
+                "_path": "include/igraph/igraph_sampling.h",
+                "path_type": "hardlink",
+                "sha256": "07f6979b7204f376c38f4dab4f2dcb3d565b7ba0179dcecb017e36646c103433",
+                "sha256_in_prefix": "07f6979b7204f376c38f4dab4f2dcb3d565b7ba0179dcecb017e36646c103433",
+                "size_in_bytes": 1496
+            },
+            {
+                "_path": "include/igraph/igraph_scan.h",
+                "path_type": "hardlink",
+                "sha256": "b7f030d5652e7f13e8f7ca9051e3000ae14c6ab044164256c21b9a91553821b9",
+                "sha256_in_prefix": "b7f030d5652e7f13e8f7ca9051e3000ae14c6ab044164256c21b9a91553821b9",
+                "size_in_bytes": 3438
+            },
+            {
+                "_path": "include/igraph/igraph_separators.h",
+                "path_type": "hardlink",
+                "sha256": "e8b6cf8d7b102e387122b4d5f63ca57d60b9f02001c9eec8679e098405d9a11d",
+                "sha256_in_prefix": "e8b6cf8d7b102e387122b4d5f63ca57d60b9f02001c9eec8679e098405d9a11d",
+                "size_in_bytes": 1780
+            },
+            {
+                "_path": "include/igraph/igraph_setup.h",
+                "path_type": "hardlink",
+                "sha256": "0fbf88adc01d195a243757e3aa1188cab59327fa6d27598cfe51b88d4773e05b",
+                "sha256_in_prefix": "0fbf88adc01d195a243757e3aa1188cab59327fa6d27598cfe51b88d4773e05b",
+                "size_in_bytes": 945
+            },
+            {
+                "_path": "include/igraph/igraph_sparsemat.h",
+                "path_type": "hardlink",
+                "sha256": "31c3955de43adcbbb141ef41f758dfd0151f21ce0fbf152a4069f060dc17ecfa",
+                "sha256_in_prefix": "31c3955de43adcbbb141ef41f758dfd0151f21ce0fbf152a4069f060dc17ecfa",
+                "size_in_bytes": 15484
+            },
+            {
+                "_path": "include/igraph/igraph_spatial.h",
+                "path_type": "hardlink",
+                "sha256": "7d79736b7bbc9e77286784534857ce75023b6bec5d93c75b63cdc23efb5177ae",
+                "sha256_in_prefix": "7d79736b7bbc9e77286784534857ce75023b6bec5d93c75b63cdc23efb5177ae",
+                "size_in_bytes": 2995
+            },
+            {
+                "_path": "include/igraph/igraph_stack.h",
+                "path_type": "hardlink",
+                "sha256": "ff4e2624d58e5390ecd4fb86894bf0ca156777b5ed2623bb10305ac64116180a",
+                "sha256_in_prefix": "ff4e2624d58e5390ecd4fb86894bf0ca156777b5ed2623bb10305ac64116180a",
+                "size_in_bytes": 1960
+            },
+            {
+                "_path": "include/igraph/igraph_stack_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "9791ae7563a9475d49f90f438cdd1dcb5230c2a1722ab26f84ca30ca0d2caab7",
+                "sha256_in_prefix": "9791ae7563a9475d49f90f438cdd1dcb5230c2a1722ab26f84ca30ca0d2caab7",
+                "size_in_bytes": 2067
+            },
+            {
+                "_path": "include/igraph/igraph_statusbar.h",
+                "path_type": "hardlink",
+                "sha256": "6e7f9304de4c5ef65e9443391b2318844898f9e23f7595045fd7d22d5e2ae648",
+                "sha256_in_prefix": "6e7f9304de4c5ef65e9443391b2318844898f9e23f7595045fd7d22d5e2ae648",
+                "size_in_bytes": 4229
+            },
+            {
+                "_path": "include/igraph/igraph_structural.h",
+                "path_type": "hardlink",
+                "sha256": "bd00157bfc7a3c512855fecab5d1e9cd242ea4423248b32d222b744f8a093a22",
+                "sha256_in_prefix": "bd00157bfc7a3c512855fecab5d1e9cd242ea4423248b32d222b744f8a093a22",
+                "size_in_bytes": 9475
+            },
+            {
+                "_path": "include/igraph/igraph_strvector.h",
+                "path_type": "hardlink",
+                "sha256": "b6d0fbead4443ba441dde0f178b5ac41a754305a2d457ae441b57b0bc9b3d9da",
+                "sha256_in_prefix": "b6d0fbead4443ba441dde0f178b5ac41a754305a2d457ae441b57b0bc9b3d9da",
+                "size_in_bytes": 4836
+            },
+            {
+                "_path": "include/igraph/igraph_threading.h",
+                "path_type": "hardlink",
+                "sha256": "c94dc7793cc196f5d11390d0b34e8cd990579f8cae20f6acb04e4fda1380ee69",
+                "sha256_in_prefix": "c94dc7793cc196f5d11390d0b34e8cd990579f8cae20f6acb04e4fda1380ee69",
+                "size_in_bytes": 1346
+            },
+            {
+                "_path": "include/igraph/igraph_transitivity.h",
+                "path_type": "hardlink",
+                "sha256": "00630a7e61519c5f727d13c2c49ce844861f93dc6c6cef81321f8707c0ce1109",
+                "sha256_in_prefix": "00630a7e61519c5f727d13c2c49ce844861f93dc6c6cef81321f8707c0ce1109",
+                "size_in_bytes": 2556
+            },
+            {
+                "_path": "include/igraph/igraph_typed_list_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "fc780f0b51e98d79c20d77e87d5f79ba71ca884740bf03e069ea2f3f536bed0b",
+                "sha256_in_prefix": "fc780f0b51e98d79c20d77e87d5f79ba71ca884740bf03e069ea2f3f536bed0b",
+                "size_in_bytes": 4530
+            },
+            {
+                "_path": "include/igraph/igraph_types.h",
+                "path_type": "hardlink",
+                "sha256": "3dd27c42f8fd5ce1d245663d8bd9d777743cb71d3c54acbcb656f92805a57001",
+                "sha256_in_prefix": "3dd27c42f8fd5ce1d245663d8bd9d777743cb71d3c54acbcb656f92805a57001",
+                "size_in_bytes": 5104
+            },
+            {
+                "_path": "include/igraph/igraph_vector.h",
+                "path_type": "hardlink",
+                "sha256": "60566fad9df4ad5534ed43cd75587acb47b373b97860553722049bcb6568826c",
+                "sha256_in_prefix": "60566fad9df4ad5534ed43cd75587acb47b373b97860553722049bcb6568826c",
+                "size_in_bytes": 5250
+            },
+            {
+                "_path": "include/igraph/igraph_vector_list.h",
+                "path_type": "hardlink",
+                "sha256": "cacf0cd13890922a2dee8f986aa6830c7d644189265bd3a88fbf50a9ca54f3c5",
+                "sha256_in_prefix": "cacf0cd13890922a2dee8f986aa6830c7d644189265bd3a88fbf50a9ca54f3c5",
+                "size_in_bytes": 2075
+            },
+            {
+                "_path": "include/igraph/igraph_vector_pmt.h",
+                "path_type": "hardlink",
+                "sha256": "a256ad0da4344afa13b49093dd07d8038d4cd8814726b7b506f77f60de2e1a75",
+                "sha256_in_prefix": "a256ad0da4344afa13b49093dd07d8038d4cd8814726b7b506f77f60de2e1a75",
+                "size_in_bytes": 16457
+            },
+            {
+                "_path": "include/igraph/igraph_vector_ptr.h",
+                "path_type": "hardlink",
+                "sha256": "7d31b40a6c794f34fdfb777bce5ac9dd5334b5570655cb9a142fd9295e307cdd",
+                "sha256_in_prefix": "7d31b40a6c794f34fdfb777bce5ac9dd5334b5570655cb9a142fd9295e307cdd",
+                "size_in_bytes": 5130
+            },
+            {
+                "_path": "include/igraph/igraph_vector_type.h",
+                "path_type": "hardlink",
+                "sha256": "4914ab4efe46759831c4d5fe6fa47c1cc83fbe43428a1faf132336c6de1f0491",
+                "sha256_in_prefix": "4914ab4efe46759831c4d5fe6fa47c1cc83fbe43428a1faf132336c6de1f0491",
+                "size_in_bytes": 934
+            },
+            {
+                "_path": "include/igraph/igraph_version.h",
+                "path_type": "hardlink",
+                "sha256": "48f546601ae058071806643005e4a243a40e3eaee877c83935e51f47945b1c8a",
+                "sha256_in_prefix": "48f546601ae058071806643005e4a243a40e3eaee877c83935e51f47945b1c8a",
+                "size_in_bytes": 1256
+            },
+            {
+                "_path": "include/igraph/igraph_visitor.h",
+                "path_type": "hardlink",
+                "sha256": "68635033b9680cead7038dc59dd0b31504a06f0dae490edc865ea6e13be52d29",
+                "sha256_in_prefix": "68635033b9680cead7038dc59dd0b31504a06f0dae490edc865ea6e13be52d29",
+                "size_in_bytes": 5723
+            },
+            {
+                "_path": "lib/cmake/igraph/igraph-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "bf9e05469d2816e32196f39e7cabbf394b44db500e510a81e44bf46ce654d370",
+                "sha256_in_prefix": "bf9e05469d2816e32196f39e7cabbf394b44db500e510a81e44bf46ce654d370",
+                "size_in_bytes": 3675
+            },
+            {
+                "_path": "lib/cmake/igraph/igraph-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "811278fa1d205a326b17c2b94240ee809270afdbc76004ec423d62f5414774f1",
+                "sha256_in_prefix": "811278fa1d205a326b17c2b94240ee809270afdbc76004ec423d62f5414774f1",
+                "size_in_bytes": 2117
+            },
+            {
+                "_path": "lib/cmake/igraph/igraph-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "29c2767247991d6d1c6729ce206ef018f4106d62ee38a8ba9df35a5102797a7f",
+                "sha256_in_prefix": "29c2767247991d6d1c6729ce206ef018f4106d62ee38a8ba9df35a5102797a7f",
+                "size_in_bytes": 866
+            },
+            {
+                "_path": "lib/cmake/igraph/igraph-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "fd70568d62c48936e0f0a0bf49e4f3a5ac1e44885c711c07d9c03e6716cef917",
+                "sha256_in_prefix": "fd70568d62c48936e0f0a0bf49e4f3a5ac1e44885c711c07d9c03e6716cef917",
+                "size_in_bytes": 5660
+            },
+            {
+                "_path": "lib/libigraph.4.0.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "56b3e577111c7532a2eaf116ac8a474c4558b5b9a0fee6b4df8873c01248a055",
+                "sha256_in_prefix": "56b3e577111c7532a2eaf116ac8a474c4558b5b9a0fee6b4df8873c01248a055",
+                "size_in_bytes": 4803648
+            },
+            {
+                "_path": "lib/libigraph.4.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "56b3e577111c7532a2eaf116ac8a474c4558b5b9a0fee6b4df8873c01248a055",
+                "size_in_bytes": 4803648
+            },
+            {
+                "_path": "lib/libigraph.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "56b3e577111c7532a2eaf116ac8a474c4558b5b9a0fee6b4df8873c01248a055",
+                "size_in_bytes": 4803648
+            },
+            {
+                "_path": "lib/pkgconfig/igraph.pc",
+                "path_type": "hardlink",
+                "sha256": "da5f66c6cf9a45779ffeb4cac327fc03ce706878750094144b266a58fd087b7d",
+                "sha256_in_prefix": "e480faf41bfa6e91148ae75297eefe5ab966db8c9a874df7dca17a34b3318d74",
+                "size_in_bytes": 855
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "6d5374d8556c58c3614f620ee58cc738a402909adff3a2cead66bff588449fe3",
+    "size": 1572601,
+    "subdir": "osx-arm64",
+    "timestamp": 1766862354,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/igraph-1.0.1-h1ee73af_0.conda",
+    "version": "1.0.1"
+}

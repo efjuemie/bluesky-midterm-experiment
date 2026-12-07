@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "h5f17654_11_cpu",
+    "build_number": 11,
+    "build_string": "h5f17654_11_cpu",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=12.0",
+        "libabseil * cxx17*",
+        "libabseil >=20260817.0,<20260818.0a0",
+        "libarrow 26.0.1 hfd1ca91_11_cpu",
+        "libcxx >=21",
+        "libopentelemetry-cpp >=1.30.0,<1.31.0a0",
+        "libprotobuf >=7.35.1,<7.35.2.0a0",
+        "libre2-11 >=2025.11.5",
+        "libutf8proc >=2.12.0,<2.13.0a0",
+        "re2"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-compute-26.0.1-h5f17654_11_cpu",
+    "files": [
+        "lib/cmake/ArrowCompute/ArrowComputeConfig.cmake",
+        "lib/cmake/ArrowCompute/ArrowComputeConfigVersion.cmake",
+        "lib/cmake/ArrowCompute/ArrowComputeTargets-release.cmake",
+        "lib/cmake/ArrowCompute/ArrowComputeTargets.cmake",
+        "lib/libarrow_compute.2600.1.0.dylib",
+        "lib/libarrow_compute.2600.dylib",
+        "lib/libarrow_compute.dylib",
+        "lib/pkgconfig/arrow-compute.pc"
+    ],
+    "fn": "libarrow-compute-26.0.1-h5f17654_11_cpu.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-compute-26.0.1-h5f17654_11_cpu",
+        "type": 1
+    },
+    "md5": "4efca14f37e366a8848961ed0ce10e31",
+    "name": "libarrow-compute",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libarrow-compute-26.0.1-h5f17654_11_cpu.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/cmake/ArrowCompute/ArrowComputeConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "4559752a68fe3113e46ce0aa40898a1cf3b33d6a23a45b0970dd93f157f685e7",
+                "sha256_in_prefix": "4559752a68fe3113e46ce0aa40898a1cf3b33d6a23a45b0970dd93f157f685e7",
+                "size_in_bytes": 2341
+            },
+            {
+                "_path": "lib/cmake/ArrowCompute/ArrowComputeConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+                "size_in_bytes": 2765
+            },
+            {
+                "_path": "lib/cmake/ArrowCompute/ArrowComputeTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "1634c4c4977a929664daa1d7b4ff5be01784a1c03a64a580010ba79f1e982c57",
+                "sha256_in_prefix": "1634c4c4977a929664daa1d7b4ff5be01784a1c03a64a580010ba79f1e982c57",
+                "size_in_bytes": 1275
+            },
+            {
+                "_path": "lib/cmake/ArrowCompute/ArrowComputeTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "2832407b4a7e7d1036c83a1d8293101399a52b856fb7dd9ebc25f8a54900ea11",
+                "sha256_in_prefix": "2832407b4a7e7d1036c83a1d8293101399a52b856fb7dd9ebc25f8a54900ea11",
+                "size_in_bytes": 4254
+            },
+            {
+                "_path": "lib/libarrow_compute.2600.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "5ca4fcdcd0b06833fe5ced77646b9339fdd286022582e50e6e3b68e01e520c3a",
+                "sha256_in_prefix": "5ca4fcdcd0b06833fe5ced77646b9339fdd286022582e50e6e3b68e01e520c3a",
+                "size_in_bytes": 15012576
+            },
+            {
+                "_path": "lib/libarrow_compute.2600.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "5ca4fcdcd0b06833fe5ced77646b9339fdd286022582e50e6e3b68e01e520c3a",
+                "size_in_bytes": 15012576
+            },
+            {
+                "_path": "lib/libarrow_compute.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "5ca4fcdcd0b06833fe5ced77646b9339fdd286022582e50e6e3b68e01e520c3a",
+                "size_in_bytes": 15012576
+            },
+            {
+                "_path": "lib/pkgconfig/arrow-compute.pc",
+                "path_type": "hardlink",
+                "sha256": "6a560809c5e6c95683b32ca9eb2a4683416a4e512cd31a083a99fab8c9722f8f",
+                "sha256_in_prefix": "ee400a336d496a93c071505d913978f2a9773722b2fe0cee3b05f283f5553bd0",
+                "size_in_bytes": 1270
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "134fe5b6e2d31dcfd29ef4d290a87bfc434e1e3a3b413c047f2d748f0f95c424",
+    "size": 2288441,
+    "subdir": "osx-arm64",
+    "timestamp": 1796158473,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-compute-26.0.1-h5f17654_11_cpu.conda",
+    "version": "26.0.1"
+}

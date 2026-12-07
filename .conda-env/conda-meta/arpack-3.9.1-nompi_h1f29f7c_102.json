@@ -1,0 +1,199 @@
+{
+    "arch": "arm64",
+    "build": "nompi_h1f29f7c_102",
+    "build_number": 102,
+    "build_string": "nompi_h1f29f7c_102",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libblas >=3.9.0,<4.0a0",
+        "libcxx >=18",
+        "libgfortran >=5",
+        "libgfortran5 >=13.2.0",
+        "liblapack >=3.9.0,<4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/arpack-3.9.1-nompi_h1f29f7c_102",
+    "files": [
+        "include/arpack/arpack.h",
+        "include/arpack/arpack.hpp",
+        "include/arpack/arpackdef.h",
+        "include/arpack/arpackicb.h",
+        "include/arpack/debug.h",
+        "include/arpack/debugF90.h",
+        "include/arpack/debug_c.h",
+        "include/arpack/debug_c.hpp",
+        "include/arpack/stat.h",
+        "include/arpack/statF90.h",
+        "include/arpack/stat_c.h",
+        "include/arpack/stat_c.hpp",
+        "lib/cmake/arpackng/arpackng-config-version.cmake",
+        "lib/cmake/arpackng/arpackng-config.cmake",
+        "lib/cmake/arpackng/arpackngTargets-release.cmake",
+        "lib/cmake/arpackng/arpackngTargets.cmake",
+        "lib/libarpack.2.1.0.dylib",
+        "lib/libarpack.2.dylib",
+        "lib/libarpack.dylib",
+        "lib/pkgconfig/arpack.pc"
+    ],
+    "fn": "arpack-3.9.1-nompi_h1f29f7c_102.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/arpack-3.9.1-nompi_h1f29f7c_102",
+        "type": 1
+    },
+    "md5": "7da333ca69131caf002baf360f5de7f9",
+    "name": "arpack",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/arpack-3.9.1-nompi_h1f29f7c_102.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/arpack/arpack.h",
+                "path_type": "hardlink",
+                "sha256": "49a7cb415103c1444b54cfd67a013e6084a45f4e4b1fd64e12a47e7cb6c7781d",
+                "sha256_in_prefix": "49a7cb415103c1444b54cfd67a013e6084a45f4e4b1fd64e12a47e7cb6c7781d",
+                "size_in_bytes": 3680
+            },
+            {
+                "_path": "include/arpack/arpack.hpp",
+                "path_type": "hardlink",
+                "sha256": "0833b3b1a7d176699e724d27aa449062273bc7c9dcff9459d19deef2e241b398",
+                "sha256_in_prefix": "0833b3b1a7d176699e724d27aa449062273bc7c9dcff9459d19deef2e241b398",
+                "size_in_bytes": 12466
+            },
+            {
+                "_path": "include/arpack/arpackdef.h",
+                "path_type": "hardlink",
+                "sha256": "3eb25b43bb18b29338cbb4b393809bf439bdfb791406c26a7824762f0c2136ae",
+                "sha256_in_prefix": "3eb25b43bb18b29338cbb4b393809bf439bdfb791406c26a7824762f0c2136ae",
+                "size_in_bytes": 1003
+            },
+            {
+                "_path": "include/arpack/arpackicb.h",
+                "path_type": "hardlink",
+                "sha256": "d189a453a43d314ff5bf2cedaee3db7882ab73fdcd03656591291851b9d0a093",
+                "sha256_in_prefix": "d189a453a43d314ff5bf2cedaee3db7882ab73fdcd03656591291851b9d0a093",
+                "size_in_bytes": 196
+            },
+            {
+                "_path": "include/arpack/debug.h",
+                "path_type": "hardlink",
+                "sha256": "1ab93d4df8c25e490eaa0cd7028cded5a644465e22c171f5df2875d4f09228ee",
+                "sha256_in_prefix": "1ab93d4df8c25e490eaa0cd7028cded5a644465e22c171f5df2875d4f09228ee",
+                "size_in_bytes": 856
+            },
+            {
+                "_path": "include/arpack/debugF90.h",
+                "path_type": "hardlink",
+                "sha256": "b04ad40e097045cdc8a0feee873366725afe49b815b6a3b3696eb9de1426ea96",
+                "sha256_in_prefix": "b04ad40e097045cdc8a0feee873366725afe49b815b6a3b3696eb9de1426ea96",
+                "size_in_bytes": 863
+            },
+            {
+                "_path": "include/arpack/debug_c.h",
+                "path_type": "hardlink",
+                "sha256": "b204721a1ec2a9e89f6aae1020bbfefd6b09089dca5db633b4c630fe46455504",
+                "sha256_in_prefix": "b204721a1ec2a9e89f6aae1020bbfefd6b09089dca5db633b4c630fe46455504",
+                "size_in_bytes": 542
+            },
+            {
+                "_path": "include/arpack/debug_c.hpp",
+                "path_type": "hardlink",
+                "sha256": "dcb3a8903393f39ec32fd07dae78a910a82c70e008a0959e0a8933bd5bb05307",
+                "sha256_in_prefix": "dcb3a8903393f39ec32fd07dae78a910a82c70e008a0959e0a8933bd5bb05307",
+                "size_in_bytes": 562
+            },
+            {
+                "_path": "include/arpack/stat.h",
+                "path_type": "hardlink",
+                "sha256": "3e91c0175b11429b914b410fa6b7d46cc43187a618d535f656af338d2be0e355",
+                "sha256_in_prefix": "3e91c0175b11429b914b410fa6b7d46cc43187a618d535f656af338d2be0e355",
+                "size_in_bytes": 1042
+            },
+            {
+                "_path": "include/arpack/statF90.h",
+                "path_type": "hardlink",
+                "sha256": "f39883abcc51f99508d16f6bb7d76a30644e0ae49551e4ee3c4fb0e2722f80d1",
+                "sha256_in_prefix": "f39883abcc51f99508d16f6bb7d76a30644e0ae49551e4ee3c4fb0e2722f80d1",
+                "size_in_bytes": 1050
+            },
+            {
+                "_path": "include/arpack/stat_c.h",
+                "path_type": "hardlink",
+                "sha256": "b6a7596ae64a59d3b09f61b31e5d1f4a766a210b7ef2262190cda72bd124784a",
+                "sha256_in_prefix": "b6a7596ae64a59d3b09f61b31e5d1f4a766a210b7ef2262190cda72bd124784a",
+                "size_in_bytes": 834
+            },
+            {
+                "_path": "include/arpack/stat_c.hpp",
+                "path_type": "hardlink",
+                "sha256": "a3066eff992a0f3be24908bb7f16531bceb685a2e09e4821b51afa987e8b8a1f",
+                "sha256_in_prefix": "a3066eff992a0f3be24908bb7f16531bceb685a2e09e4821b51afa987e8b8a1f",
+                "size_in_bytes": 870
+            },
+            {
+                "_path": "lib/cmake/arpackng/arpackng-config-version.cmake",
+                "path_type": "hardlink",
+                "sha256": "68a6de6428908aba15a91eede8fc805252ec49feecca08e3aeafa85e00385ba9",
+                "sha256_in_prefix": "68a6de6428908aba15a91eede8fc805252ec49feecca08e3aeafa85e00385ba9",
+                "size_in_bytes": 366
+            },
+            {
+                "_path": "lib/cmake/arpackng/arpackng-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "c6b7ea5aeb6d33ec1915bb19aa4a3c58429d6afc8cb4b2aa70c4148d05d0e7a1",
+                "sha256_in_prefix": "c6b7ea5aeb6d33ec1915bb19aa4a3c58429d6afc8cb4b2aa70c4148d05d0e7a1",
+                "size_in_bytes": 1072
+            },
+            {
+                "_path": "lib/cmake/arpackng/arpackngTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "4fc48b3f8bc80f29f7aaf3ff4b117756e670c87b97a45596b4d897220c33a27d",
+                "sha256_in_prefix": "4fc48b3f8bc80f29f7aaf3ff4b117756e670c87b97a45596b4d897220c33a27d",
+                "size_in_bytes": 826
+            },
+            {
+                "_path": "lib/cmake/arpackng/arpackngTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "b8b19204738f725c075b185aa4964eabac6ba2d5d814579bc8b866e7de0ee1f6",
+                "sha256_in_prefix": "b8b19204738f725c075b185aa4964eabac6ba2d5d814579bc8b866e7de0ee1f6",
+                "size_in_bytes": 4192
+            },
+            {
+                "_path": "lib/libarpack.2.1.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "0833b86e0c7bf13ef98413243c99c21a003c4ad8e2bb689d800db7a546100c23",
+                "sha256_in_prefix": "0833b86e0c7bf13ef98413243c99c21a003c4ad8e2bb689d800db7a546100c23",
+                "size_in_bytes": 350288
+            },
+            {
+                "_path": "lib/libarpack.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0833b86e0c7bf13ef98413243c99c21a003c4ad8e2bb689d800db7a546100c23",
+                "size_in_bytes": 350288
+            },
+            {
+                "_path": "lib/libarpack.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0833b86e0c7bf13ef98413243c99c21a003c4ad8e2bb689d800db7a546100c23",
+                "size_in_bytes": 350288
+            },
+            {
+                "_path": "lib/pkgconfig/arpack.pc",
+                "path_type": "hardlink",
+                "sha256": "08f375dbd577cc1a30fa13ce65985ac74bfb3c763fafbe95a74d594d21485839",
+                "sha256_in_prefix": "1a21fb13ba04b084dcb62a13edd5c1f80ed7e8b1461c8afe94708a0dd07243b9",
+                "size_in_bytes": 1084
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "314fb780a811d1bcd31b34266016d1d49e754e37a476f8b18d8ea81599865444",
+    "size": 120348,
+    "subdir": "osx-arm64",
+    "timestamp": 1736084183,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/arpack-3.9.1-nompi_h1f29f7c_102.conda",
+    "version": "3.9.1"
+}

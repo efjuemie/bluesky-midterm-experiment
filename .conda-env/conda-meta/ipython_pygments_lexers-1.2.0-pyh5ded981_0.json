@@ -1,0 +1,120 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "pygments",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0",
+    "files": [
+        "lib/python3.11/site-packages/ipython_pygments_lexers/__init__.py",
+        "lib/python3.11/site-packages/ipython_pygments_lexers/py.typed",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/ipython_pygments_lexers/__pycache__/__init__.cpython-311.pyc"
+    ],
+    "fn": "ipython_pygments_lexers-1.2.0-pyh5ded981_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "1f7299a3ece08f8b817a329fb732fa37",
+    "name": "ipython_pygments_lexers",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "0522f5ed1b79a75d12d5f958b22269403ab957d435d9fe345d6b0b6af43b2f41",
+                "sha256_in_prefix": "0522f5ed1b79a75d12d5f958b22269403ab957d435d9fe345d6b0b6af43b2f41",
+                "size_in_bytes": 20513
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "dcc3ebe4b9463a394b8bd41c430045760adf08db729e7b7d68321fde57f351e9",
+                "sha256_in_prefix": "dcc3ebe4b9463a394b8bd41c430045760adf08db729e7b7d68321fde57f351e9",
+                "size_in_bytes": 1556
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "c13958c3d7854807ce6845fbfe237dcd622399f9721faf3f374e919320f2f4e3",
+                "sha256_in_prefix": "c13958c3d7854807ce6845fbfe237dcd622399f9721faf3f374e919320f2f4e3",
+                "size_in_bytes": 1049
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "sha256_in_prefix": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "383c1b8f767f979cde235dc320de3fdf35f9c01558176c2c36b10b292a14e083",
+                "sha256_in_prefix": "383c1b8f767f979cde235dc320de3fdf35f9c01558176c2c36b10b292a14e083",
+                "size_in_bytes": 143
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "87285eeabd14bc7bd93d5f4426fcae8c895bf0282d46543b47aa1b86f33fb3e6",
+                "sha256_in_prefix": "87285eeabd14bc7bd93d5f4426fcae8c895bf0282d46543b47aa1b86f33fb3e6",
+                "size_in_bytes": 170
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers-1.2.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "b1d0dbc0fa79774d34b8e2d0aec91d50d8caf05f7b40fc22c3010a4bd9ad2bf9",
+                "sha256_in_prefix": "b1d0dbc0fa79774d34b8e2d0aec91d50d8caf05f7b40fc22c3010a4bd9ad2bf9",
+                "size_in_bytes": 1535
+            },
+            {
+                "_path": "lib/python3.11/site-packages/ipython_pygments_lexers/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "88bf9372770371fef41fc8bc6af3872c2ec3ffbda84069525530a83f88a4cbf0",
+    "size": 15936,
+    "subdir": "noarch",
+    "timestamp": 1796378023,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/ipython_pygments_lexers-1.2.0-pyh5ded981_0.conda",
+    "version": "1.2.0"
+}

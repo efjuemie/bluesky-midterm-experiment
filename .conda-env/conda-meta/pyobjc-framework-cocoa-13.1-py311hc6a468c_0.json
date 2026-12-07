@@ -1,0 +1,448 @@
+{
+    "arch": "arm64",
+    "build": "py311hc6a468c_0",
+    "build_number": 0,
+    "build_string": "py311hc6a468c_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "pyobjc-core 13.1",
+        "libffi",
+        "__osx >=11.3",
+        "libffi >=3.7.0,<3.8.0a0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyobjc-framework-cocoa-13.1-py311hc6a468c_0",
+    "files": [
+        "lib/python3.11/site-packages/AppKit/_AppKit.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/AppKit/__init__.py",
+        "lib/python3.11/site-packages/AppKit/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/AppKit/__pycache__/_metadata.cpython-311.pyc",
+        "lib/python3.11/site-packages/AppKit/__pycache__/_nsapp.cpython-311.pyc",
+        "lib/python3.11/site-packages/AppKit/_inlines.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/AppKit/_metadata.py",
+        "lib/python3.11/site-packages/AppKit/_nsapp.py",
+        "lib/python3.11/site-packages/Cocoa/__init__.py",
+        "lib/python3.11/site-packages/Cocoa/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/CoreFoundation/_CoreFoundation.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/CoreFoundation/__init__.py",
+        "lib/python3.11/site-packages/CoreFoundation/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/CoreFoundation/__pycache__/_metadata.cpython-311.pyc",
+        "lib/python3.11/site-packages/CoreFoundation/__pycache__/_static.cpython-311.pyc",
+        "lib/python3.11/site-packages/CoreFoundation/_inlines.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/CoreFoundation/_metadata.py",
+        "lib/python3.11/site-packages/CoreFoundation/_static.py",
+        "lib/python3.11/site-packages/Foundation/_Foundation.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/Foundation/__init__.py",
+        "lib/python3.11/site-packages/Foundation/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_context.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_functiondefines.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_metadata.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_nsindexset.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_nsobject.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/__pycache__/_nsurl.cpython-311.pyc",
+        "lib/python3.11/site-packages/Foundation/_context.py",
+        "lib/python3.11/site-packages/Foundation/_functiondefines.py",
+        "lib/python3.11/site-packages/Foundation/_inlines.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/Foundation/_metadata.py",
+        "lib/python3.11/site-packages/Foundation/_nsindexset.py",
+        "lib/python3.11/site-packages/Foundation/_nsobject.py",
+        "lib/python3.11/site-packages/Foundation/_nsurl.py",
+        "lib/python3.11/site-packages/PyObjCTools/AppCategories.py",
+        "lib/python3.11/site-packages/PyObjCTools/AppHelper.py",
+        "lib/python3.11/site-packages/PyObjCTools/Conversion.py",
+        "lib/python3.11/site-packages/PyObjCTools/FndCategories.py",
+        "lib/python3.11/site-packages/PyObjCTools/__pycache__/AppCategories.cpython-311.pyc",
+        "lib/python3.11/site-packages/PyObjCTools/__pycache__/AppHelper.cpython-311.pyc",
+        "lib/python3.11/site-packages/PyObjCTools/__pycache__/Conversion.cpython-311.pyc",
+        "lib/python3.11/site-packages/PyObjCTools/__pycache__/FndCategories.cpython-311.pyc",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/METADATA",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/RECORD",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/WHEEL",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/licenses/LICENSE.txt",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/pyobjc-build-info.txt",
+        "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/top_level.txt"
+    ],
+    "fn": "pyobjc-framework-cocoa-13.1-py311hc6a468c_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyobjc-framework-cocoa-13.1-py311hc6a468c_0",
+        "type": 1
+    },
+    "md5": "019fc31dafe8265d503c5ce1123bbd89",
+    "name": "pyobjc-framework-cocoa",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pyobjc-framework-cocoa-13.1-py311hc6a468c_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/_AppKit.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "aa7c8cd04cb482237050c9b2e5ace5a307f8217e6d520c89b97bb8229e55ce6d",
+                "sha256_in_prefix": "aa7c8cd04cb482237050c9b2e5ace5a307f8217e6d520c89b97bb8229e55ce6d",
+                "size_in_bytes": 262336
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "215886cba0ed3b4a02eeb5aa8184d3c556fadd37b52e0061257a192ca50f6446",
+                "sha256_in_prefix": "215886cba0ed3b4a02eeb5aa8184d3c556fadd37b52e0061257a192ca50f6446",
+                "size_in_bytes": 8448
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "889b2a04ce55af61c24a36abbd3d5395743ff47a27c871a32dbe57b6fb85ea6e",
+                "sha256_in_prefix": "889b2a04ce55af61c24a36abbd3d5395743ff47a27c871a32dbe57b6fb85ea6e",
+                "size_in_bytes": 7523
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/__pycache__/_metadata.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "93212f2a39c95acd334e4dbabe94ff6e53b9184832404ba34ceb522b721673fe",
+                "sha256_in_prefix": "93212f2a39c95acd334e4dbabe94ff6e53b9184832404ba34ceb522b721673fe",
+                "size_in_bytes": 738094
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/__pycache__/_nsapp.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "aeec67360ad19a3fa4e6d9b0effe1d987d37aaf9fe1bec4da62540d019e82d2a",
+                "sha256_in_prefix": "aeec67360ad19a3fa4e6d9b0effe1d987d37aaf9fe1bec4da62540d019e82d2a",
+                "size_in_bytes": 2120
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/_inlines.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "36fc24f2f34ebbea4d03b2546da00f208ac960153e510e5a9fe4fcf7b6d14766",
+                "sha256_in_prefix": "36fc24f2f34ebbea4d03b2546da00f208ac960153e510e5a9fe4fcf7b6d14766",
+                "size_in_bytes": 68496
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/_metadata.py",
+                "path_type": "hardlink",
+                "sha256": "528f25a35b1565c560cb10310c7505db6b0046d2907055330173b33ffda0af9e",
+                "sha256_in_prefix": "528f25a35b1565c560cb10310c7505db6b0046d2907055330173b33ffda0af9e",
+                "size_in_bytes": 826969
+            },
+            {
+                "_path": "lib/python3.11/site-packages/AppKit/_nsapp.py",
+                "path_type": "hardlink",
+                "sha256": "d61a395830f19efd05f09029c65b2318d02250d5c041b0892a07626e73ee3dd9",
+                "sha256_in_prefix": "d61a395830f19efd05f09029c65b2318d02250d5c041b0892a07626e73ee3dd9",
+                "size_in_bytes": 663
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Cocoa/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e790e1f18f8928821a767489a40fbebfca7e92bce14e72f7c0c5e974b0fe4953",
+                "sha256_in_prefix": "e790e1f18f8928821a767489a40fbebfca7e92bce14e72f7c0c5e974b0fe4953",
+                "size_in_bytes": 614
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Cocoa/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "b8ba1bd06fbac5eca4cdf80de9051687f366cc2f03af63d640ca023caafd644e",
+                "sha256_in_prefix": "b8ba1bd06fbac5eca4cdf80de9051687f366cc2f03af63d640ca023caafd644e",
+                "size_in_bytes": 1345
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/_CoreFoundation.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "027ff95bf9f40f1c4b6800bcd1e9b58623a1067fcfaa879b32959d1d91f21e8a",
+                "sha256_in_prefix": "027ff95bf9f40f1c4b6800bcd1e9b58623a1067fcfaa879b32959d1d91f21e8a",
+                "size_in_bytes": 115216
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e0c1f5dddeef99a56bc7b529de8ec8dbd9c26e0fed91c2e21d5523bcf1e4fced",
+                "sha256_in_prefix": "e0c1f5dddeef99a56bc7b529de8ec8dbd9c26e0fed91c2e21d5523bcf1e4fced",
+                "size_in_bytes": 966
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "68493a59ad2c4c29711434db66e787ae02269837a1472dce4944ea877cbe8c35",
+                "sha256_in_prefix": "68493a59ad2c4c29711434db66e787ae02269837a1472dce4944ea877cbe8c35",
+                "size_in_bytes": 1817
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/__pycache__/_metadata.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "256becd5df1fc886f8975e64d9f98c1f0eb27e98e150117ca3e922099854679c",
+                "sha256_in_prefix": "256becd5df1fc886f8975e64d9f98c1f0eb27e98e150117ca3e922099854679c",
+                "size_in_bytes": 138811
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/__pycache__/_static.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1229b2bb65df403f5dfbd4122db49a3c542adecd7ce05da4095a999bebd857ad",
+                "sha256_in_prefix": "1229b2bb65df403f5dfbd4122db49a3c542adecd7ce05da4095a999bebd857ad",
+                "size_in_bytes": 5253
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/_inlines.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "90088f85aaa4ad8681a7df55e4d1773d699a9dfb834b1cc99963c31ac0dfeba4",
+                "sha256_in_prefix": "90088f85aaa4ad8681a7df55e4d1773d699a9dfb834b1cc99963c31ac0dfeba4",
+                "size_in_bytes": 71072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/_metadata.py",
+                "path_type": "hardlink",
+                "sha256": "70e5137579bb27f0e5e2865c24e2dd25a176ba96b8b63a1919c1ffff77cb80ae",
+                "sha256_in_prefix": "70e5137579bb27f0e5e2865c24e2dd25a176ba96b8b63a1919c1ffff77cb80ae",
+                "size_in_bytes": 155908
+            },
+            {
+                "_path": "lib/python3.11/site-packages/CoreFoundation/_static.py",
+                "path_type": "hardlink",
+                "sha256": "5413c005ad61cf9329322152e8d4d6996a7a8ef8c1499077a5565bca517e3f80",
+                "sha256_in_prefix": "5413c005ad61cf9329322152e8d4d6996a7a8ef8c1499077a5565bca517e3f80",
+                "size_in_bytes": 2880
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_Foundation.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "fdc880035d5dcf28dbc297c5987a2356b6c841e17c31916c112294e7a87ac4e7",
+                "sha256_in_prefix": "fdc880035d5dcf28dbc297c5987a2356b6c841e17c31916c112294e7a87ac4e7",
+                "size_in_bytes": 106032
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "12365b2118e5cc36e304b79079e3cd7cb19bcd72382e927927760ac46c27fb85",
+                "sha256_in_prefix": "12365b2118e5cc36e304b79079e3cd7cb19bcd72382e927927760ac46c27fb85",
+                "size_in_bytes": 6822
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "64f84bac1e0457eb9af524cb16614ba02572e54c58fa7537d629c99d498e63b9",
+                "sha256_in_prefix": "64f84bac1e0457eb9af524cb16614ba02572e54c58fa7537d629c99d498e63b9",
+                "size_in_bytes": 10885
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_context.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "bbb24cc3d025026a02b105c1b365953b086399889150692e4e40b2e30fd5f081",
+                "sha256_in_prefix": "bbb24cc3d025026a02b105c1b365953b086399889150692e4e40b2e30fd5f081",
+                "size_in_bytes": 2567
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_functiondefines.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "362de91880cfa86e1a2163f2a5f34be86645e3b0c5a11605b8d7053096b92576",
+                "sha256_in_prefix": "362de91880cfa86e1a2163f2a5f34be86645e3b0c5a11605b8d7053096b92576",
+                "size_in_bytes": 2992
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_metadata.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "beb942b42d6c2e3c47b1ba556601deb228d38e868feb4f224629e2263f0903be",
+                "sha256_in_prefix": "beb942b42d6c2e3c47b1ba556601deb228d38e868feb4f224629e2263f0903be",
+                "size_in_bytes": 405546
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_nsindexset.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4607f0eea560872b7aa88446b835d826df2e5fe1e44f19e9ba854887f810381a",
+                "sha256_in_prefix": "4607f0eea560872b7aa88446b835d826df2e5fe1e44f19e9ba854887f810381a",
+                "size_in_bytes": 1310
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_nsobject.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "576316906b544986c7837526f57fe77497f6d4fe2199af91fbe9ecf81c72bb8b",
+                "sha256_in_prefix": "576316906b544986c7837526f57fe77497f6d4fe2199af91fbe9ecf81c72bb8b",
+                "size_in_bytes": 10757
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/__pycache__/_nsurl.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "ef14928c43e95788ba5179d399857669adb1a7583fff52908fa2aa5699c352ba",
+                "sha256_in_prefix": "ef14928c43e95788ba5179d399857669adb1a7583fff52908fa2aa5699c352ba",
+                "size_in_bytes": 1279
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_context.py",
+                "path_type": "hardlink",
+                "sha256": "17e3938aa07509bd967f9c5668549c80d39ff144910caaff54acc9a5c25d88da",
+                "sha256_in_prefix": "17e3938aa07509bd967f9c5668549c80d39ff144910caaff54acc9a5c25d88da",
+                "size_in_bytes": 713
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_functiondefines.py",
+                "path_type": "hardlink",
+                "sha256": "4e469b16c96075e01a9bc85dcac758b7bb037c61392a406c983265020cca2a25",
+                "sha256_in_prefix": "4e469b16c96075e01a9bc85dcac758b7bb037c61392a406c983265020cca2a25",
+                "size_in_bytes": 1532
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_inlines.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "e1a4fb20a8f5e3dec7e751208098e895af120f5894465c774004a98078e9cc82",
+                "sha256_in_prefix": "e1a4fb20a8f5e3dec7e751208098e895af120f5894465c774004a98078e9cc82",
+                "size_in_bytes": 71952
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_metadata.py",
+                "path_type": "hardlink",
+                "sha256": "4d030b7d02342fcacbd1161d83b26a20b30193346c1374928bb1e3a1eb382ea2",
+                "sha256_in_prefix": "4d030b7d02342fcacbd1161d83b26a20b30193346c1374928bb1e3a1eb382ea2",
+                "size_in_bytes": 480749
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_nsindexset.py",
+                "path_type": "hardlink",
+                "sha256": "dbe1165eeae7d813187f2c0c24b0d6c31407142db544a83deb01c1d35cbf90d8",
+                "sha256_in_prefix": "dbe1165eeae7d813187f2c0c24b0d6c31407142db544a83deb01c1d35cbf90d8",
+                "size_in_bytes": 394
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_nsobject.py",
+                "path_type": "hardlink",
+                "sha256": "e4855789690c21620a12617e2f9f316e9fc7828191d5c2734d06fdcca690a51d",
+                "sha256_in_prefix": "e4855789690c21620a12617e2f9f316e9fc7828191d5c2734d06fdcca690a51d",
+                "size_in_bytes": 7547
+            },
+            {
+                "_path": "lib/python3.11/site-packages/Foundation/_nsurl.py",
+                "path_type": "hardlink",
+                "sha256": "b02023e99533c18adbaa1278db9e2ba1aeb65e0a508ebcf63fa8ff2558b124e6",
+                "sha256_in_prefix": "b02023e99533c18adbaa1278db9e2ba1aeb65e0a508ebcf63fa8ff2558b124e6",
+                "size_in_bytes": 603
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/AppCategories.py",
+                "path_type": "hardlink",
+                "sha256": "2686d848d3e27105c2572aa6a150107af58680e9aa62b53921b2789bae4328ce",
+                "sha256_in_prefix": "2686d848d3e27105c2572aa6a150107af58680e9aa62b53921b2789bae4328ce",
+                "size_in_bytes": 841
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/AppHelper.py",
+                "path_type": "hardlink",
+                "sha256": "dde9fec5af4a2822450f74b38110b9c6fd746274bb00f5da238085800f1987a3",
+                "sha256_in_prefix": "dde9fec5af4a2822450f74b38110b9c6fd746274bb00f5da238085800f1987a3",
+                "size_in_bytes": 9603
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/Conversion.py",
+                "path_type": "hardlink",
+                "sha256": "0862088211b5a04e29b6c4e1d858af9fc3a65677bc9f761a62c79253e3123f37",
+                "sha256_in_prefix": "0862088211b5a04e29b6c4e1d858af9fc3a65677bc9f761a62c79253e3123f37",
+                "size_in_bytes": 7913
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/FndCategories.py",
+                "path_type": "hardlink",
+                "sha256": "b0c1647cdc8fea3c48f118dced99d918780300de7eac63cd4606745139566204",
+                "sha256_in_prefix": "b0c1647cdc8fea3c48f118dced99d918780300de7eac63cd4606745139566204",
+                "size_in_bytes": 1027
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/__pycache__/AppCategories.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "63fc40a6074b9018d153ba4d0c14c681649dfedf495ffe423b1cba3c18418e6e",
+                "sha256_in_prefix": "63fc40a6074b9018d153ba4d0c14c681649dfedf495ffe423b1cba3c18418e6e",
+                "size_in_bytes": 2414
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/__pycache__/AppHelper.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "5852072d2c72a9cff2c13797f4dd59b1f3a6c966d01f864026703cc2cf6469f5",
+                "sha256_in_prefix": "5852072d2c72a9cff2c13797f4dd59b1f3a6c966d01f864026703cc2cf6469f5",
+                "size_in_bytes": 15616
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/__pycache__/Conversion.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "829a09c1d425294d8d1da7e7caef30d071b3ba963ffb9ad3d26392f86d681804",
+                "sha256_in_prefix": "829a09c1d425294d8d1da7e7caef30d071b3ba963ffb9ad3d26392f86d681804",
+                "size_in_bytes": 10145
+            },
+            {
+                "_path": "lib/python3.11/site-packages/PyObjCTools/__pycache__/FndCategories.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "577b8f6fec9b228104996d4f5b4bc05c9cf490b850d2184e84c91469620ffc22",
+                "sha256_in_prefix": "577b8f6fec9b228104996d4f5b4bc05c9cf490b850d2184e84c91469620ffc22",
+                "size_in_bytes": 2333
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "1e52c49e11179e5c7e746bfd676f5009d318fd7003ff0b29a0b62539726b07e2",
+                "sha256_in_prefix": "1e52c49e11179e5c7e746bfd676f5009d318fd7003ff0b29a0b62539726b07e2",
+                "size_in_bytes": 2553
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "07b9c261e9834137ad8bc6c12fa57b005d924be481c979f346e9a18e7f8eccfa",
+                "sha256_in_prefix": "07b9c261e9834137ad8bc6c12fa57b005d924be481c979f346e9a18e7f8eccfa",
+                "size_in_bytes": 3915
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "sha256_in_prefix": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "9dfd03fcdb937439aaf537a9ce419e19871d4448488e998a600d22fdcbfbac2b",
+                "sha256_in_prefix": "9dfd03fcdb937439aaf537a9ce419e19871d4448488e998a600d22fdcbfbac2b",
+                "size_in_bytes": 134
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/licenses/LICENSE.txt",
+                "path_type": "hardlink",
+                "sha256": "0ca04b07928d4872b9d9bb22187ca0426dd8bfab08f26eada0999a71dc81aaff",
+                "sha256_in_prefix": "0ca04b07928d4872b9d9bb22187ca0426dd8bfab08f26eada0999a71dc81aaff",
+                "size_in_bytes": 1249
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/pyobjc-build-info.txt",
+                "path_type": "hardlink",
+                "sha256": "50dd7907f589babc0d2ac3c0193011ccc4213b9a75e8ad90f136122c117455d8",
+                "sha256_in_prefix": "50dd7907f589babc0d2ac3c0193011ccc4213b9a75e8ad90f136122c117455d8",
+                "size_in_bytes": 85
+            },
+            {
+                "_path": "lib/python3.11/site-packages/pyobjc_framework_cocoa-13.1.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "d50b275cab2a7d3f48668efb109cf99b17275ca2ffe6ebabb4c985c72ff3bbc9",
+                "sha256_in_prefix": "d50b275cab2a7d3f48668efb109cf99b17275ca2ffe6ebabb4c985c72ff3bbc9",
+                "size_in_bytes": 62
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "9ba2f9227cf1244eefea4119c0605839a974498058c2a0f19b3a10ba1dfd4dfc",
+    "size": 429138,
+    "subdir": "osx-arm64",
+    "timestamp": 1795672063,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pyobjc-framework-cocoa-13.1-py311hc6a468c_0.conda",
+    "version": "13.1"
+}

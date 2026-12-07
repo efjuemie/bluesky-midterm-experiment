@@ -1,0 +1,151 @@
+{
+    "build": "pyh5ded981_0",
+    "build_number": 0,
+    "build_string": "pyh5ded981_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0",
+    "files": [
+        "lib/python3.11/site-packages/tomli/__init__.py",
+        "lib/python3.11/site-packages/tomli/_parser.py",
+        "lib/python3.11/site-packages/tomli/_re.py",
+        "lib/python3.11/site-packages/tomli/_types.py",
+        "lib/python3.11/site-packages/tomli/py.typed",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/tomli-2.5.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/tomli/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/tomli/__pycache__/_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/tomli/__pycache__/_re.cpython-311.pyc",
+        "lib/python3.11/site-packages/tomli/__pycache__/_types.cpython-311.pyc"
+    ],
+    "fn": "tomli-2.5.0-pyh5ded981_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0",
+        "type": 1
+    },
+    "md5": "36d6a162326c52d6339c8b606f43932d",
+    "name": "tomli",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/tomli/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "7182927b251660b7d649eec79e0dcaf03a59973793400990a693d9f6f8b73eca",
+                "sha256_in_prefix": "7182927b251660b7d649eec79e0dcaf03a59973793400990a693d9f6f8b73eca",
+                "size_in_bytes": 314
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/_parser.py",
+                "path_type": "hardlink",
+                "sha256": "3e782f1bc85639ecef630ae686df3d849f2bedd2e9c987d8f5109a5a154df131",
+                "sha256_in_prefix": "3e782f1bc85639ecef630ae686df3d849f2bedd2e9c987d8f5109a5a154df131",
+                "size_in_bytes": 26727
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/_re.py",
+                "path_type": "hardlink",
+                "sha256": "a12359fe294523a72112e434d58452a14c9d050affa2417f9927474e4166bfdd",
+                "sha256_in_prefix": "a12359fe294523a72112e434d58452a14c9d050affa2417f9927474e4166bfdd",
+                "size_in_bytes": 3396
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/_types.py",
+                "path_type": "hardlink",
+                "sha256": "f864c6d9552a929c7032ace654ee05ef26ca75d21b027b801d77e65907138b74",
+                "sha256_in_prefix": "f864c6d9552a929c7032ace654ee05ef26ca75d21b027b801d77e65907138b74",
+                "size_in_bytes": 254
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/py.typed",
+                "path_type": "hardlink",
+                "sha256": "f0f8f2675695a10a5156fb7bd66bafbaae6a13e8d315990af862c792175e6e67",
+                "sha256_in_prefix": "f0f8f2675695a10a5156fb7bd66bafbaae6a13e8d315990af862c792175e6e67",
+                "size_in_bytes": 26
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "91899b0158243d859ca66a875d693bc98c2d979a52854b70d1ee0699f22b5d76",
+                "sha256_in_prefix": "91899b0158243d859ca66a875d693bc98c2d979a52854b70d1ee0699f22b5d76",
+                "size_in_bytes": 10348
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "e48b505dca5fea704846deda75bd17272e0ddff79408ea302e06ee322becd1af",
+                "sha256_in_prefix": "e48b505dca5fea704846deda75bd17272e0ddff79408ea302e06ee322becd1af",
+                "size_in_bytes": 1103
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d",
+                "sha256_in_prefix": "96a37c8d7b7f425a05386731f644adbd66ebca17c45e8236176cfe614466df9d",
+                "size_in_bytes": 81
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "20f39913d97e36d3492a29edb34e694b9fa297c2002bd0e6b302ed29bff526af",
+                "sha256_in_prefix": "20f39913d97e36d3492a29edb34e694b9fa297c2002bd0e6b302ed29bff526af",
+                "size_in_bytes": 116
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli-2.5.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+                "sha256_in_prefix": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+                "size_in_bytes": 1072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/__pycache__/_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/__pycache__/_re.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/tomli/__pycache__/_types.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "93b6f517fb7adff00b62be02b798d384a1b34d0e368fdb576fb248bcb3bb9ec7",
+    "size": 21687,
+    "subdir": "noarch",
+    "timestamp": 1791394576,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda",
+    "version": "2.5.0"
+}

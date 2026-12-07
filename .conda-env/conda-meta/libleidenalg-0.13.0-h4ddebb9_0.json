@@ -1,0 +1,189 @@
+{
+    "arch": "arm64",
+    "build": "h4ddebb9_0",
+    "build_number": 0,
+    "build_string": "h4ddebb9_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "igraph >=1.0.1,<1.1.0a0",
+        "libcxx >=19"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libleidenalg-0.13.0-h4ddebb9_0",
+    "files": [
+        "include/libleidenalg/CPMVertexPartition.h",
+        "include/libleidenalg/GraphHelper.h",
+        "include/libleidenalg/LinearResolutionParameterVertexPartition.h",
+        "include/libleidenalg/ModularityVertexPartition.h",
+        "include/libleidenalg/MutableVertexPartition.h",
+        "include/libleidenalg/Optimiser.h",
+        "include/libleidenalg/RBConfigurationVertexPartition.h",
+        "include/libleidenalg/RBERVertexPartition.h",
+        "include/libleidenalg/ResolutionParameterVertexPartition.h",
+        "include/libleidenalg/SignificanceVertexPartition.h",
+        "include/libleidenalg/SurpriseVertexPartition.h",
+        "include/libleidenalg/libleidenalg_export.h",
+        "lib/cmake/libleidenalg/libleidenalgConfig.cmake",
+        "lib/cmake/libleidenalg/libleidenalgConfigVersion.cmake",
+        "lib/cmake/libleidenalg/libleidenalgTargets-release.cmake",
+        "lib/cmake/libleidenalg/libleidenalgTargets.cmake",
+        "lib/liblibleidenalg.0.11.1.dylib",
+        "lib/liblibleidenalg.1.dylib",
+        "lib/liblibleidenalg.dylib"
+    ],
+    "fn": "libleidenalg-0.13.0-h4ddebb9_0.conda",
+    "license": "GPL-3.0-or-later",
+    "license_family": "GPL",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libleidenalg-0.13.0-h4ddebb9_0",
+        "type": 1
+    },
+    "md5": "ad87734a1d6ff1a7d6831bc063754bda",
+    "name": "libleidenalg",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/libleidenalg-0.13.0-h4ddebb9_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/libleidenalg/CPMVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "46d5d94f1bc20a6bf2e8dde75ff67eddebae91feb52b504bd8596401986069c6",
+                "sha256_in_prefix": "46d5d94f1bc20a6bf2e8dde75ff67eddebae91feb52b504bd8596401986069c6",
+                "size_in_bytes": 863
+            },
+            {
+                "_path": "include/libleidenalg/GraphHelper.h",
+                "path_type": "hardlink",
+                "sha256": "fb1d2985daa37dfc2aaf7ea175f536de8d5ed23bd82ac8693cc8031351661de9",
+                "sha256_in_prefix": "fb1d2985daa37dfc2aaf7ea175f536de8d5ed23bd82ac8693cc8031351661de9",
+                "size_in_bytes": 6786
+            },
+            {
+                "_path": "include/libleidenalg/LinearResolutionParameterVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "21bb4c8ee84f2d052bf11d854b4bdd3db6100df17cd8e0c696682a50905af6a9",
+                "sha256_in_prefix": "21bb4c8ee84f2d052bf11d854b4bdd3db6100df17cd8e0c696682a50905af6a9",
+                "size_in_bytes": 768
+            },
+            {
+                "_path": "include/libleidenalg/ModularityVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "5cb5e0a9be673735f2e02103895a1697eedf070a087e01fe87bf5ffdf34de8ee",
+                "sha256_in_prefix": "5cb5e0a9be673735f2e02103895a1697eedf070a087e01fe87bf5ffdf34de8ee",
+                "size_in_bytes": 691
+            },
+            {
+                "_path": "include/libleidenalg/MutableVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "1620072ef73080e81740147bf7372ab45a41e237d648478d184f28eec93e86c2",
+                "sha256_in_prefix": "1620072ef73080e81740147bf7372ab45a41e237d648478d184f28eec93e86c2",
+                "size_in_bytes": 7220
+            },
+            {
+                "_path": "include/libleidenalg/Optimiser.h",
+                "path_type": "hardlink",
+                "sha256": "8a047b232bdfd607e36dde0ae78841e8d61dd84bc36f26dbeaab5347113f22ad",
+                "sha256_in_prefix": "8a047b232bdfd607e36dde0ae78841e8d61dd84bc36f26dbeaab5347113f22ad",
+                "size_in_bytes": 6757
+            },
+            {
+                "_path": "include/libleidenalg/RBConfigurationVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "a63bd4739bd4858c8b477af98a844b1510b823a6e03ba6330d630aaddf741e7f",
+                "sha256_in_prefix": "a63bd4739bd4858c8b477af98a844b1510b823a6e03ba6330d630aaddf741e7f",
+                "size_in_bytes": 1009
+            },
+            {
+                "_path": "include/libleidenalg/RBERVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "5472267e41a1768b32bcd2d8cca50bfacab77959267aefea01b06aa4fc0dd1a6",
+                "sha256_in_prefix": "5472267e41a1768b32bcd2d8cca50bfacab77959267aefea01b06aa4fc0dd1a6",
+                "size_in_bytes": 889
+            },
+            {
+                "_path": "include/libleidenalg/ResolutionParameterVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "7abe80e6604e4331147a27f9c2cda15e0ef714b57e8e44fb285ce2921294203b",
+                "sha256_in_prefix": "7abe80e6604e4331147a27f9c2cda15e0ef714b57e8e44fb285ce2921294203b",
+                "size_in_bytes": 1057
+            },
+            {
+                "_path": "include/libleidenalg/SignificanceVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "1eefe103562df9c5cf053dd2407089bc7e84c910deed2fab4d359ece98852195",
+                "sha256_in_prefix": "1eefe103562df9c5cf053dd2407089bc7e84c910deed2fab4d359ece98852195",
+                "size_in_bytes": 701
+            },
+            {
+                "_path": "include/libleidenalg/SurpriseVertexPartition.h",
+                "path_type": "hardlink",
+                "sha256": "36132d7f8b280a5e594036e8e44d805a8284edfab26bb0b2b6ca558d5a37693f",
+                "sha256_in_prefix": "36132d7f8b280a5e594036e8e44d805a8284edfab26bb0b2b6ca558d5a37693f",
+                "size_in_bytes": 800
+            },
+            {
+                "_path": "include/libleidenalg/libleidenalg_export.h",
+                "path_type": "hardlink",
+                "sha256": "a8feb3bd6e980b4a3d631ab0818110e48de133e783dc8b50c4738d5144bdac0b",
+                "sha256_in_prefix": "a8feb3bd6e980b4a3d631ab0818110e48de133e783dc8b50c4738d5144bdac0b",
+                "size_in_bytes": 1211
+            },
+            {
+                "_path": "lib/cmake/libleidenalg/libleidenalgConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "742da1c3ce116ddcdcff070c8e0d4c4e1aa629451bc2ee54c2a998538c6e5e8a",
+                "sha256_in_prefix": "742da1c3ce116ddcdcff070c8e0d4c4e1aa629451bc2ee54c2a998538c6e5e8a",
+                "size_in_bytes": 1595
+            },
+            {
+                "_path": "lib/cmake/libleidenalg/libleidenalgConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "a88bc9f7c5d2cd861098cc4e7d78ff9b77c26b65c917e56ebd5ab9e7acdfa7c2",
+                "sha256_in_prefix": "a88bc9f7c5d2cd861098cc4e7d78ff9b77c26b65c917e56ebd5ab9e7acdfa7c2",
+                "size_in_bytes": 3678
+            },
+            {
+                "_path": "lib/cmake/libleidenalg/libleidenalgTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "64fead8177e182605e337ae4935a4b7752a12c306e1a7714149c85be870678fc",
+                "sha256_in_prefix": "64fead8177e182605e337ae4935a4b7752a12c306e1a7714149c85be870678fc",
+                "size_in_bytes": 946
+            },
+            {
+                "_path": "lib/cmake/libleidenalg/libleidenalgTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "357c374e60396baae18e5d8527b34182bc7d5f84556f72a7937d6f638f08ccd7",
+                "sha256_in_prefix": "357c374e60396baae18e5d8527b34182bc7d5f84556f72a7937d6f638f08ccd7",
+                "size_in_bytes": 5349
+            },
+            {
+                "_path": "lib/liblibleidenalg.0.11.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "d2f85267b79e0474f93393101b9d96fa71cfb5118c93d9a91ce92e5878e90380",
+                "sha256_in_prefix": "d2f85267b79e0474f93393101b9d96fa71cfb5118c93d9a91ce92e5878e90380",
+                "size_in_bytes": 168608
+            },
+            {
+                "_path": "lib/liblibleidenalg.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d2f85267b79e0474f93393101b9d96fa71cfb5118c93d9a91ce92e5878e90380",
+                "size_in_bytes": 168608
+            },
+            {
+                "_path": "lib/liblibleidenalg.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "d2f85267b79e0474f93393101b9d96fa71cfb5118c93d9a91ce92e5878e90380",
+                "size_in_bytes": 168608
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "9730392afb8ad396053d78c223cf12d7780d1ffbe8504dab78858f214cc837e9",
+    "size": 77754,
+    "subdir": "osx-arm64",
+    "timestamp": 1779643546,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libleidenalg-0.13.0-h4ddebb9_0.conda",
+    "version": "0.13.0"
+}

@@ -1,0 +1,56 @@
+{
+    "arch": "arm64",
+    "build": "hce30654_1",
+    "build_number": 1,
+    "build_string": "hce30654_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pandoc-3.14-hce30654_1",
+    "files": [
+        "bin/pandoc",
+        "bin/pandoc-lua",
+        "bin/pandoc-server"
+    ],
+    "fn": "pandoc-3.14-hce30654_1.conda",
+    "license": "GPL-2.0-or-later",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pandoc-3.14-hce30654_1",
+        "type": 1
+    },
+    "md5": "e7ace06278504b436cec4c649b4f99f5",
+    "name": "pandoc",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/pandoc-3.14-hce30654_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/pandoc",
+                "path_type": "hardlink",
+                "sha256": "42ee145b4b12d449c6aa13cb3d7f8be31d6f3cc1637ef45d06fc68fa86b7fd98",
+                "sha256_in_prefix": "42ee145b4b12d449c6aa13cb3d7f8be31d6f3cc1637ef45d06fc68fa86b7fd98",
+                "size_in_bytes": 196964448
+            },
+            {
+                "_path": "bin/pandoc-lua",
+                "path_type": "softlink",
+                "sha256_in_prefix": "42ee145b4b12d449c6aa13cb3d7f8be31d6f3cc1637ef45d06fc68fa86b7fd98",
+                "size_in_bytes": 196964448
+            },
+            {
+                "_path": "bin/pandoc-server",
+                "path_type": "softlink",
+                "sha256_in_prefix": "42ee145b4b12d449c6aa13cb3d7f8be31d6f3cc1637ef45d06fc68fa86b7fd98",
+                "size_in_bytes": 196964448
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "902bf4a0ca432dcd2f1c500cd2d814f678df0ef69ef3edb5ab2690c64b2de35d",
+    "size": 28488390,
+    "subdir": "osx-arm64",
+    "timestamp": 1794829899,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pandoc-3.14-hce30654_1.conda",
+    "version": "3.14"
+}

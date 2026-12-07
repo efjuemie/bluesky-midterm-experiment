@@ -1,0 +1,218 @@
+{
+    "arch": "arm64",
+    "build": "py311hcf9e9d8_1",
+    "build_number": 1,
+    "build_string": "py311hcf9e9d8_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=21",
+        "libleidenalg >=0.13.0,<0.14.0a0",
+        "pip",
+        "python >=3.11,<3.12.0a0",
+        "python-igraph",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/leidenalg-0.12.0-py311hcf9e9d8_1",
+    "files": [
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/leidenalg/Optimiser.py",
+        "lib/python3.11/site-packages/leidenalg/VertexPartition.py",
+        "lib/python3.11/site-packages/leidenalg/__init__.py",
+        "lib/python3.11/site-packages/leidenalg/__pycache__/Optimiser.cpython-311.pyc",
+        "lib/python3.11/site-packages/leidenalg/__pycache__/VertexPartition.cpython-311.pyc",
+        "lib/python3.11/site-packages/leidenalg/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/leidenalg/__pycache__/functions.cpython-311.pyc",
+        "lib/python3.11/site-packages/leidenalg/__pycache__/version.cpython-311.pyc",
+        "lib/python3.11/site-packages/leidenalg/_c_leiden.abi3.so",
+        "lib/python3.11/site-packages/leidenalg/functions.py",
+        "lib/python3.11/site-packages/leidenalg/pynterface.cpp",
+        "lib/python3.11/site-packages/leidenalg/python_optimiser_interface.cpp",
+        "lib/python3.11/site-packages/leidenalg/python_partition_interface.cpp",
+        "lib/python3.11/site-packages/leidenalg/version.py"
+    ],
+    "fn": "leidenalg-0.12.0-py311hcf9e9d8_1.conda",
+    "license": "GPL-3.0-or-later",
+    "license_family": "GPL",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/leidenalg-0.12.0-py311hcf9e9d8_1",
+        "type": 1
+    },
+    "md5": "779fca764a36cabd9ff913b0d43a7369",
+    "name": "leidenalg",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/leidenalg-0.12.0-py311hcf9e9d8_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "00514d11063c0a877b86d999e4b049438bed13a7663042dcf88884af276a4c5c",
+                "sha256_in_prefix": "00514d11063c0a877b86d999e4b049438bed13a7663042dcf88884af276a4c5c",
+                "size_in_bytes": 10104
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "16a5ab5688c306a2c0ce1fd3d50c59e102abe74fe8c220556a790d9788851728",
+                "sha256_in_prefix": "16a5ab5688c306a2c0ce1fd3d50c59e102abe74fe8c220556a790d9788851728",
+                "size_in_bytes": 1726
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "dfe1391241ccebd1b44886a64d179599a5244c8c6d6e31d03194627455a9cfd8",
+                "sha256_in_prefix": "dfe1391241ccebd1b44886a64d179599a5244c8c6d6e31d03194627455a9cfd8",
+                "size_in_bytes": 107
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "4951adfeaecfe1098a8e493a31f2c7fa63ca1f50f320cb2a047b2ead2b486731",
+                "sha256_in_prefix": "4951adfeaecfe1098a8e493a31f2c7fa63ca1f50f320cb2a047b2ead2b486731",
+                "size_in_bytes": 97
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+                "sha256_in_prefix": "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2",
+                "size_in_bytes": 35141
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg-0.12.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "3f710d7e36ccdfa2933b012d951d640122bb441e5af6dc76fc2945d7b6972e4d",
+                "sha256_in_prefix": "3f710d7e36ccdfa2933b012d951d640122bb441e5af6dc76fc2945d7b6972e4d",
+                "size_in_bytes": 10
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/Optimiser.py",
+                "path_type": "hardlink",
+                "sha256": "ddae81c56d80e2a556e6fbf4dfe39a0ba8752c503ec6af8735f2950d0619159b",
+                "sha256_in_prefix": "ddae81c56d80e2a556e6fbf4dfe39a0ba8752c503ec6af8735f2950d0619159b",
+                "size_in_bytes": 32803
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/VertexPartition.py",
+                "path_type": "hardlink",
+                "sha256": "729b73be92ba5c422018338c70be1a7c0f1ded10ed18c7d041738e72c6566ead",
+                "sha256_in_prefix": "729b73be92ba5c422018338c70be1a7c0f1ded10ed18c7d041738e72c6566ead",
+                "size_in_bytes": 42005
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "96e4962e15f4df759c322de69a91678fc1657c7bf03ea93925b7a746ea770d2e",
+                "sha256_in_prefix": "96e4962e15f4df759c322de69a91678fc1657c7bf03ea93925b7a746ea770d2e",
+                "size_in_bytes": 2376
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__pycache__/Optimiser.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "fab24c8945979bb97e379a27a207f5ad81872d23547f7b89ac4596102132094f",
+                "sha256_in_prefix": "fab24c8945979bb97e379a27a207f5ad81872d23547f7b89ac4596102132094f",
+                "size_in_bytes": 36709
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__pycache__/VertexPartition.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "54f42f4bc865e748240b1f1b5b03c87954b6a51be5ae45ee237c4e58481213d8",
+                "sha256_in_prefix": "54f42f4bc865e748240b1f1b5b03c87954b6a51be5ae45ee237c4e58481213d8",
+                "size_in_bytes": 49209
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "1f8ea8ecd0f1926ff0efbafb1ad108cefdceff1bc18d6186e567157458fd7251",
+                "sha256_in_prefix": "1f8ea8ecd0f1926ff0efbafb1ad108cefdceff1bc18d6186e567157458fd7251",
+                "size_in_bytes": 2801
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__pycache__/functions.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4a5ee58967b2d84ba38f8dd337739fd124703887f4b3b0416c65a144096e52eb",
+                "sha256_in_prefix": "4a5ee58967b2d84ba38f8dd337739fd124703887f4b3b0416c65a144096e52eb",
+                "size_in_bytes": 25567
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/__pycache__/version.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "8f1d53c8c81643b0907493092aa94590f631bfe4548fe8ffe44979be4721b965",
+                "sha256_in_prefix": "8f1d53c8c81643b0907493092aa94590f631bfe4548fe8ffe44979be4721b965",
+                "size_in_bytes": 669
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/_c_leiden.abi3.so",
+                "path_type": "hardlink",
+                "sha256": "9eeb314a18de59b836c6097289a7b9ecfe52862bb5ab380b682d08d83349b92f",
+                "sha256_in_prefix": "9eeb314a18de59b836c6097289a7b9ecfe52862bb5ab380b682d08d83349b92f",
+                "size_in_bytes": 104352
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/functions.py",
+                "path_type": "hardlink",
+                "sha256": "4f83651b97a50f9b5222c813ae543966bd01f0f5f2ccd15bed9aa4b4cd2774f7",
+                "sha256_in_prefix": "4f83651b97a50f9b5222c813ae543966bd01f0f5f2ccd15bed9aa4b4cd2774f7",
+                "size_in_bytes": 20259
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/pynterface.cpp",
+                "path_type": "hardlink",
+                "sha256": "01374c1c2e29b4dd6234782045b84f92f36b6ff5806e51b8b10347e8e54681f6",
+                "sha256_in_prefix": "01374c1c2e29b4dd6234782045b84f92f36b6ff5806e51b8b10347e8e54681f6",
+                "size_in_bytes": 24
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/python_optimiser_interface.cpp",
+                "path_type": "hardlink",
+                "sha256": "eec6ce9bdb655df7b6fd2554ab1ed7face53d84c53e98605e92eb4eb65ffea3d",
+                "sha256_in_prefix": "eec6ce9bdb655df7b6fd2554ab1ed7face53d84c53e98605e92eb4eb65ffea3d",
+                "size_in_bytes": 32764
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/python_partition_interface.cpp",
+                "path_type": "hardlink",
+                "sha256": "26f1a223291e5fcef4bad567f10af89a319ab23063534bcbe034b6af3d2aad6d",
+                "sha256_in_prefix": "26f1a223291e5fcef4bad567f10af89a319ab23063534bcbe034b6af3d2aad6d",
+                "size_in_bytes": 36877
+            },
+            {
+                "_path": "lib/python3.11/site-packages/leidenalg/version.py",
+                "path_type": "hardlink",
+                "sha256": "85afe28f9d85904364431fb633f5264df54084e282cd7ccfde61c3e09ecf57b2",
+                "sha256_in_prefix": "85afe28f9d85904364431fb633f5264df54084e282cd7ccfde61c3e09ecf57b2",
+                "size_in_bytes": 522
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "leidenalg",
+    "sha256": "d8d543a6addfd4708987267b7b827ad69229a30bd1a4d089797896877d2f716d",
+    "size": 96362,
+    "subdir": "osx-arm64",
+    "timestamp": 1793999936,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/leidenalg-0.12.0-py311hcf9e9d8_1.conda",
+    "version": "0.12.0"
+}

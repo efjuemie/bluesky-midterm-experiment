@@ -1,0 +1,203 @@
+{
+    "arch": null,
+    "build": "pyhd8ed1ab_0",
+    "build_number": 0,
+    "build_string": "pyhd8ed1ab_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python >=3.11"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0",
+    "files": [
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/METADATA",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/RECORD",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/WHEEL",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/licenses/LICENSE.md",
+        "lib/python3.11/site-packages/soupsieve/__init__.py",
+        "lib/python3.11/site-packages/soupsieve/__meta__.py",
+        "lib/python3.11/site-packages/soupsieve/bidi.py",
+        "lib/python3.11/site-packages/soupsieve/css_match.py",
+        "lib/python3.11/site-packages/soupsieve/css_parser.py",
+        "lib/python3.11/site-packages/soupsieve/css_types.py",
+        "lib/python3.11/site-packages/soupsieve/pretty.py",
+        "lib/python3.11/site-packages/soupsieve/py.typed",
+        "lib/python3.11/site-packages/soupsieve/util.py",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/__meta__.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/bidi.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/css_match.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/css_parser.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/css_types.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/pretty.cpython-311.pyc",
+        "lib/python3.11/site-packages/soupsieve/__pycache__/util.cpython-311.pyc"
+    ],
+    "fn": "soupsieve-4.1.4-pyhd8ed1ab_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0",
+        "type": 1
+    },
+    "md5": "809277cc13c229d4b08996f6d151a346",
+    "name": "soupsieve",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "cce89e66092a56ffca43bdf86680f31c45e3e44589dc53e1c7e83af11b2bf950",
+                "sha256_in_prefix": "cce89e66092a56ffca43bdf86680f31c45e3e44589dc53e1c7e83af11b2bf950",
+                "size_in_bytes": 4389
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "52fc8c2d75a83f97d7491c080ec53258136f52923bda02d7fba57a0171828cdb",
+                "sha256_in_prefix": "52fc8c2d75a83f97d7491c080ec53258136f52923bda02d7fba57a0171828cdb",
+                "size_in_bytes": 1694
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+                "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+                "size_in_bytes": 87
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "9e14ee36cdb73c0cc91f0363e35def796c42778774e6d58683c7919e05e02002",
+                "sha256_in_prefix": "9e14ee36cdb73c0cc91f0363e35def796c42778774e6d58683c7919e05e02002",
+                "size_in_bytes": 105
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve-4.1.4.dist-info/licenses/LICENSE.md",
+                "path_type": "hardlink",
+                "sha256": "76a0acdb98c3a63681e20b6f096699ef8cad5fb35d56eef8387e0fa71d797a9a",
+                "sha256_in_prefix": "76a0acdb98c3a63681e20b6f096699ef8cad5fb35d56eef8387e0fa71d797a9a",
+                "size_in_bytes": 1096
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "62769d4e6151f5c6ffcbc5a3f9890eb86f3ac5c2c894527c1106af427d5e56ef",
+                "sha256_in_prefix": "62769d4e6151f5c6ffcbc5a3f9890eb86f3ac5c2c894527c1106af427d5e56ef",
+                "size_in_bytes": 6397
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__meta__.py",
+                "path_type": "hardlink",
+                "sha256": "93ab0356419624e2b12fa110c0f59d5fc38bd94502d46677946d18cf8e7056c0",
+                "sha256_in_prefix": "93ab0356419624e2b12fa110c0f59d5fc38bd94502d46677946d18cf8e7056c0",
+                "size_in_bytes": 6766
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/bidi.py",
+                "path_type": "hardlink",
+                "sha256": "09da6b778c57b24d8dd3ff76e3d296193610aaed34d9ce2bc8865bf4a7d98ecb",
+                "sha256_in_prefix": "09da6b778c57b24d8dd3ff76e3d296193610aaed34d9ce2bc8865bf4a7d98ecb",
+                "size_in_bytes": 11398
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/css_match.py",
+                "path_type": "hardlink",
+                "sha256": "0e7401f6ac4a9e52b6755958986c5761a007b99586cdb5b0d25ad148d060211d",
+                "sha256_in_prefix": "0e7401f6ac4a9e52b6755958986c5761a007b99586cdb5b0d25ad148d060211d",
+                "size_in_bytes": 114375
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/css_parser.py",
+                "path_type": "hardlink",
+                "sha256": "92db7a340366c42b4d9c9e1fb941fdba70d542b4e35bc4e8d8e90e0025374589",
+                "sha256_in_prefix": "92db7a340366c42b4d9c9e1fb941fdba70d542b4e35bc4e8d8e90e0025374589",
+                "size_in_bytes": 57118
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/css_types.py",
+                "path_type": "hardlink",
+                "sha256": "bc42e8a5b48d8fe85919a004e142dbdf16c7faad6148e5f1c53564018b88cb9c",
+                "sha256_in_prefix": "bc42e8a5b48d8fe85919a004e142dbdf16c7faad6148e5f1c53564018b88cb9c",
+                "size_in_bytes": 16629
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/pretty.py",
+                "path_type": "hardlink",
+                "sha256": "89233e34a0b3aee2500b012b8904fbd8bac5e2c971b226fb4c1e79d87d9bb2a0",
+                "sha256_in_prefix": "89233e34a0b3aee2500b012b8904fbd8bac5e2c971b226fb4c1e79d87d9bb2a0",
+                "size_in_bytes": 4362
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/util.py",
+                "path_type": "hardlink",
+                "sha256": "bb26bfd067ecf014aa08f1ee51d658f4b1cea6ad7d7fd0808c55535d1cad6a57",
+                "sha256_in_prefix": "bb26bfd067ecf014aa08f1ee51d658f4b1cea6ad7d7fd0808c55535d1cad6a57",
+                "size_in_bytes": 4269
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/__meta__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/bidi.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/css_match.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/css_parser.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/css_types.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/pretty.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/soupsieve/__pycache__/util.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": null,
+    "requested_spec": "",
+    "sha256": "126a18d23e6b804a2c2d38345fc25136c2228009077eaeb997564e68ef98bc09",
+    "size": 60356,
+    "subdir": "noarch",
+    "timestamp": 1796173741,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda",
+    "version": "4.1.4"
+}

@@ -1,0 +1,497 @@
+{
+    "arch": "arm64",
+    "build": "py311h262fcbb_1",
+    "build_number": 1,
+    "build_string": "py311h262fcbb_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "joblib >=1.0",
+        "numpy >=1.20,<3",
+        "numpy >=1.23,<3",
+        "python >=3.11,<3.12.0a0",
+        "python_abi 3.11.* *_cp311",
+        "scikit-learn >=1.6",
+        "scipy >=1.0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/hdbscan-0.8.44-py311h262fcbb_1",
+    "files": [
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/METADATA",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/RECORD",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/WHEEL",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/hdbscan/__init__.py",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/branch_data.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/branches.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/flat.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/hdbscan_.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/plots.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/prediction.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/robust_single_linkage_.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/__pycache__/validity.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.c",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.pyx",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.c",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.pyx",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.c",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.pyx",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.c",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.pyx",
+        "lib/python3.11/site-packages/hdbscan/_prediction_utils.c",
+        "lib/python3.11/site-packages/hdbscan/_prediction_utils.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/_prediction_utils.pyx",
+        "lib/python3.11/site-packages/hdbscan/branch_data.py",
+        "lib/python3.11/site-packages/hdbscan/branches.py",
+        "lib/python3.11/site-packages/hdbscan/dist_metrics.c",
+        "lib/python3.11/site-packages/hdbscan/dist_metrics.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/hdbscan/dist_metrics.pxd",
+        "lib/python3.11/site-packages/hdbscan/dist_metrics.pyx",
+        "lib/python3.11/site-packages/hdbscan/flat.py",
+        "lib/python3.11/site-packages/hdbscan/hdbscan_.py",
+        "lib/python3.11/site-packages/hdbscan/plots.py",
+        "lib/python3.11/site-packages/hdbscan/prediction.py",
+        "lib/python3.11/site-packages/hdbscan/robust_single_linkage_.py",
+        "lib/python3.11/site-packages/hdbscan/tests/__init__.py",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_branches.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_flat.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_hdbscan.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_prediction_utils.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_rsl.cpython-311.pyc",
+        "lib/python3.11/site-packages/hdbscan/tests/test_branches.py",
+        "lib/python3.11/site-packages/hdbscan/tests/test_flat.py",
+        "lib/python3.11/site-packages/hdbscan/tests/test_hdbscan.py",
+        "lib/python3.11/site-packages/hdbscan/tests/test_prediction_utils.py",
+        "lib/python3.11/site-packages/hdbscan/tests/test_rsl.py",
+        "lib/python3.11/site-packages/hdbscan/validity.py"
+    ],
+    "fn": "hdbscan-0.8.44-py311h262fcbb_1.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/hdbscan-0.8.44-py311h262fcbb_1",
+        "type": 1
+    },
+    "md5": "1130d6535e95166f73e50ebe65c96118",
+    "name": "hdbscan",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/hdbscan-0.8.44-py311h262fcbb_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+                "size_in_bytes": 5
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "f2220e18a51ff53fb3a1df8d08efe7543866ef74ac648b866e14c92d64a33072",
+                "sha256_in_prefix": "f2220e18a51ff53fb3a1df8d08efe7543866ef74ac648b866e14c92d64a33072",
+                "size_in_bytes": 15480
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "243b34dde8fdd1852cf2071ff8afcf4928ad2da4cb1a17739d912b1962af008f",
+                "sha256_in_prefix": "243b34dde8fdd1852cf2071ff8afcf4928ad2da4cb1a17739d912b1962af008f",
+                "size_in_bytes": 4458
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "b337e93e5d67a3bd3deddb8cd623f1d6e7bb96eef9d07ef29a1e94a3046c2d05",
+                "sha256_in_prefix": "b337e93e5d67a3bd3deddb8cd623f1d6e7bb96eef9d07ef29a1e94a3046c2d05",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "9b6439b23a1b998774b578ac108aed063a9f32466db80c325bb673c40022017d",
+                "sha256_in_prefix": "9b6439b23a1b998774b578ac108aed063a9f32466db80c325bb673c40022017d",
+                "size_in_bytes": 95
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "d5be17fef04ce2213c09a3fffec11021065eaff565733c46ef287248b353a081",
+                "sha256_in_prefix": "d5be17fef04ce2213c09a3fffec11021065eaff565733c46ef287248b353a081",
+                "size_in_bytes": 1484
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan-0.8.44.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "cdc66e3c5c3bda95ee6ac51dd74db2d1c481ee11b1bc032db8ab5404c66c5f59",
+                "sha256_in_prefix": "cdc66e3c5c3bda95ee6ac51dd74db2d1c481ee11b1bc032db8ab5404c66c5f59",
+                "size_in_bytes": 8
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "c7fa32a8d77f8b45d5f62e479bc2f4bd7b90a25653a97b94e65438a1c4cbd8c7",
+                "sha256_in_prefix": "c7fa32a8d77f8b45d5f62e479bc2f4bd7b90a25653a97b94e65438a1c4cbd8c7",
+                "size_in_bytes": 500
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "20d3ea54b49fadbbd1d4a49ab5d4e7741e423566ed265c2843b89018e45f1ed2",
+                "sha256_in_prefix": "20d3ea54b49fadbbd1d4a49ab5d4e7741e423566ed265c2843b89018e45f1ed2",
+                "size_in_bytes": 809
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/branch_data.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "f7abd8f0f3afbcea4d7c3ca91c84bd27eac49725e3f4e7666ab76ec4694e09a7",
+                "sha256_in_prefix": "f7abd8f0f3afbcea4d7c3ca91c84bd27eac49725e3f4e7666ab76ec4694e09a7",
+                "size_in_bytes": 4761
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/branches.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a09f9cd9a784eaac5696d6b28ed59e9844dcfb4370470056f49998106f30c1ed",
+                "sha256_in_prefix": "a09f9cd9a784eaac5696d6b28ed59e9844dcfb4370470056f49998106f30c1ed",
+                "size_in_bytes": 52987
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/flat.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "127c4f653cfa1c32639cc19827110c688ea139c3497bde17492cd082a7d6805e",
+                "sha256_in_prefix": "127c4f653cfa1c32639cc19827110c688ea139c3497bde17492cd082a7d6805e",
+                "size_in_bytes": 32406
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/hdbscan_.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "634ebabe3b541c844e8a4126a1b30777447da0478ce8405ee284335637bb7389",
+                "sha256_in_prefix": "634ebabe3b541c844e8a4126a1b30777447da0478ce8405ee284335637bb7389",
+                "size_in_bytes": 62684
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/plots.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "dc2b65d49c20722c6e24628e7e75fe39e685d37d1d674a7168df3ad229f8c2e2",
+                "sha256_in_prefix": "dc2b65d49c20722c6e24628e7e75fe39e685d37d1d674a7168df3ad229f8c2e2",
+                "size_in_bytes": 60302
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/prediction.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a6aea6329436af1214ff9de921eede558dca32d59b0235c1d77d1497ee519ad9",
+                "sha256_in_prefix": "a6aea6329436af1214ff9de921eede558dca32d59b0235c1d77d1497ee519ad9",
+                "size_in_bytes": 31226
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/robust_single_linkage_.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "948b016b238c1168d4ead010cecbe4a45fd35662dceef55785c0ab3e25e7e926",
+                "sha256_in_prefix": "948b016b238c1168d4ead010cecbe4a45fd35662dceef55785c0ab3e25e7e926",
+                "size_in_bytes": 18987
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/__pycache__/validity.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "d8f45c87d1a1fa616b2fd801b1eca8d109a6e4df7a4ba8594ba33b2cb884d9e5",
+                "sha256_in_prefix": "d8f45c87d1a1fa616b2fd801b1eca8d109a6e4df7a4ba8594ba33b2cb884d9e5",
+                "size_in_bytes": 17557
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.c",
+                "path_type": "hardlink",
+                "sha256": "9fb3d8b8025fc3dc528d4a7c08fffd16da995f0e30fe475097aa5be386d571d6",
+                "sha256_in_prefix": "9fb3d8b8025fc3dc528d4a7c08fffd16da995f0e30fe475097aa5be386d571d6",
+                "size_in_bytes": 2376285
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "d8d6723053c58849577c2b97aac03b7e5adc7ab4dbef60da3c619b6373657dd8",
+                "sha256_in_prefix": "d8d6723053c58849577c2b97aac03b7e5adc7ab4dbef60da3c619b6373657dd8",
+                "size_in_bytes": 376048
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_boruvka.pyx",
+                "path_type": "hardlink",
+                "sha256": "c43c5b02390a7ce0e8903c2e12d3474d7e5d07778de2635db5490a7229597ff8",
+                "sha256_in_prefix": "c43c5b02390a7ce0e8903c2e12d3474d7e5d07778de2635db5490a7229597ff8",
+                "size_in_bytes": 59652
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.c",
+                "path_type": "hardlink",
+                "sha256": "57209bedac10ecc31e328bf34292ea84bd4483dfd863cde2622927f3bce06a0c",
+                "sha256_in_prefix": "57209bedac10ecc31e328bf34292ea84bd4483dfd863cde2622927f3bce06a0c",
+                "size_in_bytes": 1502929
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "cb77a570ee25b12f1a4d57eb61447addd71cc7db3671f42dcaf53eeaf37fabcb",
+                "sha256_in_prefix": "cb77a570ee25b12f1a4d57eb61447addd71cc7db3671f42dcaf53eeaf37fabcb",
+                "size_in_bytes": 217136
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_linkage.pyx",
+                "path_type": "hardlink",
+                "sha256": "b011245cefcc7f788ac61834a79ea657824b14fb1f8abdcce1af83443d9f997d",
+                "sha256_in_prefix": "b011245cefcc7f788ac61834a79ea657824b14fb1f8abdcce1af83443d9f997d",
+                "size_in_bytes": 8741
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.c",
+                "path_type": "hardlink",
+                "sha256": "829b3d5b7e1ad38929b8b5deb64760a299d66943b46213b0c9bd9d05cf1839a3",
+                "sha256_in_prefix": "829b3d5b7e1ad38929b8b5deb64760a299d66943b46213b0c9bd9d05cf1839a3",
+                "size_in_bytes": 797056
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "406c1786f282d5b438fd22114760274882c0648e3f91fd9d9d391fdac79c0c1d",
+                "sha256_in_prefix": "406c1786f282d5b438fd22114760274882c0648e3f91fd9d9d391fdac79c0c1d",
+                "size_in_bytes": 156528
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_reachability.pyx",
+                "path_type": "hardlink",
+                "sha256": "26528a9fe75aed401569ddb5dc1068612ca31d6fc25d11bf48f7e9505e3cef9a",
+                "sha256_in_prefix": "26528a9fe75aed401569ddb5dc1068612ca31d6fc25d11bf48f7e9505e3cef9a",
+                "size_in_bytes": 6571
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.c",
+                "path_type": "hardlink",
+                "sha256": "fd6279955efa0903af4b6ed8f44c5bd54a2b7d58cb3c690cfeb99281eb5c1422",
+                "sha256_in_prefix": "fd6279955efa0903af4b6ed8f44c5bd54a2b7d58cb3c690cfeb99281eb5c1422",
+                "size_in_bytes": 2341855
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "04bca80f4ebd62d1cb75beac18b63346a38c4aef89f150b53feabcba75ea5575",
+                "sha256_in_prefix": "04bca80f4ebd62d1cb75beac18b63346a38c4aef89f150b53feabcba75ea5575",
+                "size_in_bytes": 400256
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_hdbscan_tree.pyx",
+                "path_type": "hardlink",
+                "sha256": "bae7a230325c585de78f1e86bace6b0d541d39321e26de3e4457d89566121316",
+                "sha256_in_prefix": "bae7a230325c585de78f1e86bace6b0d541d39321e26de3e4457d89566121316",
+                "size_in_bytes": 37581
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_prediction_utils.c",
+                "path_type": "hardlink",
+                "sha256": "94b583e1656ff822fb23b131c46a30c0ea2b0f181ab7b32862f4ecee57cc1684",
+                "sha256_in_prefix": "94b583e1656ff822fb23b131c46a30c0ea2b0f181ab7b32862f4ecee57cc1684",
+                "size_in_bytes": 1611561
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_prediction_utils.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "345da7714878d6f5ed2108f7d99243c65c95075be1bd7689680733682224034a",
+                "sha256_in_prefix": "345da7714878d6f5ed2108f7d99243c65c95075be1bd7689680733682224034a",
+                "size_in_bytes": 251072
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/_prediction_utils.pyx",
+                "path_type": "hardlink",
+                "sha256": "732529fd03ef9a00693997faa2d4bad208fa6c744d9d9edcdf2922e9006f4d90",
+                "sha256_in_prefix": "732529fd03ef9a00693997faa2d4bad208fa6c744d9d9edcdf2922e9006f4d90",
+                "size_in_bytes": 12987
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/branch_data.py",
+                "path_type": "hardlink",
+                "sha256": "9899dc3a4cc178cfe5006db1c7150fbdc20ff6d2003d8507313cbf3c5b5a299a",
+                "sha256_in_prefix": "9899dc3a4cc178cfe5006db1c7150fbdc20ff6d2003d8507313cbf3c5b5a299a",
+                "size_in_bytes": 3620
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/branches.py",
+                "path_type": "hardlink",
+                "sha256": "4721205b1008c5000815af37e559941bb0a67b3b2407edeeaabc0b2778b7643b",
+                "sha256_in_prefix": "4721205b1008c5000815af37e559941bb0a67b3b2407edeeaabc0b2778b7643b",
+                "size_in_bytes": 48640
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/dist_metrics.c",
+                "path_type": "hardlink",
+                "sha256": "b10e0d0719f29ff8a2623ac363e7aae88f9b53888d17d2d2c60fa8fc25f2c351",
+                "sha256_in_prefix": "b10e0d0719f29ff8a2623ac363e7aae88f9b53888d17d2d2c60fa8fc25f2c351",
+                "size_in_bytes": 2128763
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/dist_metrics.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "9ed9316a0e4a7df3d833769256441b14f0009f9ba6bf4f390f261030703e13c3",
+                "sha256_in_prefix": "9ed9316a0e4a7df3d833769256441b14f0009f9ba6bf4f390f261030703e13c3",
+                "size_in_bytes": 324784
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/dist_metrics.pxd",
+                "path_type": "hardlink",
+                "sha256": "e73b214dff1405b82bb4086033a06b345bc59282d4f86133ee80acaf7b4e549c",
+                "sha256_in_prefix": "e73b214dff1405b82bb4086033a06b345bc59282d4f86133ee80acaf7b4e549c",
+                "size_in_bytes": 2669
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/dist_metrics.pyx",
+                "path_type": "hardlink",
+                "sha256": "8fb0e877ddcf4982e25c59ee44733ddeac6ae9ec359b27f753bba9e582eacebe",
+                "sha256_in_prefix": "8fb0e877ddcf4982e25c59ee44733ddeac6ae9ec359b27f753bba9e582eacebe",
+                "size_in_bytes": 41027
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/flat.py",
+                "path_type": "hardlink",
+                "sha256": "e756537f13ba55d581168080560bb84c1508bff377abeb25fdc4c8c78388196b",
+                "sha256_in_prefix": "e756537f13ba55d581168080560bb84c1508bff377abeb25fdc4c8c78388196b",
+                "size_in_bytes": 40276
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/hdbscan_.py",
+                "path_type": "hardlink",
+                "sha256": "fada13892318353d490e8c24f92da84b73b2f9317837611566402562259e3fd6",
+                "sha256_in_prefix": "fada13892318353d490e8c24f92da84b73b2f9317837611566402562259e3fd6",
+                "size_in_bytes": 63612
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/plots.py",
+                "path_type": "hardlink",
+                "sha256": "96cfc0dd2cc744fc9612e08d831e90d81b736f38200e4a2301c5d5f7fe507379",
+                "sha256_in_prefix": "96cfc0dd2cc744fc9612e08d831e90d81b736f38200e4a2301c5d5f7fe507379",
+                "size_in_bytes": 50162
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/prediction.py",
+                "path_type": "hardlink",
+                "sha256": "e43d6e95dfd42e825c66272467094fb4dcf403a904da9861e51892387c0f867c",
+                "sha256_in_prefix": "e43d6e95dfd42e825c66272467094fb4dcf403a904da9861e51892387c0f867c",
+                "size_in_bytes": 29662
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/robust_single_linkage_.py",
+                "path_type": "hardlink",
+                "sha256": "1cb2383dec6753e9acbe8649a3435ac6bbcb8f97b8f319e7debb5cbd9f0eab88",
+                "sha256_in_prefix": "1cb2383dec6753e9acbe8649a3435ac6bbcb8f97b8f319e7debb5cbd9f0eab88",
+                "size_in_bytes": 17288
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "3f82b5411c32f873d387f12efdaf482b179ca72753b49d72db71ae9e9e44bb86",
+                "sha256_in_prefix": "3f82b5411c32f873d387f12efdaf482b179ca72753b49d72db71ae9e9e44bb86",
+                "size_in_bytes": 163
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_branches.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "48268de80c93da5a7293e34795a7e1e6520190fad5b1a3e4995baea253749fa8",
+                "sha256_in_prefix": "48268de80c93da5a7293e34795a7e1e6520190fad5b1a3e4995baea253749fa8",
+                "size_in_bytes": 33882
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_flat.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "2d8455ce2bf28a73a100c12828d0e4d1848766a4e718db6f42f1b9477f35eb2e",
+                "sha256_in_prefix": "2d8455ce2bf28a73a100c12828d0e4d1848766a4e718db6f42f1b9477f35eb2e",
+                "size_in_bytes": 14720
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_hdbscan.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "4768aba8befdf8ee887fbb8afe858bb95f5e24c2a97d99849b367b059809da41",
+                "sha256_in_prefix": "4768aba8befdf8ee887fbb8afe858bb95f5e24c2a97d99849b367b059809da41",
+                "size_in_bytes": 45488
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_prediction_utils.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "a9d6143f1a32e6b2d834aa54314f053bb0b468657ffb770f0160cbf655478cc8",
+                "sha256_in_prefix": "a9d6143f1a32e6b2d834aa54314f053bb0b468657ffb770f0160cbf655478cc8",
+                "size_in_bytes": 712
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/__pycache__/test_rsl.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "e1962e8b5d4a9f779c1c7c36274c6217bc64dc2f5eadb9df3ebfdd6316880c2a",
+                "sha256_in_prefix": "e1962e8b5d4a9f779c1c7c36274c6217bc64dc2f5eadb9df3ebfdd6316880c2a",
+                "size_in_bytes": 14194
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/test_branches.py",
+                "path_type": "hardlink",
+                "sha256": "5207f8e114f7490797a5925285cfe676f5d8808fa9e3e9d54549cd402d5ea17c",
+                "sha256_in_prefix": "5207f8e114f7490797a5925285cfe676f5d8808fa9e3e9d54549cd402d5ea17c",
+                "size_in_bytes": 17058
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/test_flat.py",
+                "path_type": "hardlink",
+                "sha256": "94bc51fee8b055d626abe7ec1b66a78f39d019ea311f912bfb459da9b06b33e9",
+                "sha256_in_prefix": "94bc51fee8b055d626abe7ec1b66a78f39d019ea311f912bfb459da9b06b33e9",
+                "size_in_bytes": 16075
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/test_hdbscan.py",
+                "path_type": "hardlink",
+                "sha256": "4f512e73082e0c5757a5be7542d777f50cb96cc8236cc6e6901f68b140b1b032",
+                "sha256_in_prefix": "4f512e73082e0c5757a5be7542d777f50cb96cc8236cc6e6901f68b140b1b032",
+                "size_in_bytes": 24941
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/test_prediction_utils.py",
+                "path_type": "hardlink",
+                "sha256": "823c99c7ac703130a5596737890c2278ee655b196a4fb4c6440457ae197e800b",
+                "sha256_in_prefix": "823c99c7ac703130a5596737890c2278ee655b196a4fb4c6440457ae197e800b",
+                "size_in_bytes": 447
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/tests/test_rsl.py",
+                "path_type": "hardlink",
+                "sha256": "4e4675f3cb55f74b30ae64c2844369edeaccb64da0c782a84dcc0fb4206ce484",
+                "sha256_in_prefix": "4e4675f3cb55f74b30ae64c2844369edeaccb64da0c782a84dcc0fb4206ce484",
+                "size_in_bytes": 6551
+            },
+            {
+                "_path": "lib/python3.11/site-packages/hdbscan/validity.py",
+                "path_type": "hardlink",
+                "sha256": "f6802996ed63e653fbe3206ccc88bddf8043b7e7d6035dd1a99c3474ec28f173",
+                "sha256_in_prefix": "f6802996ed63e653fbe3206ccc88bddf8043b7e7d6035dd1a99c3474ec28f173",
+                "size_in_bytes": 15985
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "hdbscan",
+    "sha256": "f53aa6f334d376173d6538efeff3174bfa0a2b0945f322b266d5543b3bbcca74",
+    "size": 935754,
+    "subdir": "osx-arm64",
+    "timestamp": 1790109124,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/hdbscan-0.8.44-py311h262fcbb_1.conda",
+    "version": "0.8.44"
+}

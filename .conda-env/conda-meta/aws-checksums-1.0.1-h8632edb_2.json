@@ -1,0 +1,123 @@
+{
+    "arch": "arm64",
+    "build": "h8632edb_2",
+    "build_number": 2,
+    "build_string": "h8632edb_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "aws-c-common >=1.0.7,<1.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-checksums-1.0.1-h8632edb_2",
+    "files": [
+        "bin/checksum-profile",
+        "include/aws/checksums/checksums.h",
+        "include/aws/checksums/crc.h",
+        "include/aws/checksums/exports.h",
+        "include/aws/checksums/xxhash.h",
+        "lib/cmake/aws-checksums/aws-checksums-config.cmake",
+        "lib/cmake/aws-checksums/shared/aws-checksums-targets-release.cmake",
+        "lib/cmake/aws-checksums/shared/aws-checksums-targets.cmake",
+        "lib/libaws-checksums.1.0.1.dylib",
+        "lib/libaws-checksums.1.0.dylib",
+        "lib/libaws-checksums.dylib"
+    ],
+    "fn": "aws-checksums-1.0.1-h8632edb_2.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-checksums-1.0.1-h8632edb_2",
+        "type": 1
+    },
+    "md5": "e8be3872cdd50d3318d8d2f52508b949",
+    "name": "aws-checksums",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-checksums-1.0.1-h8632edb_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/checksum-profile",
+                "path_type": "hardlink",
+                "sha256": "543e1325b12ef6919c823fae6797b9c17b58c07600272e257cf9bfb02b94058c",
+                "sha256_in_prefix": "543e1325b12ef6919c823fae6797b9c17b58c07600272e257cf9bfb02b94058c",
+                "size_in_bytes": 69744
+            },
+            {
+                "_path": "include/aws/checksums/checksums.h",
+                "path_type": "hardlink",
+                "sha256": "bde060cce0b390856fde03d3929f82919c1b5491d9ac7fcf0aeac2fc4052a74b",
+                "sha256_in_prefix": "bde060cce0b390856fde03d3929f82919c1b5491d9ac7fcf0aeac2fc4052a74b",
+                "size_in_bytes": 913
+            },
+            {
+                "_path": "include/aws/checksums/crc.h",
+                "path_type": "hardlink",
+                "sha256": "f0a17121cec331d95a7ada574747f893369ab4af38e8f9a0c707b0b08f686463",
+                "sha256_in_prefix": "f0a17121cec331d95a7ada574747f893369ab4af38e8f9a0c707b0b08f686463",
+                "size_in_bytes": 6079
+            },
+            {
+                "_path": "include/aws/checksums/exports.h",
+                "path_type": "hardlink",
+                "sha256": "6d6d2202b28d993981927e36ee50774e39b4b4ecfa6460c4f473aa6134c6544f",
+                "sha256_in_prefix": "6d6d2202b28d993981927e36ee50774e39b4b4ecfa6460c4f473aa6134c6544f",
+                "size_in_bytes": 1005
+            },
+            {
+                "_path": "include/aws/checksums/xxhash.h",
+                "path_type": "hardlink",
+                "sha256": "432a23066e6beebd09a78757c6b0e5160441a9a476c278a9b1b46d04d4b36242",
+                "sha256_in_prefix": "432a23066e6beebd09a78757c6b0e5160441a9a476c278a9b1b46d04d4b36242",
+                "size_in_bytes": 2446
+            },
+            {
+                "_path": "lib/cmake/aws-checksums/aws-checksums-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "ac1243406c196f025ef849fc9bb322194c13ba1c54cd86bf1e4eac984b876b80",
+                "sha256_in_prefix": "ac1243406c196f025ef849fc9bb322194c13ba1c54cd86bf1e4eac984b876b80",
+                "size_in_bytes": 506
+            },
+            {
+                "_path": "lib/cmake/aws-checksums/shared/aws-checksums-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "d9a0477c9cadd469e3ddb9c0b174c52e6cfdd377a32132b61f5faa8bf12e6837",
+                "sha256_in_prefix": "d9a0477c9cadd469e3ddb9c0b174c52e6cfdd377a32132b61f5faa8bf12e6837",
+                "size_in_bytes": 909
+            },
+            {
+                "_path": "lib/cmake/aws-checksums/shared/aws-checksums-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "8696083a285986ea3d5b24d4f8de470a5642c4834eb88e43b0a9ab726a55369c",
+                "sha256_in_prefix": "8696083a285986ea3d5b24d4f8de470a5642c4834eb88e43b0a9ab726a55369c",
+                "size_in_bytes": 4320
+            },
+            {
+                "_path": "lib/libaws-checksums.1.0.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "2218cc4ce94aa3528fb9cae6dab3f1e549542f6540f2b5118eaff7ff1ac12ef5",
+                "sha256_in_prefix": "2218cc4ce94aa3528fb9cae6dab3f1e549542f6540f2b5118eaff7ff1ac12ef5",
+                "size_in_bytes": 138288
+            },
+            {
+                "_path": "lib/libaws-checksums.1.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "2218cc4ce94aa3528fb9cae6dab3f1e549542f6540f2b5118eaff7ff1ac12ef5",
+                "size_in_bytes": 28
+            },
+            {
+                "_path": "lib/libaws-checksums.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "2218cc4ce94aa3528fb9cae6dab3f1e549542f6540f2b5118eaff7ff1ac12ef5",
+                "size_in_bytes": 26
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "d650649b243afe59cd2b0e6e764ef971e98a8092cc35318c322ff53824d0a5dd",
+    "size": 92630,
+    "subdir": "osx-arm64",
+    "timestamp": 1796384542,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-checksums-1.0.1-h8632edb_2.conda",
+    "version": "1.0.1"
+}

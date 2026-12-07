@@ -1,0 +1,77 @@
+{
+    "arch": "arm64",
+    "build": "h071a35a_0",
+    "build_number": 0,
+    "build_string": "h071a35a_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "gmp >=6.3.0,<7.0a0",
+        "mpfr >=4.2.2,<5.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/mpc-1.4.1-h071a35a_0",
+    "files": [
+        "include/mpc.h",
+        "lib/libmpc.3.dylib",
+        "lib/libmpc.dylib",
+        "lib/pkgconfig/mpc.pc",
+        "share/info/mpc.info"
+    ],
+    "fn": "mpc-1.4.1-h071a35a_0.conda",
+    "license": "LGPL-3.0-or-later",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/mpc-1.4.1-h071a35a_0",
+        "type": 1
+    },
+    "md5": "f06264c9b5814a261bb3c8903f48cb66",
+    "name": "mpc",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/mpc-1.4.1-h071a35a_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/mpc.h",
+                "path_type": "hardlink",
+                "sha256": "7a0674cb65cf62d035a44a2946c92d4647ef0a42771ee354723d6e443da0aa51",
+                "sha256_in_prefix": "7a0674cb65cf62d035a44a2946c92d4647ef0a42771ee354723d6e443da0aa51",
+                "size_in_bytes": 17692
+            },
+            {
+                "_path": "lib/libmpc.3.dylib",
+                "path_type": "hardlink",
+                "sha256": "ac159454b58b2f1adb4a589cbac31b0c58faf19c4170d784ea27b25a48875728",
+                "sha256_in_prefix": "ac159454b58b2f1adb4a589cbac31b0c58faf19c4170d784ea27b25a48875728",
+                "size_in_bytes": 150896
+            },
+            {
+                "_path": "lib/libmpc.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "ac159454b58b2f1adb4a589cbac31b0c58faf19c4170d784ea27b25a48875728",
+                "size_in_bytes": 150896
+            },
+            {
+                "_path": "lib/pkgconfig/mpc.pc",
+                "path_type": "hardlink",
+                "sha256": "a4283361e7ec4972e635829cbdb7aee2b3a43c3aab30302bc2e4c374e3d38898",
+                "sha256_in_prefix": "67a7ef18ece3d752aa6c26c4bd4cadcec9ae63ec31ba49fe677b96af46117c6d",
+                "size_in_bytes": 571
+            },
+            {
+                "_path": "share/info/mpc.info",
+                "path_type": "hardlink",
+                "sha256": "f2fe802d0172b2688877c8d55ee09e98e98d201fbf06d7a3ddd4a7cb950a64d1",
+                "sha256_in_prefix": "f2fe802d0172b2688877c8d55ee09e98e98d201fbf06d7a3ddd4a7cb950a64d1",
+                "size_in_bytes": 124426
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "ccb7580b72883bd897d1f529c0c183e2aca25d75d354bebfb02cf224814dca77",
+    "size": 85343,
+    "subdir": "osx-arm64",
+    "timestamp": 1794641241,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/mpc-1.4.1-h071a35a_0.conda",
+    "version": "1.4.1"
+}

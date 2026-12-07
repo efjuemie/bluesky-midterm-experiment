@@ -1,0 +1,1303 @@
+{
+    "arch": "arm64",
+    "build": "hb6bde72_1",
+    "build_number": 1,
+    "build_string": "hb6bde72_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "libcxx >=22",
+        "libedit >=3.1.20260512,<3.2.0a0",
+        "openssl >=3.5.10,<4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/krb5-1.22.3-hb6bde72_1",
+    "files": [
+        "bin/compile_et",
+        "bin/gss-client",
+        "bin/k5srvutil",
+        "bin/kadmin",
+        "bin/kdestroy",
+        "bin/kinit",
+        "bin/klist",
+        "bin/kpasswd",
+        "bin/krb5-config",
+        "bin/kswitch",
+        "bin/ktutil",
+        "bin/kvno",
+        "bin/sclient",
+        "bin/sim_client",
+        "bin/uuclient",
+        "include/com_err.h",
+        "include/gssapi.h",
+        "include/gssapi/gssapi.h",
+        "include/gssapi/gssapi_alloc.h",
+        "include/gssapi/gssapi_ext.h",
+        "include/gssapi/gssapi_generic.h",
+        "include/gssapi/gssapi_krb5.h",
+        "include/gssapi/mechglue.h",
+        "include/gssrpc/auth.h",
+        "include/gssrpc/auth_gss.h",
+        "include/gssrpc/auth_gssapi.h",
+        "include/gssrpc/auth_unix.h",
+        "include/gssrpc/clnt.h",
+        "include/gssrpc/netdb.h",
+        "include/gssrpc/pmap_clnt.h",
+        "include/gssrpc/pmap_prot.h",
+        "include/gssrpc/pmap_rmt.h",
+        "include/gssrpc/rename.h",
+        "include/gssrpc/rpc.h",
+        "include/gssrpc/rpc_msg.h",
+        "include/gssrpc/svc.h",
+        "include/gssrpc/svc_auth.h",
+        "include/gssrpc/types.h",
+        "include/gssrpc/xdr.h",
+        "include/kadm5/admin.h",
+        "include/kadm5/chpass_util_strings.h",
+        "include/kadm5/kadm_err.h",
+        "include/kdb.h",
+        "include/krad.h",
+        "include/krb5.h",
+        "include/krb5/ccselect_plugin.h",
+        "include/krb5/certauth_plugin.h",
+        "include/krb5/clpreauth_plugin.h",
+        "include/krb5/hostrealm_plugin.h",
+        "include/krb5/kadm5_auth_plugin.h",
+        "include/krb5/kadm5_hook_plugin.h",
+        "include/krb5/kdcpolicy_plugin.h",
+        "include/krb5/kdcpreauth_plugin.h",
+        "include/krb5/krb5.h",
+        "include/krb5/localauth_plugin.h",
+        "include/krb5/locate_plugin.h",
+        "include/krb5/plugin.h",
+        "include/krb5/preauth_plugin.h",
+        "include/krb5/pwqual_plugin.h",
+        "include/profile.h",
+        "include/verto-module.h",
+        "include/verto.h",
+        "lib/krb5/plugins/kdb/db2.so",
+        "lib/krb5/plugins/preauth/otp.so",
+        "lib/krb5/plugins/preauth/pkinit.so",
+        "lib/krb5/plugins/preauth/spake.so",
+        "lib/krb5/plugins/preauth/test.so",
+        "lib/krb5/plugins/tls/k5tls.so",
+        "lib/libcom_err.3.0.dylib",
+        "lib/libcom_err.3.dylib",
+        "lib/libcom_err.dylib",
+        "lib/libgssapi_krb5.2.2.dylib",
+        "lib/libgssapi_krb5.2.dylib",
+        "lib/libgssapi_krb5.dylib",
+        "lib/libgssrpc.4.2.dylib",
+        "lib/libgssrpc.4.dylib",
+        "lib/libgssrpc.dylib",
+        "lib/libk5crypto.3.1.dylib",
+        "lib/libk5crypto.3.dylib",
+        "lib/libk5crypto.dylib",
+        "lib/libkadm5clnt.dylib",
+        "lib/libkadm5clnt_mit.12.0.dylib",
+        "lib/libkadm5clnt_mit.12.dylib",
+        "lib/libkadm5clnt_mit.dylib",
+        "lib/libkadm5srv.dylib",
+        "lib/libkadm5srv_mit.12.0.dylib",
+        "lib/libkadm5srv_mit.12.dylib",
+        "lib/libkadm5srv_mit.dylib",
+        "lib/libkdb5.10.0.dylib",
+        "lib/libkdb5.10.dylib",
+        "lib/libkdb5.dylib",
+        "lib/libkrad.0.0.dylib",
+        "lib/libkrad.0.dylib",
+        "lib/libkrad.dylib",
+        "lib/libkrb5.3.3.dylib",
+        "lib/libkrb5.3.dylib",
+        "lib/libkrb5.dylib",
+        "lib/libkrb5support.1.1.dylib",
+        "lib/libkrb5support.1.dylib",
+        "lib/libkrb5support.dylib",
+        "lib/libverto.0.0.dylib",
+        "lib/libverto.0.dylib",
+        "lib/libverto.dylib",
+        "lib/pkgconfig/gssrpc.pc",
+        "lib/pkgconfig/kadm-client.pc",
+        "lib/pkgconfig/kadm-server.pc",
+        "lib/pkgconfig/kdb.pc",
+        "lib/pkgconfig/krb5-gssapi.pc",
+        "lib/pkgconfig/krb5.pc",
+        "lib/pkgconfig/mit-krb5-gssapi.pc",
+        "lib/pkgconfig/mit-krb5.pc",
+        "sbin/gss-server",
+        "sbin/kadmin.local",
+        "sbin/kadmind",
+        "sbin/kdb5_util",
+        "sbin/kprop",
+        "sbin/kpropd",
+        "sbin/kproplog",
+        "sbin/krb5-send-pr",
+        "sbin/krb5kdc",
+        "sbin/sim_server",
+        "sbin/sserver",
+        "sbin/uuserver",
+        "share/et/et_c.awk",
+        "share/et/et_h.awk",
+        "share/examples/krb5/kdc.conf",
+        "share/examples/krb5/krb5.conf",
+        "share/examples/krb5/services.append",
+        "share/locale/de/LC_MESSAGES/mit-krb5.mo",
+        "share/locale/en_US/LC_MESSAGES/mit-krb5.mo",
+        "share/locale/ka/LC_MESSAGES/mit-krb5.mo",
+        "share/man/man1/compile_et.1",
+        "share/man/man1/k5srvutil.1",
+        "share/man/man1/kadmin.1",
+        "share/man/man1/kdestroy.1",
+        "share/man/man1/kinit.1",
+        "share/man/man1/klist.1",
+        "share/man/man1/kpasswd.1",
+        "share/man/man1/krb5-config.1",
+        "share/man/man1/ksu.1",
+        "share/man/man1/kswitch.1",
+        "share/man/man1/ktutil.1",
+        "share/man/man1/kvno.1",
+        "share/man/man1/sclient.1",
+        "share/man/man5/.k5identity.5",
+        "share/man/man5/.k5login.5",
+        "share/man/man5/k5identity.5",
+        "share/man/man5/k5login.5",
+        "share/man/man5/kadm5.acl.5",
+        "share/man/man5/kdc.conf.5",
+        "share/man/man5/krb5.conf.5",
+        "share/man/man7/kerberos.7",
+        "share/man/man8/kadmin.local.8",
+        "share/man/man8/kadmind.8",
+        "share/man/man8/kdb5_ldap_util.8",
+        "share/man/man8/kdb5_util.8",
+        "share/man/man8/kprop.8",
+        "share/man/man8/kpropd.8",
+        "share/man/man8/kproplog.8",
+        "share/man/man8/krb5kdc.8",
+        "share/man/man8/sserver.8"
+    ],
+    "fn": "krb5-1.22.3-hb6bde72_1.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/krb5-1.22.3-hb6bde72_1",
+        "type": 1
+    },
+    "md5": "54cc33d0d7ac6887aa1c7675787af823",
+    "name": "krb5",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/krb5-1.22.3-hb6bde72_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "bin/compile_et",
+                "path_type": "hardlink",
+                "sha256": "33d052f3046ef55470657034dde759fbce5f83b9f64473516fb545b354a458da",
+                "sha256_in_prefix": "f6f8d1cfa7c55d15ab9d6abcbe6242b2ae9eee98827b7ceb5e3b7a71297e8321",
+                "size_in_bytes": 1068
+            },
+            {
+                "_path": "bin/gss-client",
+                "path_type": "hardlink",
+                "sha256": "91f7cfd466e1e40d7fbd9469b8f86093afc32d3d15995c23edb44696f0e613a3",
+                "sha256_in_prefix": "91f7cfd466e1e40d7fbd9469b8f86093afc32d3d15995c23edb44696f0e613a3",
+                "size_in_bytes": 55104
+            },
+            {
+                "_path": "bin/k5srvutil",
+                "path_type": "hardlink",
+                "sha256": "d44b92e0c847223da03e6eecfcb0aafb02eb87e7bbbb4db60d31ccfb088d0f7b",
+                "sha256_in_prefix": "d44b92e0c847223da03e6eecfcb0aafb02eb87e7bbbb4db60d31ccfb088d0f7b",
+                "size_in_bytes": 2004
+            },
+            {
+                "_path": "bin/kadmin",
+                "path_type": "hardlink",
+                "sha256": "d2643d5181434537676215066c68932c982b45653e29f491de0ffc03f838da0d",
+                "sha256_in_prefix": "d2643d5181434537676215066c68932c982b45653e29f491de0ffc03f838da0d",
+                "size_in_bytes": 115408
+            },
+            {
+                "_path": "bin/kdestroy",
+                "path_type": "hardlink",
+                "sha256": "0ec6ea3a961a2afcddffe9756894b7acdf71e33bfc85968a725ec716a566280c",
+                "sha256_in_prefix": "0ec6ea3a961a2afcddffe9756894b7acdf71e33bfc85968a725ec716a566280c",
+                "size_in_bytes": 52688
+            },
+            {
+                "_path": "bin/kinit",
+                "path_type": "hardlink",
+                "sha256": "0329d39b5c512b90a0dd89461d8225109f79df38e408c49a47fcc460a938d775",
+                "sha256_in_prefix": "0329d39b5c512b90a0dd89461d8225109f79df38e408c49a47fcc460a938d775",
+                "size_in_bytes": 74048
+            },
+            {
+                "_path": "bin/klist",
+                "path_type": "hardlink",
+                "sha256": "34022db6502ac31dd92a28e2886429d421c8a24ec37ad9f6f98353e90a0f4b5c",
+                "sha256_in_prefix": "34022db6502ac31dd92a28e2886429d421c8a24ec37ad9f6f98353e90a0f4b5c",
+                "size_in_bytes": 72672
+            },
+            {
+                "_path": "bin/kpasswd",
+                "path_type": "hardlink",
+                "sha256": "788b01832db35aa288f8ea53c6d7d54b7139d3f945af33102660610a522fea4a",
+                "sha256_in_prefix": "788b01832db35aa288f8ea53c6d7d54b7139d3f945af33102660610a522fea4a",
+                "size_in_bytes": 53200
+            },
+            {
+                "_path": "bin/krb5-config",
+                "path_type": "hardlink",
+                "sha256": "58c635f53650235bf8fcbb59d9edf4be82ee165cb67c704b1f412244753fc563",
+                "sha256_in_prefix": "1896f0c7716d375ea5c9849ba5f9120733b1ef5ccf4eb106d7d9ddb1b52fd05a",
+                "size_in_bytes": 6922
+            },
+            {
+                "_path": "bin/kswitch",
+                "path_type": "hardlink",
+                "sha256": "047e6d717bbec7e1504f434a2e5f1ec4353916f0e77dc3ccb7a1cdc59342de50",
+                "sha256_in_prefix": "047e6d717bbec7e1504f434a2e5f1ec4353916f0e77dc3ccb7a1cdc59342de50",
+                "size_in_bytes": 52208
+            },
+            {
+                "_path": "bin/ktutil",
+                "path_type": "hardlink",
+                "sha256": "38bad1b2a3ce8d2f9660d723a9bb1310c1e2bfeb059fe122f9a5beeb4ba5aad2",
+                "sha256_in_prefix": "38bad1b2a3ce8d2f9660d723a9bb1310c1e2bfeb059fe122f9a5beeb4ba5aad2",
+                "size_in_bytes": 75008
+            },
+            {
+                "_path": "bin/kvno",
+                "path_type": "hardlink",
+                "sha256": "f8dcd402b131b91a716c74bd3ab1dadbf2a3289e85e98d9cc72c4d113798f1a5",
+                "sha256_in_prefix": "f8dcd402b131b91a716c74bd3ab1dadbf2a3289e85e98d9cc72c4d113798f1a5",
+                "size_in_bytes": 55296
+            },
+            {
+                "_path": "bin/sclient",
+                "path_type": "hardlink",
+                "sha256": "466021b732a0236598e93bc365fc4fb576c73e639c12a9ef2e63623b241977f3",
+                "sha256_in_prefix": "466021b732a0236598e93bc365fc4fb576c73e639c12a9ef2e63623b241977f3",
+                "size_in_bytes": 52912
+            },
+            {
+                "_path": "bin/sim_client",
+                "path_type": "hardlink",
+                "sha256": "7a804b61ec0695c06f55de4f064382275020b776c2474e4c47fee137464ebf28",
+                "sha256_in_prefix": "7a804b61ec0695c06f55de4f064382275020b776c2474e4c47fee137464ebf28",
+                "size_in_bytes": 52704
+            },
+            {
+                "_path": "bin/uuclient",
+                "path_type": "hardlink",
+                "sha256": "b0baa554e1eddb59c87b973f3ffde9553bc0bc5c2f5ea6d18c8df36cdd40ddbe",
+                "sha256_in_prefix": "b0baa554e1eddb59c87b973f3ffde9553bc0bc5c2f5ea6d18c8df36cdd40ddbe",
+                "size_in_bytes": 53680
+            },
+            {
+                "_path": "include/com_err.h",
+                "path_type": "hardlink",
+                "sha256": "7e7b77b8d2911e8caafa45c6186c4b6f894d565550c19ba262747834c3c6909a",
+                "sha256_in_prefix": "7e7b77b8d2911e8caafa45c6186c4b6f894d565550c19ba262747834c3c6909a",
+                "size_in_bytes": 1979
+            },
+            {
+                "_path": "include/gssapi.h",
+                "path_type": "hardlink",
+                "sha256": "6fca7ce46733a4388a45a5816e4b5b2746d68ad3e04f9e2c51463f134cb802fa",
+                "sha256_in_prefix": "6fca7ce46733a4388a45a5816e4b5b2746d68ad3e04f9e2c51463f134cb802fa",
+                "size_in_bytes": 181
+            },
+            {
+                "_path": "include/gssapi/gssapi.h",
+                "path_type": "hardlink",
+                "sha256": "0eaba32c81c8399fe54da5c938a47852aedf60ebfe349026d1461636bbbda919",
+                "sha256_in_prefix": "0eaba32c81c8399fe54da5c938a47852aedf60ebfe349026d1461636bbbda919",
+                "size_in_bytes": 30083
+            },
+            {
+                "_path": "include/gssapi/gssapi_alloc.h",
+                "path_type": "hardlink",
+                "sha256": "59a93b8bdbc477e00144afa0cc3764821e65f9e226526e16a7511a8f0878980c",
+                "sha256_in_prefix": "59a93b8bdbc477e00144afa0cc3764821e65f9e226526e16a7511a8f0878980c",
+                "size_in_bytes": 2640
+            },
+            {
+                "_path": "include/gssapi/gssapi_ext.h",
+                "path_type": "hardlink",
+                "sha256": "8b715bd1741d0c8193b78c5cdc22463923fc132a358fa2558cd8e22c31ff1448",
+                "sha256_in_prefix": "8b715bd1741d0c8193b78c5cdc22463923fc132a358fa2558cd8e22c31ff1448",
+                "size_in_bytes": 21165
+            },
+            {
+                "_path": "include/gssapi/gssapi_generic.h",
+                "path_type": "hardlink",
+                "sha256": "b264115ba56603ceaad5e6ed5502dba2629959089391a4f18c4266c66befdc54",
+                "sha256_in_prefix": "b264115ba56603ceaad5e6ed5502dba2629959089391a4f18c4266c66befdc54",
+                "size_in_bytes": 2217
+            },
+            {
+                "_path": "include/gssapi/gssapi_krb5.h",
+                "path_type": "hardlink",
+                "sha256": "f30cc3a7c09bb79ce5d56f6489f3575e72e89eb197eb07d7f25656b93a6a6e9b",
+                "sha256_in_prefix": "f30cc3a7c09bb79ce5d56f6489f3575e72e89eb197eb07d7f25656b93a6a6e9b",
+                "size_in_bytes": 12027
+            },
+            {
+                "_path": "include/gssapi/mechglue.h",
+                "path_type": "hardlink",
+                "sha256": "abb62fd8d3c15ac357900a3f26b92e361e2601c1b921417fafd2b6802df4b1ed",
+                "sha256_in_prefix": "abb62fd8d3c15ac357900a3f26b92e361e2601c1b921417fafd2b6802df4b1ed",
+                "size_in_bytes": 1652
+            },
+            {
+                "_path": "include/gssrpc/auth.h",
+                "path_type": "hardlink",
+                "sha256": "af3fe9408b12c3e2659ce6c028d726c2e11d438f65126d94c9358b284927f697",
+                "sha256_in_prefix": "af3fe9408b12c3e2659ce6c028d726c2e11d438f65126d94c9358b284927f697",
+                "size_in_bytes": 6441
+            },
+            {
+                "_path": "include/gssrpc/auth_gss.h",
+                "path_type": "hardlink",
+                "sha256": "571caaca9ae5cf6cceec5cf7ff603571e818592c4220d62856ab624eeb25620a",
+                "sha256_in_prefix": "571caaca9ae5cf6cceec5cf7ff603571e818592c4220d62856ab624eeb25620a",
+                "size_in_bytes": 4840
+            },
+            {
+                "_path": "include/gssrpc/auth_gssapi.h",
+                "path_type": "hardlink",
+                "sha256": "d46e4643daf62ebccd16564010df0a445fe5084257c265c57af14a820e16290c",
+                "sha256_in_prefix": "d46e4643daf62ebccd16564010df0a445fe5084257c265c57af14a820e16290c",
+                "size_in_bytes": 4321
+            },
+            {
+                "_path": "include/gssrpc/auth_unix.h",
+                "path_type": "hardlink",
+                "sha256": "1e42fc6b44a644ca1bb5dd028f72af0e9c30848b4b469412347fdc16aecc9023",
+                "sha256_in_prefix": "1e42fc6b44a644ca1bb5dd028f72af0e9c30848b4b469412347fdc16aecc9023",
+                "size_in_bytes": 2896
+            },
+            {
+                "_path": "include/gssrpc/clnt.h",
+                "path_type": "hardlink",
+                "sha256": "a8fee164851a83432ca5377f85ca317e6e5f68f13a346ec475cf7bea83406926",
+                "sha256_in_prefix": "a8fee164851a83432ca5377f85ca317e6e5f68f13a346ec475cf7bea83406926",
+                "size_in_bytes": 9654
+            },
+            {
+                "_path": "include/gssrpc/netdb.h",
+                "path_type": "hardlink",
+                "sha256": "94a71c802288f3115e4aeda57bf712703c68362b8adb48cc73ebbaf7b7b993ba",
+                "sha256_in_prefix": "94a71c802288f3115e4aeda57bf712703c68362b8adb48cc73ebbaf7b7b993ba",
+                "size_in_bytes": 2500
+            },
+            {
+                "_path": "include/gssrpc/pmap_clnt.h",
+                "path_type": "hardlink",
+                "sha256": "76a3d4c6f9d03a0d6fdf5dccbeeedfa60d4e59e7281dabfb403fa283670d578e",
+                "sha256_in_prefix": "76a3d4c6f9d03a0d6fdf5dccbeeedfa60d4e59e7281dabfb403fa283670d578e",
+                "size_in_bytes": 3429
+            },
+            {
+                "_path": "include/gssrpc/pmap_prot.h",
+                "path_type": "hardlink",
+                "sha256": "4e60ca35f3f801c5ab8c25e327bcfc4637deac0615036d9ebe9bbca0242e74d2",
+                "sha256_in_prefix": "4e60ca35f3f801c5ab8c25e327bcfc4637deac0615036d9ebe9bbca0242e74d2",
+                "size_in_bytes": 3841
+            },
+            {
+                "_path": "include/gssrpc/pmap_rmt.h",
+                "path_type": "hardlink",
+                "sha256": "105372661463f05652cb893535de7daa2f7cba2b107e14266c7ee6339077fe0f",
+                "sha256_in_prefix": "105372661463f05652cb893535de7daa2f7cba2b107e14266c7ee6339077fe0f",
+                "size_in_bytes": 2303
+            },
+            {
+                "_path": "include/gssrpc/rename.h",
+                "path_type": "hardlink",
+                "sha256": "8928872ae491aa9bb06d6458898acce19360a01d3f5fbfbeecbda6f328466bb0",
+                "sha256_in_prefix": "8928872ae491aa9bb06d6458898acce19360a01d3f5fbfbeecbda6f328466bb0",
+                "size_in_bytes": 10034
+            },
+            {
+                "_path": "include/gssrpc/rpc.h",
+                "path_type": "hardlink",
+                "sha256": "281063f97d45b39913e2f3f9149a36548e2fbe4bb60033e73b0bb61a440f7dff",
+                "sha256_in_prefix": "281063f97d45b39913e2f3f9149a36548e2fbe4bb60033e73b0bb61a440f7dff",
+                "size_in_bytes": 3143
+            },
+            {
+                "_path": "include/gssrpc/rpc_msg.h",
+                "path_type": "hardlink",
+                "sha256": "7bcccb8567f43012f85a84da462f1e2f70caa19a48bf4e183d67f14155cc59af",
+                "sha256_in_prefix": "7bcccb8567f43012f85a84da462f1e2f70caa19a48bf4e183d67f14155cc59af",
+                "size_in_bytes": 5107
+            },
+            {
+                "_path": "include/gssrpc/svc.h",
+                "path_type": "hardlink",
+                "sha256": "6c9ec7e5fea9e12529511a7d57cedebdd4da6b9d8ed18cb8fa70288d8ea0d758",
+                "sha256_in_prefix": "6c9ec7e5fea9e12529511a7d57cedebdd4da6b9d8ed18cb8fa70288d8ea0d758",
+                "size_in_bytes": 11402
+            },
+            {
+                "_path": "include/gssrpc/svc_auth.h",
+                "path_type": "hardlink",
+                "sha256": "294373f6586daefe7fd8042817c9dfa41e842b2eb5436a211d469c87cdc3bc5e",
+                "sha256_in_prefix": "294373f6586daefe7fd8042817c9dfa41e842b2eb5436a211d469c87cdc3bc5e",
+                "size_in_bytes": 3976
+            },
+            {
+                "_path": "include/gssrpc/types.h",
+                "path_type": "hardlink",
+                "sha256": "a0307c67818d05eda7a2b430cdd0ca7e05d2e31007afe65b57dc267080d2f43b",
+                "sha256_in_prefix": "a0307c67818d05eda7a2b430cdd0ca7e05d2e31007afe65b57dc267080d2f43b",
+                "size_in_bytes": 3592
+            },
+            {
+                "_path": "include/gssrpc/xdr.h",
+                "path_type": "hardlink",
+                "sha256": "237b56a2b8c10e053f18b4661134730802ae9b56d72146711472eedea3be8bc0",
+                "sha256_in_prefix": "237b56a2b8c10e053f18b4661134730802ae9b56d72146711472eedea3be8bc0",
+                "size_in_bytes": 12294
+            },
+            {
+                "_path": "include/kadm5/admin.h",
+                "path_type": "hardlink",
+                "sha256": "2726f4c6f4a18f516df7f39c5be2613edbfb41b30e9989e7666f8c4abb90ce7f",
+                "sha256_in_prefix": "2726f4c6f4a18f516df7f39c5be2613edbfb41b30e9989e7666f8c4abb90ce7f",
+                "size_in_bytes": 20824
+            },
+            {
+                "_path": "include/kadm5/chpass_util_strings.h",
+                "path_type": "hardlink",
+                "sha256": "3b8a8166ab5b8862f92b7f97906c8f0e218937450888d95b15f27663fa774a1d",
+                "sha256_in_prefix": "3b8a8166ab5b8862f92b7f97906c8f0e218937450888d95b15f27663fa774a1d",
+                "size_in_bytes": 1572
+            },
+            {
+                "_path": "include/kadm5/kadm_err.h",
+                "path_type": "hardlink",
+                "sha256": "9838fa389a65eb3b88a287ff5a40da6d6c885b76065298798679abe3d460741e",
+                "sha256_in_prefix": "9838fa389a65eb3b88a287ff5a40da6d6c885b76065298798679abe3d460741e",
+                "size_in_bytes": 4430
+            },
+            {
+                "_path": "include/kdb.h",
+                "path_type": "hardlink",
+                "sha256": "88b597c06ec9c52439827b777e6a738e8307d948ebfa6054db3147d099c380a3",
+                "sha256_in_prefix": "88b597c06ec9c52439827b777e6a738e8307d948ebfa6054db3147d099c380a3",
+                "size_in_bytes": 65909
+            },
+            {
+                "_path": "include/krad.h",
+                "path_type": "hardlink",
+                "sha256": "8051765b55adbe1338e01cfded81f079cc474d9b15e7c58c89637d29109902c2",
+                "sha256_in_prefix": "8051765b55adbe1338e01cfded81f079cc474d9b15e7c58c89637d29109902c2",
+                "size_in_bytes": 9285
+            },
+            {
+                "_path": "include/krb5.h",
+                "path_type": "hardlink",
+                "sha256": "1fe239732636b4f9cbfd596542b77c5dd60af2d73a1d4df1eb30ba6ebcd9ec78",
+                "sha256_in_prefix": "1fe239732636b4f9cbfd596542b77c5dd60af2d73a1d4df1eb30ba6ebcd9ec78",
+                "size_in_bytes": 402
+            },
+            {
+                "_path": "include/krb5/ccselect_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "6eb76ad87680dee03796b0fa1d5fb3586a29668aaa8f71be2d7e4ba8a909c4b9",
+                "sha256_in_prefix": "6eb76ad87680dee03796b0fa1d5fb3586a29668aaa8f71be2d7e4ba8a909c4b9",
+                "size_in_bytes": 4213
+            },
+            {
+                "_path": "include/krb5/certauth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "adab15ce9c17a9f9bec089528767c1b543a979a17e1f773582979f01f7356e85",
+                "sha256_in_prefix": "adab15ce9c17a9f9bec089528767c1b543a979a17e1f773582979f01f7356e85",
+                "size_in_bytes": 5864
+            },
+            {
+                "_path": "include/krb5/clpreauth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "70678ee6705c2304c0074ab6909fac2df8baa47b1e52674b437a79f52a8d72ac",
+                "sha256_in_prefix": "70678ee6705c2304c0074ab6909fac2df8baa47b1e52674b437a79f52a8d72ac",
+                "size_in_bytes": 15529
+            },
+            {
+                "_path": "include/krb5/hostrealm_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "acd7ba4437c95d271e7c9cc19fd2097915b52576939c926a1f67837be0b99889",
+                "sha256_in_prefix": "acd7ba4437c95d271e7c9cc19fd2097915b52576939c926a1f67837be0b99889",
+                "size_in_bytes": 5460
+            },
+            {
+                "_path": "include/krb5/kadm5_auth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "42b5f38676ed78e23fb4dddd3367edba2dc110b474bc3214312013a8f5d95fb6",
+                "sha256_in_prefix": "42b5f38676ed78e23fb4dddd3367edba2dc110b474bc3214312013a8f5d95fb6",
+                "size_in_bytes": 12881
+            },
+            {
+                "_path": "include/krb5/kadm5_hook_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "3f3cb5212a7b8861ac7505f9948c7cf90fd07b481e48ade46882fa7e223114f1",
+                "sha256_in_prefix": "3f3cb5212a7b8861ac7505f9948c7cf90fd07b481e48ade46882fa7e223114f1",
+                "size_in_bytes": 6380
+            },
+            {
+                "_path": "include/krb5/kdcpolicy_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "829dd07baf0d80cb1269d8e712612773f26609ef572b8df6297997c7f4f2b1f4",
+                "sha256_in_prefix": "829dd07baf0d80cb1269d8e712612773f26609ef572b8df6297997c7f4f2b1f4",
+                "size_in_bytes": 5320
+            },
+            {
+                "_path": "include/krb5/kdcpreauth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "5aaef7581e1e4d4a7def48bca1b6108af1ced9c22cc4826a30d7d138b0575299",
+                "sha256_in_prefix": "5aaef7581e1e4d4a7def48bca1b6108af1ced9c22cc4826a30d7d138b0575299",
+                "size_in_bytes": 18241
+            },
+            {
+                "_path": "include/krb5/krb5.h",
+                "path_type": "hardlink",
+                "sha256": "7478934ea263e25121f221306383a722088ee1d4a4de6c369aa5954a5437607c",
+                "sha256_in_prefix": "7478934ea263e25121f221306383a722088ee1d4a4de6c369aa5954a5437607c",
+                "size_in_bytes": 350027
+            },
+            {
+                "_path": "include/krb5/localauth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "cdc4244abf61807bdfed95d1fe608cf925b4c4c3af4867ad6daced031c1cd8f3",
+                "sha256_in_prefix": "cdc4244abf61807bdfed95d1fe608cf925b4c4c3af4867ad6daced031c1cd8f3",
+                "size_in_bytes": 5881
+            },
+            {
+                "_path": "include/krb5/locate_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "d9707d6c03dbf93753d6885db67cd1cb996429563f1568f29adf8cb06f12f2b2",
+                "sha256_in_prefix": "d9707d6c03dbf93753d6885db67cd1cb996429563f1568f29adf8cb06f12f2b2",
+                "size_in_bytes": 2686
+            },
+            {
+                "_path": "include/krb5/plugin.h",
+                "path_type": "hardlink",
+                "sha256": "5cdbdb19b61e841aa2fe593eb7a69ae1857728e04af15b3551a85c57d670c35d",
+                "sha256_in_prefix": "5cdbdb19b61e841aa2fe593eb7a69ae1857728e04af15b3551a85c57d670c35d",
+                "size_in_bytes": 2090
+            },
+            {
+                "_path": "include/krb5/preauth_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "ab64bd09cd8ebf5588e4445e5de75b8e9c411ef6035b0f4f04c8185df8abfbdf",
+                "sha256_in_prefix": "ab64bd09cd8ebf5588e4445e5de75b8e9c411ef6035b0f4f04c8185df8abfbdf",
+                "size_in_bytes": 1774
+            },
+            {
+                "_path": "include/krb5/pwqual_plugin.h",
+                "path_type": "hardlink",
+                "sha256": "5f63d4365b584fd25dbfe565a6c37205ecdf34d6c565fe38b3e2834acae10b53",
+                "sha256_in_prefix": "5f63d4365b584fd25dbfe565a6c37205ecdf34d6c565fe38b3e2834acae10b53",
+                "size_in_bytes": 4426
+            },
+            {
+                "_path": "include/profile.h",
+                "path_type": "hardlink",
+                "sha256": "e528b527d319a68425cf8d9f5819e6c4a559d13574f565904d6cdbc2dad1cc6b",
+                "sha256_in_prefix": "e528b527d319a68425cf8d9f5819e6c4a559d13574f565904d6cdbc2dad1cc6b",
+                "size_in_bytes": 12238
+            },
+            {
+                "_path": "include/verto-module.h",
+                "path_type": "hardlink",
+                "sha256": "a0ca282f254efda89fae75a8d234d1b41a5f422422b5e37d2c56e863626557ca",
+                "sha256_in_prefix": "a0ca282f254efda89fae75a8d234d1b41a5f422422b5e37d2c56e863626557ca",
+                "size_in_bytes": 6640
+            },
+            {
+                "_path": "include/verto.h",
+                "path_type": "hardlink",
+                "sha256": "65975020670bc6a59e96d4c42b4e66e60282696a11469ba85a3ae7bb42a5bc2d",
+                "sha256_in_prefix": "65975020670bc6a59e96d4c42b4e66e60282696a11469ba85a3ae7bb42a5bc2d",
+                "size_in_bytes": 19437
+            },
+            {
+                "_path": "lib/krb5/plugins/kdb/db2.so",
+                "path_type": "hardlink",
+                "sha256": "fa1a051ca9b3b481bbb604cb81d1ab0f1517a3ef6ad7a3de41aecb023c827424",
+                "sha256_in_prefix": "80924eeff0a47e1a57db3329173d9ac387e8afbe491967682cbb23db70d7d315",
+                "size_in_bytes": 129472
+            },
+            {
+                "_path": "lib/krb5/plugins/preauth/otp.so",
+                "path_type": "hardlink",
+                "sha256": "e164dd2adeae562b9be03792a494ae6a3a84b4addbab6af950bac1b24e4b5971",
+                "sha256_in_prefix": "60089d8c389d86015f389ea748b157eaf0240f10ade25ca3e20c4eab6051aed0",
+                "size_in_bytes": 72000
+            },
+            {
+                "_path": "lib/krb5/plugins/preauth/pkinit.so",
+                "path_type": "hardlink",
+                "sha256": "1b12e6d82cc1945dbc4c2a7dbbf002fe5b39b9b173aefbca9ce44da4d03eb7f1",
+                "sha256_in_prefix": "1b12e6d82cc1945dbc4c2a7dbbf002fe5b39b9b173aefbca9ce44da4d03eb7f1",
+                "size_in_bytes": 161360
+            },
+            {
+                "_path": "lib/krb5/plugins/preauth/spake.so",
+                "path_type": "hardlink",
+                "sha256": "584bb8115e79cc7dcb81e366884ea03641fff19501bb43d4e920527a94cb990b",
+                "sha256_in_prefix": "584bb8115e79cc7dcb81e366884ea03641fff19501bb43d4e920527a94cb990b",
+                "size_in_bytes": 140720
+            },
+            {
+                "_path": "lib/krb5/plugins/preauth/test.so",
+                "path_type": "hardlink",
+                "sha256": "e5ad0685bc9f56e6c9775ec4df3eb7da5cf6f2c0c3e128f6fe8878d964e77634",
+                "sha256_in_prefix": "e5ad0685bc9f56e6c9775ec4df3eb7da5cf6f2c0c3e128f6fe8878d964e77634",
+                "size_in_bytes": 52512
+            },
+            {
+                "_path": "lib/krb5/plugins/tls/k5tls.so",
+                "path_type": "hardlink",
+                "sha256": "a96559739e3714905cb999d833ce649463b572a8630b7634eb8df90d5b6d017c",
+                "sha256_in_prefix": "a96559739e3714905cb999d833ce649463b572a8630b7634eb8df90d5b6d017c",
+                "size_in_bytes": 55104
+            },
+            {
+                "_path": "lib/libcom_err.3.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "14bbdfc414114ad1f877b2543ab6f7b77b5fbe86016540894029bc2e5aaeb31f",
+                "sha256_in_prefix": "14bbdfc414114ad1f877b2543ab6f7b77b5fbe86016540894029bc2e5aaeb31f",
+                "size_in_bytes": 53280
+            },
+            {
+                "_path": "lib/libcom_err.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "14bbdfc414114ad1f877b2543ab6f7b77b5fbe86016540894029bc2e5aaeb31f",
+                "size_in_bytes": 53280
+            },
+            {
+                "_path": "lib/libcom_err.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "14bbdfc414114ad1f877b2543ab6f7b77b5fbe86016540894029bc2e5aaeb31f",
+                "size_in_bytes": 53280
+            },
+            {
+                "_path": "lib/libgssapi_krb5.2.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "9f4844a2ca25df8d7161fd2f9f66eef9b5691b281a546ed9cb1d47943240d3f8",
+                "sha256_in_prefix": "90f8a0291754daba79c405bff48915531883933d18ab7e16c4ac42b780f5f599",
+                "size_in_bytes": 316592
+            },
+            {
+                "_path": "lib/libgssapi_krb5.2.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "90f8a0291754daba79c405bff48915531883933d18ab7e16c4ac42b780f5f599",
+                "size_in_bytes": 316592
+            },
+            {
+                "_path": "lib/libgssapi_krb5.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "90f8a0291754daba79c405bff48915531883933d18ab7e16c4ac42b780f5f599",
+                "size_in_bytes": 316592
+            },
+            {
+                "_path": "lib/libgssrpc.4.2.dylib",
+                "path_type": "hardlink",
+                "sha256": "3e1703ad45ac0acec6b4a86c33fa0be88b02a7bfaef0fb1488d4e7644cebe84d",
+                "sha256_in_prefix": "3e1703ad45ac0acec6b4a86c33fa0be88b02a7bfaef0fb1488d4e7644cebe84d",
+                "size_in_bytes": 137072
+            },
+            {
+                "_path": "lib/libgssrpc.4.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "3e1703ad45ac0acec6b4a86c33fa0be88b02a7bfaef0fb1488d4e7644cebe84d",
+                "size_in_bytes": 137072
+            },
+            {
+                "_path": "lib/libgssrpc.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "3e1703ad45ac0acec6b4a86c33fa0be88b02a7bfaef0fb1488d4e7644cebe84d",
+                "size_in_bytes": 137072
+            },
+            {
+                "_path": "lib/libk5crypto.3.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "f52bc98b6f040d179937f70ba20037d43882c6f7d4331d61cbe2fe974fe5d397",
+                "sha256_in_prefix": "f52bc98b6f040d179937f70ba20037d43882c6f7d4331d61cbe2fe974fe5d397",
+                "size_in_bytes": 114704
+            },
+            {
+                "_path": "lib/libk5crypto.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "f52bc98b6f040d179937f70ba20037d43882c6f7d4331d61cbe2fe974fe5d397",
+                "size_in_bytes": 114704
+            },
+            {
+                "_path": "lib/libk5crypto.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "f52bc98b6f040d179937f70ba20037d43882c6f7d4331d61cbe2fe974fe5d397",
+                "size_in_bytes": 114704
+            },
+            {
+                "_path": "lib/libkadm5clnt.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "a62760a078808d574a32e4f3b314ca600bfb5d70e73b9944a6de2930ea770668",
+                "size_in_bytes": 117520
+            },
+            {
+                "_path": "lib/libkadm5clnt_mit.12.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "8d1fd037a93a465f4f5d160b347685bac098ac28fa0d166bc3f9e1e7092fc298",
+                "sha256_in_prefix": "a62760a078808d574a32e4f3b314ca600bfb5d70e73b9944a6de2930ea770668",
+                "size_in_bytes": 117520
+            },
+            {
+                "_path": "lib/libkadm5clnt_mit.12.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "a62760a078808d574a32e4f3b314ca600bfb5d70e73b9944a6de2930ea770668",
+                "size_in_bytes": 117520
+            },
+            {
+                "_path": "lib/libkadm5clnt_mit.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "a62760a078808d574a32e4f3b314ca600bfb5d70e73b9944a6de2930ea770668",
+                "size_in_bytes": 117520
+            },
+            {
+                "_path": "lib/libkadm5srv.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0c9fd3ef202e74f1cc8615a7ebc644779ec384c340a22fe79d7045e9308f13fd",
+                "size_in_bytes": 137760
+            },
+            {
+                "_path": "lib/libkadm5srv_mit.12.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "c2781f9989b255df4e28cf92daabd5f98ff406766c34a13ceda11a16f55102de",
+                "sha256_in_prefix": "0c9fd3ef202e74f1cc8615a7ebc644779ec384c340a22fe79d7045e9308f13fd",
+                "size_in_bytes": 137760
+            },
+            {
+                "_path": "lib/libkadm5srv_mit.12.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0c9fd3ef202e74f1cc8615a7ebc644779ec384c340a22fe79d7045e9308f13fd",
+                "size_in_bytes": 137760
+            },
+            {
+                "_path": "lib/libkadm5srv_mit.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "0c9fd3ef202e74f1cc8615a7ebc644779ec384c340a22fe79d7045e9308f13fd",
+                "size_in_bytes": 137760
+            },
+            {
+                "_path": "lib/libkdb5.10.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "5c96b9cb0eab223060cdd26e3d757f6fcdcc010652e68415d2e36091826ce8c0",
+                "sha256_in_prefix": "2b4c49611c7dfa31585d8b7704d239cf36681d14709aac382587ab89334bee83",
+                "size_in_bytes": 115648
+            },
+            {
+                "_path": "lib/libkdb5.10.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "2b4c49611c7dfa31585d8b7704d239cf36681d14709aac382587ab89334bee83",
+                "size_in_bytes": 115648
+            },
+            {
+                "_path": "lib/libkdb5.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "2b4c49611c7dfa31585d8b7704d239cf36681d14709aac382587ab89334bee83",
+                "size_in_bytes": 115648
+            },
+            {
+                "_path": "lib/libkrad.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "17a926eafa4c93c0f299e67206d1c06cd4d6a5e2a97fbf117eb8ce600d876e34",
+                "sha256_in_prefix": "17a926eafa4c93c0f299e67206d1c06cd4d6a5e2a97fbf117eb8ce600d876e34",
+                "size_in_bytes": 71904
+            },
+            {
+                "_path": "lib/libkrad.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "17a926eafa4c93c0f299e67206d1c06cd4d6a5e2a97fbf117eb8ce600d876e34",
+                "size_in_bytes": 71904
+            },
+            {
+                "_path": "lib/libkrad.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "17a926eafa4c93c0f299e67206d1c06cd4d6a5e2a97fbf117eb8ce600d876e34",
+                "size_in_bytes": 71904
+            },
+            {
+                "_path": "lib/libkrb5.3.3.dylib",
+                "path_type": "hardlink",
+                "sha256": "fa01e405c9c1814342ef6f41e2f24fff7ab73598ec0af7be7041a77d0ff7dd0f",
+                "sha256_in_prefix": "cc6d33bd7c123286ebfa6b71061bcd4a22f014ef8a39a3a765b1d4e1aa2bcd7d",
+                "size_in_bytes": 813600
+            },
+            {
+                "_path": "lib/libkrb5.3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cc6d33bd7c123286ebfa6b71061bcd4a22f014ef8a39a3a765b1d4e1aa2bcd7d",
+                "size_in_bytes": 813600
+            },
+            {
+                "_path": "lib/libkrb5.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "cc6d33bd7c123286ebfa6b71061bcd4a22f014ef8a39a3a765b1d4e1aa2bcd7d",
+                "size_in_bytes": 813600
+            },
+            {
+                "_path": "lib/libkrb5support.1.1.dylib",
+                "path_type": "hardlink",
+                "sha256": "40b2cdf2335f23cf4230cc754f7bcfa5ecec3801e6037448d1e4c6f31bca81ca",
+                "sha256_in_prefix": "40b2cdf2335f23cf4230cc754f7bcfa5ecec3801e6037448d1e4c6f31bca81ca",
+                "size_in_bytes": 77552
+            },
+            {
+                "_path": "lib/libkrb5support.1.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "40b2cdf2335f23cf4230cc754f7bcfa5ecec3801e6037448d1e4c6f31bca81ca",
+                "size_in_bytes": 77552
+            },
+            {
+                "_path": "lib/libkrb5support.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "40b2cdf2335f23cf4230cc754f7bcfa5ecec3801e6037448d1e4c6f31bca81ca",
+                "size_in_bytes": 77552
+            },
+            {
+                "_path": "lib/libverto.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "1b863ec53cb9bf4453f8100536d0aa7db92da69157dfd53d3145ba95cc590826",
+                "sha256_in_prefix": "1b863ec53cb9bf4453f8100536d0aa7db92da69157dfd53d3145ba95cc590826",
+                "size_in_bytes": 72624
+            },
+            {
+                "_path": "lib/libverto.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "1b863ec53cb9bf4453f8100536d0aa7db92da69157dfd53d3145ba95cc590826",
+                "size_in_bytes": 72624
+            },
+            {
+                "_path": "lib/libverto.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "1b863ec53cb9bf4453f8100536d0aa7db92da69157dfd53d3145ba95cc590826",
+                "size_in_bytes": 72624
+            },
+            {
+                "_path": "lib/pkgconfig/gssrpc.pc",
+                "path_type": "hardlink",
+                "sha256": "1086a5726b6596e966a64ef8c9f1167f9aa2a4be1d34ab868f8b95d62777ea27",
+                "sha256_in_prefix": "c870831b5f7e2097ebccaca06d6cd65d21f55ed443ee6e5f845ebde233451c27",
+                "size_in_bytes": 505
+            },
+            {
+                "_path": "lib/pkgconfig/kadm-client.pc",
+                "path_type": "hardlink",
+                "sha256": "098ed43c8a560feefb68106501451d8174333eff56bc33291bbae072c36f9e9a",
+                "sha256_in_prefix": "eb8cd47e673fa10ceaf9ca63ac96fe281ab2498e7b4f83d88ba155f4bb522fec",
+                "size_in_bytes": 526
+            },
+            {
+                "_path": "lib/pkgconfig/kadm-server.pc",
+                "path_type": "hardlink",
+                "sha256": "3754cd03c38a15a783e28dd3ce55e2a432bea2e5cb9f62c1df1d6ba466df4bab",
+                "sha256_in_prefix": "108602b2ae43f637e202c7a7c47076a626d705357e7182a45548480afad05732",
+                "size_in_bytes": 522
+            },
+            {
+                "_path": "lib/pkgconfig/kdb.pc",
+                "path_type": "hardlink",
+                "sha256": "7af797f903860b0ada568b916fa5c523681e77d6587cd17ba02e9e7f70ed0bad",
+                "sha256_in_prefix": "202784804b424097612d4c6944415fa14a8b3831f15c5e02400ce632221c879e",
+                "size_in_bytes": 557
+            },
+            {
+                "_path": "lib/pkgconfig/krb5-gssapi.pc",
+                "path_type": "hardlink",
+                "sha256": "c0331aea71ade83d6955e5876b4ae95a7324e036ae48bea39f42380c93f72acb",
+                "sha256_in_prefix": "96144fd5a2cef60e7a2f5dcaa3d404fc8688e436e2a9dbe76e15ba1c9bcb5a10",
+                "size_in_bytes": 463
+            },
+            {
+                "_path": "lib/pkgconfig/krb5.pc",
+                "path_type": "hardlink",
+                "sha256": "5f5d13f84e0f72c52108c32febc09cfc3d3fba1c0d8f9fdd112d3408011c1bf8",
+                "sha256_in_prefix": "d8b3074e29a827e29a1096d98e381bdbd55726ed01c99f6fe89e4dc8f4a6fd02",
+                "size_in_bytes": 589
+            },
+            {
+                "_path": "lib/pkgconfig/mit-krb5-gssapi.pc",
+                "path_type": "hardlink",
+                "sha256": "2b5209ea20ea26c9f4fdc053efec4c7ade56e1d2394eb6c6d91196e6fedab2cc",
+                "sha256_in_prefix": "c2434cd62ca89488b4d6040a0f17dacc636706eec5593d6e22e96b8df22ebc76",
+                "size_in_bytes": 513
+            },
+            {
+                "_path": "lib/pkgconfig/mit-krb5.pc",
+                "path_type": "hardlink",
+                "sha256": "c0683dc69c28a98f10daad4cd92c391fde0a79a45c0944f879c783b536c781cb",
+                "sha256_in_prefix": "ba2878e1052aea6f5548f13f785d44af2e4c262898b0e68b08fdbb92f3106ea0",
+                "size_in_bytes": 661
+            },
+            {
+                "_path": "sbin/gss-server",
+                "path_type": "hardlink",
+                "sha256": "a03e4b15b2cd6042f2bfabd846fb75cfacb0d44b35c0f17aafb8bd30b03159dc",
+                "sha256_in_prefix": "a03e4b15b2cd6042f2bfabd846fb75cfacb0d44b35c0f17aafb8bd30b03159dc",
+                "size_in_bytes": 55024
+            },
+            {
+                "_path": "sbin/kadmin.local",
+                "path_type": "hardlink",
+                "sha256": "773038626608d93d41a1b4ae514187de78197e8ddebe6034f3db9d1c8b75c13b",
+                "sha256_in_prefix": "773038626608d93d41a1b4ae514187de78197e8ddebe6034f3db9d1c8b75c13b",
+                "size_in_bytes": 115408
+            },
+            {
+                "_path": "sbin/kadmind",
+                "path_type": "hardlink",
+                "sha256": "06f33ec0de6eb97fd7e0bb0c347dbde53897bacbbef43154ec71d55bf1a59df1",
+                "sha256_in_prefix": "887fab912d479cbf811ad3e3b461ec36bc73e461ccfe15d2434f3e1f37e69198",
+                "size_in_bytes": 156080
+            },
+            {
+                "_path": "sbin/kdb5_util",
+                "path_type": "hardlink",
+                "sha256": "308a17d1eb9cff81eb8cd837d63f8258b0e067d6c1d647631f6d8c168ac6c1c3",
+                "sha256_in_prefix": "308a17d1eb9cff81eb8cd837d63f8258b0e067d6c1d647631f6d8c168ac6c1c3",
+                "size_in_bytes": 134016
+            },
+            {
+                "_path": "sbin/kprop",
+                "path_type": "hardlink",
+                "sha256": "e793ea5debd21a88a777ff61fa0b9931cb4392358e198aee2b46ad596892a80f",
+                "sha256_in_prefix": "4550340a6fee134226d66258fd11bcee2bdaf4e7ef204bc6ba3c484312868896",
+                "size_in_bytes": 55856
+            },
+            {
+                "_path": "sbin/kpropd",
+                "path_type": "hardlink",
+                "sha256": "a4b876bb657007d28b3e4576278e560f952b09d16f58ea36426f086d30e58347",
+                "sha256_in_prefix": "7b1adf32ed0e08e8d95efd4d5f45215ccdc36d443b8f500c8a62120ca945f44e",
+                "size_in_bytes": 76240
+            },
+            {
+                "_path": "sbin/kproplog",
+                "path_type": "hardlink",
+                "sha256": "bd929d65a77d3f84a59191885a092ddc731fd4e72b100aed470b0be94f1af8a4",
+                "sha256_in_prefix": "bd929d65a77d3f84a59191885a092ddc731fd4e72b100aed470b0be94f1af8a4",
+                "size_in_bytes": 53232
+            },
+            {
+                "_path": "sbin/krb5-send-pr",
+                "path_type": "hardlink",
+                "sha256": "b2f471f0c9c664989814fee1a3e928814a26fad235c985257228b32512f8a148",
+                "sha256_in_prefix": "b2f471f0c9c664989814fee1a3e928814a26fad235c985257228b32512f8a148",
+                "size_in_bytes": 347
+            },
+            {
+                "_path": "sbin/krb5kdc",
+                "path_type": "hardlink",
+                "sha256": "b2aad938b04c2a4ad68416a9734e1e0e5465ba1ecb55e5afbfb6b033e060263e",
+                "sha256_in_prefix": "b2aad938b04c2a4ad68416a9734e1e0e5465ba1ecb55e5afbfb6b033e060263e",
+                "size_in_bytes": 183328
+            },
+            {
+                "_path": "sbin/sim_server",
+                "path_type": "hardlink",
+                "sha256": "c4535e1234f53c89dbc8fd31e596517567b86bbda87ef7207f8f86658d8b2fc3",
+                "sha256_in_prefix": "c4535e1234f53c89dbc8fd31e596517567b86bbda87ef7207f8f86658d8b2fc3",
+                "size_in_bytes": 52736
+            },
+            {
+                "_path": "sbin/sserver",
+                "path_type": "hardlink",
+                "sha256": "afc0dbd4519419daa686def8a5217f9b72b646b4838738c20da86d34e0e3a6d0",
+                "sha256_in_prefix": "afc0dbd4519419daa686def8a5217f9b72b646b4838738c20da86d34e0e3a6d0",
+                "size_in_bytes": 53088
+            },
+            {
+                "_path": "sbin/uuserver",
+                "path_type": "hardlink",
+                "sha256": "abac2decb233169309427f6e23c6652f9720b3020a42fc8e3cf5ff29732af3cc",
+                "sha256_in_prefix": "abac2decb233169309427f6e23c6652f9720b3020a42fc8e3cf5ff29732af3cc",
+                "size_in_bytes": 53296
+            },
+            {
+                "_path": "share/et/et_c.awk",
+                "path_type": "hardlink",
+                "sha256": "473a5a38f8de1351344ba16b2aee03596e47c99430d56573bd21b423f956d9bd",
+                "sha256_in_prefix": "473a5a38f8de1351344ba16b2aee03596e47c99430d56573bd21b423f956d9bd",
+                "size_in_bytes": 5137
+            },
+            {
+                "_path": "share/et/et_h.awk",
+                "path_type": "hardlink",
+                "sha256": "4aa21900b1d388191ace06ac229e42d348f668af8538b0efe2aecdd88d239149",
+                "sha256_in_prefix": "4aa21900b1d388191ace06ac229e42d348f668af8538b0efe2aecdd88d239149",
+                "size_in_bytes": 3843
+            },
+            {
+                "_path": "share/examples/krb5/kdc.conf",
+                "path_type": "hardlink",
+                "sha256": "db1f1149b17b5d2ffd892d74e602be07224f300da1041a2724770d5d8dfc008f",
+                "sha256_in_prefix": "db1f1149b17b5d2ffd892d74e602be07224f300da1041a2724770d5d8dfc008f",
+                "size_in_bytes": 341
+            },
+            {
+                "_path": "share/examples/krb5/krb5.conf",
+                "path_type": "hardlink",
+                "sha256": "ac5ea37381e4ce97d946f13fbebfa635c38975c0fbd780864775b86fb1e66ffe",
+                "sha256_in_prefix": "ac5ea37381e4ce97d946f13fbebfa635c38975c0fbd780864775b86fb1e66ffe",
+                "size_in_bytes": 369
+            },
+            {
+                "_path": "share/examples/krb5/services.append",
+                "path_type": "hardlink",
+                "sha256": "4e8f694996021b0ffd0edc2ef7f36ebc202e697c5ee919f05a9e1d43120db2be",
+                "sha256_in_prefix": "4e8f694996021b0ffd0edc2ef7f36ebc202e697c5ee919f05a9e1d43120db2be",
+                "size_in_bytes": 598
+            },
+            {
+                "_path": "share/locale/de/LC_MESSAGES/mit-krb5.mo",
+                "path_type": "hardlink",
+                "sha256": "20055d170bf3f0568266bffcfb845103bd7df2ede9f0cde37bd89d987ccd5b07",
+                "sha256_in_prefix": "20055d170bf3f0568266bffcfb845103bd7df2ede9f0cde37bd89d987ccd5b07",
+                "size_in_bytes": 199295
+            },
+            {
+                "_path": "share/locale/en_US/LC_MESSAGES/mit-krb5.mo",
+                "path_type": "hardlink",
+                "sha256": "1215d56f4e1b136a4a27defbe2b20be23b78e37070eb3c6b7b46255b40f3e4e2",
+                "sha256_in_prefix": "1215d56f4e1b136a4a27defbe2b20be23b78e37070eb3c6b7b46255b40f3e4e2",
+                "size_in_bytes": 401
+            },
+            {
+                "_path": "share/locale/ka/LC_MESSAGES/mit-krb5.mo",
+                "path_type": "hardlink",
+                "sha256": "66aee6f21a309a78756fc58b0362a213a7d22d90d7ae7953e2a470983f9f8617",
+                "sha256_in_prefix": "66aee6f21a309a78756fc58b0362a213a7d22d90d7ae7953e2a470983f9f8617",
+                "size_in_bytes": 314897
+            },
+            {
+                "_path": "share/man/man1/compile_et.1",
+                "path_type": "hardlink",
+                "sha256": "f31c861f180c6397b7796c8c86016ced1b6cef519f76ee26bc3bf5a23665fde7",
+                "sha256_in_prefix": "f31c861f180c6397b7796c8c86016ced1b6cef519f76ee26bc3bf5a23665fde7",
+                "size_in_bytes": 2549
+            },
+            {
+                "_path": "share/man/man1/k5srvutil.1",
+                "path_type": "hardlink",
+                "sha256": "5ae88dad5d956a7126066d5dcab031fd0f744910896b6fe233aeb4322927a042",
+                "sha256_in_prefix": "5ae88dad5d956a7126066d5dcab031fd0f744910896b6fe233aeb4322927a042",
+                "size_in_bytes": 2893
+            },
+            {
+                "_path": "share/man/man1/kadmin.1",
+                "path_type": "hardlink",
+                "sha256": "38d29317d376f6aa0e08d0733f955b905b14f880af7ae65f0ed68be331347882",
+                "sha256_in_prefix": "38d29317d376f6aa0e08d0733f955b905b14f880af7ae65f0ed68be331347882",
+                "size_in_bytes": 33566
+            },
+            {
+                "_path": "share/man/man1/kdestroy.1",
+                "path_type": "hardlink",
+                "sha256": "6a2f52a93dc42e0a3878ac1a544cefe0d5c423cbf6eab44b451d3c9fcd27f395",
+                "sha256_in_prefix": "6a2f52a93dc42e0a3878ac1a544cefe0d5c423cbf6eab44b451d3c9fcd27f395",
+                "size_in_bytes": 2569
+            },
+            {
+                "_path": "share/man/man1/kinit.1",
+                "path_type": "hardlink",
+                "sha256": "244fcb67aa1ace69960a9014737f607d7aa386420f95200ef14ae1725d19c4cb",
+                "sha256_in_prefix": "244fcb67aa1ace69960a9014737f607d7aa386420f95200ef14ae1725d19c4cb",
+                "size_in_bytes": 8439
+            },
+            {
+                "_path": "share/man/man1/klist.1",
+                "path_type": "hardlink",
+                "sha256": "c809184b50089ad674454c33271698e70f0d4d8e186e508b96802a400f68e4d2",
+                "sha256_in_prefix": "c809184b50089ad674454c33271698e70f0d4d8e186e508b96802a400f68e4d2",
+                "size_in_bytes": 3782
+            },
+            {
+                "_path": "share/man/man1/kpasswd.1",
+                "path_type": "hardlink",
+                "sha256": "596f49daeccee42007dd492f98f281d196a772515086de5dd8a8ab8ad8a3b973",
+                "sha256_in_prefix": "596f49daeccee42007dd492f98f281d196a772515086de5dd8a8ab8ad8a3b973",
+                "size_in_bytes": 1886
+            },
+            {
+                "_path": "share/man/man1/krb5-config.1",
+                "path_type": "hardlink",
+                "sha256": "386e03131cc47b279b44ea11971e25aed357f4e2b4554e1f47e6ec2291e475ff",
+                "sha256_in_prefix": "386e03131cc47b279b44ea11971e25aed357f4e2b4554e1f47e6ec2291e475ff",
+                "size_in_bytes": 3336
+            },
+            {
+                "_path": "share/man/man1/ksu.1",
+                "path_type": "hardlink",
+                "sha256": "08fa6d027add18e3b061b9de1621a18f56869f2730ea384a32dfe64424cac62f",
+                "sha256_in_prefix": "08fa6d027add18e3b061b9de1621a18f56869f2730ea384a32dfe64424cac62f",
+                "size_in_bytes": 17274
+            },
+            {
+                "_path": "share/man/man1/kswitch.1",
+                "path_type": "hardlink",
+                "sha256": "c963a49f3ebafbdf50684684c13193f478af1a7f25ab0377315814bb9201dbe5",
+                "sha256_in_prefix": "c963a49f3ebafbdf50684684c13193f478af1a7f25ab0377315814bb9201dbe5",
+                "size_in_bytes": 1666
+            },
+            {
+                "_path": "share/man/man1/ktutil.1",
+                "path_type": "hardlink",
+                "sha256": "1acd92f83c8f66cfbb2a2f0e62c5f7ab970592145ea6c554c8d8e4e47b568bdb",
+                "sha256_in_prefix": "1acd92f83c8f66cfbb2a2f0e62c5f7ab970592145ea6c554c8d8e4e47b568bdb",
+                "size_in_bytes": 3540
+            },
+            {
+                "_path": "share/man/man1/kvno.1",
+                "path_type": "hardlink",
+                "sha256": "71e7a58a9aac5238ef7b417e398482562be34978dd6f392dbeb4fa24247510e9",
+                "sha256_in_prefix": "71e7a58a9aac5238ef7b417e398482562be34978dd6f392dbeb4fa24247510e9",
+                "size_in_bytes": 4306
+            },
+            {
+                "_path": "share/man/man1/sclient.1",
+                "path_type": "hardlink",
+                "sha256": "6e040e09c42c42975c70b1635a36b375de6d818f8a7d1e930275a3ceba0ce7af",
+                "sha256_in_prefix": "6e040e09c42c42975c70b1635a36b375de6d818f8a7d1e930275a3ceba0ce7af",
+                "size_in_bytes": 1309
+            },
+            {
+                "_path": "share/man/man5/.k5identity.5",
+                "path_type": "hardlink",
+                "sha256": "a27b58476a353f8701f12c453eb5621e17df622d26fc77bd343ef5b60bb66a4d",
+                "sha256_in_prefix": "a27b58476a353f8701f12c453eb5621e17df622d26fc77bd343ef5b60bb66a4d",
+                "size_in_bytes": 22
+            },
+            {
+                "_path": "share/man/man5/.k5login.5",
+                "path_type": "hardlink",
+                "sha256": "251f58277a1ccfb7190717eb6890c4f94e6e65467b306ac422c3bbdc21160259",
+                "sha256_in_prefix": "251f58277a1ccfb7190717eb6890c4f94e6e65467b306ac422c3bbdc21160259",
+                "size_in_bytes": 19
+            },
+            {
+                "_path": "share/man/man5/k5identity.5",
+                "path_type": "hardlink",
+                "sha256": "5fa5c814315548d542dbc55f686aad9aba0d03a479c338f8f7c82e4456c64af2",
+                "sha256_in_prefix": "5fa5c814315548d542dbc55f686aad9aba0d03a479c338f8f7c82e4456c64af2",
+                "size_in_bytes": 3072
+            },
+            {
+                "_path": "share/man/man5/k5login.5",
+                "path_type": "hardlink",
+                "sha256": "851b9aff0c786dea64076800428f003c4133a76fad542c69a4c4cb3cc5f28e23",
+                "sha256_in_prefix": "851b9aff0c786dea64076800428f003c4133a76fad542c69a4c4cb3cc5f28e23",
+                "size_in_bytes": 2814
+            },
+            {
+                "_path": "share/man/man5/kadm5.acl.5",
+                "path_type": "hardlink",
+                "sha256": "e1d3b1a5fb4956fc88f28ef99c152f563d26ac9f2fd363795a579e88d1035f0a",
+                "sha256_in_prefix": "0f3c44af924491ed618bb71d20490f9f969c202c16fbeb4d159e99ecbe2bf4c9",
+                "size_in_bytes": 7778
+            },
+            {
+                "_path": "share/man/man5/kdc.conf.5",
+                "path_type": "hardlink",
+                "sha256": "32f19c80df4a5f9164c4bf30e2620ee5c6ce57545a05b17b0a3c4733c6bbc963",
+                "sha256_in_prefix": "a122adaa1107831f6eb8a580ff8cbadff1f8d2325c7d0972d4ab3e1d38970a71",
+                "size_in_bytes": 42378
+            },
+            {
+                "_path": "share/man/man5/krb5.conf.5",
+                "path_type": "hardlink",
+                "sha256": "5a79d74c08caf2e2002c41930fca05cffdf308108135fe3138fc695d6c446c64",
+                "sha256_in_prefix": "5a79d74c08caf2e2002c41930fca05cffdf308108135fe3138fc695d6c446c64",
+                "size_in_bytes": 51418
+            },
+            {
+                "_path": "share/man/man7/kerberos.7",
+                "path_type": "hardlink",
+                "sha256": "58784169ac442fa093743c4e43ed2228e12a39abb0bb71b30b1e69bf8222bf42",
+                "sha256_in_prefix": "18058d2b502e214d8edf45ea50a09c97f4ce7d2ca54655b9000176e899fc486f",
+                "size_in_bytes": 9177
+            },
+            {
+                "_path": "share/man/man8/kadmin.local.8",
+                "path_type": "hardlink",
+                "sha256": "5ca50e711339491b407438689b8781e86c0e43a885ace7a93dca694246cc20be",
+                "sha256_in_prefix": "5ca50e711339491b407438689b8781e86c0e43a885ace7a93dca694246cc20be",
+                "size_in_bytes": 18
+            },
+            {
+                "_path": "share/man/man8/kadmind.8",
+                "path_type": "hardlink",
+                "sha256": "42d04306fe4daed20eaeb0da0fc7a3c1b85c58f5ac51fe50bebeb43e2d8b3b9e",
+                "sha256_in_prefix": "adfd6e4276880364e9170da8f2a79fcbb10ae084539cdb6b89a640c3c4511d04",
+                "size_in_bytes": 5942
+            },
+            {
+                "_path": "share/man/man8/kdb5_ldap_util.8",
+                "path_type": "hardlink",
+                "sha256": "b8d248c06a191c356dd057a44a9545ccd8296791303fc6d9f9e53f18cfc36d8b",
+                "sha256_in_prefix": "b8d248c06a191c356dd057a44a9545ccd8296791303fc6d9f9e53f18cfc36d8b",
+                "size_in_bytes": 12825
+            },
+            {
+                "_path": "share/man/man8/kdb5_util.8",
+                "path_type": "hardlink",
+                "sha256": "7032e5b7b0d58be463effced0bb641976462eb27d7e9fa2f064eb9b4fde38159",
+                "sha256_in_prefix": "7032e5b7b0d58be463effced0bb641976462eb27d7e9fa2f064eb9b4fde38159",
+                "size_in_bytes": 16548
+            },
+            {
+                "_path": "share/man/man8/kprop.8",
+                "path_type": "hardlink",
+                "sha256": "0c334737e19f461e8f383d61eef1572e916f56133d80cc252acc431d49d47e97",
+                "sha256_in_prefix": "554fca5e4fcf4ca8b8a421b9c8bf7aa7c8ab1f70e56a98e83804cfa1a36b788a",
+                "size_in_bytes": 2263
+            },
+            {
+                "_path": "share/man/man8/kpropd.8",
+                "path_type": "hardlink",
+                "sha256": "375ee543b4ff37af122833720cb8933101580d5e5dfe5f05953b6f23ab0b0785",
+                "sha256_in_prefix": "b01818799f29db384ca2d0941f8dc6028766477f75c976b5609dd4fb81656941",
+                "size_in_bytes": 6438
+            },
+            {
+                "_path": "share/man/man8/kproplog.8",
+                "path_type": "hardlink",
+                "sha256": "74615c58fa136bf390c3a5bfa5ffab643403ee36a12fe52eab01c5cd68fc1e39",
+                "sha256_in_prefix": "74615c58fa136bf390c3a5bfa5ffab643403ee36a12fe52eab01c5cd68fc1e39",
+                "size_in_bytes": 3385
+            },
+            {
+                "_path": "share/man/man8/krb5kdc.8",
+                "path_type": "hardlink",
+                "sha256": "d9545a35832581e78ff357857801ffb65ff3fbca05a9b465d63a554caea88d64",
+                "sha256_in_prefix": "d9545a35832581e78ff357857801ffb65ff3fbca05a9b465d63a554caea88d64",
+                "size_in_bytes": 5194
+            },
+            {
+                "_path": "share/man/man8/sserver.8",
+                "path_type": "hardlink",
+                "sha256": "6367bb0a867cee2fd31f63ceda627ff9c964d0232ae0b1604ad42baa7696134f",
+                "sha256_in_prefix": "6367bb0a867cee2fd31f63ceda627ff9c964d0232ae0b1604ad42baa7696134f",
+                "size_in_bytes": 4486
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "189c8f0f0c9fe1a5de178de044e8215353db64dfb4acdfa18b2fe14378677604",
+    "size": 1169360,
+    "subdir": "osx-arm64",
+    "timestamp": 1796349413,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/krb5-1.22.3-hb6bde72_1.conda",
+    "version": "1.22.3"
+}

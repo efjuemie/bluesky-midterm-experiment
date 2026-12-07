@@ -1,0 +1,107 @@
+{
+    "arch": "arm64",
+    "build": "h8632edb_2",
+    "build_number": 2,
+    "build_string": "h8632edb_2",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "aws-c-common >=1.0.7,<1.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-compression-1.0.0-h8632edb_2",
+    "files": [
+        "include/aws/compression/compression.h",
+        "include/aws/compression/exports.h",
+        "include/aws/compression/huffman.h",
+        "lib/cmake/aws-c-compression/aws-c-compression-config.cmake",
+        "lib/cmake/aws-c-compression/shared/aws-c-compression-targets-release.cmake",
+        "lib/cmake/aws-c-compression/shared/aws-c-compression-targets.cmake",
+        "lib/libaws-c-compression.1.0.0.dylib",
+        "lib/libaws-c-compression.1.0.dylib",
+        "lib/libaws-c-compression.dylib"
+    ],
+    "fn": "aws-c-compression-1.0.0-h8632edb_2.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-compression-1.0.0-h8632edb_2",
+        "type": 1
+    },
+    "md5": "5d36a994961788e1e487f0196c82265d",
+    "name": "aws-c-compression",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-compression-1.0.0-h8632edb_2.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/aws/compression/compression.h",
+                "path_type": "hardlink",
+                "sha256": "4a7e0eba0e35676fbacfb6c1d08ada087a21ec4b3a4245a75c95b72ad23e8aa3",
+                "sha256_in_prefix": "4a7e0eba0e35676fbacfb6c1d08ada087a21ec4b3a4245a75c95b72ad23e8aa3",
+                "size_in_bytes": 1128
+            },
+            {
+                "_path": "include/aws/compression/exports.h",
+                "path_type": "hardlink",
+                "sha256": "d247ddc3009872e51bc2c530fdd5086041af1479b1ab46581d63d0c5384eec49",
+                "sha256_in_prefix": "d247ddc3009872e51bc2c530fdd5086041af1479b1ab46581d63d0c5384eec49",
+                "size_in_bytes": 1030
+            },
+            {
+                "_path": "include/aws/compression/huffman.h",
+                "path_type": "hardlink",
+                "sha256": "84e1a8ff5b49bf4f607a4725b6c7a0239795856f54719fff7427c02ad9014a76",
+                "sha256_in_prefix": "84e1a8ff5b49bf4f607a4725b6c7a0239795856f54719fff7427c02ad9014a76",
+                "size_in_bytes": 4758
+            },
+            {
+                "_path": "lib/cmake/aws-c-compression/aws-c-compression-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "0b355e8406ff62a1379aa02bce03381d4489a1df03ceea0ef4ff5d6aa9e54e59",
+                "sha256_in_prefix": "0b355e8406ff62a1379aa02bce03381d4489a1df03ceea0ef4ff5d6aa9e54e59",
+                "size_in_bytes": 576
+            },
+            {
+                "_path": "lib/cmake/aws-c-compression/shared/aws-c-compression-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "4bf10d304afc250f774769819627a896927ef45f26b94f5133e71d21de6e3eef",
+                "sha256_in_prefix": "4bf10d304afc250f774769819627a896927ef45f26b94f5133e71d21de6e3eef",
+                "size_in_bytes": 941
+            },
+            {
+                "_path": "lib/cmake/aws-c-compression/shared/aws-c-compression-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "75757bafd9d471da954defd6e3080cbb0866657aca58106a394e85303a1df1cf",
+                "sha256_in_prefix": "75757bafd9d471da954defd6e3080cbb0866657aca58106a394e85303a1df1cf",
+                "size_in_bytes": 4342
+            },
+            {
+                "_path": "lib/libaws-c-compression.1.0.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "b78659343ddd2bef2cc231115a0b87b6401d874007ee702e91bf84085def98eb",
+                "sha256_in_prefix": "b78659343ddd2bef2cc231115a0b87b6401d874007ee702e91bf84085def98eb",
+                "size_in_bytes": 70048
+            },
+            {
+                "_path": "lib/libaws-c-compression.1.0.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "b78659343ddd2bef2cc231115a0b87b6401d874007ee702e91bf84085def98eb",
+                "size_in_bytes": 32
+            },
+            {
+                "_path": "lib/libaws-c-compression.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "b78659343ddd2bef2cc231115a0b87b6401d874007ee702e91bf84085def98eb",
+                "size_in_bytes": 30
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "e45e007a73a487a7f861bbd1e96a3664ba70d1c47a01b958274ecf64dabce62b",
+    "size": 21282,
+    "subdir": "osx-arm64",
+    "timestamp": 1796384460,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-compression-1.0.0-h8632edb_2.conda",
+    "version": "1.0.0"
+}

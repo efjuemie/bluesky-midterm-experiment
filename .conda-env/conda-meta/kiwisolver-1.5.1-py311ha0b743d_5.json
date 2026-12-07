@@ -1,0 +1,157 @@
+{
+    "arch": "arm64",
+    "build": "py311ha0b743d_5",
+    "build_number": 5,
+    "build_string": "py311ha0b743d_5",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "libcxx >=22",
+        "__osx >=11.0",
+        "python_abi 3.11.* *_cp311"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/kiwisolver-1.5.1-py311ha0b743d_5",
+    "files": [
+        "lib/python3.11/site-packages/kiwisolver/__init__.py",
+        "lib/python3.11/site-packages/kiwisolver/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/kiwisolver/__pycache__/exceptions.cpython-311.pyc",
+        "lib/python3.11/site-packages/kiwisolver/_cext.cpython-311-darwin.so",
+        "lib/python3.11/site-packages/kiwisolver/_cext.pyi",
+        "lib/python3.11/site-packages/kiwisolver/exceptions.py",
+        "lib/python3.11/site-packages/kiwisolver/py.typed",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/METADATA",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/RECORD",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/WHEEL",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/top_level.txt"
+    ],
+    "fn": "kiwisolver-1.5.1-py311ha0b743d_5.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/kiwisolver-1.5.1-py311ha0b743d_5",
+        "type": 1
+    },
+    "md5": "cbfa73bbc345e3cffba1930eb1de2f0b",
+    "name": "kiwisolver",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/kiwisolver-1.5.1-py311ha0b743d_5.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "0d42d2b355c4b47ac2c8b84dfe0f89f0f8af557b6f4b128dd97cf98116ca9122",
+                "sha256_in_prefix": "0d42d2b355c4b47ac2c8b84dfe0f89f0f8af557b6f4b128dd97cf98116ca9122",
+                "size_in_bytes": 1013
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "55f2bd9ba2b503db9ab86cdffa650d3c511a21b4d22a7be28dc2ed5009c06c2c",
+                "sha256_in_prefix": "55f2bd9ba2b503db9ab86cdffa650d3c511a21b4d22a7be28dc2ed5009c06c2c",
+                "size_in_bytes": 1085
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/__pycache__/exceptions.cpython-311.pyc",
+                "path_type": "hardlink",
+                "sha256": "6487d8c358283bf9df8b6ca293c9f2c1766af0bf7a4d45176145118efae547f3",
+                "sha256_in_prefix": "6487d8c358283bf9df8b6ca293c9f2c1766af0bf7a4d45176145118efae547f3",
+                "size_in_bytes": 2558
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/_cext.cpython-311-darwin.so",
+                "path_type": "hardlink",
+                "sha256": "a174e6a51ebef631bf98eddbe9d290325ba0ee9916aaf737a44924475de8b179",
+                "sha256_in_prefix": "a174e6a51ebef631bf98eddbe9d290325ba0ee9916aaf737a44924475de8b179",
+                "size_in_bytes": 217840
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/_cext.pyi",
+                "path_type": "hardlink",
+                "sha256": "67a6293e826ef9ca5872b9ac03b3eb83b66916f5f848c51e958a17081c535ce9",
+                "sha256_in_prefix": "67a6293e826ef9ca5872b9ac03b3eb83b66916f5f848c51e958a17081c535ce9",
+                "size_in_bytes": 8657
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/exceptions.py",
+                "path_type": "hardlink",
+                "sha256": "85a18408089f16356ac13e5eb10d6c122aac6a35ba272762a75ea27873de2f4e",
+                "sha256_in_prefix": "85a18408089f16356ac13e5eb10d6c122aac6a35ba272762a75ea27873de2f4e",
+                "size_in_bytes": 1242
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "f07b7b6c0c9c2a624c8a31f931e16712f2cf3490e7dfd51643d68e9d42d4b2c9",
+                "sha256_in_prefix": "f07b7b6c0c9c2a624c8a31f931e16712f2cf3490e7dfd51643d68e9d42d4b2c9",
+                "size_in_bytes": 5152
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "787e851d6bb992051a8e24047933b7d981467d00739f7ef4b6b82144921f3c37",
+                "sha256_in_prefix": "787e851d6bb992051a8e24047933b7d981467d00739f7ef4b6b82144921f3c37",
+                "size_in_bytes": 1213
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "sha256_in_prefix": "632a756fb02f4b7e2e52739240510251e3a147bd72a1e0f3a139f8395c193af8",
+                "size_in_bytes": 109
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "490def94e6094df23bb30b90ce373b13ea4cde17a80f8654d3acef145c509d1b",
+                "sha256_in_prefix": "490def94e6094df23bb30b90ce373b13ea4cde17a80f8654d3acef145c509d1b",
+                "size_in_bytes": 122
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61",
+                "sha256_in_prefix": "529c40e5f67f2f88904657a9f7879ae2f8dc76bc9bfef9cb10d988b48804ed61",
+                "size_in_bytes": 3289
+            },
+            {
+                "_path": "lib/python3.11/site-packages/kiwisolver-1.5.1.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "c6ac168fba121e5a488dcc3640c25bf29b9314f7630c13bbf00669f608d387d7",
+                "sha256_in_prefix": "c6ac168fba121e5a488dcc3640c25bf29b9314f7630c13bbf00669f608d387d7",
+                "size_in_bytes": 11
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "6b95e146fccbd458bb7f2312870ff2d6a1e7dd20a88cedb55af27e1b688e945a",
+    "size": 63793,
+    "subdir": "osx-arm64",
+    "timestamp": 1796311608,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/kiwisolver-1.5.1-py311ha0b743d_5.conda",
+    "version": "1.5.1"
+}

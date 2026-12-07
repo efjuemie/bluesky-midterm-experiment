@@ -1,0 +1,136 @@
+{
+    "arch": "arm64",
+    "build": "he2fce59_0",
+    "build_number": 0,
+    "build_string": "he2fce59_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "aws-c-io >=1.1.4,<1.2.0a0",
+        "aws-c-common >=1.0.7,<1.1.0a0",
+        "aws-checksums >=1.0.1,<1.0.2.0a0",
+        "aws-c-cal >=1.0.0,<1.1.0a0",
+        "aws-c-http >=1.2.0,<1.3.0a0",
+        "aws-c-auth >=1.0.4,<1.1.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-s3-1.5.3-he2fce59_0",
+    "files": [
+        "include/aws/s3/exports.h",
+        "include/aws/s3/s3.h",
+        "include/aws/s3/s3_buffer_pool.h",
+        "include/aws/s3/s3_client.h",
+        "include/aws/s3/s3_endpoint_resolver.h",
+        "include/aws/s3/s3express_credentials_provider.h",
+        "lib/cmake/aws-c-s3/aws-c-s3-config.cmake",
+        "lib/cmake/aws-c-s3/shared/aws-c-s3-targets-release.cmake",
+        "lib/cmake/aws-c-s3/shared/aws-c-s3-targets.cmake",
+        "lib/libaws-c-s3.1.5.3.dylib",
+        "lib/libaws-c-s3.1.5.dylib",
+        "lib/libaws-c-s3.dylib"
+    ],
+    "fn": "aws-c-s3-1.5.3-he2fce59_0.conda",
+    "license": "Apache-2.0",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-s3-1.5.3-he2fce59_0",
+        "type": 1
+    },
+    "md5": "963f545fb332b06ffa99a87f70dcadfd",
+    "name": "aws-c-s3",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/aws-c-s3-1.5.3-he2fce59_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/aws/s3/exports.h",
+                "path_type": "hardlink",
+                "sha256": "6db9f52ef6a887d8ff1d436e65e2702f2b8041f43adb531faa82701d426e3c9f",
+                "sha256_in_prefix": "6db9f52ef6a887d8ff1d436e65e2702f2b8041f43adb531faa82701d426e3c9f",
+                "size_in_bytes": 826
+            },
+            {
+                "_path": "include/aws/s3/s3.h",
+                "path_type": "hardlink",
+                "sha256": "4a19d93c2684ef60602afef0fb45f30190a1d0acf7ca96f2ec494325a43cb8bd",
+                "sha256_in_prefix": "4a19d93c2684ef60602afef0fb45f30190a1d0acf7ca96f2ec494325a43cb8bd",
+                "size_in_bytes": 6889
+            },
+            {
+                "_path": "include/aws/s3/s3_buffer_pool.h",
+                "path_type": "hardlink",
+                "sha256": "93f7acb2b7f3a8fa4827392dafc8d8fcf46bd4df2e24795ba65af5617e8971fc",
+                "sha256_in_prefix": "93f7acb2b7f3a8fa4827392dafc8d8fcf46bd4df2e24795ba65af5617e8971fc",
+                "size_in_bytes": 11735
+            },
+            {
+                "_path": "include/aws/s3/s3_client.h",
+                "path_type": "hardlink",
+                "sha256": "1fa693943d042f9524399b3c1f5187a2cc7bb1234589261ec8f7059f70be04eb",
+                "sha256_in_prefix": "1fa693943d042f9524399b3c1f5187a2cc7bb1234589261ec8f7059f70be04eb",
+                "size_in_bytes": 102351
+            },
+            {
+                "_path": "include/aws/s3/s3_endpoint_resolver.h",
+                "path_type": "hardlink",
+                "sha256": "1ce131444f92c70a3e96bdb430a7e027f6e09962726754c007fa00f52d86291f",
+                "sha256_in_prefix": "1ce131444f92c70a3e96bdb430a7e027f6e09962726754c007fa00f52d86291f",
+                "size_in_bytes": 696
+            },
+            {
+                "_path": "include/aws/s3/s3express_credentials_provider.h",
+                "path_type": "hardlink",
+                "sha256": "f799537bd3a21f2fae938477f881a34a7a64c3593dee53bf074a2fc50e98fc34",
+                "sha256_in_prefix": "f799537bd3a21f2fae938477f881a34a7a64c3593dee53bf074a2fc50e98fc34",
+                "size_in_bytes": 3276
+            },
+            {
+                "_path": "lib/cmake/aws-c-s3/aws-c-s3-config.cmake",
+                "path_type": "hardlink",
+                "sha256": "c82e60fb7294608cfdb379a5f1737122871583c6ed9f9d00ae81411175e4ca13",
+                "sha256_in_prefix": "c82e60fb7294608cfdb379a5f1737122871583c6ed9f9d00ae81411175e4ca13",
+                "size_in_bytes": 624
+            },
+            {
+                "_path": "lib/cmake/aws-c-s3/shared/aws-c-s3-targets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "56a4f6d09033c75a54b32f2f1139966ff16bfd5dd9125e1b4e28bcef84f02c1d",
+                "sha256_in_prefix": "56a4f6d09033c75a54b32f2f1139966ff16bfd5dd9125e1b4e28bcef84f02c1d",
+                "size_in_bytes": 869
+            },
+            {
+                "_path": "lib/cmake/aws-c-s3/shared/aws-c-s3-targets.cmake",
+                "path_type": "hardlink",
+                "sha256": "aa07f928839d9fa59f3295e2b8547cc9eb4a95e102282832dbfb1459ee742e6b",
+                "sha256_in_prefix": "aa07f928839d9fa59f3295e2b8547cc9eb4a95e102282832dbfb1459ee742e6b",
+                "size_in_bytes": 4305
+            },
+            {
+                "_path": "lib/libaws-c-s3.1.5.3.dylib",
+                "path_type": "hardlink",
+                "sha256": "d487179783a1c7465e85e4679210c88c6105a0964f43f229be4d7b89d215a644",
+                "sha256_in_prefix": "8bc2c73e5f4845e1ec4c84bf6625c5f28d54aeb54fb069fe3d21c0274cefb4b2",
+                "size_in_bytes": 338336
+            },
+            {
+                "_path": "lib/libaws-c-s3.1.5.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "8bc2c73e5f4845e1ec4c84bf6625c5f28d54aeb54fb069fe3d21c0274cefb4b2",
+                "size_in_bytes": 23
+            },
+            {
+                "_path": "lib/libaws-c-s3.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "8bc2c73e5f4845e1ec4c84bf6625c5f28d54aeb54fb069fe3d21c0274cefb4b2",
+                "size_in_bytes": 21
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "fcd9e3fdb78af5d182b8077503b74c62e8624036d46fe64ddf0f3a57a11263a0",
+    "size": 156827,
+    "subdir": "osx-arm64",
+    "timestamp": 1796419178,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-s3-1.5.3-he2fce59_0.conda",
+    "version": "1.5.3"
+}

@@ -1,0 +1,289 @@
+{
+    "arch": "arm64",
+    "build": "h22f15f8_1",
+    "build_number": 1,
+    "build_string": "h22f15f8_1",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx >=11.0",
+        "azure-core-cpp >=1.16.4,<1.16.5.0a0",
+        "libcxx >=22",
+        "libxml2",
+        "libxml2-16 >=2.15.4",
+        "openssl >=3.5.9,<4.0a0"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/azure-storage-common-cpp-12.15.0-h22f15f8_1",
+    "files": [
+        "include/azure/storage/common/access_conditions.hpp",
+        "include/azure/storage/common/account_sas_builder.hpp",
+        "include/azure/storage/common/crypt.hpp",
+        "include/azure/storage/common/dll_import_export.hpp",
+        "include/azure/storage/common/internal/concurrent_transfer.hpp",
+        "include/azure/storage/common/internal/constants.hpp",
+        "include/azure/storage/common/internal/file_io.hpp",
+        "include/azure/storage/common/internal/reliable_stream.hpp",
+        "include/azure/storage/common/internal/shared_key_policy.hpp",
+        "include/azure/storage/common/internal/storage_bearer_token_auth.hpp",
+        "include/azure/storage/common/internal/storage_bearer_token_authentication_policy.hpp",
+        "include/azure/storage/common/internal/storage_per_retry_policy.hpp",
+        "include/azure/storage/common/internal/storage_pipeline.hpp",
+        "include/azure/storage/common/internal/storage_retry_policy.hpp",
+        "include/azure/storage/common/internal/storage_service_version_policy.hpp",
+        "include/azure/storage/common/internal/storage_switch_to_secondary_policy.hpp",
+        "include/azure/storage/common/internal/structured_message_decoding_stream.hpp",
+        "include/azure/storage/common/internal/structured_message_encoding_stream.hpp",
+        "include/azure/storage/common/internal/structured_message_helper.hpp",
+        "include/azure/storage/common/internal/xml_wrapper.hpp",
+        "include/azure/storage/common/rtti.hpp",
+        "include/azure/storage/common/storage_common.hpp",
+        "include/azure/storage/common/storage_credential.hpp",
+        "include/azure/storage/common/storage_exception.hpp",
+        "lib/libazure-storage-common.12.15.0.dylib",
+        "lib/libazure-storage-common.dylib",
+        "share/azure-storage-common-cpp/azure-storage-common-cppConfig.cmake",
+        "share/azure-storage-common-cpp/azure-storage-common-cppConfigVersion.cmake",
+        "share/azure-storage-common-cpp/azure-storage-common-cppTargets-release.cmake",
+        "share/azure-storage-common-cpp/azure-storage-common-cppTargets.cmake",
+        "share/azure-storage-common-cpp/copyright"
+    ],
+    "fn": "azure-storage-common-cpp-12.15.0-h22f15f8_1.conda",
+    "license": "MIT",
+    "license_family": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/azure-storage-common-cpp-12.15.0-h22f15f8_1",
+        "type": 1
+    },
+    "md5": "b8839e404d159d96d5b436cac30c8a1c",
+    "name": "azure-storage-common-cpp",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/azure-storage-common-cpp-12.15.0-h22f15f8_1.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "include/azure/storage/common/access_conditions.hpp",
+                "path_type": "hardlink",
+                "sha256": "9b3e32089938d08be2c4126750f294ed6ad317909f6c166bd6678c2b46d4bbc9",
+                "sha256_in_prefix": "9b3e32089938d08be2c4126750f294ed6ad317909f6c166bd6678c2b46d4bbc9",
+                "size_in_bytes": 1264
+            },
+            {
+                "_path": "include/azure/storage/common/account_sas_builder.hpp",
+                "path_type": "hardlink",
+                "sha256": "2bcad82c1c74e75c04e444e49d1502b84c2c68f9a61e48a2cb1581f1df8a26e9",
+                "sha256_in_prefix": "2bcad82c1c74e75c04e444e49d1502b84c2c68f9a61e48a2cb1581f1df8a26e9",
+                "size_in_bytes": 8375
+            },
+            {
+                "_path": "include/azure/storage/common/crypt.hpp",
+                "path_type": "hardlink",
+                "sha256": "6ab57ae704f7fae93b5a9ade9a2dc5d0ddd1f319a298611cd5fb930ef92852c9",
+                "sha256_in_prefix": "6ab57ae704f7fae93b5a9ade9a2dc5d0ddd1f319a298611cd5fb930ef92852c9",
+                "size_in_bytes": 1441
+            },
+            {
+                "_path": "include/azure/storage/common/dll_import_export.hpp",
+                "path_type": "hardlink",
+                "sha256": "03c256cff6fcbc642ed6c57cd72a04e242e4c8248c5bba026e95b422eeb1f951",
+                "sha256_in_prefix": "03c256cff6fcbc642ed6c57cd72a04e242e4c8248c5bba026e95b422eeb1f951",
+                "size_in_bytes": 1127
+            },
+            {
+                "_path": "include/azure/storage/common/internal/concurrent_transfer.hpp",
+                "path_type": "hardlink",
+                "sha256": "ee738e53daafbc7c78f303c07515a7f7a0eba512bbded203615999fff3e0d9c1",
+                "sha256_in_prefix": "ee738e53daafbc7c78f303c07515a7f7a0eba512bbded203615999fff3e0d9c1",
+                "size_in_bytes": 1803
+            },
+            {
+                "_path": "include/azure/storage/common/internal/constants.hpp",
+                "path_type": "hardlink",
+                "sha256": "a2d3a485e250f45643c3d2ccd1c642075d318702f756199c7cc7fe53406d9118",
+                "sha256_in_prefix": "a2d3a485e250f45643c3d2ccd1c642075d318702f756199c7cc7fe53406d9118",
+                "size_in_bytes": 2182
+            },
+            {
+                "_path": "include/azure/storage/common/internal/file_io.hpp",
+                "path_type": "hardlink",
+                "sha256": "c6b77174b3a879468a5f214bdaaf3eb0829358a6473d03b94bfdaf14ad5c3af2",
+                "sha256_in_prefix": "c6b77174b3a879468a5f214bdaaf3eb0829358a6473d03b94bfdaf14ad5c3af2",
+                "size_in_bytes": 947
+            },
+            {
+                "_path": "include/azure/storage/common/internal/reliable_stream.hpp",
+                "path_type": "hardlink",
+                "sha256": "683df4b7894744556737c59fd01c1a8d01499a2d9d072c704967988263bf1fb1",
+                "sha256_in_prefix": "683df4b7894744556737c59fd01c1a8d01499a2d9d072c704967988263bf1fb1",
+                "size_in_bytes": 2629
+            },
+            {
+                "_path": "include/azure/storage/common/internal/shared_key_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "93fdd330d783e057bb0099e9f27d773ee50ff4c0ed3bff7b53099e7a8c7ac39b",
+                "sha256_in_prefix": "93fdd330d783e057bb0099e9f27d773ee50ff4c0ed3bff7b53099e7a8c7ac39b",
+                "size_in_bytes": 1266
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_bearer_token_auth.hpp",
+                "path_type": "hardlink",
+                "sha256": "b9830ce53680e5593775008064214726c64b3fc4e6db864c23a2bff592f2a737",
+                "sha256_in_prefix": "b9830ce53680e5593775008064214726c64b3fc4e6db864c23a2bff592f2a737",
+                "size_in_bytes": 2704
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_bearer_token_authentication_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "1e20be9988bb52419a4bca1a2dbcddd88f1304d0339919d4439433971e7b1795",
+                "sha256_in_prefix": "1e20be9988bb52419a4bca1a2dbcddd88f1304d0339919d4439433971e7b1795",
+                "size_in_bytes": 401
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_per_retry_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "f8f713223bf19720c8e1e3f7439746aa334f9bc19e8bb0271e9603e1bb2a1639",
+                "sha256_in_prefix": "f8f713223bf19720c8e1e3f7439746aa334f9bc19e8bb0271e9603e1bb2a1639",
+                "size_in_bytes": 728
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_pipeline.hpp",
+                "path_type": "hardlink",
+                "sha256": "ff8ad61ea5da14efb81d45f7163e72a36989bdf742b7075e69d2cf4cf6553539",
+                "sha256_in_prefix": "ff8ad61ea5da14efb81d45f7163e72a36989bdf742b7075e69d2cf4cf6553539",
+                "size_in_bytes": 906
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_retry_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "178da4bfaffe9239d27bb316447cf4b27bfeef766c1ae92fb14e5bc4cec0a631",
+                "sha256_in_prefix": "178da4bfaffe9239d27bb316447cf4b27bfeef766c1ae92fb14e5bc4cec0a631",
+                "size_in_bytes": 1003
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_service_version_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "6a2ac4728e7969e5b53c6a82cd61ab2c93867d43235d8038ec55a79fa4ca621c",
+                "sha256_in_prefix": "6a2ac4728e7969e5b53c6a82cd61ab2c93867d43235d8038ec55a79fa4ca621c",
+                "size_in_bytes": 1172
+            },
+            {
+                "_path": "include/azure/storage/common/internal/storage_switch_to_secondary_policy.hpp",
+                "path_type": "hardlink",
+                "sha256": "b3ff42fdd8d969e1ce1da8008aafbca3942d3e19c5ca2f49d899c5e915384617",
+                "sha256_in_prefix": "b3ff42fdd8d969e1ce1da8008aafbca3942d3e19c5ca2f49d899c5e915384617",
+                "size_in_bytes": 1403
+            },
+            {
+                "_path": "include/azure/storage/common/internal/structured_message_decoding_stream.hpp",
+                "path_type": "hardlink",
+                "sha256": "15aec3132db21e92805196bdb6d16e37b59257d4a7385571ce2396f1e730d462",
+                "sha256_in_prefix": "15aec3132db21e92805196bdb6d16e37b59257d4a7385571ce2396f1e730d462",
+                "size_in_bytes": 3765
+            },
+            {
+                "_path": "include/azure/storage/common/internal/structured_message_encoding_stream.hpp",
+                "path_type": "hardlink",
+                "sha256": "5b8616e2373a167ff2c5794393d4844bea1891ab2937410a0ae37cd4f6a2aeec",
+                "sha256_in_prefix": "5b8616e2373a167ff2c5794393d4844bea1891ab2937410a0ae37cd4f6a2aeec",
+                "size_in_bytes": 4098
+            },
+            {
+                "_path": "include/azure/storage/common/internal/structured_message_helper.hpp",
+                "path_type": "hardlink",
+                "sha256": "ab14d6a5466118e5bed86444e109105c0a12c1a90cfbfe3af9e13a0fe1fd59d1",
+                "sha256_in_prefix": "ab14d6a5466118e5bed86444e109105c0a12c1a90cfbfe3af9e13a0fe1fd59d1",
+                "size_in_bytes": 5280
+            },
+            {
+                "_path": "include/azure/storage/common/internal/xml_wrapper.hpp",
+                "path_type": "hardlink",
+                "sha256": "5b7a7c0b783727e62b378fa888999e561f73d7024dca966701616ccf6e9f16e2",
+                "sha256_in_prefix": "5b7a7c0b783727e62b378fa888999e561f73d7024dca966701616ccf6e9f16e2",
+                "size_in_bytes": 1651
+            },
+            {
+                "_path": "include/azure/storage/common/rtti.hpp",
+                "path_type": "hardlink",
+                "sha256": "9b55b22a781fa7a3972a9fa2502aa53d28458c643bb4444fa521e55abda9de58",
+                "sha256_in_prefix": "9b55b22a781fa7a3972a9fa2502aa53d28458c643bb4444fa521e55abda9de58",
+                "size_in_bytes": 1308
+            },
+            {
+                "_path": "include/azure/storage/common/storage_common.hpp",
+                "path_type": "hardlink",
+                "sha256": "51dcdcabaf0e2d1679b35d8c96322cfd25f3a8c45070e26b59255586c12b2d3c",
+                "sha256_in_prefix": "51dcdcabaf0e2d1679b35d8c96322cfd25f3a8c45070e26b59255586c12b2d3c",
+                "size_in_bytes": 1587
+            },
+            {
+                "_path": "include/azure/storage/common/storage_credential.hpp",
+                "path_type": "hardlink",
+                "sha256": "20412c9f2a7a2d8755d5683081cfde3a4dee42772973b8e765365043f0a3b14f",
+                "sha256_in_prefix": "20412c9f2a7a2d8755d5683081cfde3a4dee42772973b8e765365043f0a3b14f",
+                "size_in_bytes": 2605
+            },
+            {
+                "_path": "include/azure/storage/common/storage_exception.hpp",
+                "path_type": "hardlink",
+                "sha256": "fc611e62de5c74514133ea4d330b7dcb21c731471724518c9027e921cf1b5639",
+                "sha256_in_prefix": "fc611e62de5c74514133ea4d330b7dcb21c731471724518c9027e921cf1b5639",
+                "size_in_bytes": 1147
+            },
+            {
+                "_path": "lib/libazure-storage-common.12.15.0.dylib",
+                "path_type": "hardlink",
+                "sha256": "6be11b15dabac5bc1135dd1400d37bbce86b6d372846d7059ff80cae129ea597",
+                "sha256_in_prefix": "6be11b15dabac5bc1135dd1400d37bbce86b6d372846d7059ff80cae129ea597",
+                "size_in_bytes": 340336
+            },
+            {
+                "_path": "lib/libazure-storage-common.dylib",
+                "path_type": "softlink",
+                "sha256_in_prefix": "6be11b15dabac5bc1135dd1400d37bbce86b6d372846d7059ff80cae129ea597",
+                "size_in_bytes": 340336
+            },
+            {
+                "_path": "share/azure-storage-common-cpp/azure-storage-common-cppConfig.cmake",
+                "path_type": "hardlink",
+                "sha256": "e731d4c913babd9583f95a3321d2b301bd3b9efdd3f6d4f259af38b5394f1af7",
+                "sha256_in_prefix": "e731d4c913babd9583f95a3321d2b301bd3b9efdd3f6d4f259af38b5394f1af7",
+                "size_in_bytes": 1167
+            },
+            {
+                "_path": "share/azure-storage-common-cpp/azure-storage-common-cppConfigVersion.cmake",
+                "path_type": "hardlink",
+                "sha256": "fd3e6ee5f054e6c94200cac67ad68c6b30989ae0a1ff38dbb9c8c06ae1fde04d",
+                "sha256_in_prefix": "fd3e6ee5f054e6c94200cac67ad68c6b30989ae0a1ff38dbb9c8c06ae1fde04d",
+                "size_in_bytes": 2768
+            },
+            {
+                "_path": "share/azure-storage-common-cpp/azure-storage-common-cppTargets-release.cmake",
+                "path_type": "hardlink",
+                "sha256": "b56c4e34523a8233f966de673c3e0f9c5222eff69bd57cb57d6c9408bbe937e3",
+                "sha256_in_prefix": "b56c4e34523a8233f966de673c3e0f9c5222eff69bd57cb57d6c9408bbe937e3",
+                "size_in_bytes": 983
+            },
+            {
+                "_path": "share/azure-storage-common-cpp/azure-storage-common-cppTargets.cmake",
+                "path_type": "hardlink",
+                "sha256": "1b70624c752c2541bb917d12a6c7df1d1a90b9e876ff837f0996835fedc400fe",
+                "sha256_in_prefix": "1b70624c752c2541bb917d12a6c7df1d1a90b9e876ff837f0996835fedc400fe",
+                "size_in_bytes": 4240
+            },
+            {
+                "_path": "share/azure-storage-common-cpp/copyright",
+                "path_type": "hardlink",
+                "sha256": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
+                "sha256_in_prefix": "9906940f61b1f0b533fa7d99baf55178b2808fbe113ea51dfbfad8572ccd5f2b",
+                "size_in_bytes": 1162
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "43efc48dc01512fb5f32ff935d49108b3d8d11081314339ce819d0508b2cc934",
+    "size": 135888,
+    "subdir": "osx-arm64",
+    "timestamp": 1795443553,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/azure-storage-common-cpp-12.15.0-h22f15f8_1.conda",
+    "version": "12.15.0"
+}

@@ -1,0 +1,331 @@
+{
+    "build": "pyhd24e8f7_0",
+    "build_number": 0,
+    "build_string": "pyhd24e8f7_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "__osx",
+        "pyobjc-framework-cocoa",
+        "python >=3.11",
+        "python"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhd24e8f7_0",
+    "files": [
+        "etc/conda/test-files/send2trash/1/tests/conftest.py",
+        "etc/conda/test-files/send2trash/1/tests/test_plat_mac.py",
+        "etc/conda/test-files/send2trash/1/tests/test_plat_other.py",
+        "etc/conda/test-files/send2trash/1/tests/test_plat_win.py",
+        "etc/conda/test-files/send2trash/1/tests/test_script_main.py",
+        "etc/conda/test-files/send2trash/1/tests/test_win_legacy_diagnostics.py",
+        "lib/python3.11/site-packages/send2trash/__init__.py",
+        "lib/python3.11/site-packages/send2trash/__main__.py",
+        "lib/python3.11/site-packages/send2trash/exceptions.py",
+        "lib/python3.11/site-packages/send2trash/mac/__init__.py",
+        "lib/python3.11/site-packages/send2trash/mac/legacy.py",
+        "lib/python3.11/site-packages/send2trash/mac/modern.py",
+        "lib/python3.11/site-packages/send2trash/plat_gio.py",
+        "lib/python3.11/site-packages/send2trash/plat_other.py",
+        "lib/python3.11/site-packages/send2trash/util.py",
+        "lib/python3.11/site-packages/send2trash/win/IFileOperationProgressSink.py",
+        "lib/python3.11/site-packages/send2trash/win/__init__.py",
+        "lib/python3.11/site-packages/send2trash/win/legacy.py",
+        "lib/python3.11/site-packages/send2trash/win/modern.py",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/METADATA",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/RECORD",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/WHEEL",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/entry_points.txt",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/send2trash/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/__pycache__/__main__.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/__pycache__/exceptions.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/mac/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/mac/__pycache__/legacy.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/mac/__pycache__/modern.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/__pycache__/plat_gio.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/__pycache__/plat_other.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/__pycache__/util.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/win/__pycache__/IFileOperationProgressSink.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/win/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/win/__pycache__/legacy.cpython-311.pyc",
+        "lib/python3.11/site-packages/send2trash/win/__pycache__/modern.cpython-311.pyc",
+        "bin/send2trash"
+    ],
+    "fn": "send2trash-2.2.0-pyhd24e8f7_0.conda",
+    "license": "BSD-3-Clause",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhd24e8f7_0",
+        "type": 1
+    },
+    "md5": "2e236a103dd5b38ae29e1bca668abae7",
+    "name": "send2trash",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhd24e8f7_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/conftest.py",
+                "path_type": "hardlink",
+                "sha256": "c687e0461fdbf75ede3b953d6fd9ce2530a73d575cfdce07858df40bb2cbf969",
+                "sha256_in_prefix": "c687e0461fdbf75ede3b953d6fd9ce2530a73d575cfdce07858df40bb2cbf969",
+                "size_in_bytes": 915
+            },
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/test_plat_mac.py",
+                "path_type": "hardlink",
+                "sha256": "bab5f5a77c8184df1d412325ff54ada7da8c99007364934ffef018be950b521f",
+                "sha256_in_prefix": "bab5f5a77c8184df1d412325ff54ada7da8c99007364934ffef018be950b521f",
+                "size_in_bytes": 1392
+            },
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/test_plat_other.py",
+                "path_type": "hardlink",
+                "sha256": "204b6f0d6bdf0bd03ee716cf33fae12133c93d972bfca07a7df0d8a9478047b0",
+                "sha256_in_prefix": "204b6f0d6bdf0bd03ee716cf33fae12133c93d972bfca07a7df0d8a9478047b0",
+                "size_in_bytes": 11107
+            },
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/test_plat_win.py",
+                "path_type": "hardlink",
+                "sha256": "ea51526079af5cb018011d2acee0b1d632316ead70c5a831da4a2dac882834d2",
+                "sha256_in_prefix": "ea51526079af5cb018011d2acee0b1d632316ead70c5a831da4a2dac882834d2",
+                "size_in_bytes": 5497
+            },
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/test_script_main.py",
+                "path_type": "hardlink",
+                "sha256": "059b9d735b164ca7eb3f3452062a8d49a04407c2b3b94d90ab751e5db09fd870",
+                "sha256_in_prefix": "059b9d735b164ca7eb3f3452062a8d49a04407c2b3b94d90ab751e5db09fd870",
+                "size_in_bytes": 363
+            },
+            {
+                "_path": "etc/conda/test-files/send2trash/1/tests/test_win_legacy_diagnostics.py",
+                "path_type": "hardlink",
+                "sha256": "76da85061ac454d38567239f14eb8d33830723650daeacc60227ed17fd461ffc",
+                "sha256_in_prefix": "76da85061ac454d38567239f14eb8d33830723650daeacc60227ed17fd461ffc",
+                "size_in_bytes": 900
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "f69716613ce62436c4925cce13e74d0228a70d9ec7f629425faff8b9b7bf2680",
+                "sha256_in_prefix": "f69716613ce62436c4925cce13e74d0228a70d9ec7f629425faff8b9b7bf2680",
+                "size_in_bytes": 928
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__main__.py",
+                "path_type": "hardlink",
+                "sha256": "4b7c1baf716f9acf6d0500b5f4de7a7b9964b47b75c4aed08abb9bf27677821d",
+                "sha256_in_prefix": "4b7c1baf716f9acf6d0500b5f4de7a7b9964b47b75c4aed08abb9bf27677821d",
+                "size_in_bytes": 1039
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/exceptions.py",
+                "path_type": "hardlink",
+                "sha256": "203aab4300ef9cce209ce17cc5ef0a4bf8055b2c6716df635f987abe2d9d1ef3",
+                "sha256_in_prefix": "203aab4300ef9cce209ce17cc5ef0a4bf8055b2c6716df635f987abe2d9d1ef3",
+                "size_in_bytes": 867
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "9b714efc74150353ca671210734f1fd191a5e15a8caaf865f7589312ffd86020",
+                "sha256_in_prefix": "9b714efc74150353ca671210734f1fd191a5e15a8caaf865f7589312ffd86020",
+                "size_in_bytes": 896
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/legacy.py",
+                "path_type": "hardlink",
+                "sha256": "313cad16a86c9096e7ee0a851b11ed17b42c08b2c4f6a2ad9321bc01d655d341",
+                "sha256_in_prefix": "313cad16a86c9096e7ee0a851b11ed17b42c08b2c4f6a2ad9321bc01d655d341",
+                "size_in_bytes": 1760
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/modern.py",
+                "path_type": "hardlink",
+                "sha256": "4fd3f7dd67cf367fec161c3de54105c90b40d94e923284e7c490e798047e5944",
+                "sha256_in_prefix": "4fd3f7dd67cf367fec161c3de54105c90b40d94e923284e7c490e798047e5944",
+                "size_in_bytes": 968
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/plat_gio.py",
+                "path_type": "hardlink",
+                "sha256": "b66d32d600e2a0236f0f543493891030f29f1a7c412760dfc4eacb163cc43ab3",
+                "sha256_in_prefix": "b66d32d600e2a0236f0f543493891030f29f1a7c412760dfc4eacb163cc43ab3",
+                "size_in_bytes": 911
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/plat_other.py",
+                "path_type": "hardlink",
+                "sha256": "203f3ef1d89353dff870e682ab6498d0517da105479496498f9751fbef4e1174",
+                "sha256_in_prefix": "203f3ef1d89353dff870e682ab6498d0517da105479496498f9751fbef4e1174",
+                "size_in_bytes": 6662
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/util.py",
+                "path_type": "hardlink",
+                "sha256": "1075d697f422ad881268316505a6a98d476a3874f3f5855ebc3b1db81dd64c86",
+                "sha256_in_prefix": "1075d697f422ad881268316505a6a98d476a3874f3f5855ebc3b1db81dd64c86",
+                "size_in_bytes": 565
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/IFileOperationProgressSink.py",
+                "path_type": "hardlink",
+                "sha256": "fa86d29e428721b5296a6bff63f2e940ac4cc6108bd808612b34dfeac157aaf9",
+                "sha256_in_prefix": "fa86d29e428721b5296a6bff63f2e940ac4cc6108bd808612b34dfeac157aaf9",
+                "size_in_bytes": 1538
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "0c96895f986f3e4eb7e3b4faa59c19e628130e8ddb97f6834f9d7e10e6e7631b",
+                "sha256_in_prefix": "0c96895f986f3e4eb7e3b4faa59c19e628130e8ddb97f6834f9d7e10e6e7631b",
+                "size_in_bytes": 736
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/legacy.py",
+                "path_type": "hardlink",
+                "sha256": "2866ec0ddecc696a3e5ae1916c30de2b7981b80b6a262f660fd6ceecf7f73268",
+                "sha256_in_prefix": "2866ec0ddecc696a3e5ae1916c30de2b7981b80b6a262f660fd6ceecf7f73268",
+                "size_in_bytes": 7130
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/modern.py",
+                "path_type": "hardlink",
+                "sha256": "29a61d8814d6c5371411092f4b8c1d39c59b4af30270dad8abba73c1dbbb51fc",
+                "sha256_in_prefix": "29a61d8814d6c5371411092f4b8c1d39c59b4af30270dad8abba73c1dbbb51fc",
+                "size_in_bytes": 2643
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "7f49c5f56d227befc6836dbc5b0d8025c4684358bd2f67b8e9f1abee6607a7b8",
+                "sha256_in_prefix": "7f49c5f56d227befc6836dbc5b0d8025c4684358bd2f67b8e9f1abee6607a7b8",
+                "size_in_bytes": 4070
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "bc905415bbcf2878474d09b2e14af48d4a9a13478cc05c19efe2a169be3c77d5",
+                "sha256_in_prefix": "bc905415bbcf2878474d09b2e14af48d4a9a13478cc05c19efe2a169be3c77d5",
+                "size_in_bytes": 2647
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+                "size_in_bytes": 91
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "0197d4c17f1127936dd164125ea4bf1c8d97d96e7a8b89816206609df97ed94f",
+                "sha256_in_prefix": "0197d4c17f1127936dd164125ea4bf1c8d97d96e7a8b89816206609df97ed94f",
+                "size_in_bytes": 122
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/entry_points.txt",
+                "path_type": "hardlink",
+                "sha256": "1b04806861a0226fe52ffb3db72976cb7c389c1e65b0c824e1ff4633c7cb91d8",
+                "sha256_in_prefix": "1b04806861a0226fe52ffb3db72976cb7c389c1e65b0c824e1ff4633c7cb91d8",
+                "size_in_bytes": 56
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "009bb8c8b927ef0bbf4b943179cc27c04345e558236e8b9faf4230333b445123",
+                "sha256_in_prefix": "009bb8c8b927ef0bbf4b943179cc27c04345e558236e8b9faf4230333b445123",
+                "size_in_bytes": 1494
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash-2.2.0.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "cf392704b7662560ab715811cf6adc14daa287d6b7cb531e9ae4c9ca7bd8ca8c",
+                "sha256_in_prefix": "cf392704b7662560ab715811cf6adc14daa287d6b7cb531e9ae4c9ca7bd8ca8c",
+                "size_in_bytes": 11
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/__main__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/exceptions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/__pycache__/legacy.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/mac/__pycache__/modern.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/plat_gio.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/plat_other.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/__pycache__/util.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/__pycache__/IFileOperationProgressSink.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/__pycache__/legacy.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/send2trash/win/__pycache__/modern.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "bin/send2trash",
+                "path_type": "unix_python_entry_point"
+            }
+        ],
+        "paths_version": 1
+    },
+    "requested_spec": "",
+    "sha256": "26eec4d24beaca881f768f02448f4596163ecd4fe706b0c52ced757130db06e3",
+    "size": 25245,
+    "subdir": "noarch",
+    "timestamp": 1794494365,
+    "url": "https://conda.anaconda.org/conda-forge/noarch/send2trash-2.2.0-pyhd24e8f7_0.conda",
+    "version": "2.2.0"
+}

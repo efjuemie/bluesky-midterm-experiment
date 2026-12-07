@@ -1,0 +1,980 @@
+{
+    "arch": "arm64",
+    "build": "py311hd0db1b7_0",
+    "build_number": 0,
+    "build_string": "py311hd0db1b7_0",
+    "channel": "conda-forge",
+    "constrains": [],
+    "depends": [
+        "python",
+        "python >=3.11",
+        "python-abi3",
+        "__osx >=11.0",
+        "_python_abi3_support 1.*",
+        "cpython >=3.11"
+    ],
+    "extracted_package_dir": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/wcwidth-0.9.6-py311hd0db1b7_0",
+    "files": [
+        "etc/conda/test-files/wcwidth/1/tests/__init__.py",
+        "etc/conda/test-files/wcwidth/1/tests/conftest.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_ambiguous.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_benchmarks.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_check_release.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_clip.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_clip_cjk_emoji.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_clip_overtyping.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_core.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_emojis.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_fastcall_args.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_grapheme.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_hyperlink.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_justify.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_linebreak.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_setup.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_sgr_state.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_term_overrides.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_text_sizing.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_textwrap.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_ucslevel.py",
+        "etc/conda/test-files/wcwidth/1/tests/test_width.py",
+        "lib/python3.11/site-packages/wcwidth/__init__.py",
+        "lib/python3.11/site-packages/wcwidth/_clip.py",
+        "lib/python3.11/site-packages/wcwidth/_constants.py",
+        "lib/python3.11/site-packages/wcwidth/_wcswidth.py",
+        "lib/python3.11/site-packages/wcwidth/_wcwidth.py",
+        "lib/python3.11/site-packages/wcwidth/_wcwidth_c.abi3.so",
+        "lib/python3.11/site-packages/wcwidth/_wcwidth_c.pyi",
+        "lib/python3.11/site-packages/wcwidth/_width.py",
+        "lib/python3.11/site-packages/wcwidth/align.py",
+        "lib/python3.11/site-packages/wcwidth/bisearch.py",
+        "lib/python3.11/site-packages/wcwidth/control_codes.py",
+        "lib/python3.11/site-packages/wcwidth/escape_sequences.py",
+        "lib/python3.11/site-packages/wcwidth/grapheme.py",
+        "lib/python3.11/site-packages/wcwidth/hyperlink.py",
+        "lib/python3.11/site-packages/wcwidth/linebreak.py",
+        "lib/python3.11/site-packages/wcwidth/py.typed",
+        "lib/python3.11/site-packages/wcwidth/sgr_state.py",
+        "lib/python3.11/site-packages/wcwidth/table_ambiguous.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__init__.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_0460e7c9.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_244dc88b.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_2d39712a.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_307dff55.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_42203bb5.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_5a296381.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_78f828e8.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_88d642c4.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_900356bf.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_963e665b.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_9e152b0f.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_a6ed02ec.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_c298be52.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_d9127156.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_dc5c5d4b.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_df39fd07.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_dfff5112.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e2b75ee3.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e49e5a83.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e6aa9aa1.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_f2715990.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_f3849ab9.py",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_registry.py",
+        "lib/python3.11/site-packages/wcwidth/table_linebreak.py",
+        "lib/python3.11/site-packages/wcwidth/table_mc.py",
+        "lib/python3.11/site-packages/wcwidth/table_overrides.py",
+        "lib/python3.11/site-packages/wcwidth/table_term_programs.py",
+        "lib/python3.11/site-packages/wcwidth/table_vs15.py",
+        "lib/python3.11/site-packages/wcwidth/table_vs16.py",
+        "lib/python3.11/site-packages/wcwidth/table_wide.py",
+        "lib/python3.11/site-packages/wcwidth/table_zero.py",
+        "lib/python3.11/site-packages/wcwidth/text_sizing.py",
+        "lib/python3.11/site-packages/wcwidth/textwrap.py",
+        "lib/python3.11/site-packages/wcwidth/unicode_versions.py",
+        "lib/python3.11/site-packages/wcwidth/wcwidth.py",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/INSTALLER",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/METADATA",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/RECORD",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/REQUESTED",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/WHEEL",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/direct_url.json",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/licenses/LICENSE",
+        "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/top_level.txt",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/_clip.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/_constants.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/_wcswidth.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/_wcwidth.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/_width.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/align.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/bisearch.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/control_codes.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/escape_sequences.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/grapheme.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/hyperlink.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/linebreak.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/sgr_state.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_ambiguous.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_grapheme.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/__init__.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_0460e7c9.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_244dc88b.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_2d39712a.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_307dff55.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_42203bb5.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_5a296381.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_78f828e8.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_88d642c4.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_900356bf.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_963e665b.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_9e152b0f.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_a6ed02ec.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_c298be52.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_d9127156.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_dc5c5d4b.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_df39fd07.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_dfff5112.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e2b75ee3.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e49e5a83.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e6aa9aa1.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_f2715990.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_f3849ab9.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_registry.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_linebreak.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_mc.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_overrides.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_term_programs.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_vs15.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_vs16.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_wide.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/table_zero.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/text_sizing.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/textwrap.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/unicode_versions.cpython-311.pyc",
+        "lib/python3.11/site-packages/wcwidth/__pycache__/wcwidth.cpython-311.pyc"
+    ],
+    "fn": "wcwidth-0.9.6-py311hd0db1b7_0.conda",
+    "license": "MIT",
+    "link": {
+        "source": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/wcwidth-0.9.6-py311hd0db1b7_0",
+        "type": 1
+    },
+    "md5": "cd42ad431ba585d1a7989619b6efb0fe",
+    "name": "wcwidth",
+    "noarch": "python",
+    "package_tarball_full_path": "/Users/efjuemie/.cache/bluesky-opinionlab-conda/pkgs/https/conda.anaconda.org/conda-forge/osx-arm64/wcwidth-0.9.6-py311hd0db1b7_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "bffdae470504de14c992e5bae7a74bae40e233d6a5eca2f58ffbf01917344533",
+                "sha256_in_prefix": "bffdae470504de14c992e5bae7a74bae40e233d6a5eca2f58ffbf01917344533",
+                "size_in_bytes": 42
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/conftest.py",
+                "path_type": "hardlink",
+                "sha256": "effb839a442292e48bf38f964e0eda9cfbba3203ef09b793010b3e2d372ad018",
+                "sha256_in_prefix": "effb839a442292e48bf38f964e0eda9cfbba3203ef09b793010b3e2d372ad018",
+                "size_in_bytes": 1629
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_ambiguous.py",
+                "path_type": "hardlink",
+                "sha256": "bfb507470f0c7b350e03114f3ea21c8d510a8ef4f7516ffbed2205c514267410",
+                "sha256_in_prefix": "bfb507470f0c7b350e03114f3ea21c8d510a8ef4f7516ffbed2205c514267410",
+                "size_in_bytes": 3299
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_benchmarks.py",
+                "path_type": "hardlink",
+                "sha256": "5bb2e89cde2684c7463d16a05e62432a04f0fb428ad451b6c27646d0b5bc64ee",
+                "sha256_in_prefix": "5bb2e89cde2684c7463d16a05e62432a04f0fb428ad451b6c27646d0b5bc64ee",
+                "size_in_bytes": 33282
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_check_release.py",
+                "path_type": "hardlink",
+                "sha256": "e49f94bc159d9c0c15a2919aee0c828037e84e17305c9a67c63ca1c0e845caf5",
+                "sha256_in_prefix": "e49f94bc159d9c0c15a2919aee0c828037e84e17305c9a67c63ca1c0e845caf5",
+                "size_in_bytes": 5985
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_clip.py",
+                "path_type": "hardlink",
+                "sha256": "06e2a06d767e8349939ccb7ccecb6a243f363b56c00a0444c3f79318443d280e",
+                "sha256_in_prefix": "06e2a06d767e8349939ccb7ccecb6a243f363b56c00a0444c3f79318443d280e",
+                "size_in_bytes": 42352
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_clip_cjk_emoji.py",
+                "path_type": "hardlink",
+                "sha256": "f7320ff63bbdb0bd2c3bf8f1a7ce159ff7b4cd86dd3a2ac591865a3c97338ad3",
+                "sha256_in_prefix": "f7320ff63bbdb0bd2c3bf8f1a7ce159ff7b4cd86dd3a2ac591865a3c97338ad3",
+                "size_in_bytes": 1307
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_clip_overtyping.py",
+                "path_type": "hardlink",
+                "sha256": "97f43db4da6f9fd67f355497e36d2c325f7263576002fc202c56d3bfddcab310",
+                "sha256_in_prefix": "97f43db4da6f9fd67f355497e36d2c325f7263576002fc202c56d3bfddcab310",
+                "size_in_bytes": 14689
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_core.py",
+                "path_type": "hardlink",
+                "sha256": "98a49b72d26a837a87ccf41d85387848426d4133d3c4336024df675d6db1b2c4",
+                "sha256_in_prefix": "98a49b72d26a837a87ccf41d85387848426d4133d3c4336024df675d6db1b2c4",
+                "size_in_bytes": 28427
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_emojis.py",
+                "path_type": "hardlink",
+                "sha256": "e4412dec41cdf3fb3256a2a57e665d2856c309e803d9898bcb34cd62c72f22a7",
+                "sha256_in_prefix": "e4412dec41cdf3fb3256a2a57e665d2856c309e803d9898bcb34cd62c72f22a7",
+                "size_in_bytes": 10374
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_fastcall_args.py",
+                "path_type": "hardlink",
+                "sha256": "1f5cecc5f9d18cc87d05d8dc4805cba462f5170998390aadcad25fead9d3e0a3",
+                "sha256_in_prefix": "1f5cecc5f9d18cc87d05d8dc4805cba462f5170998390aadcad25fead9d3e0a3",
+                "size_in_bytes": 5836
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_grapheme.py",
+                "path_type": "hardlink",
+                "sha256": "846123da3814da8da5137f90bcaafde6042b4cf99a33f12a082555926e0fdb47",
+                "sha256_in_prefix": "846123da3814da8da5137f90bcaafde6042b4cf99a33f12a082555926e0fdb47",
+                "size_in_bytes": 16430
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_hyperlink.py",
+                "path_type": "hardlink",
+                "sha256": "433f5e9c27c620c04950df31845ada1e12ea2cf7016de0e2df86d38352ce1b35",
+                "sha256_in_prefix": "433f5e9c27c620c04950df31845ada1e12ea2cf7016de0e2df86d38352ce1b35",
+                "size_in_bytes": 2385
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_justify.py",
+                "path_type": "hardlink",
+                "sha256": "3c056ff1acdeb9c4c91d4840cab11626780bbfa668ee7da4760c19fc4c4b4458",
+                "sha256_in_prefix": "3c056ff1acdeb9c4c91d4840cab11626780bbfa668ee7da4760c19fc4c4b4458",
+                "size_in_bytes": 3100
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_linebreak.py",
+                "path_type": "hardlink",
+                "sha256": "ca907c9c2487ca4eaaec96c6f0136e95dc4559a3c9f09e30287054898421b0cb",
+                "sha256_in_prefix": "ca907c9c2487ca4eaaec96c6f0136e95dc4559a3c9f09e30287054898421b0cb",
+                "size_in_bytes": 8696
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_setup.py",
+                "path_type": "hardlink",
+                "sha256": "1acfc718393df86b9d5d2ead7f4ac07ae4aa13f2939f75a33e115599b3b527e2",
+                "sha256_in_prefix": "1acfc718393df86b9d5d2ead7f4ac07ae4aa13f2939f75a33e115599b3b527e2",
+                "size_in_bytes": 3853
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_sgr_state.py",
+                "path_type": "hardlink",
+                "sha256": "3f8dc29339bd522aea31d3c32989a2daee87aa1d93892073402d3a90e5789ddf",
+                "sha256_in_prefix": "3f8dc29339bd522aea31d3c32989a2daee87aa1d93892073402d3a90e5789ddf",
+                "size_in_bytes": 15427
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_term_overrides.py",
+                "path_type": "hardlink",
+                "sha256": "c0e5ed4c7cec73cd165fe8accbd2604cdf2a53d697ce69a28f4a9664b8c15281",
+                "sha256_in_prefix": "c0e5ed4c7cec73cd165fe8accbd2604cdf2a53d697ce69a28f4a9664b8c15281",
+                "size_in_bytes": 27547
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_text_sizing.py",
+                "path_type": "hardlink",
+                "sha256": "78e664a488cef97f831fe92830f63f1ce6959fc944645e00445c0b0e7f69b791",
+                "sha256_in_prefix": "78e664a488cef97f831fe92830f63f1ce6959fc944645e00445c0b0e7f69b791",
+                "size_in_bytes": 14748
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_textwrap.py",
+                "path_type": "hardlink",
+                "sha256": "f60c16db9aba44a3010d55d01746bbbeb5e409bb1b37ca56a04d74f7e12b74bb",
+                "sha256_in_prefix": "f60c16db9aba44a3010d55d01746bbbeb5e409bb1b37ca56a04d74f7e12b74bb",
+                "size_in_bytes": 37265
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_ucslevel.py",
+                "path_type": "hardlink",
+                "sha256": "942f89440d52238522fc606d84d941b1c5dd6d6cd95c880c9be6fa25d21cd079",
+                "sha256_in_prefix": "942f89440d52238522fc606d84d941b1c5dd6d6cd95c880c9be6fa25d21cd079",
+                "size_in_bytes": 2259
+            },
+            {
+                "_path": "etc/conda/test-files/wcwidth/1/tests/test_width.py",
+                "path_type": "hardlink",
+                "sha256": "b7537ecabd71a3e0853688b570dd0e91dbcd30fd9c0f3399e47d45a2043d5118",
+                "sha256_in_prefix": "b7537ecabd71a3e0853688b570dd0e91dbcd30fd9c0f3399e47d45a2043d5118",
+                "size_in_bytes": 22883
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "130115faf779de3b4f81f90949f921c1d2dc9ee52bb422bc5d4262e81c4c83b5",
+                "sha256_in_prefix": "130115faf779de3b4f81f90949f921c1d2dc9ee52bb422bc5d4262e81c4c83b5",
+                "size_in_bytes": 5084
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_clip.py",
+                "path_type": "hardlink",
+                "sha256": "ddc0dcc3688ce32bc01289092026805be785f70ff57f3eab62cf8ae6ac7fb251",
+                "sha256_in_prefix": "ddc0dcc3688ce32bc01289092026805be785f70ff57f3eab62cf8ae6ac7fb251",
+                "size_in_bytes": 39087
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_constants.py",
+                "path_type": "hardlink",
+                "sha256": "5b3e0cd55d57363e99d770c33712470080eadaf3a96501ada05e938f917941de",
+                "sha256_in_prefix": "5b3e0cd55d57363e99d770c33712470080eadaf3a96501ada05e938f917941de",
+                "size_in_bytes": 6458
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_wcswidth.py",
+                "path_type": "hardlink",
+                "sha256": "4013ed17d090bd4102710bfdee7eca9e5d3166dd05cdb6cf5aebef9f048b979b",
+                "sha256_in_prefix": "4013ed17d090bd4102710bfdee7eca9e5d3166dd05cdb6cf5aebef9f048b979b",
+                "size_in_bytes": 17591
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_wcwidth.py",
+                "path_type": "hardlink",
+                "sha256": "eb09e4fc7fa68ed2ca3c5d775eab8cc24b3664169f6d442f6ac8ec8b8f901c9e",
+                "sha256_in_prefix": "eb09e4fc7fa68ed2ca3c5d775eab8cc24b3664169f6d442f6ac8ec8b8f901c9e",
+                "size_in_bytes": 6653
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_wcwidth_c.abi3.so",
+                "path_type": "hardlink",
+                "sha256": "c9bab68f8c2355221c4ce35c7b798fa8dbfbd31410d0e291127ce0091a7f7118",
+                "sha256_in_prefix": "c9bab68f8c2355221c4ce35c7b798fa8dbfbd31410d0e291127ce0091a7f7118",
+                "size_in_bytes": 1411888
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_wcwidth_c.pyi",
+                "path_type": "hardlink",
+                "sha256": "c0307cdda852f10cfb74d56cf86337cde89b5ef14e622fe8c94ab039e49a5de7",
+                "sha256_in_prefix": "c0307cdda852f10cfb74d56cf86337cde89b5ef14e622fe8c94ab039e49a5de7",
+                "size_in_bytes": 2252
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/_width.py",
+                "path_type": "hardlink",
+                "sha256": "79170db50e1700920be4e950552160cbe6bfa9edec0f7fd07d03a2ff4b79b84d",
+                "sha256_in_prefix": "79170db50e1700920be4e950552160cbe6bfa9edec0f7fd07d03a2ff4b79b84d",
+                "size_in_bytes": 22837
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/align.py",
+                "path_type": "hardlink",
+                "sha256": "f8e3d62bc9d8675e3ad65cca343db815fce9d834b2cfc7b68a3278fd8c80dc26",
+                "sha256_in_prefix": "f8e3d62bc9d8675e3ad65cca343db815fce9d834b2cfc7b68a3278fd8c80dc26",
+                "size_in_bytes": 9548
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/bisearch.py",
+                "path_type": "hardlink",
+                "sha256": "63f15dbd84f31570f6a5ae5ca6951e803e525dfcbe07c1c2e00f6bac939d6f8d",
+                "sha256_in_prefix": "63f15dbd84f31570f6a5ae5ca6951e803e525dfcbe07c1c2e00f6bac939d6f8d",
+                "size_in_bytes": 813
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/control_codes.py",
+                "path_type": "hardlink",
+                "sha256": "34690fb17340fcc48d1ff1b5c508ef0e05f89928fe929d532df2cff86214cf4f",
+                "sha256_in_prefix": "34690fb17340fcc48d1ff1b5c508ef0e05f89928fe929d532df2cff86214cf4f",
+                "size_in_bytes": 1579
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/escape_sequences.py",
+                "path_type": "hardlink",
+                "sha256": "ba4b74a7fb1466621686c7071863f8f29a9c58347cbb654d8397b6853c958871",
+                "sha256_in_prefix": "ba4b74a7fb1466621686c7071863f8f29a9c58347cbb654d8397b6853c958871",
+                "size_in_bytes": 8222
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/grapheme.py",
+                "path_type": "hardlink",
+                "sha256": "5a227e15b3a99e602606d979c4951a6b0ec753f4d3be81fb98fed181aaafdc74",
+                "sha256_in_prefix": "5a227e15b3a99e602606d979c4951a6b0ec753f4d3be81fb98fed181aaafdc74",
+                "size_in_bytes": 13826
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/hyperlink.py",
+                "path_type": "hardlink",
+                "sha256": "733b5a01643ff3e3c20d4802144353a35dbd9e84315b5bbfd3b48d746f733a7b",
+                "sha256_in_prefix": "733b5a01643ff3e3c20d4802144353a35dbd9e84315b5bbfd3b48d746f733a7b",
+                "size_in_bytes": 4453
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/linebreak.py",
+                "path_type": "hardlink",
+                "sha256": "2740a8db8ccb3acaa127a2202a4bc1ca8118dddbd25d163f92a2c7f0f5b8b78c",
+                "sha256_in_prefix": "2740a8db8ccb3acaa127a2202a4bc1ca8118dddbd25d163f92a2c7f0f5b8b78c",
+                "size_in_bytes": 18241
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/py.typed",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/sgr_state.py",
+                "path_type": "hardlink",
+                "sha256": "7dd6d6dbec6cf7fe89ebd255d4b65e29c8b6009507825759f18d18d364641461",
+                "sha256_in_prefix": "7dd6d6dbec6cf7fe89ebd255d4b65e29c8b6009507825759f18d18d364641461",
+                "size_in_bytes": 14694
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_ambiguous.py",
+                "path_type": "hardlink",
+                "sha256": "762d8dfbdd8ad6a71bf50015e89d4dd4dbc5b3d270560e1c3c90130fda98657d",
+                "sha256_in_prefix": "762d8dfbdd8ad6a71bf50015e89d4dd4dbc5b3d270560e1c3c90130fda98657d",
+                "size_in_bytes": 11867
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme.py",
+                "path_type": "hardlink",
+                "sha256": "3176cee3c7c78311592287cd5a44509d48199d98bdf46731058c66974df0ed6d",
+                "sha256_in_prefix": "3176cee3c7c78311592287cd5a44509d48199d98bdf46731058c66974df0ed6d",
+                "size_in_bytes": 146562
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__init__.py",
+                "path_type": "hardlink",
+                "sha256": "f011706d35210242e89cc7d1f80ad6c37a1a168f8c7eed102fa8a6ba9aec90d6",
+                "sha256_in_prefix": "f011706d35210242e89cc7d1f80ad6c37a1a168f8c7eed102fa8a6ba9aec90d6",
+                "size_in_bytes": 1231
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_0460e7c9.py",
+                "path_type": "hardlink",
+                "sha256": "94f06e60c9ba4d9abc64554558457d09e4886cc0d588dc4001af904bacc4ca49",
+                "sha256_in_prefix": "94f06e60c9ba4d9abc64554558457d09e4886cc0d588dc4001af904bacc4ca49",
+                "size_in_bytes": 70490
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_244dc88b.py",
+                "path_type": "hardlink",
+                "sha256": "2c4f6b92663672edf6ec4fa18a467dabaa27de432578e227d4d6427501b4eeac",
+                "sha256_in_prefix": "2c4f6b92663672edf6ec4fa18a467dabaa27de432578e227d4d6427501b4eeac",
+                "size_in_bytes": 1977
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_2d39712a.py",
+                "path_type": "hardlink",
+                "sha256": "f4068ab53f51ce04e668f07261f74e9ad6f01a7c6f35d8f01d674a864034e07e",
+                "sha256_in_prefix": "f4068ab53f51ce04e668f07261f74e9ad6f01a7c6f35d8f01d674a864034e07e",
+                "size_in_bytes": 28379
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_307dff55.py",
+                "path_type": "hardlink",
+                "sha256": "0a8a5f4784e521bc81769cd1756b1758b9436b776104a2c7e8ed20e306f13750",
+                "sha256_in_prefix": "0a8a5f4784e521bc81769cd1756b1758b9436b776104a2c7e8ed20e306f13750",
+                "size_in_bytes": 142144
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_42203bb5.py",
+                "path_type": "hardlink",
+                "sha256": "9e7e4ec23146b73d916cda6790c4b7863486db85cf607216bcf657663f117a3c",
+                "sha256_in_prefix": "9e7e4ec23146b73d916cda6790c4b7863486db85cf607216bcf657663f117a3c",
+                "size_in_bytes": 71834
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_5a296381.py",
+                "path_type": "hardlink",
+                "sha256": "d6eb372cba52b0a35994dce08cc3fc2d2c57d1c12da6a2ceb1e923bccc26a3cf",
+                "sha256_in_prefix": "d6eb372cba52b0a35994dce08cc3fc2d2c57d1c12da6a2ceb1e923bccc26a3cf",
+                "size_in_bytes": 70428
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_78f828e8.py",
+                "path_type": "hardlink",
+                "sha256": "dea2fb04295dd5bca549c0b8eff8d130c7ea70b91e5e58d15d0c30009abe6c3b",
+                "sha256_in_prefix": "dea2fb04295dd5bca549c0b8eff8d130c7ea70b91e5e58d15d0c30009abe6c3b",
+                "size_in_bytes": 29457
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_88d642c4.py",
+                "path_type": "hardlink",
+                "sha256": "1f5fd3b01a76de90afb363750eb0f8371e856f6bb2766328a1957e6f3b9fd3ac",
+                "sha256_in_prefix": "1f5fd3b01a76de90afb363750eb0f8371e856f6bb2766328a1957e6f3b9fd3ac",
+                "size_in_bytes": 33205
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_900356bf.py",
+                "path_type": "hardlink",
+                "sha256": "1d6fdc64300569255e558d4dc138e1b7d046e7738e2fc59dad00660110e2341b",
+                "sha256_in_prefix": "1d6fdc64300569255e558d4dc138e1b7d046e7738e2fc59dad00660110e2341b",
+                "size_in_bytes": 2579
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_963e665b.py",
+                "path_type": "hardlink",
+                "sha256": "53f58f971a8134deaad0c93c73a6804228083faf7b0984b571355e766923f6bc",
+                "sha256_in_prefix": "53f58f971a8134deaad0c93c73a6804228083faf7b0984b571355e766923f6bc",
+                "size_in_bytes": 2277
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_9e152b0f.py",
+                "path_type": "hardlink",
+                "sha256": "90eee6a9fd90dc00891c9150fda58c1a157714bf0e54a7df35646d9508c5f9d9",
+                "sha256_in_prefix": "90eee6a9fd90dc00891c9150fda58c1a157714bf0e54a7df35646d9508c5f9d9",
+                "size_in_bytes": 72078
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_a6ed02ec.py",
+                "path_type": "hardlink",
+                "sha256": "4c60a9b05949048c269808eaac138a6a0d7767300744d3fe3039efe80c850be9",
+                "sha256_in_prefix": "4c60a9b05949048c269808eaac138a6a0d7767300744d3fe3039efe80c850be9",
+                "size_in_bytes": 146209
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_c298be52.py",
+                "path_type": "hardlink",
+                "sha256": "4bc589fa43f7f883338f8201ef86b60a9e59b5781ca2180506d2bc9320d4b28a",
+                "sha256_in_prefix": "4bc589fa43f7f883338f8201ef86b60a9e59b5781ca2180506d2bc9320d4b28a",
+                "size_in_bytes": 76281
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_d9127156.py",
+                "path_type": "hardlink",
+                "sha256": "83f1f21b7dea5abdbfc8852dcf8d3da81765d03bac1a606f80dbc172c5159bcf",
+                "sha256_in_prefix": "83f1f21b7dea5abdbfc8852dcf8d3da81765d03bac1a606f80dbc172c5159bcf",
+                "size_in_bytes": 28557
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_dc5c5d4b.py",
+                "path_type": "hardlink",
+                "sha256": "1aa30175ff63dd1d77c2ee05f76580fc9234c872ec6163d26425525f309d9adc",
+                "sha256_in_prefix": "1aa30175ff63dd1d77c2ee05f76580fc9234c872ec6163d26425525f309d9adc",
+                "size_in_bytes": 33034
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_df39fd07.py",
+                "path_type": "hardlink",
+                "sha256": "df76bac02a89b59aa5c2591ba4a9171930a9ca18269dd54a9c98cfe12868685c",
+                "sha256_in_prefix": "df76bac02a89b59aa5c2591ba4a9171930a9ca18269dd54a9c98cfe12868685c",
+                "size_in_bytes": 79758
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_dfff5112.py",
+                "path_type": "hardlink",
+                "sha256": "44659489b0250a38f7a41909b676dc07a64e6dc7d13c71f4439fe81111faf034",
+                "sha256_in_prefix": "44659489b0250a38f7a41909b676dc07a64e6dc7d13c71f4439fe81111faf034",
+                "size_in_bytes": 522
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e2b75ee3.py",
+                "path_type": "hardlink",
+                "sha256": "13e59e3a9dba314b215b75b0bb60203605cfe3a866086fbb12ddde4673ba7eb8",
+                "sha256_in_prefix": "13e59e3a9dba314b215b75b0bb60203605cfe3a866086fbb12ddde4673ba7eb8",
+                "size_in_bytes": 765
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e49e5a83.py",
+                "path_type": "hardlink",
+                "sha256": "4796ba2912bea5e6f01e0b42de595764dc6019cd648bc5c1c75e8b30e2d28b62",
+                "sha256_in_prefix": "4796ba2912bea5e6f01e0b42de595764dc6019cd648bc5c1c75e8b30e2d28b62",
+                "size_in_bytes": 14602
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_e6aa9aa1.py",
+                "path_type": "hardlink",
+                "sha256": "0293fcf1c4009684b4fe7ad2c234db03ff28c1f7cb31fd1b14bc2f625026414c",
+                "sha256_in_prefix": "0293fcf1c4009684b4fe7ad2c234db03ff28c1f7cb31fd1b14bc2f625026414c",
+                "size_in_bytes": 53410
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_f2715990.py",
+                "path_type": "hardlink",
+                "sha256": "ddfbee7df6a7f3d05fff75b38b17f63a6e853de8cfe842ee62e11f88659e93da",
+                "sha256_in_prefix": "ddfbee7df6a7f3d05fff75b38b17f63a6e853de8cfe842ee62e11f88659e93da",
+                "size_in_bytes": 74139
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_known_f3849ab9.py",
+                "path_type": "hardlink",
+                "sha256": "96a63c4a7b1590040b6db8121f4c3122f8589bd1f8f9ad056d66dd6de96a508c",
+                "sha256_in_prefix": "96a63c4a7b1590040b6db8121f4c3122f8589bd1f8f9ad056d66dd6de96a508c",
+                "size_in_bytes": 70430
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/_registry.py",
+                "path_type": "hardlink",
+                "sha256": "0224de0fcac0036bb9ab375dc8eac7c0848c6502e0af96fcff07c10c19d1cca2",
+                "sha256_in_prefix": "0224de0fcac0036bb9ab375dc8eac7c0848c6502e0af96fcff07c10c19d1cca2",
+                "size_in_bytes": 895
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_linebreak.py",
+                "path_type": "hardlink",
+                "sha256": "d025e04ca5f6e9f2cc949799ea104bf495f3a9f18e5119f9d11d15cfe4d66a55",
+                "sha256_in_prefix": "d025e04ca5f6e9f2cc949799ea104bf495f3a9f18e5119f9d11d15cfe4d66a55",
+                "size_in_bytes": 149668
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_mc.py",
+                "path_type": "hardlink",
+                "sha256": "f084236a9b43821968521672ec34c79c336f224c352c17b0eb82afbfcdb1fa61",
+                "sha256_in_prefix": "f084236a9b43821968521672ec34c79c336f224c352c17b0eb82afbfcdb1fa61",
+                "size_in_bytes": 14198
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_overrides.py",
+                "path_type": "hardlink",
+                "sha256": "d80365ec83eb4cfc62499a7bbe4094ef73cdd2399e5378b4307c004a3c6b5ccd",
+                "sha256_in_prefix": "d80365ec83eb4cfc62499a7bbe4094ef73cdd2399e5378b4307c004a3c6b5ccd",
+                "size_in_bytes": 48679
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_term_programs.py",
+                "path_type": "hardlink",
+                "sha256": "e3887df16dbd7e9444ca463c887740c801391b4751dca0873d19359367fc49da",
+                "sha256_in_prefix": "e3887df16dbd7e9444ca463c887740c801391b4751dca0873d19359367fc49da",
+                "size_in_bytes": 1463
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_vs15.py",
+                "path_type": "hardlink",
+                "sha256": "9af55c5c6801b678a4c110126f8032309ac8610640b1ca74be4ea0a3585e478b",
+                "sha256_in_prefix": "9af55c5c6801b678a4c110126f8032309ac8610640b1ca74be4ea0a3585e478b",
+                "size_in_bytes": 5170
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_vs16.py",
+                "path_type": "hardlink",
+                "sha256": "16371e2db996fd6e60ac63905f9d9e8323429b71742c765b83a4a5d7519ab0c6",
+                "sha256_in_prefix": "16371e2db996fd6e60ac63905f9d9e8323429b71742c765b83a4a5d7519ab0c6",
+                "size_in_bytes": 6857
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_wide.py",
+                "path_type": "hardlink",
+                "sha256": "a167dfa17738fb939b8157193fc9d11f70b1e1ed0385e1a6faee07c8d5ad5085",
+                "sha256_in_prefix": "a167dfa17738fb939b8157193fc9d11f70b1e1ed0385e1a6faee07c8d5ad5085",
+                "size_in_bytes": 9159
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_zero.py",
+                "path_type": "hardlink",
+                "sha256": "03d61051c69f286fe77acca5583be371fa674f86cff61a6abdc57fa1a5156cc6",
+                "sha256_in_prefix": "03d61051c69f286fe77acca5583be371fa674f86cff61a6abdc57fa1a5156cc6",
+                "size_in_bytes": 26107
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/text_sizing.py",
+                "path_type": "hardlink",
+                "sha256": "a04343ae0a0eedd6ab470d421c3ea039f9aeaaae325551b1be40033db8c5b8d5",
+                "sha256_in_prefix": "a04343ae0a0eedd6ab470d421c3ea039f9aeaaae325551b1be40033db8c5b8d5",
+                "size_in_bytes": 7946
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/textwrap.py",
+                "path_type": "hardlink",
+                "sha256": "961239c070ee10d3c1485a5b965291bc4fa7fb46a9f0275fd80635b55e246af5",
+                "sha256_in_prefix": "961239c070ee10d3c1485a5b965291bc4fa7fb46a9f0275fd80635b55e246af5",
+                "size_in_bytes": 35511
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/unicode_versions.py",
+                "path_type": "hardlink",
+                "sha256": "0504f550c0e77dd1b3c81c408a0d7c1888cfae2ee319aac5c45e755040439bb0",
+                "sha256_in_prefix": "0504f550c0e77dd1b3c81c408a0d7c1888cfae2ee319aac5c45e755040439bb0",
+                "size_in_bytes": 508
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/wcwidth.py",
+                "path_type": "hardlink",
+                "sha256": "597eba94e3ed8a01ff6b1a9cbd4d0931315df79d23c55e0c1ab644047a06904b",
+                "sha256_in_prefix": "597eba94e3ed8a01ff6b1a9cbd4d0931315df79d23c55e0c1ab644047a06904b",
+                "size_in_bytes": 2858
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/INSTALLER",
+                "path_type": "hardlink",
+                "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+                "size_in_bytes": 6
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/METADATA",
+                "path_type": "hardlink",
+                "sha256": "64c8eea0f330709ab883c340326a554f5d43890929bfed30d32608125a9fc280",
+                "sha256_in_prefix": "64c8eea0f330709ab883c340326a554f5d43890929bfed30d32608125a9fc280",
+                "size_in_bytes": 26113
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/RECORD",
+                "path_type": "hardlink",
+                "sha256": "ee3f49339afb82f9c167362ef7e2b490400bcbb0090d6c3c983b8a3ccdfa294f",
+                "sha256_in_prefix": "ee3f49339afb82f9c167362ef7e2b490400bcbb0090d6c3c983b8a3ccdfa294f",
+                "size_in_bytes": 9084
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/REQUESTED",
+                "path_type": "hardlink",
+                "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/WHEEL",
+                "path_type": "hardlink",
+                "sha256": "94dc02f3e40d8679faf117423d19ee15709242a515eda2dc30cd0ba159d37527",
+                "sha256_in_prefix": "94dc02f3e40d8679faf117423d19ee15709242a515eda2dc30cd0ba159d37527",
+                "size_in_bytes": 108
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/direct_url.json",
+                "path_type": "hardlink",
+                "sha256": "e85f153885db1bc91aec56421f6df7bf3e98722d5a758fec8e9a7c8f2dcd4cfd",
+                "sha256_in_prefix": "e85f153885db1bc91aec56421f6df7bf3e98722d5a758fec8e9a7c8f2dcd4cfd",
+                "size_in_bytes": 119
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/licenses/LICENSE",
+                "path_type": "hardlink",
+                "sha256": "70b98a95a2144eb70af8017fa8c6d95ce247e40867436e8bc649e137fe13d21a",
+                "sha256_in_prefix": "70b98a95a2144eb70af8017fa8c6d95ce247e40867436e8bc649e137fe13d21a",
+                "size_in_bytes": 1322
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth-0.9.6.dist-info/top_level.txt",
+                "path_type": "hardlink",
+                "sha256": "2cb8d2f121625d7b8b11c0f604d7457468692967b9a291edbe7eca363f402112",
+                "sha256_in_prefix": "2cb8d2f121625d7b8b11c0f604d7457468692967b9a291edbe7eca363f402112",
+                "size_in_bytes": 8
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/_clip.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/_constants.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/_wcswidth.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/_wcwidth.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/_width.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/align.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/bisearch.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/control_codes.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/escape_sequences.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/grapheme.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/hyperlink.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/linebreak.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/sgr_state.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_ambiguous.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_grapheme.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/__init__.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_0460e7c9.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_244dc88b.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_2d39712a.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_307dff55.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_42203bb5.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_5a296381.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_78f828e8.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_88d642c4.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_900356bf.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_963e665b.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_9e152b0f.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_a6ed02ec.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_c298be52.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_d9127156.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_dc5c5d4b.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_df39fd07.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_dfff5112.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e2b75ee3.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e49e5a83.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_e6aa9aa1.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_f2715990.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_known_f3849ab9.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/table_grapheme_overrides/__pycache__/_registry.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_linebreak.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_mc.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_overrides.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_term_programs.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_vs15.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_vs16.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_wide.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/table_zero.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/text_sizing.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/textwrap.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/unicode_versions.cpython-311.pyc",
+                "path_type": "pyc_file"
+            },
+            {
+                "_path": "lib/python3.11/site-packages/wcwidth/__pycache__/wcwidth.cpython-311.pyc",
+                "path_type": "pyc_file"
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "osx",
+    "requested_spec": "",
+    "sha256": "4c6a55eac1b196effa60ca0fc411be0af5ed1d73e9412bf2af0515990706bdb7",
+    "size": 414617,
+    "subdir": "osx-arm64",
+    "timestamp": 1796378383,
+    "url": "https://conda.anaconda.org/conda-forge/osx-arm64/wcwidth-0.9.6-py311hd0db1b7_0.conda",
+    "version": "0.9.6"
+}
