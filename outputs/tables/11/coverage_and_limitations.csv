@@ -1,0 +1,28 @@
+﻿module,status,reason,counts
+01,complete,,"{""raw_rows"": 540896, ""clean_rows"": 540896, ""eligible_analysis"": 540892}"
+02,complete,,"{""analysis_posts"": 540892, ""authors"": 106167, ""days"": 46}"
+03,complete,,"{""authors"": 106167, ""scored_authors"": 8668, ""post_rows"": 540892, ""top_anomaly"": 434, ""candidate_post_rows"": 50518}"
+04,complete,,"{""posts"": 540892, ""short_text_posts"": 40151, ""structured_objects"": 1656149, ""coordination_candidate_inputs"": 345073, ""coordination_candidate_pool"": 372076, ""coordination_events"": 571497, ""coordination_event_posts"": 1162290, ""coordination_event_evidence"": 591150, ""coordination_edges"": 429114, ""coordination_family_edges"": 283970, ""coordination_focus_edges"": 10563, ""coordination_combined_events"": 244183, ""coordination_combined_event_posts"": 500595, ""coordination_combined_evidence"": 591150, ""coordination_combined_edges"": 194441, ""similarity"": 1920}"
+05,complete,,"{""matched_pairs"": 392, ""tests"": 36, ""simulation_rows"": 17982}"
+06,complete,,"{""coordination_nodes"": 106167, ""coordination_edges"": 404, ""interaction_edges"": 112844, ""communities"": 133}"
+07,complete,,"{""training_texts"": 50000, ""mapping_rows"": 540892, ""mapped_posts"": 321733, ""outlier_posts"": 206681}"
+08,complete,,"{""posts"": 540892, ""predicted"": 420414}"
+09,complete,,"{""post_target_rows"": 1081784, ""alias_evidence"": 81390}"
+10,complete,,"{""posts"": 540892, ""candidate_events"": 17639, ""repeat_events"": 6219, ""peak_intervals"": 95}"
+sentiment,predicted,,420414
+sentiment,unknown_language,,76764
+sentiment,unsupported_language,,31236
+sentiment,empty_text,,12478
+stance,no_target_evidence,,759438
+stance,unknown_language,,153528
+stance,unsupported_language,,62472
+stance,predicted,,41896
+stance,low_confidence,,32038
+stance,empty_text,,24956
+stance,conflict_uncertain,,3771
+stance,uncertain,,3685
+topics,mapped,,321733
+topics,outlier,,206681
+topics,empty_text,,12478
+permutation_status,complete,,1
+composite_permutation_coverage,disabled_by_config,,1
