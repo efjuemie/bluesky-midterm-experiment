@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="layer" attr.type="string"/>
+<key id="d8" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d7" for="node" attr.name="community_id" attr.type="long"/>
+<key id="d6" for="node" attr.name="observed_author" attr.type="boolean"/>
+<key id="d5" for="node" attr.name="profile_source_status" attr.type="string"/>
+<key id="d4" for="node" attr.name="profile_url" attr.type="string"/>
+<key id="d3" for="node" attr.name="author_display_name" attr.type="string"/>
+<key id="d2" for="node" attr.name="author_handle" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="did" attr.type="string"/>
+<graph edgedefault="undirected"><node id="did:plc:au2h75mougmx6kqblqbw24xd">
+  <data key="d0">did:plc:au2h75mougmx6kqblqbw24xd</data>
+  <data key="d1">trending-finance.bsky.social</data>
+  <data key="d2">trending-finance.bsky.social</data>
+  <data key="d3">Trending Finance</data>
+  <data key="d4">https://bsky.app/profile/did:plc:au2h75mougmx6kqblqbw24xd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">87</data>
+</node>
+<node id="did:plc:rsfz3w3w5id4f5ptffu4pwwv">
+  <data key="d0">did:plc:rsfz3w3w5id4f5ptffu4pwwv</data>
+  <data key="d1">trending-stocks.bsky.social</data>
+  <data key="d2">trending-stocks.bsky.social</data>
+  <data key="d3">Trending Stocks</data>
+  <data key="d4">https://bsky.app/profile/did:plc:rsfz3w3w5id4f5ptffu4pwwv</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">87</data>
+</node>
+<edge source="did:plc:au2h75mougmx6kqblqbw24xd" target="did:plc:rsfz3w3w5id4f5ptffu4pwwv">
+  <data key="d8">9.0</data>
+  <data key="d9">shared_quote</data>
+</edge>
+</graph></graphml>

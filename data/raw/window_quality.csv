@@ -1,0 +1,585 @@
+﻿task_id,q,local_date,since,until,execution_state,coverage_quality,reported_count,actual_count,count_gap,gap_fraction,report_stable,page_count,cursor_exhausted,review_priority,critical_date
+20,"""midterm results""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,report_matched,13,13,0,0.0,True,1,True,0,False
+17,"""2026 election""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,135,133,2,0.014814814814814815,True,2,True,1,False
+24,#Election2026,2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,53,52,1,0.018867924528301886,True,1,True,1,False
+14,midterm,2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2547,2456,91,0.035728307813113466,True,26,True,2,False
+23,#Midterms2026,2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,46,45,1,0.021739130434782608,True,1,True,1,False
+18,"""2026 elections""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,report_matched,43,43,0,0.0,True,1,True,0,False
+22,"""2026 House election""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+21,"""2026 Senate election""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+15,"""midterm election""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,242,236,6,0.024793388429752067,True,3,True,1,False
+19,"""election night""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,59,58,1,0.01694915254237288,True,1,True,1,False
+13,midterms,2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4318,4190,128,0.029643353404353867,True,44,True,3,False
+16,"""midterm elections""",2026-10-01,2026-10-01T04:00:00Z,2026-10-02T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1187,1137,50,0.04212299915754002,True,12,True,2,False
+32,"""midterm results""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,report_matched,17,17,0,0.0,True,1,True,0,False
+29,"""2026 election""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,105,102,3,0.02857142857142857,True,2,True,1,False
+36,#Election2026,2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,report_matched,76,76,0,0.0,True,1,True,0,False
+26,midterm,2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2995,2848,147,0.04908180300500835,True,30,True,3,False
+35,#Midterms2026,2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,report_matched,71,71,0,0.0,True,1,True,0,False
+30,"""2026 elections""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,43,42,1,0.023255813953488372,True,1,True,1,False
+34,"""2026 House election""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+33,"""2026 Senate election""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+27,"""midterm election""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,237,231,6,0.02531645569620253,True,3,True,1,False
+31,"""election night""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,48,46,2,0.041666666666666664,True,1,True,1,False
+25,midterms,2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4449,4312,137,0.030793436727354462,True,45,True,3,False
+28,"""midterm elections""",2026-10-02,2026-10-02T04:00:00Z,2026-10-03T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1529,1421,108,0.07063440156965337,True,16,True,3,False
+44,"""midterm results""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,report_matched,7,7,0,0.0,True,1,True,0,False
+41,"""2026 election""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,58,55,3,0.05172413793103448,True,1,True,2,False
+48,#Election2026,2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_minor_gap,42,41,1,0.023809523809523808,True,1,True,1,False
+38,midterm,2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,2107,1976,131,0.062173706691979115,True,22,True,3,False
+47,#Midterms2026,2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_minor_gap,51,50,1,0.0196078431372549,True,1,True,1,False
+42,"""2026 elections""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_minor_gap,25,24,1,0.04,True,1,True,1,False
+46,"""2026 House election""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+45,"""2026 Senate election""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,report_matched,3,3,0,0.0,True,1,True,0,False
+39,"""midterm election""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_large_gap,202,178,24,0.1188118811881188,True,3,True,3,False
+43,"""election night""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_minor_gap,169,168,1,0.005917159763313609,True,2,True,1,False
+37,midterms,2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3497,3438,59,0.01687160423219903,True,35,True,2,False
+40,"""midterm elections""",2026-10-03,2026-10-03T04:00:00Z,2026-10-04T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1005,915,90,0.08955223880597014,True,11,True,2,False
+56,"""midterm results""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_large_gap,6,5,1,0.16666666666666666,True,1,True,3,False
+53,"""2026 election""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,55,51,4,0.07272727272727272,True,1,True,2,False
+60,#Election2026,2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,report_matched,59,59,0,0.0,True,1,True,0,False
+50,midterm,2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2139,2060,79,0.03693314633006078,True,22,True,2,False
+59,#Midterms2026,2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,report_matched,54,54,0,0.0,True,1,True,0,False
+54,"""2026 elections""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_minor_gap,25,24,1,0.04,True,1,True,1,False
+58,"""2026 House election""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+57,"""2026 Senate election""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+51,"""midterm election""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,203,190,13,0.06403940886699508,True,3,True,2,False
+55,"""election night""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_minor_gap,81,79,2,0.024691358024691357,True,1,True,1,False
+49,midterms,2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3216,3135,81,0.025186567164179104,True,33,True,2,False
+52,"""midterm elections""",2026-10-04,2026-10-04T04:00:00Z,2026-10-05T04:00:00Z,cursor_exhausted,exhausted_minor_gap,847,805,42,0.049586776859504134,True,9,True,2,False
+68,"""midterm results""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,report_matched,5,5,0,0.0,True,1,True,0,False
+65,"""2026 election""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,141,139,2,0.014184397163120567,True,2,True,1,False
+72,#Election2026,2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,72,71,1,0.013888888888888888,True,1,True,1,False
+62,midterm,2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2917,2807,110,0.03770997600274254,True,30,True,3,False
+71,#Midterms2026,2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,report_matched,75,75,0,0.0,True,1,True,0,False
+66,"""2026 elections""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,41,39,2,0.04878048780487805,True,1,True,1,False
+70,"""2026 House election""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+69,"""2026 Senate election""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+63,"""midterm election""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,287,282,5,0.017421602787456445,True,3,True,1,False
+67,"""election night""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,79,78,1,0.012658227848101266,True,1,True,1,False
+61,midterms,2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4339,4235,104,0.023968656372436045,True,44,True,3,False
+64,"""midterm elections""",2026-10-05,2026-10-05T04:00:00Z,2026-10-06T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1302,1220,82,0.0629800307219662,True,14,True,2,False
+80,"""midterm results""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,report_matched,12,12,0,0.0,True,1,True,0,False
+77,"""2026 election""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,157,156,1,0.006369426751592357,True,2,True,1,False
+84,#Election2026,2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,report_matched,63,63,0,0.0,True,1,True,0,False
+74,midterm,2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3283,3166,117,0.03563813585135547,True,33,True,3,False
+83,#Midterms2026,2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,80,77,3,0.0375,True,1,True,1,False
+78,"""2026 elections""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,46,43,3,0.06521739130434782,True,1,True,2,False
+82,"""2026 House election""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+81,"""2026 Senate election""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+75,"""midterm election""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,274,265,9,0.032846715328467155,True,3,True,1,False
+79,"""election night""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,61,60,1,0.01639344262295082,True,1,True,1,False
+73,midterms,2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4551,4437,114,0.025049439683586024,True,46,True,3,False
+76,"""midterm elections""",2026-10-06,2026-10-06T04:00:00Z,2026-10-07T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1395,1323,72,0.05161290322580645,True,14,True,2,False
+92,"""midterm results""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_large_gap,36,27,9,0.25,True,1,True,3,False
+89,"""2026 election""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,104,103,1,0.009615384615384616,True,2,True,1,False
+96,#Election2026,2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,report_matched,64,64,0,0.0,True,1,True,0,False
+86,midterm,2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3206,3123,83,0.025888958203368683,True,33,True,2,False
+95,#Midterms2026,2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,report_matched,85,85,0,0.0,True,1,True,0,False
+90,"""2026 elections""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,report_matched,34,34,0,0.0,True,1,True,0,False
+94,"""2026 House election""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+93,"""2026 Senate election""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+87,"""midterm election""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,295,293,2,0.006779661016949152,True,3,True,1,False
+91,"""election night""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,76,73,3,0.039473684210526314,True,1,True,1,False
+85,midterms,2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4855,4740,115,0.02368692070030896,True,49,True,3,False
+88,"""midterm elections""",2026-10-07,2026-10-07T04:00:00Z,2026-10-08T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1321,1272,49,0.03709311127933384,True,14,True,2,False
+104,"""midterm results""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,report_matched,47,47,0,0.0,True,1,True,0,False
+101,"""2026 election""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,133,132,1,0.007518796992481203,True,2,True,1,False
+108,#Election2026,2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,59,55,4,0.06779661016949153,True,1,True,2,False
+98,midterm,2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3324,3260,64,0.019253910950661854,True,34,True,2,False
+107,#Midterms2026,2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,65,63,2,0.03076923076923077,True,1,True,1,False
+102,"""2026 elections""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,52,51,1,0.019230769230769232,True,1,True,1,False
+106,"""2026 House election""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,report_matched,3,3,0,0.0,True,1,True,0,False
+105,"""2026 Senate election""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+99,"""midterm election""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,426,416,10,0.023474178403755867,True,5,True,1,False
+103,"""election night""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,77,75,2,0.025974025974025976,True,1,True,1,False
+97,midterms,2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5396,5254,142,0.02631578947368421,True,54,True,3,False
+100,"""midterm elections""",2026-10-08,2026-10-08T04:00:00Z,2026-10-09T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1555,1519,36,0.02315112540192926,True,16,True,2,False
+116,"""midterm results""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_minor_gap,31,30,1,0.03225806451612903,True,1,True,1,False
+113,"""2026 election""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,report_matched,67,67,0,0.0,True,1,True,0,False
+120,#Election2026,2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,69,63,6,0.08695652173913043,True,1,True,2,False
+110,midterm,2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2915,2820,95,0.032590051457975985,True,30,True,2,False
+119,#Midterms2026,2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,63,58,5,0.07936507936507936,True,1,True,2,False
+114,"""2026 elections""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_large_gap,36,32,4,0.1111111111111111,True,1,True,3,False
+118,"""2026 House election""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+117,"""2026 Senate election""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+111,"""midterm election""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_minor_gap,370,354,16,0.043243243243243246,True,4,True,2,False
+115,"""election night""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,68,64,4,0.058823529411764705,True,1,True,2,False
+109,midterms,2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5479,5278,201,0.036685526555940866,True,55,True,3,False
+112,"""midterm elections""",2026-10-09,2026-10-09T04:00:00Z,2026-10-10T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1386,1333,53,0.03823953823953824,True,14,True,2,False
+128,"""midterm results""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_minor_gap,37,36,1,0.02702702702702703,True,1,True,1,False
+125,"""2026 election""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,report_matched,77,77,0,0.0,True,1,True,0,False
+132,#Election2026,2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,report_matched,38,38,0,0.0,True,1,True,0,False
+122,midterm,2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,2021,1862,159,0.07867392380009897,True,21,True,3,False
+131,#Midterms2026,2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_minor_gap,61,58,3,0.04918032786885246,True,1,True,1,False
+126,"""2026 elections""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_minor_gap,23,22,1,0.043478260869565216,True,1,True,1,False
+130,"""2026 House election""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+129,"""2026 Senate election""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+123,"""midterm election""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_minor_gap,172,169,3,0.01744186046511628,True,2,True,1,False
+127,"""election night""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,52,49,3,0.057692307692307696,True,1,True,2,False
+121,midterms,2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4539,4386,153,0.033707865168539325,True,46,True,3,False
+124,"""midterm elections""",2026-10-10,2026-10-10T04:00:00Z,2026-10-11T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,913,837,76,0.0832420591456736,True,10,True,2,False
+140,"""midterm results""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,report_matched,13,13,0,0.0,True,1,True,0,False
+137,"""2026 election""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_minor_gap,97,96,1,0.010309278350515464,True,1,True,1,False
+144,#Election2026,2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_large_gap,85,73,12,0.1411764705882353,True,1,True,3,False
+134,midterm,2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,2079,1974,105,0.050505050505050504,True,21,True,3,False
+143,#Midterms2026,2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_minor_gap,83,80,3,0.03614457831325301,True,1,True,1,False
+138,"""2026 elections""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,18,17,1,0.05555555555555555,True,1,True,2,False
+142,"""2026 House election""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+141,"""2026 Senate election""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+135,"""midterm election""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,226,204,22,0.09734513274336283,True,3,True,2,False
+139,"""election night""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_minor_gap,42,41,1,0.023809523809523808,True,1,True,1,False
+133,midterms,2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4147,4022,125,0.030142271521581866,True,42,True,3,False
+136,"""midterm elections""",2026-10-11,2026-10-11T04:00:00Z,2026-10-12T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,948,895,53,0.05590717299578059,True,10,True,2,False
+152,"""midterm results""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,report_matched,16,16,0,0.0,True,1,True,0,False
+149,"""2026 election""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,report_matched,92,92,0,0.0,True,1,True,0,False
+156,#Election2026,2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_large_gap,99,77,22,0.2222222222222222,True,1,True,3,False
+146,midterm,2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4353,4171,182,0.041810245807489085,True,44,True,3,False
+155,#Midterms2026,2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_large_gap,69,60,9,0.13043478260869565,True,1,True,3,False
+150,"""2026 elections""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,45,42,3,0.06666666666666667,True,1,True,2,False
+154,"""2026 House election""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+153,"""2026 Senate election""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+147,"""midterm election""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_minor_gap,355,346,9,0.02535211267605634,True,4,True,1,False
+151,"""election night""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_minor_gap,68,66,2,0.029411764705882353,True,1,True,1,False
+145,midterms,2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5151,4971,180,0.034944670937682006,True,52,True,3,False
+148,"""midterm elections""",2026-10-12,2026-10-12T04:00:00Z,2026-10-13T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1946,1843,103,0.052929085303186026,True,20,True,3,False
+164,"""midterm results""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,report_matched,12,12,0,0.0,True,1,True,0,False
+161,"""2026 election""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_minor_gap,191,187,4,0.020942408376963352,True,2,True,1,False
+168,#Election2026,2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_large_gap,109,69,40,0.3669724770642202,True,2,True,3,False
+158,midterm,2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,3373,3174,199,0.05899792469611622,True,34,True,3,False
+167,#Midterms2026,2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_large_gap,68,59,9,0.1323529411764706,True,1,True,3,False
+162,"""2026 elections""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,78,74,4,0.05128205128205128,True,1,True,2,False
+166,"""2026 House election""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+165,"""2026 Senate election""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+159,"""midterm election""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_minor_gap,415,395,20,0.04819277108433735,True,5,True,2,False
+163,"""election night""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_minor_gap,68,67,1,0.014705882352941176,True,1,True,1,False
+157,midterms,2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5120,4954,166,0.032421875,True,52,True,3,False
+160,"""midterm elections""",2026-10-13,2026-10-13T04:00:00Z,2026-10-14T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1502,1390,112,0.07456724367509987,True,16,True,3,False
+176,"""midterm results""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,report_matched,24,24,0,0.0,True,1,True,0,False
+173,"""2026 election""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_minor_gap,169,164,5,0.029585798816568046,True,2,True,1,False
+180,#Election2026,2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_large_gap,139,108,31,0.22302158273381295,True,2,True,3,False
+170,midterm,2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3941,3757,184,0.046688657701091096,True,40,True,3,False
+179,#Midterms2026,2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_large_gap,87,78,9,0.10344827586206896,True,1,True,3,False
+174,"""2026 elections""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,70,64,6,0.08571428571428572,True,1,True,2,False
+178,"""2026 House election""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+177,"""2026 Senate election""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+171,"""midterm election""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_minor_gap,466,449,17,0.03648068669527897,True,5,True,2,False
+175,"""election night""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_minor_gap,74,73,1,0.013513513513513514,True,1,True,1,False
+169,midterms,2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5602,5391,211,0.03766511960014281,True,57,True,3,False
+172,"""midterm elections""",2026-10-14,2026-10-14T04:00:00Z,2026-10-15T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1871,1766,105,0.05611972207375735,True,19,True,3,False
+188,"""midterm results""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,146,136,10,0.0684931506849315,True,2,True,2,False
+185,"""2026 election""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_minor_gap,176,173,3,0.017045454545454544,True,2,True,1,False
+192,#Election2026,2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_large_gap,102,72,30,0.29411764705882354,True,2,True,3,False
+182,midterm,2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,3543,3310,233,0.06576347727914197,True,36,True,3,False
+191,#Midterms2026,2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_large_gap,92,71,21,0.22826086956521738,True,1,True,3,False
+186,"""2026 elections""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,54,49,5,0.09259259259259259,True,1,True,2,False
+190,"""2026 House election""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+189,"""2026 Senate election""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,0,False
+183,"""midterm election""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_minor_gap,491,470,21,0.04276985743380855,True,5,True,2,False
+187,"""election night""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_minor_gap,116,111,5,0.04310344827586207,True,2,True,1,False
+181,midterms,2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5203,4992,211,0.04055352681145493,True,53,True,3,False
+184,"""midterm elections""",2026-10-15,2026-10-15T04:00:00Z,2026-10-16T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1542,1420,122,0.07911802853437094,True,16,True,3,False
+200,"""midterm results""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,38,37,1,0.02631578947368421,True,1,True,1,False
+197,"""2026 election""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,157,153,4,0.025477707006369428,True,2,True,1,False
+204,#Election2026,2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_large_gap,120,101,19,0.15833333333333333,True,2,True,3,False
+194,midterm,2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3695,3566,129,0.034912043301759135,True,37,True,3,False
+203,#Midterms2026,2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_large_gap,71,63,8,0.11267605633802817,True,1,True,3,False
+198,"""2026 elections""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_large_gap,59,53,6,0.1016949152542373,True,1,True,3,False
+202,"""2026 House election""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+201,"""2026 Senate election""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_large_gap,3,2,1,0.3333333333333333,True,1,True,3,False
+195,"""midterm election""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,456,439,17,0.03728070175438596,True,5,True,2,False
+199,"""election night""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,58,57,1,0.017241379310344827,True,1,True,1,False
+193,midterms,2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5067,4902,165,0.03256364712847839,True,51,True,3,False
+196,"""midterm elections""",2026-10-16,2026-10-16T04:00:00Z,2026-10-17T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1435,1367,68,0.047386759581881537,True,15,True,2,False
+212,"""midterm results""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,report_matched,16,16,0,0.0,True,1,True,0,False
+209,"""2026 election""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_minor_gap,122,120,2,0.01639344262295082,True,2,True,1,False
+216,#Election2026,2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_large_gap,128,109,19,0.1484375,True,2,True,3,False
+206,midterm,2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,2915,2768,147,0.05042881646655232,True,30,True,3,False
+215,#Midterms2026,2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,106,99,7,0.0660377358490566,True,2,True,2,False
+210,"""2026 elections""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,36,34,2,0.05555555555555555,True,1,True,2,False
+214,"""2026 House election""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+213,"""2026 Senate election""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,report_matched,5,5,0,0.0,True,1,True,0,False
+207,"""midterm election""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_minor_gap,274,261,13,0.04744525547445255,True,3,True,2,False
+211,"""election night""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_minor_gap,60,59,1,0.016666666666666666,True,1,True,1,False
+205,midterms,2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4654,4482,172,0.03695745595186936,True,47,True,3,False
+208,"""midterm elections""",2026-10-17,2026-10-17T04:00:00Z,2026-10-18T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1283,1195,88,0.06858924395947,True,13,True,2,False
+224,"""midterm results""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,28,27,1,0.03571428571428571,True,1,True,1,False
+221,"""2026 election""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,133,132,1,0.007518796992481203,True,2,True,1,False
+228,#Election2026,2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_large_gap,140,122,18,0.12857142857142856,True,2,True,3,False
+218,midterm,2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,2967,2845,122,0.04111897539602292,True,30,True,3,False
+227,#Midterms2026,2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,131,121,10,0.07633587786259542,True,2,True,2,False
+222,"""2026 elections""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,report_matched,27,27,0,0.0,True,1,True,0,False
+226,"""2026 House election""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+225,"""2026 Senate election""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+219,"""midterm election""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,236,222,14,0.059322033898305086,True,3,True,2,False
+223,"""election night""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,72,70,2,0.027777777777777776,True,1,True,1,False
+217,midterms,2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4234,4082,152,0.03589985829003307,True,43,True,3,False
+220,"""midterm elections""",2026-10-18,2026-10-18T04:00:00Z,2026-10-19T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1236,1175,61,0.049352750809061485,True,13,True,2,False
+236,"""midterm results""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,51,48,3,0.058823529411764705,True,1,True,2,False
+233,"""2026 election""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,153,147,6,0.0392156862745098,True,2,True,1,False
+240,#Election2026,2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,report_matched,101,101,0,0.0,True,2,True,0,False
+230,midterm,2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3394,3251,143,0.04213317619328226,True,34,True,3,False
+239,#Midterms2026,2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,95,94,1,0.010526315789473684,True,1,True,1,False
+234,"""2026 elections""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,61,59,2,0.03278688524590164,True,1,True,1,False
+238,"""2026 House election""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+237,"""2026 Senate election""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+231,"""midterm election""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,447,427,20,0.0447427293064877,True,5,True,2,False
+235,"""election night""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,138,134,4,0.028985507246376812,True,2,True,1,False
+229,midterms,2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5531,5380,151,0.027300668956789006,True,56,True,3,False
+232,"""midterm elections""",2026-10-19,2026-10-19T04:00:00Z,2026-10-20T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1360,1279,81,0.05955882352941176,True,14,True,2,False
+248,"""midterm results""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,82,80,2,0.024390243902439025,True,1,True,1,False
+245,"""2026 election""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,155,152,3,0.01935483870967742,True,2,True,1,False
+252,#Election2026,2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,report_matched,148,148,0,0.0,True,2,True,0,False
+242,midterm,2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3779,3658,121,0.032019052659433715,True,38,True,3,False
+251,#Midterms2026,2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,108,107,1,0.009259259259259259,True,2,True,1,False
+246,"""2026 elections""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,40,39,1,0.025,True,1,True,1,False
+250,"""2026 House election""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+249,"""2026 Senate election""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,0,False
+243,"""midterm election""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,461,454,7,0.015184381778741865,True,5,True,1,False
+247,"""election night""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,110,104,6,0.05454545454545454,True,2,True,2,False
+241,midterms,2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5986,5824,162,0.027063147343802205,True,60,True,3,False
+244,"""midterm elections""",2026-10-20,2026-10-20T04:00:00Z,2026-10-21T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1479,1411,68,0.04597701149425287,True,15,True,2,False
+260,"""midterm results""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,report_matched,75,75,0,0.0,True,1,True,0,False
+257,"""2026 election""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,153,150,3,0.0196078431372549,True,2,True,1,False
+264,#Election2026,2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,report_matched,138,138,0,0.0,True,2,True,0,False
+254,midterm,2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3563,3452,111,0.03115352231265787,True,36,True,3,False
+263,#Midterms2026,2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,110,109,1,0.00909090909090909,True,2,True,1,False
+258,"""2026 elections""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,48,46,2,0.041666666666666664,True,1,True,1,False
+262,"""2026 House election""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+261,"""2026 Senate election""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,report_matched,6,6,0,0.0,True,1,True,0,False
+255,"""midterm election""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,482,474,8,0.016597510373443983,True,5,True,1,False
+259,"""election night""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,195,191,4,0.020512820512820513,True,2,True,1,False
+253,midterms,2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,6483,6308,175,0.026993675767391638,True,65,True,3,False
+256,"""midterm elections""",2026-10-21,2026-10-21T04:00:00Z,2026-10-22T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1557,1493,64,0.04110468850353243,True,16,True,2,False
+272,"""midterm results""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,46,43,3,0.06521739130434782,True,1,True,2,False
+269,"""2026 election""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,153,150,3,0.0196078431372549,True,2,True,1,False
+276,#Election2026,2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,report_matched,123,123,0,0.0,True,2,True,0,False
+266,midterm,2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4071,3964,107,0.026283468435273887,True,41,True,3,False
+275,#Midterms2026,2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,report_matched,103,103,0,0.0,True,2,True,0,False
+270,"""2026 elections""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,70,69,1,0.014285714285714285,True,1,True,1,False
+274,"""2026 House election""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+273,"""2026 Senate election""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,report_matched,3,3,0,0.0,True,1,True,0,False
+267,"""midterm election""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,533,525,8,0.0150093808630394,True,6,True,1,False
+271,"""election night""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,154,152,2,0.012987012987012988,True,2,True,1,False
+265,midterms,2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5812,5653,159,0.02735719201651755,True,59,True,3,False
+268,"""midterm elections""",2026-10-22,2026-10-22T04:00:00Z,2026-10-23T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1942,1876,66,0.03398558187435633,True,20,True,2,False
+284,"""midterm results""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,110,109,1,0.00909090909090909,True,2,True,1,False
+281,"""2026 election""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,344,339,5,0.014534883720930232,True,4,True,1,False
+288,#Election2026,2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,124,123,1,0.008064516129032258,True,2,True,1,False
+278,midterm,2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4158,4039,119,0.02861952861952862,True,42,True,3,False
+287,#Midterms2026,2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,101,97,4,0.039603960396039604,True,2,True,1,False
+282,"""2026 elections""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,71,70,1,0.014084507042253521,True,1,True,1,False
+286,"""2026 House election""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+285,"""2026 Senate election""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,report_matched,11,11,0,0.0,True,1,True,0,False
+279,"""midterm election""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,627,616,11,0.017543859649122806,True,7,True,2,False
+283,"""election night""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,139,135,4,0.02877697841726619,True,2,True,1,False
+277,midterms,2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5575,5426,149,0.026726457399103138,True,56,True,3,False
+280,"""midterm elections""",2026-10-23,2026-10-23T04:00:00Z,2026-10-24T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1898,1824,74,0.03898840885142255,True,19,True,2,False
+296,"""midterm results""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,88,87,1,0.011363636363636364,True,1,True,1,False
+293,"""2026 election""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,234,229,5,0.021367521367521368,True,3,True,1,False
+300,#Election2026,2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,138,137,1,0.007246376811594203,True,2,True,1,False
+290,midterm,2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3108,2989,119,0.038288288288288286,True,32,True,3,False
+299,#Midterms2026,2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,123,121,2,0.016260162601626018,True,2,True,1,False
+294,"""2026 elections""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,50,47,3,0.06,True,1,True,2,False
+298,"""2026 House election""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+297,"""2026 Senate election""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+291,"""midterm election""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,364,355,9,0.024725274725274724,True,4,True,1,False
+295,"""election night""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,150,147,3,0.02,True,2,True,1,False
+289,midterms,2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4389,4224,165,0.03759398496240601,True,44,True,3,False
+292,"""midterm elections""",2026-10-24,2026-10-24T04:00:00Z,2026-10-25T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1211,1132,79,0.06523534269199009,True,13,True,2,False
+308,"""midterm results""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,report_matched,34,34,0,0.0,True,1,True,0,False
+305,"""2026 election""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,151,150,1,0.006622516556291391,True,2,True,1,False
+312,#Election2026,2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,141,138,3,0.02127659574468085,True,2,True,1,False
+302,midterm,2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,3348,3204,144,0.043010752688172046,True,34,True,3,False
+311,#Midterms2026,2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,141,133,8,0.05673758865248227,True,2,True,2,False
+306,"""2026 elections""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,53,50,3,0.05660377358490566,True,1,True,2,False
+310,"""2026 House election""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+309,"""2026 Senate election""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+303,"""midterm election""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,587,570,17,0.028960817717206135,True,6,True,2,False
+307,"""election night""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,162,161,1,0.006172839506172839,True,2,True,1,False
+301,midterms,2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4317,4204,113,0.026175584896919155,True,44,True,3,False
+304,"""midterm elections""",2026-10-25,2026-10-25T04:00:00Z,2026-10-26T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,1271,1175,96,0.07553107789142408,True,13,True,2,False
+320,"""midterm results""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,54,52,2,0.037037037037037035,True,1,True,1,False
+317,"""2026 election""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,197,190,7,0.03553299492385787,True,2,True,1,False
+324,#Election2026,2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,124,123,1,0.008064516129032258,True,2,True,1,False
+314,midterm,2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4377,4260,117,0.026730637422892393,True,44,True,3,False
+323,#Midterms2026,2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,report_matched,120,120,0,0.0,True,2,True,0,False
+318,"""2026 elections""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,report_matched,64,64,0,0.0,True,1,True,0,False
+322,"""2026 House election""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+321,"""2026 Senate election""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_large_gap,4,3,1,0.25,True,1,True,3,False
+315,"""midterm election""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,563,559,4,0.007104795737122558,True,6,True,1,False
+319,"""election night""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,263,256,7,0.026615969581749048,True,3,True,1,False
+313,midterms,2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,5729,5593,136,0.02373887240356083,True,58,True,3,False
+316,"""midterm elections""",2026-10-26,2026-10-26T04:00:00Z,2026-10-27T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1772,1699,73,0.041196388261851014,True,18,True,2,False
+332,"""midterm results""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,180,176,4,0.022222222222222223,True,2,True,1,False
+329,"""2026 election""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,214,198,16,0.07476635514018691,True,3,True,2,False
+336,#Election2026,2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,report_matched,140,140,0,0.0,True,2,True,0,False
+326,midterm,2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,4390,4240,150,0.03416856492027335,True,44,True,3,False
+335,#Midterms2026,2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,143,142,1,0.006993006993006993,True,2,True,1,False
+330,"""2026 elections""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,89,81,8,0.0898876404494382,True,1,True,2,False
+334,"""2026 House election""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+333,"""2026 Senate election""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,report_matched,6,6,0,0.0,True,1,True,0,False
+327,"""midterm election""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,596,582,14,0.02348993288590604,True,6,True,2,False
+331,"""election night""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,250,247,3,0.012,True,3,True,1,False
+325,midterms,2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,7205,7019,186,0.025815405968077725,True,73,True,3,False
+328,"""midterm elections""",2026-10-27,2026-10-27T04:00:00Z,2026-10-28T04:00:00Z,cursor_exhausted,exhausted_minor_gap,1839,1761,78,0.04241435562805873,True,19,True,2,False
+344,"""midterm results""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,213,202,11,0.051643192488262914,True,3,True,2,False
+341,"""2026 election""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,204,189,15,0.07352941176470588,True,3,True,2,False
+348,#Election2026,2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_minor_gap,148,145,3,0.02027027027027027,True,2,True,1,False
+338,midterm,2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,5738,5177,561,0.09776925758103869,True,58,True,3,False
+347,#Midterms2026,2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,144,135,9,0.0625,True,2,True,2,False
+342,"""2026 elections""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_large_gap,119,105,14,0.11764705882352941,True,2,True,3,False
+346,"""2026 House election""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+345,"""2026 Senate election""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,0,False
+339,"""midterm election""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,653,596,57,0.08728943338437979,True,7,True,2,False
+343,"""election night""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,327,304,23,0.07033639143730887,True,4,True,2,False
+337,midterms,2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,7451,6787,664,0.0891155549590659,True,75,True,3,False
+340,"""midterm elections""",2026-10-28,2026-10-28T04:00:00Z,2026-10-29T04:00:00Z,cursor_exhausted,exhausted_large_gap,2635,2323,312,0.11840607210626186,True,27,True,3,False
+356,"""midterm results""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_minor_gap,82,78,4,0.04878048780487805,True,1,True,1,False
+353,"""2026 election""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_large_gap,234,208,26,0.1111111111111111,True,3,True,3,False
+360,#Election2026,2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,report_matched,204,204,0,0.0,True,3,True,0,False
+350,midterm,2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_large_gap,5459,4804,655,0.11998534530133724,True,55,True,3,False
+359,#Midterms2026,2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_minor_gap,176,174,2,0.011363636363636364,True,2,True,1,False
+354,"""2026 elections""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_large_gap,109,78,31,0.28440366972477066,True,2,True,3,False
+358,"""2026 House election""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+357,"""2026 Senate election""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,0,False
+351,"""midterm election""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_large_gap,999,885,114,0.11411411411411411,True,10,True,3,False
+355,"""election night""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,310,290,20,0.06451612903225806,True,4,True,2,False
+349,midterms,2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,7617,6886,731,0.09596954181436261,True,77,True,3,False
+352,"""midterm elections""",2026-10-29,2026-10-29T04:00:00Z,2026-10-30T04:00:00Z,cursor_exhausted,exhausted_large_gap,2513,2135,378,0.15041782729805014,True,26,True,3,False
+368,"""midterm results""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_large_gap,89,76,13,0.14606741573033707,True,1,True,3,False
+365,"""2026 election""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_large_gap,220,195,25,0.11363636363636363,True,3,True,3,False
+372,#Election2026,2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,report_matched,192,192,0,0.0,True,2,True,0,False
+362,midterm,2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_large_gap,5838,5219,619,0.10602946214457006,True,59,True,3,False
+371,#Midterms2026,2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_minor_gap,181,175,6,0.03314917127071823,True,2,True,1,False
+366,"""2026 elections""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_minor_gap,179,172,7,0.03910614525139665,True,2,True,1,False
+370,"""2026 House election""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+369,"""2026 Senate election""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,report_matched,5,5,0,0.0,True,1,True,0,False
+363,"""midterm election""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,877,809,68,0.07753705815279362,True,9,True,2,False
+367,"""election night""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,327,308,19,0.0581039755351682,True,4,True,2,False
+361,midterms,2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,8569,7726,843,0.09837787373089042,True,86,True,3,False
+364,"""midterm elections""",2026-10-30,2026-10-30T04:00:00Z,2026-10-31T04:00:00Z,cursor_exhausted,exhausted_large_gap,2612,2278,334,0.12787136294027565,True,27,True,3,False
+380,"""midterm results""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_large_gap,46,41,5,0.10869565217391304,True,1,True,3,False
+377,"""2026 election""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,152,141,11,0.07236842105263158,True,2,True,2,False
+384,#Election2026,2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_minor_gap,212,211,1,0.0047169811320754715,True,3,True,1,False
+374,midterm,2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_large_gap,4624,4154,470,0.10164359861591696,True,47,True,3,False
+383,#Midterms2026,2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,report_matched,202,202,0,0.0,True,3,True,0,False
+378,"""2026 elections""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_large_gap,122,108,14,0.11475409836065574,True,2,True,3,False
+382,"""2026 House election""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+381,"""2026 Senate election""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,report_matched,5,5,0,0.0,True,1,True,0,False
+375,"""midterm election""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,551,502,49,0.08892921960072596,True,6,True,2,False
+379,"""election night""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,242,227,15,0.06198347107438017,True,3,True,2,False
+373,midterms,2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_moderate_gap,6229,5630,599,0.09616310804302457,True,63,True,3,False
+376,"""midterm elections""",2026-10-31,2026-10-31T04:00:00Z,2026-11-01T04:00:00Z,cursor_exhausted,exhausted_large_gap,2013,1782,231,0.11475409836065574,True,21,True,3,False
+392,"""midterm results""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,88,84,4,0.045454545454545456,True,1,True,1,False
+389,"""2026 election""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,191,189,2,0.010471204188481676,True,2,True,1,False
+396,#Election2026,2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,261,259,2,0.007662835249042145,True,3,True,1,False
+386,midterm,2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5469,5308,161,0.029438654232949352,True,55,True,3,False
+395,#Midterms2026,2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,219,216,3,0.0136986301369863,True,3,True,1,False
+390,"""2026 elections""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_moderate_gap,76,70,6,0.07894736842105263,True,1,True,2,False
+394,"""2026 House election""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+393,"""2026 Senate election""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_moderate_gap,10,9,1,0.1,True,1,True,2,False
+387,"""midterm election""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,649,624,25,0.03852080123266564,True,7,True,2,False
+391,"""election night""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,417,402,15,0.03597122302158273,True,5,True,2,False
+385,midterms,2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,7660,7482,178,0.023237597911227155,True,77,True,3,False
+388,"""midterm elections""",2026-11-01,2026-11-01T04:00:00Z,2026-11-02T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2525,2446,79,0.03128712871287129,True,26,True,2,False
+404,"""midterm results""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,97,93,4,0.041237113402061855,True,1,True,1,False
+401,"""2026 election""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,356,355,1,0.0028089887640449437,True,4,True,1,False
+408,#Election2026,2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,369,351,18,0.04878048780487805,True,4,True,2,False
+398,midterm,2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,9543,9288,255,0.02672115686890915,True,96,True,3,False
+407,#Midterms2026,2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,429,426,3,0.006993006993006993,True,5,True,1,False
+402,"""2026 elections""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_moderate_gap,102,94,8,0.0784313725490196,True,2,True,2,False
+406,"""2026 House election""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_large_gap,2,1,1,0.5,True,1,True,3,False
+405,"""2026 Senate election""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,report_matched,15,15,0,0.0,True,1,True,0,False
+399,"""midterm election""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1642,1611,31,0.018879415347137638,True,17,True,2,False
+403,"""election night""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,947,936,11,0.011615628299894404,True,10,True,2,False
+397,midterms,2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,partitioned,pending,10000,97,9903,0.9903,True,1,False,0,False
+563,midterms,2026-11-02,2026-11-02T05:00:00Z,2026-11-02T17:00:00Z,cursor_exhausted,exhausted_minor_gap,4796,4721,75,0.015638031693077564,True,48,True,2,False
+400,"""midterm elections""",2026-11-02,2026-11-02T05:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4224,4064,160,0.03787878787878788,True,43,True,3,False
+564,midterms,2026-11-02,2026-11-02T17:00:00Z,2026-11-03T05:00:00Z,cursor_exhausted,exhausted_minor_gap,7369,7214,155,0.021034061609444973,True,74,True,3,False
+8,"""midterm results""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,894,879,15,0.016778523489932886,True,9,True,3,True
+5,"""2026 election""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1299,1282,17,0.01308698999230177,True,13,True,3,True
+12,#Election2026,2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1308,1299,9,0.006880733944954129,True,14,True,3,True
+2,midterm,2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,partitioned,pending,10000,94,9906,0.9906,True,1,False,0,True
+559,midterm,2026-11-03,2026-11-03T05:00:00Z,2026-11-03T17:00:00Z,cursor_exhausted,exhausted_minor_gap,5756,5607,149,0.0258860319666435,True,58,True,3,True
+11,#Midterms2026,2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5902,5817,85,0.014401897661809555,True,60,True,3,True
+6,"""2026 elections""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,376,369,7,0.018617021276595744,True,4,True,3,True
+10,"""2026 House election""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,report_matched,11,11,0,0.0,True,1,True,3,True
+9,"""2026 Senate election""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,89,88,1,0.011235955056179775,True,1,True,3,True
+3,"""midterm election""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4196,4133,63,0.015014299332697807,True,42,True,3,True
+7,"""election night""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5795,5725,70,0.012079378774805867,True,58,True,3,True
+1,midterms,2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,partitioned,pending,10000,99,9901,0.9901,True,1,False,0,True
+553,midterms,2026-11-03,2026-11-03T05:00:00Z,2026-11-03T17:00:00Z,cursor_exhausted,exhausted_minor_gap,7319,7192,127,0.017352097281049323,True,74,True,3,True
+4,"""midterm elections""",2026-11-03,2026-11-03T05:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6820,6631,189,0.027712609970674488,True,69,True,3,True
+560,midterm,2026-11-03,2026-11-03T17:00:00Z,2026-11-04T05:00:00Z,partitioned,pending,10000,94,9906,0.9906,True,1,False,0,True
+561,midterm,2026-11-03,2026-11-03T17:00:00Z,2026-11-03T23:00:00Z,cursor_exhausted,exhausted_minor_gap,3970,3885,85,0.021410579345088162,True,40,True,3,True
+554,midterms,2026-11-03,2026-11-03T17:00:00Z,2026-11-04T05:00:00Z,partitioned,pending,10000,99,9901,0.9901,True,1,False,0,True
+555,midterms,2026-11-03,2026-11-03T17:00:00Z,2026-11-03T23:00:00Z,cursor_exhausted,exhausted_minor_gap,4966,4897,69,0.013894482480869915,True,50,True,3,True
+562,midterm,2026-11-03,2026-11-03T23:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6705,6597,108,0.016107382550335572,True,68,True,3,True
+556,midterms,2026-11-03,2026-11-03T23:00:00Z,2026-11-04T05:00:00Z,partitioned,pending,10000,99,9901,0.9901,True,1,False,0,True
+557,midterms,2026-11-03,2026-11-03T23:00:00Z,2026-11-04T02:00:00Z,cursor_exhausted,exhausted_minor_gap,4130,4057,73,0.017675544794188862,True,42,True,3,True
+558,midterms,2026-11-03,2026-11-04T02:00:00Z,2026-11-04T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6918,6828,90,0.013009540329575022,True,70,True,3,True
+416,"""midterm results""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1813,1779,34,0.018753447324875896,True,19,True,3,True
+413,"""2026 election""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1351,1340,11,0.008142116950407105,True,14,True,3,True
+420,#Election2026,2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,961,950,11,0.011446409989594173,True,10,True,3,True
+410,midterm,2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,partitioned,pending,10000,92,9908,0.9908,True,1,False,0,True
+571,midterm,2026-11-04,2026-11-04T05:00:00Z,2026-11-04T17:00:00Z,partitioned,pending,10000,98,9902,0.9902,True,1,False,0,True
+573,midterm,2026-11-04,2026-11-04T05:00:00Z,2026-11-04T11:00:00Z,cursor_exhausted,exhausted_minor_gap,5321,5217,104,0.019545198271001693,True,54,True,3,True
+419,#Midterms2026,2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5579,5516,63,0.011292346298619825,True,56,True,3,True
+414,"""2026 elections""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,329,327,2,0.0060790273556231,True,4,True,3,True
+418,"""2026 House election""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,3,True
+417,"""2026 Senate election""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,49,48,1,0.02040816326530612,True,1,True,3,True
+411,"""midterm election""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5247,5138,109,0.020773775490756624,True,53,True,3,True
+415,"""election night""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,3996,3926,70,0.017517517517517518,True,40,True,3,True
+409,midterms,2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,partitioned,pending,10000,97,9903,0.9903,True,1,False,0,True
+565,midterms,2026-11-04,2026-11-04T05:00:00Z,2026-11-04T17:00:00Z,partitioned,pending,10000,97,9903,0.9903,True,1,False,0,True
+567,midterms,2026-11-04,2026-11-04T05:00:00Z,2026-11-04T11:00:00Z,cursor_exhausted,exhausted_minor_gap,8476,8341,135,0.015927324209532797,True,85,True,3,True
+412,"""midterm elections""",2026-11-04,2026-11-04T05:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,8556,8340,216,0.025245441795231416,True,86,True,3,True
+574,midterm,2026-11-04,2026-11-04T11:00:00Z,2026-11-04T17:00:00Z,cursor_exhausted,exhausted_minor_gap,7426,7273,153,0.02060328575276057,True,75,True,3,True
+568,midterms,2026-11-04,2026-11-04T11:00:00Z,2026-11-04T17:00:00Z,cursor_exhausted,exhausted_minor_gap,7664,7554,110,0.014352818371607515,True,77,True,3,True
+572,midterm,2026-11-04,2026-11-04T17:00:00Z,2026-11-05T05:00:00Z,partitioned,pending,10000,92,9908,0.9908,True,1,False,0,True
+575,midterm,2026-11-04,2026-11-04T17:00:00Z,2026-11-04T23:00:00Z,cursor_exhausted,exhausted_minor_gap,7542,7417,125,0.016573853089366215,True,76,True,3,True
+566,midterms,2026-11-04,2026-11-04T17:00:00Z,2026-11-05T05:00:00Z,partitioned,pending,10000,97,9903,0.9903,True,1,False,0,True
+569,midterms,2026-11-04,2026-11-04T17:00:00Z,2026-11-04T23:00:00Z,cursor_exhausted,exhausted_minor_gap,8082,7973,109,0.013486760702796337,True,81,True,3,True
+576,midterm,2026-11-04,2026-11-04T23:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4301,4195,106,0.024645431295047662,True,44,True,3,True
+570,midterms,2026-11-04,2026-11-04T23:00:00Z,2026-11-05T05:00:00Z,cursor_exhausted,exhausted_count_unverified,,4949,,,False,51,True,3,True
+428,"""midterm results""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1273,1258,15,0.01178318931657502,True,13,True,3,True
+425,"""2026 election""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,589,583,6,0.010186757215619695,True,6,True,3,True
+432,#Election2026,2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,168,166,2,0.011904761904761904,True,2,True,3,True
+422,midterm,2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,partitioned,pending,10000,99,9901,0.9901,True,1,False,0,True
+579,midterm,2026-11-05,2026-11-05T05:00:00Z,2026-11-05T17:00:00Z,cursor_exhausted,exhausted_minor_gap,6691,6517,174,0.026005081452697653,True,67,True,3,True
+431,#Midterms2026,2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2657,2647,10,0.003763643206624012,True,27,True,3,True
+426,"""2026 elections""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,153,152,1,0.006535947712418301,True,2,True,3,True
+430,"""2026 House election""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,report_matched,3,3,0,0.0,True,1,True,3,True
+429,"""2026 Senate election""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,report_matched,14,14,0,0.0,True,1,True,3,True
+423,"""midterm election""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2066,2011,55,0.026621490803484995,True,21,True,3,True
+427,"""election night""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1643,1607,36,0.021911138161898967,True,17,True,3,True
+421,midterms,2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,partitioned,pending,10000,98,9902,0.9902,True,1,False,0,True
+577,midterms,2026-11-05,2026-11-05T05:00:00Z,2026-11-05T17:00:00Z,cursor_exhausted,exhausted_minor_gap,7668,7523,145,0.018909754825247784,True,77,True,3,True
+424,"""midterm elections""",2026-11-05,2026-11-05T05:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5040,4898,142,0.028174603174603175,True,51,True,3,True
+580,midterm,2026-11-05,2026-11-05T17:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,8184,8023,161,0.019672531769305963,True,82,True,3,True
+578,midterms,2026-11-05,2026-11-05T17:00:00Z,2026-11-06T05:00:00Z,cursor_exhausted,exhausted_minor_gap,9626,9469,157,0.016309993766881362,True,97,True,3,True
+440,"""midterm results""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,903,892,11,0.012181616832779624,True,10,True,2,False
+437,"""2026 election""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,424,421,3,0.007075471698113208,True,5,True,1,False
+444,#Election2026,2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,report_matched,115,115,0,0.0,True,2,True,0,False
+434,midterm,2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,partitioned,pending,10000,93,9907,0.9907,True,1,False,0,False
+583,midterm,2026-11-06,2026-11-06T05:00:00Z,2026-11-06T17:00:00Z,cursor_exhausted,exhausted_minor_gap,4584,4468,116,0.02530541012216405,True,46,True,3,False
+443,#Midterms2026,2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4044,4042,2,0.0004945598417408506,True,41,True,1,False
+438,"""2026 elections""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,116,115,1,0.008620689655172414,True,2,True,1,False
+442,"""2026 House election""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+441,"""2026 Senate election""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,report_matched,4,4,0,0.0,True,1,True,0,False
+435,"""midterm election""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1405,1376,29,0.020640569395017794,True,15,True,2,False
+439,"""election night""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,891,868,23,0.025813692480359147,True,9,True,2,False
+433,midterms,2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,partitioned,pending,10000,96,9904,0.9904,True,1,False,0,False
+581,midterms,2026-11-06,2026-11-06T05:00:00Z,2026-11-06T17:00:00Z,cursor_exhausted,exhausted_minor_gap,6265,6168,97,0.015482841181165203,True,63,True,2,False
+436,"""midterm elections""",2026-11-06,2026-11-06T05:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4582,4466,116,0.02531645569620253,True,46,True,3,False
+584,midterm,2026-11-06,2026-11-06T17:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,7361,7210,151,0.02051351718516506,True,74,True,3,False
+582,midterms,2026-11-06,2026-11-06T17:00:00Z,2026-11-07T05:00:00Z,cursor_exhausted,exhausted_minor_gap,8898,8752,146,0.01640818161384581,True,89,True,3,False
+452,"""midterm results""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,487,479,8,0.01642710472279261,True,5,True,1,False
+449,"""2026 election""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,317,315,2,0.006309148264984227,True,4,True,1,False
+456,#Election2026,2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,report_matched,161,161,0,0.0,True,2,True,0,False
+446,midterm,2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6600,6427,173,0.02621212121212121,True,66,True,3,False
+455,#Midterms2026,2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,438,435,3,0.00684931506849315,True,5,True,1,False
+450,"""2026 elections""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,report_matched,68,68,0,0.0,True,1,True,0,False
+454,"""2026 House election""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+453,"""2026 Senate election""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,report_matched,3,3,0,0.0,True,1,True,0,False
+447,"""midterm election""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,735,711,24,0.0326530612244898,True,8,True,2,False
+451,"""election night""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,710,702,8,0.011267605633802818,True,8,True,1,False
+445,midterms,2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6586,6461,125,0.018979653811114484,True,66,True,3,False
+448,"""midterm elections""",2026-11-07,2026-11-07T05:00:00Z,2026-11-08T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2234,2159,75,0.03357206803939123,True,23,True,2,False
+464,"""midterm results""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,414,398,16,0.03864734299516908,True,5,True,2,False
+461,"""2026 election""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,192,189,3,0.015625,True,2,True,1,False
+468,#Election2026,2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,report_matched,91,91,0,0.0,True,1,True,0,False
+458,midterm,2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6020,5847,173,0.028737541528239204,True,61,True,3,False
+467,#Midterms2026,2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,107,103,4,0.037383177570093455,True,2,True,1,False
+462,"""2026 elections""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,66,65,1,0.015151515151515152,True,1,True,1,False
+466,"""2026 House election""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+465,"""2026 Senate election""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,report_matched,12,12,0,0.0,True,1,True,0,False
+459,"""midterm election""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,713,690,23,0.03225806451612903,True,8,True,2,False
+463,"""election night""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,409,401,8,0.019559902200488997,True,5,True,1,False
+457,midterms,2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5483,5321,162,0.02954586904979026,True,55,True,3,False
+460,"""midterm elections""",2026-11-08,2026-11-08T05:00:00Z,2026-11-09T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1830,1771,59,0.03224043715846994,True,19,True,2,False
+476,"""midterm results""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,669,659,10,0.014947683109118086,True,7,True,1,False
+473,"""2026 election""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,214,212,2,0.009345794392523364,True,3,True,1,False
+480,#Election2026,2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,report_matched,41,41,0,0.0,True,1,True,0,False
+470,midterm,2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6439,6313,126,0.019568255940363412,True,65,True,3,False
+479,#Midterms2026,2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1137,1131,6,0.005277044854881266,True,12,True,1,False
+474,"""2026 elections""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,report_matched,70,70,0,0.0,True,1,True,0,False
+478,"""2026 House election""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+477,"""2026 Senate election""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,report_matched,5,5,0,0.0,True,1,True,0,False
+471,"""midterm election""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,978,967,11,0.011247443762781187,True,10,True,2,False
+475,"""election night""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,430,421,9,0.020930232558139535,True,5,True,1,False
+469,midterms,2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,6829,6718,111,0.016254209986820912,True,69,True,3,False
+472,"""midterm elections""",2026-11-09,2026-11-09T05:00:00Z,2026-11-10T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2089,2033,56,0.026807084729535663,True,21,True,2,False
+488,"""midterm results""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,391,388,3,0.0076726342710997444,True,4,True,1,False
+485,"""2026 election""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,192,190,2,0.010416666666666666,True,2,True,1,False
+492,#Election2026,2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,report_matched,36,36,0,0.0,True,1,True,0,False
+482,midterm,2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5145,5023,122,0.02371234207968902,True,52,True,3,False
+491,#Midterms2026,2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1013,1012,1,0.0009871668311944718,True,11,True,1,False
+486,"""2026 elections""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,52,50,2,0.038461538461538464,True,1,True,1,False
+490,"""2026 House election""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+489,"""2026 Senate election""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+483,"""midterm election""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,586,576,10,0.017064846416382253,True,6,True,1,False
+487,"""election night""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,283,280,3,0.01060070671378092,True,3,True,1,False
+481,midterms,2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,5996,5900,96,0.016010673782521682,True,60,True,2,False
+484,"""midterm elections""",2026-11-10,2026-11-10T05:00:00Z,2026-11-11T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1902,1850,52,0.027339642481598318,True,20,True,2,False
+500,"""midterm results""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,196,194,2,0.01020408163265306,True,2,True,1,False
+497,"""2026 election""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,179,172,7,0.03910614525139665,True,2,True,1,False
+504,#Election2026,2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,report_matched,71,71,0,0.0,True,1,True,0,False
+494,midterm,2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4148,4060,88,0.021215043394406944,True,42,True,2,False
+503,#Midterms2026,2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,227,221,6,0.02643171806167401,True,3,True,1,False
+498,"""2026 elections""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,60,59,1,0.016666666666666666,True,1,True,1,False
+502,"""2026 House election""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+501,"""2026 Senate election""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+495,"""midterm election""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,834,822,12,0.014388489208633094,True,9,True,2,False
+499,"""election night""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,315,312,3,0.009523809523809525,True,4,True,1,False
+493,midterms,2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,3958,3880,78,0.019706922688226377,True,40,True,2,False
+496,"""midterm elections""",2026-11-11,2026-11-11T05:00:00Z,2026-11-12T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1065,1032,33,0.030985915492957747,True,11,True,2,False
+512,"""midterm results""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,208,202,6,0.028846153846153848,True,3,True,1,False
+509,"""2026 election""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,171,170,1,0.005847953216374269,True,2,True,1,False
+516,#Election2026,2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,report_matched,29,29,0,0.0,True,1,True,0,False
+506,midterm,2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,3507,3435,72,0.020530367835757058,True,36,True,2,False
+515,#Midterms2026,2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,600,599,1,0.0016666666666666668,True,6,True,1,False
+510,"""2026 elections""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,report_matched,56,56,0,0.0,True,1,True,0,False
+514,"""2026 House election""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+513,"""2026 Senate election""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+507,"""midterm election""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,513,501,12,0.023391812865497075,True,6,True,2,False
+511,"""election night""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,228,219,9,0.039473684210526314,True,3,True,1,False
+505,midterms,2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4516,4432,84,0.018600531443755536,True,46,True,2,False
+508,"""midterm elections""",2026-11-12,2026-11-12T05:00:00Z,2026-11-13T05:00:00Z,cursor_exhausted,exhausted_minor_gap,988,965,23,0.02327935222672065,True,10,True,2,False
+524,"""midterm results""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,153,151,2,0.013071895424836602,True,2,True,1,False
+521,"""2026 election""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,119,116,3,0.025210084033613446,True,2,True,1,False
+528,#Election2026,2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,report_matched,41,41,0,0.0,True,1,True,0,False
+518,midterm,2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,3223,3173,50,0.015513496742165685,True,33,True,2,False
+527,#Midterms2026,2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,554,553,1,0.0018050541516245488,True,6,True,1,False
+522,"""2026 elections""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,report_matched,55,55,0,0.0,True,1,True,0,False
+526,"""2026 House election""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+525,"""2026 Senate election""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,report_matched,2,2,0,0.0,True,1,True,0,False
+519,"""midterm election""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,509,502,7,0.0137524557956778,True,6,True,1,False
+523,"""election night""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,181,178,3,0.016574585635359115,True,2,True,1,False
+517,midterms,2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,4060,3983,77,0.01896551724137931,True,41,True,2,False
+520,"""midterm elections""",2026-11-13,2026-11-13T05:00:00Z,2026-11-14T05:00:00Z,cursor_exhausted,exhausted_minor_gap,1032,1010,22,0.02131782945736434,True,11,True,2,False
+536,"""midterm results""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,96,93,3,0.03125,True,1,True,1,False
+533,"""2026 election""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,87,84,3,0.034482758620689655,True,1,True,1,False
+540,#Election2026,2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,35,34,1,0.02857142857142857,True,1,True,1,False
+530,midterm,2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2463,2365,98,0.03978887535525782,True,25,True,2,False
+539,#Midterms2026,2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,report_matched,106,106,0,0.0,True,2,True,0,False
+534,"""2026 elections""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,47,45,2,0.0425531914893617,True,1,True,1,False
+538,"""2026 House election""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+537,"""2026 Senate election""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,report_matched,1,1,0,0.0,True,1,True,0,False
+531,"""midterm election""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,374,363,11,0.029411764705882353,True,4,True,2,False
+535,"""election night""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,162,159,3,0.018518518518518517,True,2,True,1,False
+529,midterms,2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2572,2476,96,0.03732503888024884,True,26,True,2,False
+532,"""midterm elections""",2026-11-14,2026-11-14T05:00:00Z,2026-11-15T05:00:00Z,cursor_exhausted,exhausted_moderate_gap,739,702,37,0.05006765899864682,True,8,True,2,False
+548,"""midterm results""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,93,90,3,0.03225806451612903,True,1,True,1,False
+545,"""2026 election""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_moderate_gap,89,84,5,0.056179775280898875,True,1,True,2,False
+552,#Election2026,2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,report_matched,20,20,0,0.0,True,1,True,0,False
+542,midterm,2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2113,2043,70,0.03312825366777094,True,22,True,2,False
+551,#Midterms2026,2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,report_matched,27,27,0,0.0,True,1,True,0,False
+546,"""2026 elections""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,34,33,1,0.029411764705882353,True,1,True,1,False
+550,"""2026 House election""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+549,"""2026 Senate election""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,empty_reported,0,0,0,,True,1,True,0,False
+543,"""midterm election""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,245,236,9,0.036734693877551024,True,3,True,1,False
+547,"""election night""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,120,117,3,0.025,True,2,True,1,False
+541,midterms,2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,2095,2012,83,0.039618138424821,True,21,True,2,False
+544,"""midterm elections""",2026-11-15,2026-11-15T05:00:00Z,2026-11-16T05:00:00Z,cursor_exhausted,exhausted_minor_gap,567,543,24,0.042328042328042326,True,6,True,2,False

@@ -1,0 +1,650 @@
+{
+  "notebook": "11",
+  "status": "complete",
+  "run_mode": "full",
+  "started_at": "2026-12-07T02:26:22.302452+00:00",
+  "updated_at": "2026-12-07T02:28:23.575232+00:00",
+  "elapsed_seconds": 121.22,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "bertopic": "0.17.4",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0"
+  },
+  "config_sha256": "def4929a31ecc5b769ab303043428062933eeff227880ada49b2bc7428c887c1",
+  "scope_sha256": "d0a47a7bd733c91caf51eca044939683e46ae940e809bf2679f0f927031d9af2",
+  "settings": {
+    "seed": 42,
+    "sensitivity_seeds": [
+      7,
+      2026
+    ],
+    "run_mode": "full",
+    "debug_max_rows": 5000,
+    "study_timezone": "America/New_York",
+    "study_start_utc": "2026-10-01T04:00:00Z",
+    "study_end_utc": "2026-11-16T05:00:00Z",
+    "phases": {
+      "选前常态期": [
+        "2026-10-01",
+        "2026-10-24"
+      ],
+      "选前冲刺期": [
+        "2026-10-25",
+        "2026-11-02"
+      ],
+      "选举核心期": [
+        "2026-11-03",
+        "2026-11-05"
+      ],
+      "选后讨论期": [
+        "2026-11-06",
+        "2026-11-15"
+      ]
+    },
+    "raw_posts_path": "data/raw/posts.csv",
+    "post_fields": [
+      "post_uri",
+      "post_cid",
+      "post_url",
+      "text",
+      "created_at_raw",
+      "created_at_utc",
+      "created_at_local",
+      "indexed_at",
+      "time_quality",
+      "query_time_quality",
+      "indexed_delta_seconds",
+      "minute_bucket_utc",
+      "author_did",
+      "author_handle",
+      "author_display_name",
+      "author_created_at",
+      "author_labels_json",
+      "like_count",
+      "reply_count",
+      "repost_count",
+      "quote_count",
+      "langs_json",
+      "hashtags_json",
+      "urls_json",
+      "mentions_json",
+      "alt_texts_json",
+      "is_reply",
+      "reply_parent_uri",
+      "reply_root_uri",
+      "reply_parent_cid",
+      "reply_root_cid",
+      "reply_parent_did",
+      "is_quote",
+      "quote_uri",
+      "quote_author_did",
+      "has_media",
+      "embed_type",
+      "valid",
+      "text_valid",
+      "topic_review_status",
+      "keyword_ids_json",
+      "matched_keywords_json",
+      "keyword_count",
+      "source_count"
+    ],
+    "analysis_scope": "all_study_valid",
+    "text_view_version": "bluesky-v1",
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "device": "auto",
+    "allow_model_download": true,
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "inference_batch_size": 32,
+    "inference_shard_size": 2048,
+    "time_windows_seconds": [
+      10,
+      30,
+      60,
+      300,
+      900
+    ],
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "repeat_sensitivity": [
+      2,
+      5
+    ],
+    "lexical_similarity": 0.85,
+    "lexical_sensitivity": [
+      0.8,
+      0.9
+    ],
+    "semantic_similarity": 0.9,
+    "semantic_sensitivity": [
+      0.85,
+      0.95
+    ],
+    "hashtag_jaccard": 0.8,
+    "hashtag_use_jaccard": false,
+    "account_min_posts": 10,
+    "account_min_posts_sensitivity": [
+      5,
+      20
+    ],
+    "anomaly_top_fraction": 0.05,
+    "anomaly_fraction_sensitivity": [
+      0.01,
+      0.1
+    ],
+    "permutation_n": 999,
+    "permutation_run_mode": "full",
+    "permutation_debug_n": 199,
+    "coordination_min_words": 4,
+    "coordination_min_chars": 20,
+    "coordination_block_size": 512,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 5,
+    "topic_min_df": 2,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "stance_model": "facebook/bart-large-mnli",
+    "stance_revision": "main",
+    "stance_languages": [
+      "en"
+    ],
+    "stance_use_nli_relevance": false,
+    "stance_targets": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "stance_aliases": {
+      "Democratic Party": [
+        "Democratic Party",
+        "Democrat",
+        "Democrats"
+      ],
+      "Republican Party": [
+        "Republican Party",
+        "Republican",
+        "Republicans",
+        "GOP"
+      ]
+    },
+    "stance_min_score": 0.7,
+    "stance_min_margin": 0.15,
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "coordination_memory_fraction": 0.25,
+    "stance_relevance_min_score": 0.7,
+    "network_top_n": 20,
+    "network_centrality_cap": 3000,
+    "betweenness_sample": 256,
+    "pagerank_alpha": 0.85,
+    "schema_version": 2,
+    "algorithm_version": {
+      "preprocessing": "2",
+      "coordination": "4",
+      "randomization": "2"
+    },
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "force_recompute_module": null,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "time_scope_sensitivity": true,
+    "permutation_composite_enabled": false,
+    "independent_holdout_enabled": false,
+    "holdout_discovery_start_local": "2026-10-01",
+    "holdout_discovery_end_local": "2026-11-02",
+    "holdout_validation_start_local": "2026-11-03",
+    "holdout_validation_end_local": "2026-11-15",
+    "coordination_partition_size": 50000,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "stance_benchmark_path": null,
+    "stance_benchmark_label_map": {
+      "FAVOR": "support",
+      "AGAINST": "oppose",
+      "NONE": "unclear",
+      "support": "support",
+      "oppose": "oppose",
+      "unclear": "unclear"
+    },
+    "stance_hypotheses": {
+      "support": "The author expresses support for {target}.",
+      "oppose": "The author expresses opposition to {target}.",
+      "unclear": "The text discusses {target} without expressing a clear position."
+    },
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "coordination_pair_buckets": 64,
+    "memory_min_intervals": 20,
+    "account_entropy_min_posts": 5,
+    "feature_missing_limit": 0.95,
+    "feature_correlation_limit": 0.98,
+    "sentiment_benchmark_run": false,
+    "stance_benchmark_run": false
+  },
+  "source": {
+    "notebook": "496c13ea6cd5d99f22a8ceb4ebe94787baaabd042148577145fdef52e742c90e",
+    "common": {
+      "experiment_support.py": {
+        "bytes": 41594,
+        "sha256": "8002da700cbffaff421ef1d9be65950251cc1783324af119a86b8fbd59a600e6"
+      },
+      "coordination_rules.py": {
+        "bytes": 36809,
+        "sha256": "7f112752c5ea119de1658bb49f95958373fd957e1b1b6ff7e6977d197262bdea"
+      }
+    }
+  },
+  "module_settings": {
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "algorithm:coordination": "4",
+    "algorithm:randomization": "2"
+  },
+  "inputs": {
+    "plot_support.py": {
+      "bytes": 6159,
+      "sha256": "6663b033de45ced994c372a86c2d3c11f7f958c792c6da3fc5930ff7d843bd1c"
+    },
+    "evidence_support.py": {
+      "bytes": 5996,
+      "sha256": "6b37f6e2dcf5846f03d7e7135064b1a056faa2f251e70f345ac1496984420d08"
+    },
+    "outputs/logs/01_manifest.json": {
+      "bytes": 12512,
+      "sha256": "04b2958e45409fa4478ca1018af3631f9218a908d3771ad0245aea7f93104cfb"
+    },
+    "outputs/logs/02_manifest.json": {
+      "bytes": 11429,
+      "sha256": "9da81d97566d8664dbd23f03fb0b89ea548341e4783b6e725d2fffff32f202a3"
+    },
+    "outputs/logs/03_manifest.json": {
+      "bytes": 13838,
+      "sha256": "f624d12ccf6197bbdbe6bb093e285ad7cff3ce540612c8a398a42f8d617eec04"
+    },
+    "outputs/logs/04_manifest.json": {
+      "bytes": 75782,
+      "sha256": "840338abdc025b3eae6ae86930d1a03935ed2aae533a00bb253b79cf5f01a67f"
+    },
+    "outputs/logs/05_manifest.json": {
+      "bytes": 14891,
+      "sha256": "2bdc308fa5e9bd2da2b3fba3a4004d11d22f16a8f1e032e2c83419f12aa8a1b1"
+    },
+    "outputs/logs/06_manifest.json": {
+      "bytes": 21810,
+      "sha256": "fece6ac37270bef9c4174f9a47d81c2700b9d3ea1560651f8a757c6ebba986e5"
+    },
+    "outputs/logs/07_manifest.json": {
+      "bytes": 18629,
+      "sha256": "5e8db727793ecfd7598b6118e58fb2ea0f25160cc23b1a446011da040e751bd0"
+    },
+    "outputs/logs/08_manifest.json": {
+      "bytes": 57178,
+      "sha256": "d563d9b4bcc5d05d4017fc6f4fc94b81bbbc97ca2a1e2c67aa4ab1ac099d5ff8"
+    },
+    "outputs/logs/09_manifest.json": {
+      "bytes": 288783,
+      "sha256": "57cb1528d083a65a0af453104dbc4d3ecc3c1d90560cf830574ccd0f651d19e3"
+    },
+    "outputs/logs/10_manifest.json": {
+      "bytes": 16983,
+      "sha256": "abf9d97595d87a4e27198fbd19ae9268aa75ac0e8be568387fac14c609b650ee"
+    },
+    "outputs/tables/01/cleaning_summary.csv": {
+      "bytes": 160,
+      "sha256": "d464eeceaef6cb069f6a1786af2abdf847ab00f787dab09651656f4d0797ae7d"
+    },
+    "outputs/tables/02/sample_summary.csv": {
+      "bytes": 235,
+      "sha256": "0c8fc3883614590599acf57e1c5dc44746d2532743498caf778408bd7400c721"
+    },
+    "data/processed/posts_clean.parquet": {
+      "bytes": 516729354,
+      "sha256": "d059e4a2938b8b78fd968c8fe8e25652f23453b8c4400bff005bc2b8c7eb9634"
+    },
+    "data/processed/account_anomaly_scores.parquet": {
+      "bytes": 9021850,
+      "sha256": "a55a5ea7789426b9b62b23b421b7b6521196e3ceed73c29e019f35017386acc5"
+    },
+    "data/processed/coordination_combined_edges.parquet": {
+      "bytes": 7627989,
+      "sha256": "f7190de110f4dbaa7633e51c4bb1b6c0249838ef406b33f6ef7fbb4aab2fbc9d"
+    },
+    "data/processed/community_membership.parquet": {
+      "bytes": 8615683,
+      "sha256": "8dd8fc61a327e526ba570ff1ef7e695e6b45c5fce33ac4840e81145fb7a18036"
+    },
+    "data/processed/coordination_combined_events.parquet": {
+      "bytes": 24999017,
+      "sha256": "4347b5ac7875cd72e19ddd02cb000cd77d71504995b4f731210a9e8367f36848"
+    },
+    "data/processed/coordination_combined_event_posts.parquet": {
+      "bytes": 14630213,
+      "sha256": "728e54adfc412f779786bb8a3bebcdb90501967941e07043b392f59636359bd6"
+    },
+    "outputs/tables/04/coordination_layers.csv": {
+      "bytes": 1998,
+      "sha256": "501c8b2ca45c13c926209c1f311a0e3b3dc0128fc56ff05f634474c6fdd3657a"
+    },
+    "outputs/tables/04/coordination_families.csv": {
+      "bytes": 848,
+      "sha256": "d78a5ce3e86ce73eed03f40b6c18b61f1604d5dab37f800945f50504c91052c9"
+    },
+    "outputs/tables/04/window_sensitivity.csv": {
+      "bytes": 456,
+      "sha256": "a77ed65b0964070cbf87ee259fb14ea9120d031a24a4a5fd2a5fb6b85418368c"
+    },
+    "outputs/tables/04/layer_overlap.csv": {
+      "bytes": 1909,
+      "sha256": "24bad4270db98380ebbcb062bf46776d3ad974d66b9d2b5afdae52882e94e3b5"
+    },
+    "outputs/tables/05/permutation_tests.csv": {
+      "bytes": 4023,
+      "sha256": "ea61f8680335340b26350999c9bb4056ff46f85dccf36a06958e9f4fd122a232"
+    },
+    "outputs/tables/05/permutation_status.csv": {
+      "bytes": 161,
+      "sha256": "0a2cffcb8ff11bb516597a929f13d6b75656930c5125f1902f654aa287f0fe63"
+    },
+    "outputs/tables/05/composite_permutation_coverage.csv": {
+      "bytes": 115,
+      "sha256": "749cae9d40d2636c0a996761cf68177890b2b818616a89afa88a20003b309f94"
+    },
+    "outputs/tables/06/community_summary.csv": {
+      "bytes": 4599,
+      "sha256": "a3aeb7c45ea8b42c8e1fbf336368269708677524f9288d720d3ac1e54be4037e"
+    },
+    "outputs/tables/07/community_topic_distribution.csv": {
+      "bytes": 159878,
+      "sha256": "1d3430f474a15665d6da5d3716f03d9533381e3056330a383ad5de34270a1349"
+    },
+    "outputs/tables/07/community_coordination_topics.csv": {
+      "bytes": 160860,
+      "sha256": "4d17e4a62e583247235fe0e4191548c8b52233f844ac6df578f77cd0579a97af"
+    },
+    "outputs/tables/07/domain_topic_stats.csv": {
+      "bytes": 1417031,
+      "sha256": "a95348b84051581b72e75ea16b964982db879321b0c738cf79950d2e3ba3f460"
+    },
+    "data/processed/post_sentiment.parquet": {
+      "bytes": 171964377,
+      "sha256": "c8e5e2f57047e2b130dc54217a8eeea53b6b9ccdf427794b333a5d8490ecf095"
+    },
+    "data/processed/post_stance.parquet": {
+      "bytes": 27966553,
+      "sha256": "80029b532039b3ccfa27287bf15a8832f98639286b0275cda9a9d40afd377342"
+    },
+    "data/processed/post_topics.parquet": {
+      "bytes": 126548536,
+      "sha256": "2a18f6ef6b819d2e430110e99f1edc8511981ebd6711af0849203b9fa20ee49a"
+    },
+    "outputs/tables/10/phase_comparison.csv": {
+      "bytes": 1859,
+      "sha256": "05a9c39d39bf72d1d92af8717b3c4f80ff12098f4e7e7537408d533887f65e01"
+    },
+    "outputs/tables/10/coordination_peaks.csv": {
+      "bytes": 77175,
+      "sha256": "44f791c229fc03bf64e11ab80f844e35c01b73f76cb681f215cb6bdd5fb4f8a5"
+    },
+    "outputs/tables/10/community_activity.csv": {
+      "bytes": 18447,
+      "sha256": "cdf89016df07e961f40fb0a76d0da259b71cb19d92e497ce50665aa49c16e486"
+    },
+    "outputs/tables/10/engagement_comparison.csv": {
+      "bytes": 2557,
+      "sha256": "93e07c06ea53355dffcee35c6f08feb046ef3c51b0685704889240941e8c9bf7"
+    },
+    "outputs/tables/10/engagement_effect_sizes.csv": {
+      "bytes": 1353,
+      "sha256": "7dbc6ceb183d677866aca850c0471bbcf9708de0bb71dddce75fd10b4e2a45fd"
+    },
+    "data/processed/coordination_combined_evidence.parquet": {
+      "bytes": 38903085,
+      "sha256": "2228ade3296c4375be0f989b2443b6dc1a4a8a84a851b4b9a8e6a2bbe756f55b"
+    },
+    "data/processed/coordination_events.parquet": {
+      "bytes": 41544461,
+      "sha256": "21a9727888d7162ae1e00eb77a7c7497140602157650c4155ab115aef8461585"
+    },
+    "data/processed/account_profiles.parquet": {
+      "bytes": 16967759,
+      "sha256": "3a9076f8279ed7f74e768e566b49350cf1405756acca855c9781517c7590bca1"
+    }
+  },
+  "outputs": {
+    "data/processed/case_community_members.parquet": {
+      "bytes": 11331,
+      "sha256": "5d5c6dd81eebd406d4b18eda0bdc7a9e9c47fff5c8905e9f71e59403b558068e"
+    },
+    "outputs/tables/11/case_community_nodes.csv": {
+      "bytes": 7863,
+      "sha256": "e737324579f40d2589c34d1a78da5a5c00eef315b9391070028b3e9caf3294ca"
+    },
+    "outputs/tables/11/case_community_edges.csv": {
+      "bytes": 17164,
+      "sha256": "dbb7689acfdd91e3cc6f634180c24b330925e625d231f94334b1bda0b329284d"
+    },
+    "outputs/figures/11/case_community_networks.png": {
+      "bytes": 260693,
+      "sha256": "d7f3f3cebe5a6c1dee2eb1b22ae35aad3eee97110dd8d768c61d75b5c4a6901d"
+    },
+    "outputs/tables/11/case_shared_objects.csv": {
+      "bytes": 11361796,
+      "sha256": "d770e827d8474ba86beb6657681cca0a3b85fb1a2607778edd2ca880e6132c00"
+    },
+    "outputs/tables/11/case_object_evidence.csv": {
+      "bytes": 12576514,
+      "sha256": "d0041e4a2800254daea0a69910f61d215ddea5cf8a29638be7995a3d0e64f585"
+    },
+    "outputs/tables/11/case_engagement.csv": {
+      "bytes": 815,
+      "sha256": "b26e91967f29520fbc3750c7200c57c22eb373089bbcd2b142abbed7579e6a6e"
+    },
+    "outputs/figures/11/case_timeline.png": {
+      "bytes": 190800,
+      "sha256": "a5f4d2010106fc8c5e812adb424449e956540d84acff63da5ac8377a18cda01d"
+    },
+    "outputs/figures/11/case_local_networks.png": {
+      "bytes": 52931,
+      "sha256": "0e15cbf86eb7bfa17ecb975e20be48292d4847631b417f93de11ec874be0286f"
+    },
+    "outputs/tables/11/account_coordination_overlap.csv": {
+      "bytes": 118,
+      "sha256": "2208851cff02928f3f8bcfc02e2de17a6d2e9fc25dcb9d3fea9df68ee4832135"
+    },
+    "outputs/figures/11/account_coordination_overlap.png": {
+      "bytes": 92636,
+      "sha256": "497e568018a19d06ed1dc234971a4358252f85fc2db4cbeeb6cbd6fdba1f0b34"
+    },
+    "outputs/figures/11/coordination_family_validation_coverage.png": {
+      "bytes": 120571,
+      "sha256": "ab45769e3bda4893625bc7425b560648e9526705e304f607304bf63a9781200e"
+    },
+    "outputs/figures/11/case_absolute_timeline.png": {
+      "bytes": 244755,
+      "sha256": "0ac82fe06905d61bc78af291eb4e0144f0e29e3900fc1d7056741af41a34f37f"
+    },
+    "outputs/tables/11/experiment_overview.csv": {
+      "bytes": 2977,
+      "sha256": "e3fca21b65fb231f6bf2c307ff2201948b1db7e13febe71a1390b8763abb7def"
+    },
+    "outputs/tables/11/data_scope_counts.csv": {
+      "bytes": 282,
+      "sha256": "1e7c8599f8eb1db24d1f283373928b77352b4d65c17524ea78a211a36a3102d8"
+    },
+    "outputs/tables/11/account_group_summary.csv": {
+      "bytes": 363,
+      "sha256": "989840f8f2c6811ef29c191744efa932e1fbeeb614a4cbf6189dae7dc2fd0507"
+    },
+    "outputs/tables/11/coordination_evidence.csv": {
+      "bytes": 19174,
+      "sha256": "f474facd9eae509db59a3a0b569c3baf77dbfbf9b06b88d8539746dfd43b4e3e"
+    },
+    "outputs/tables/11/community_content_summary.csv": {
+      "bytes": 3643691,
+      "sha256": "90fc95259bdf1fbeb7e9776a7e0517e5c06ec3d9bd2081bdbb4c59f9bb4b6acd"
+    },
+    "outputs/tables/11/emotion_stance_comparison.csv": {
+      "bytes": 389811,
+      "sha256": "6d99f1ed533c8043e1694a6c8579f4558a66dd908dd234f805bd63d203150e49"
+    },
+    "outputs/tables/11/case_candidates.csv": {
+      "bytes": 3282,
+      "sha256": "6103c7a30cd99a86699a0702b678d36284e220fb16bcd098b9bf22217fc29aa9"
+    },
+    "outputs/tables/11/case_evidence.csv": {
+      "bytes": 6602817,
+      "sha256": "2551c0ac496eedb60011b9e70e628a1469a6b5d0de946d6d59d5c244c2006475"
+    },
+    "outputs/tables/11/case_content.csv": {
+      "bytes": 8329,
+      "sha256": "e53cd72f138a768a0b0ee708374bc2c6390f346c16310aa3c93f412d4ba6d2cc"
+    },
+    "outputs/tables/11/case_timeline.csv": {
+      "bytes": 502750,
+      "sha256": "da174689d88d0575bb2a27e1dac19c57fca3c9f1429ac9f188c38a2fd64cf732"
+    },
+    "outputs/tables/11/figure_index.csv": {
+      "bytes": 15093,
+      "sha256": "4a2a0392c0e01e5bc3f99c32ed4d4bbd49719708f586a6650d242cefcf61ce16"
+    },
+    "outputs/tables/11/coverage_and_limitations.csv": {
+      "bytes": 2037,
+      "sha256": "c96df1e2e5979142df3d23ea1dbd032b82af29f1dc8ea43e64a212f5fe17a952"
+    },
+    "outputs/tables/11/phase_summary.csv": {
+      "bytes": 1859,
+      "sha256": "05a9c39d39bf72d1d92af8717b3c4f80ff12098f4e7e7537408d533887f65e01"
+    },
+    "outputs/tables/11/cleaning_evidence.csv": {
+      "bytes": 160,
+      "sha256": "d464eeceaef6cb069f6a1786af2abdf847ab00f787dab09651656f4d0797ae7d"
+    },
+    "outputs/tables/11/sample_evidence.csv": {
+      "bytes": 235,
+      "sha256": "0c8fc3883614590599acf57e1c5dc44746d2532743498caf778408bd7400c721"
+    },
+    "outputs/tables/11/coordination_layer_summary.csv": {
+      "bytes": 1998,
+      "sha256": "501c8b2ca45c13c926209c1f311a0e3b3dc0128fc56ff05f634474c6fdd3657a"
+    },
+    "outputs/tables/11/coordination_family_summary.csv": {
+      "bytes": 848,
+      "sha256": "d78a5ce3e86ce73eed03f40b6c18b61f1604d5dab37f800945f50504c91052c9"
+    },
+    "report/results_index.md": {
+      "bytes": 5758,
+      "sha256": "6a7038321819cbda80af568fe0e896c799b9042425d3b2d2b493d3fdd8cdb1e6"
+    },
+    "outputs/logs/experiment_summary.json": {
+      "bytes": 584650,
+      "sha256": "d0652a1d3686b34c7699fc5b2a77cdc4c720e8d5ed7fa763f33dabf198ecb281"
+    }
+  },
+  "upstream": {
+    "outputs/logs/01_manifest.json": {
+      "bytes": 12512,
+      "sha256": "04b2958e45409fa4478ca1018af3631f9218a908d3771ad0245aea7f93104cfb"
+    },
+    "outputs/logs/02_manifest.json": {
+      "bytes": 11429,
+      "sha256": "9da81d97566d8664dbd23f03fb0b89ea548341e4783b6e725d2fffff32f202a3"
+    },
+    "outputs/logs/03_manifest.json": {
+      "bytes": 13838,
+      "sha256": "f624d12ccf6197bbdbe6bb093e285ad7cff3ce540612c8a398a42f8d617eec04"
+    },
+    "outputs/logs/04_manifest.json": {
+      "bytes": 75782,
+      "sha256": "840338abdc025b3eae6ae86930d1a03935ed2aae533a00bb253b79cf5f01a67f"
+    },
+    "outputs/logs/06_manifest.json": {
+      "bytes": 21810,
+      "sha256": "fece6ac37270bef9c4174f9a47d81c2700b9d3ea1560651f8a757c6ebba986e5"
+    },
+    "outputs/logs/05_manifest.json": {
+      "bytes": 14891,
+      "sha256": "2bdc308fa5e9bd2da2b3fba3a4004d11d22f16a8f1e032e2c83419f12aa8a1b1"
+    },
+    "outputs/logs/07_manifest.json": {
+      "bytes": 18629,
+      "sha256": "5e8db727793ecfd7598b6118e58fb2ea0f25160cc23b1a446011da040e751bd0"
+    },
+    "outputs/logs/08_manifest.json": {
+      "bytes": 57178,
+      "sha256": "d563d9b4bcc5d05d4017fc6f4fc94b81bbbc97ca2a1e2c67aa4ab1ac099d5ff8"
+    },
+    "outputs/logs/09_manifest.json": {
+      "bytes": 288783,
+      "sha256": "57cb1528d083a65a0af453104dbc4d3ecc3c1d90560cf830574ccd0f651d19e3"
+    },
+    "outputs/logs/10_manifest.json": {
+      "bytes": 16983,
+      "sha256": "abf9d97595d87a4e27198fbd19ae9268aa75ac0e8be568387fac14c609b650ee"
+    }
+  },
+  "optional_waiting": {},
+  "counts": {
+    "valid_modules": 10,
+    "cases": 6
+  },
+  "notes": {
+    "missing_modules": []
+  },
+  "optional_missing": []
+}

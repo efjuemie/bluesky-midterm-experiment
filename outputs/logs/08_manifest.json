@@ -1,0 +1,1156 @@
+{
+  "notebook": "08",
+  "status": "complete",
+  "run_mode": "full",
+  "started_at": "2026-12-06T14:05:57.025732+00:00",
+  "updated_at": "2026-12-07T02:01:40.768689+00:00",
+  "elapsed_seconds": 41554.27,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "bertopic": "0.17.4",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0"
+  },
+  "config_sha256": "def4929a31ecc5b769ab303043428062933eeff227880ada49b2bc7428c887c1",
+  "scope_sha256": "d0a47a7bd733c91caf51eca044939683e46ae940e809bf2679f0f927031d9af2",
+  "settings": {
+    "seed": 42,
+    "sensitivity_seeds": [
+      7,
+      2026
+    ],
+    "run_mode": "full",
+    "debug_max_rows": 5000,
+    "study_timezone": "America/New_York",
+    "study_start_utc": "2026-10-01T04:00:00Z",
+    "study_end_utc": "2026-11-16T05:00:00Z",
+    "phases": {
+      "选前常态期": [
+        "2026-10-01",
+        "2026-10-24"
+      ],
+      "选前冲刺期": [
+        "2026-10-25",
+        "2026-11-02"
+      ],
+      "选举核心期": [
+        "2026-11-03",
+        "2026-11-05"
+      ],
+      "选后讨论期": [
+        "2026-11-06",
+        "2026-11-15"
+      ]
+    },
+    "raw_posts_path": "data/raw/posts.csv",
+    "post_fields": [
+      "post_uri",
+      "post_cid",
+      "post_url",
+      "text",
+      "created_at_raw",
+      "created_at_utc",
+      "created_at_local",
+      "indexed_at",
+      "time_quality",
+      "query_time_quality",
+      "indexed_delta_seconds",
+      "minute_bucket_utc",
+      "author_did",
+      "author_handle",
+      "author_display_name",
+      "author_created_at",
+      "author_labels_json",
+      "like_count",
+      "reply_count",
+      "repost_count",
+      "quote_count",
+      "langs_json",
+      "hashtags_json",
+      "urls_json",
+      "mentions_json",
+      "alt_texts_json",
+      "is_reply",
+      "reply_parent_uri",
+      "reply_root_uri",
+      "reply_parent_cid",
+      "reply_root_cid",
+      "reply_parent_did",
+      "is_quote",
+      "quote_uri",
+      "quote_author_did",
+      "has_media",
+      "embed_type",
+      "valid",
+      "text_valid",
+      "topic_review_status",
+      "keyword_ids_json",
+      "matched_keywords_json",
+      "keyword_count",
+      "source_count"
+    ],
+    "analysis_scope": "all_study_valid",
+    "text_view_version": "bluesky-v1",
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "device": "auto",
+    "allow_model_download": true,
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "inference_batch_size": 32,
+    "inference_shard_size": 2048,
+    "time_windows_seconds": [
+      10,
+      30,
+      60,
+      300,
+      900
+    ],
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "repeat_sensitivity": [
+      2,
+      5
+    ],
+    "lexical_similarity": 0.85,
+    "lexical_sensitivity": [
+      0.8,
+      0.9
+    ],
+    "semantic_similarity": 0.9,
+    "semantic_sensitivity": [
+      0.85,
+      0.95
+    ],
+    "hashtag_jaccard": 0.8,
+    "hashtag_use_jaccard": false,
+    "account_min_posts": 10,
+    "account_min_posts_sensitivity": [
+      5,
+      20
+    ],
+    "anomaly_top_fraction": 0.05,
+    "anomaly_fraction_sensitivity": [
+      0.01,
+      0.1
+    ],
+    "permutation_n": 999,
+    "permutation_run_mode": "full",
+    "permutation_debug_n": 199,
+    "coordination_min_words": 4,
+    "coordination_min_chars": 20,
+    "coordination_block_size": 512,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 5,
+    "topic_min_df": 2,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "stance_model": "facebook/bart-large-mnli",
+    "stance_revision": "main",
+    "stance_languages": [
+      "en"
+    ],
+    "stance_use_nli_relevance": false,
+    "stance_targets": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "stance_aliases": {
+      "Democratic Party": [
+        "Democratic Party",
+        "Democrat",
+        "Democrats"
+      ],
+      "Republican Party": [
+        "Republican Party",
+        "Republican",
+        "Republicans",
+        "GOP"
+      ]
+    },
+    "stance_min_score": 0.7,
+    "stance_min_margin": 0.15,
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "coordination_memory_fraction": 0.25,
+    "stance_relevance_min_score": 0.7,
+    "network_top_n": 20,
+    "network_centrality_cap": 3000,
+    "betweenness_sample": 256,
+    "pagerank_alpha": 0.85,
+    "schema_version": 2,
+    "algorithm_version": {
+      "preprocessing": "2",
+      "coordination": "4",
+      "randomization": "2"
+    },
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "force_recompute_module": null,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "time_scope_sensitivity": true,
+    "permutation_composite_enabled": false,
+    "independent_holdout_enabled": false,
+    "holdout_discovery_start_local": "2026-10-01",
+    "holdout_discovery_end_local": "2026-11-02",
+    "holdout_validation_start_local": "2026-11-03",
+    "holdout_validation_end_local": "2026-11-15",
+    "coordination_partition_size": 50000,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "stance_benchmark_path": null,
+    "stance_benchmark_label_map": {
+      "FAVOR": "support",
+      "AGAINST": "oppose",
+      "NONE": "unclear",
+      "support": "support",
+      "oppose": "oppose",
+      "unclear": "unclear"
+    },
+    "stance_hypotheses": {
+      "support": "The author expresses support for {target}.",
+      "oppose": "The author expresses opposition to {target}.",
+      "unclear": "The text discusses {target} without expressing a clear position."
+    },
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "coordination_pair_buckets": 64,
+    "memory_min_intervals": 20,
+    "account_entropy_min_posts": 5,
+    "feature_missing_limit": 0.95,
+    "feature_correlation_limit": 0.98,
+    "sentiment_benchmark_run": false,
+    "stance_benchmark_run": false
+  },
+  "source": {
+    "notebook": "2bf97f5bd814cbbeff64eb047563030de45dd89de73a70717687a5cd53c21660",
+    "common": {
+      "experiment_support.py": {
+        "bytes": 41594,
+        "sha256": "8002da700cbffaff421ef1d9be65950251cc1783324af119a86b8fbd59a600e6"
+      }
+    }
+  },
+  "module_settings": {
+    "main_window_seconds": 60,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "sentiment_benchmark_run": false
+  },
+  "inputs": {
+    "plot_support.py": {
+      "bytes": 6159,
+      "sha256": "6663b033de45ced994c372a86c2d3c11f7f958c792c6da3fc5930ff7d843bd1c"
+    },
+    "evidence_support.py": {
+      "bytes": 5996,
+      "sha256": "6b37f6e2dcf5846f03d7e7135064b1a056faa2f251e70f345ac1496984420d08"
+    },
+    "data/processed/posts_clean.parquet": {
+      "bytes": 516729354,
+      "sha256": "d059e4a2938b8b78fd968c8fe8e25652f23453b8c4400bff005bc2b8c7eb9634"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000000000_000002048.parquet": {
+      "bytes": 225661,
+      "sha256": "cd800d7de5c5afb7ff80f0a9fc7b3f3df0e876e8122b003389e02eaa9a4a7f22"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000002048_000004096.parquet": {
+      "bytes": 225544,
+      "sha256": "05b08bd425d3290c66e2b67b9d72501b4a50558f162b51763d2148c4f34b4aa5"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000004096_000006144.parquet": {
+      "bytes": 225504,
+      "sha256": "49cac76ee4ef8ca4158a603578cafc95d75b7264f88b184ceee4dc39a00d4d67"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000006144_000008192.parquet": {
+      "bytes": 225473,
+      "sha256": "8005406aeed02256e5e74e4388a3cd421848650c6ee04b74979d30b06d969413"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000008192_000010240.parquet": {
+      "bytes": 225445,
+      "sha256": "da5b30e34fada9f8f9fec354f3665ace4055b3f4f4740ecf016dfb53c576cc06"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000010240_000012288.parquet": {
+      "bytes": 225620,
+      "sha256": "1787f052b9d71fced38180bc7d3fa2cb19f23c80b1b72d29cc2dd47a13c3886d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000012288_000014336.parquet": {
+      "bytes": 225497,
+      "sha256": "83d8f06866bcd4e43cf093c72fcf3f19653bd438e628333eea48abee13d9297c"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000014336_000016384.parquet": {
+      "bytes": 225687,
+      "sha256": "11d07eba51c4b693499848548585364f67f83724452233747ab5e4efa927a1c7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000016384_000018432.parquet": {
+      "bytes": 225458,
+      "sha256": "5354d54c56cbf8fceab4b7148384b83c7862844236dad8cdbb12132b9500c431"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000018432_000020480.parquet": {
+      "bytes": 225762,
+      "sha256": "cf734a5523fa87bac065dfddf47d93296bf37d443a5a8871dee4737b1ed90cdc"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000020480_000022528.parquet": {
+      "bytes": 225649,
+      "sha256": "22d0bcc9a84a9d094c925a41bb065d40ea6991e4f6071d7140dd04152508ea83"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000022528_000024576.parquet": {
+      "bytes": 225600,
+      "sha256": "96420b28296b19c7c5cdd1a4a8ff1d285389d1bb2dd18c72459ea95ed32a64ef"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000024576_000026624.parquet": {
+      "bytes": 225471,
+      "sha256": "692ec6b35b3bb7670db0a72bfdb2463266c78189d23cfe443065ec6b9966234f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000026624_000028672.parquet": {
+      "bytes": 225540,
+      "sha256": "45b1cf88e3e62596617b90041b3a5221c1f850f57346794f0ed9af0ddeaf931a"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000028672_000030720.parquet": {
+      "bytes": 225365,
+      "sha256": "1eed75ea3686ceb60daa497f5a4ccff10165613e625f6795affd5d2fdfb8322e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000030720_000032768.parquet": {
+      "bytes": 225502,
+      "sha256": "cdcf89598b512ba5cb69924040e2029e2db2d862e9899eb2fd33aaa8105e6eb3"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000032768_000034816.parquet": {
+      "bytes": 225589,
+      "sha256": "2e485c6fe5dcf3e2104d8feab6057ff011b270bbe0a84ef0dc994b38cd7404b8"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000034816_000036864.parquet": {
+      "bytes": 225543,
+      "sha256": "987dbee6c227251a6d7e0f6b93bb9b4bc0a807ac76b5470db2f0e3516bf560d6"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000036864_000038912.parquet": {
+      "bytes": 225771,
+      "sha256": "1a3401cd4fefe86797ce6934413e97e45a623a460b58158f91cf187f06aa8c25"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000038912_000040960.parquet": {
+      "bytes": 225557,
+      "sha256": "06299166bbf797d584c02d4b4e3d4ee5c9ce3b8f9559b812eaa603a870b949e3"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000040960_000043008.parquet": {
+      "bytes": 225732,
+      "sha256": "2783ada214fc30523b6a69cb2c648926c82788e5c1e5411d4630e822ce9ccb32"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000043008_000045056.parquet": {
+      "bytes": 225466,
+      "sha256": "b41fdda1f952917dc1ee6080f41b8008c7f58b7f81577489b653d9be2ae875da"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000045056_000047104.parquet": {
+      "bytes": 225511,
+      "sha256": "0b68e3ae1f70d6e60a945441dcdbdfa77b17ee4ccdb5b7b2537b1fe547f961ee"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000047104_000049152.parquet": {
+      "bytes": 225410,
+      "sha256": "f1afa0b1ce27883e0152bffe4ccf02ab04719a3976d0f11e312312b4b861f497"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000049152_000051200.parquet": {
+      "bytes": 225611,
+      "sha256": "c677a0ff59325265202652eaa5796f542c2e8bd558c0466ebe25a4824e633973"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000051200_000053248.parquet": {
+      "bytes": 225584,
+      "sha256": "15b139a4aa1c7d1ec027da18dbbdcc3efba18b80ea82c1c701fbf2a3fc5b74f5"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000053248_000055296.parquet": {
+      "bytes": 225565,
+      "sha256": "491c5a98a181e2526ef800ab193006f82a9ebaab814322d7cce7f162ff1a7933"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000055296_000057344.parquet": {
+      "bytes": 225648,
+      "sha256": "094fe2182b6c8bfb2ba458316425f964f7e6b097cfc2e479840bcdb1b018a6e1"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000057344_000059392.parquet": {
+      "bytes": 225614,
+      "sha256": "1343059971d9e51e0958bfc2784f96d4237091bbc74947e3eff9c8fd810381d0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000059392_000061440.parquet": {
+      "bytes": 225586,
+      "sha256": "deea81c713088ed1212657f71999ce078dc14013b11e38153e6338b5faf0ef41"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000061440_000063488.parquet": {
+      "bytes": 225627,
+      "sha256": "462cc654b3fcb80fc20c871f0da596b8f3eb7be5facde8dd0421372028b6177e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000063488_000065536.parquet": {
+      "bytes": 225534,
+      "sha256": "f3756aac944ccf6204e45ac3e36a131d2196f1e7e715b9c353fbf1cfe3f32507"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000065536_000067584.parquet": {
+      "bytes": 225633,
+      "sha256": "9b82825266e94db3da904a8f108262eaacef98d9a536887754d62013adef8a8d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000067584_000069632.parquet": {
+      "bytes": 225312,
+      "sha256": "4a1fafa183ba2421d3d8ae5c9b2fdf03155afecc732a7e7f68033a6961991e31"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000069632_000071680.parquet": {
+      "bytes": 225710,
+      "sha256": "9ce292cf2149b9b8b62da746efc68aaa1b99162cdd4f45342af25009c75bbcc2"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000071680_000073728.parquet": {
+      "bytes": 225577,
+      "sha256": "d0d5a9b3db8f433b71243c036963b8e81c8a7c9a4f34b6cb025bd620c845be02"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000073728_000075776.parquet": {
+      "bytes": 225599,
+      "sha256": "1b442ed51480d9b13cf9430cc2d042f25fb26a963ffc8a1c616eb8241db22728"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000075776_000077824.parquet": {
+      "bytes": 225719,
+      "sha256": "e3dc99d4389a0aafeba68b21601b8fbc5e0914db476399e816b343a14de18f1a"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000077824_000079872.parquet": {
+      "bytes": 225436,
+      "sha256": "0df84b0d39d2fb85cac3fbf507c27694d7e2f691847cb40e993bcb1936c37966"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000079872_000081920.parquet": {
+      "bytes": 225550,
+      "sha256": "15752c8b0c8b8d12ad522be48f1338818e9f4369f62fd5c060e355e0890f0a02"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000081920_000083968.parquet": {
+      "bytes": 225581,
+      "sha256": "219262fe95fd3e61335f52d5b4a238c7264f5e0b745e5f81e66b904395164ae4"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000083968_000086016.parquet": {
+      "bytes": 225595,
+      "sha256": "dde628d6b8cab1ee62ff2937c285abb70a5920709c3e113b41afc95d188ec56e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000086016_000088064.parquet": {
+      "bytes": 225288,
+      "sha256": "6254181095511d681ee7f89ae010aeb01e51b23852dd630eb661ad19634be8eb"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000088064_000090112.parquet": {
+      "bytes": 225681,
+      "sha256": "d5f7054a8b2315902cd84148a0bfa3109bdefb2e96209c27ae8f8b953631f072"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000090112_000092160.parquet": {
+      "bytes": 225321,
+      "sha256": "f69960e500d1120ef524318837ca69a5c0ae03c983320db353412255e7dc8052"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000092160_000094208.parquet": {
+      "bytes": 225542,
+      "sha256": "8cf3d3e7afc10e199286c2a30de2d2cb529ed1382d59506e06e9937f59bf64b0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000094208_000096256.parquet": {
+      "bytes": 225661,
+      "sha256": "56273b11ba8f9d4f172ea758ff4b2ef88c153639d31c23ba2835920703a8d99b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000096256_000098304.parquet": {
+      "bytes": 225418,
+      "sha256": "4b0fc7ca1aae70d01151652a790da71ae886a5dca04d4e4981b33ff22497b623"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000098304_000100352.parquet": {
+      "bytes": 225570,
+      "sha256": "6838da92bcb3fad5df3f4c72ea3e94683820c172a6f79aa9dbefea3ffda0036d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000100352_000102400.parquet": {
+      "bytes": 225502,
+      "sha256": "e34c08679e9eca38be5e695dd0baaaa11f60897e8e622766ffa7fe7c01666ddc"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000102400_000104448.parquet": {
+      "bytes": 225577,
+      "sha256": "a87662fff84260dec40dd72ed8bde3ae5bacdbe7afbf22f225cf967befe9d208"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000104448_000106496.parquet": {
+      "bytes": 225504,
+      "sha256": "58de41d91c6c9cd7a4efd37d5c63f495a3baac812122fa65946669ff1a5868c7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000106496_000108544.parquet": {
+      "bytes": 225478,
+      "sha256": "7d70c7e6cc57a1a5c4fe1dd5d33b79af593ff383902ece7cc9528ffc8536a89e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000108544_000110592.parquet": {
+      "bytes": 225249,
+      "sha256": "9a56b2695c2a2e6e6f9b19d45300cb18763b0c6ca93003f2272e257abb29fc16"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000110592_000112640.parquet": {
+      "bytes": 225556,
+      "sha256": "dca773185f24165e1cb979a0d7be9ab038b980e397ccae1baee6d1fbb425d4ea"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000112640_000114688.parquet": {
+      "bytes": 225671,
+      "sha256": "82900e2766410f978a0fec223a622c0d5e5e79c6cb77bea08f0b4d27f4f565ca"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000114688_000116736.parquet": {
+      "bytes": 225679,
+      "sha256": "531c088cea50a88dc8260f27a522d565db1cf370b04ee4e8b0e1331923db518b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000116736_000118784.parquet": {
+      "bytes": 225574,
+      "sha256": "191fbbc558b26226d376480d8dcd5f88fc927816d905857d7f4ee6e3cfdd707e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000118784_000120832.parquet": {
+      "bytes": 225488,
+      "sha256": "174a32de785598f200c93b7f4b5afeb3e83e6696f813c772635932903c91c8d5"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000120832_000122880.parquet": {
+      "bytes": 225615,
+      "sha256": "b59d855451eb09e3df5dbe9ab43f6756682324d45caf4129d5b193b5790b92af"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000122880_000124928.parquet": {
+      "bytes": 225348,
+      "sha256": "5990e6bc5a3807bca0d6329ba91720981d4d8f815ee268a9638b06df52a1b078"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000124928_000126976.parquet": {
+      "bytes": 225602,
+      "sha256": "b6314dd959a3c598187591f2f4031e9443a6b24bc0a9ad79d6d7c47955edb104"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000126976_000129024.parquet": {
+      "bytes": 225547,
+      "sha256": "9180ed36de96d73c4809ec283f7cb2f64331ff20895600ba2d82e29b60a99c72"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000129024_000131072.parquet": {
+      "bytes": 225344,
+      "sha256": "ccb181c92d4351bf89a5f83d9162245eaf00c51b6c6a95e8692665bc2eb85ab8"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000131072_000133120.parquet": {
+      "bytes": 225474,
+      "sha256": "79d7e5a8ad4eff3f52e2efa9bd4d24e3326e37b73b5bfaaf51932e3b664ed114"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000133120_000135168.parquet": {
+      "bytes": 225544,
+      "sha256": "15d2f5428d8c03d157f7fb87d9ad6dfada1d80fe41cdf28a34f7806d10fcb2ad"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000135168_000137216.parquet": {
+      "bytes": 225680,
+      "sha256": "f724835d26c1be3057cadbc3aecb2f732ddd9dfaa47beef046dabbf99a37bdca"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000137216_000139264.parquet": {
+      "bytes": 225596,
+      "sha256": "926c3ec40eb0ac6d15835c662798d2fb00f6a66dcd2d63414968823a20a02749"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000139264_000141312.parquet": {
+      "bytes": 225477,
+      "sha256": "392d7ff78c304053a481ceb09f76dd946356f4fb25c0455a94941d9d7127798c"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000141312_000143360.parquet": {
+      "bytes": 225454,
+      "sha256": "be50ba9330b77641151ea1a45be3cae2113695af4ea476a438256c0a1e4d1a02"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000143360_000145408.parquet": {
+      "bytes": 225388,
+      "sha256": "8096917cf49849309c310cd8391b172623072eaf35c6f332429147df40b36b33"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000145408_000147456.parquet": {
+      "bytes": 225527,
+      "sha256": "6f4dcc7441ee523dc8ce5f0b1f7607b6b7186d479c9447b4da983deaee32f477"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000147456_000149504.parquet": {
+      "bytes": 225671,
+      "sha256": "c212c960a1997c2b1df8d220fddfaad9dc7e96810f2773d0c8337a1a005d1bfc"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000149504_000151552.parquet": {
+      "bytes": 225590,
+      "sha256": "585669b6d2bc3b0f173ee9a2e7367a447caefb083213ee5860ef4efbabaf3cee"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000151552_000153600.parquet": {
+      "bytes": 225536,
+      "sha256": "26b89f2760829f19059882226d31fece09d3c15494510e4f42b38b19cb5a0fa8"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000153600_000155648.parquet": {
+      "bytes": 225570,
+      "sha256": "1103a45711e4200828ad22b64eedb0aba83b691295d455aaad2a8837c82bbbf7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000155648_000157696.parquet": {
+      "bytes": 225532,
+      "sha256": "da043fbfd546b870ee947c42af7e0af2c43f31c0caca70b776f4cf8d315c93d4"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000157696_000159744.parquet": {
+      "bytes": 225633,
+      "sha256": "db7b644e4afaff513c25e14ac7325fbf8e661080e049e3c879bc41b0fd2b898c"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000159744_000161792.parquet": {
+      "bytes": 225426,
+      "sha256": "70982472398ece7c6b2673cb43dee002a501b887821ea11c9120c3504e4d589b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000161792_000163840.parquet": {
+      "bytes": 225342,
+      "sha256": "bd3627d831b12518156485f48f928ac1a6e52eb058aa3074f3aaba7ac7fc0c7c"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000163840_000165888.parquet": {
+      "bytes": 225680,
+      "sha256": "df2ec85682d66f49f46aed26286258d8b7babe1f6bef652998ff5a29c6907f96"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000165888_000167936.parquet": {
+      "bytes": 225388,
+      "sha256": "dfaa9e104fa273fcf9e9a6924a3283b0649787bd4bb99ca3b8be16028ce0625a"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000167936_000169984.parquet": {
+      "bytes": 225725,
+      "sha256": "98d9e2186a0940e187c07265d7e51cf1d1ce0a66ab41e608360f708332506bce"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000169984_000172032.parquet": {
+      "bytes": 225522,
+      "sha256": "af7f71dd6b19e9ef29531e633b98143c37a19de811d36c87065d00303ac505c1"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000172032_000174080.parquet": {
+      "bytes": 225712,
+      "sha256": "03bc7e71a6f7e16148eb9c4086543295d44c509a84598f6fadd047a63c0370a2"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000174080_000176128.parquet": {
+      "bytes": 225455,
+      "sha256": "2a6268e4104e164965ba63b579460715eed6c4bff3a1fcaeb1502a8c226185af"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000176128_000178176.parquet": {
+      "bytes": 225775,
+      "sha256": "da50ee0320377b53a221998f55b3913fa87a82c5b72ba64da047ea7469264e62"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000178176_000180224.parquet": {
+      "bytes": 225481,
+      "sha256": "c807a8000e18d20d62288b73e08825291823a48069e5deaf107415554e1e0d7f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000180224_000182272.parquet": {
+      "bytes": 225369,
+      "sha256": "d0164813b7b1956ada116d0ec0b3c73c3dd6b11389c9571d524a862cbfc2379e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000182272_000184320.parquet": {
+      "bytes": 225609,
+      "sha256": "5599ddc4d1a9fe81c1411f3ec8d7200ca3bd0ccba2378c849d9901ab0204809b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000184320_000186368.parquet": {
+      "bytes": 225575,
+      "sha256": "9edc2bd631df0c668ef5e75dc9fad9ce3297ec6a87d1f566aacb3443b9216c79"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000186368_000188416.parquet": {
+      "bytes": 225527,
+      "sha256": "5070fded8573b0941a6c73b7cb8a89e987ca950ee7804c0b3a58577253a6ab4f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000188416_000190464.parquet": {
+      "bytes": 225467,
+      "sha256": "8ca0290d89b439f4dfae325eda0cc4b8887ec665bc28e1b1682808b76c3a3eea"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000190464_000192512.parquet": {
+      "bytes": 225609,
+      "sha256": "4d1b614df8f1a33072d6cb2b812785899af14b7cfdd24ce4769591c805c6a5a9"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000192512_000194560.parquet": {
+      "bytes": 225592,
+      "sha256": "d6d334839b39e20d56eb99e94af61de13364ab46a58bf7af6f96b8067a50592e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000194560_000196608.parquet": {
+      "bytes": 225569,
+      "sha256": "35db8a594d8111f7947336f6001e7fd7dda6aa9949baa4ddd69adb1f80f36ab6"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000196608_000198656.parquet": {
+      "bytes": 225472,
+      "sha256": "da08910ff4e9cbaa9e868244c338810f2615d86c4fa9e0edf2a2a47c721c0dd7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000198656_000200704.parquet": {
+      "bytes": 225664,
+      "sha256": "645fe4b932094580bc17b48b3b494e6ce8d1552789eb783538a76ec7c853be17"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000200704_000202752.parquet": {
+      "bytes": 225484,
+      "sha256": "6884dc872ba21a6dbe560d1a89c3eba6152df3fbb3792733cf7003e426aa9866"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000202752_000204800.parquet": {
+      "bytes": 225571,
+      "sha256": "fe7452c00772383887f9a3a47d56a46cc4af6df33c7de4eabd713861479c4dd3"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000204800_000206848.parquet": {
+      "bytes": 225864,
+      "sha256": "a2f5c9291561d953978f95b7670b512bae229373a47ebbe00e037645fae2ca76"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000206848_000208896.parquet": {
+      "bytes": 225596,
+      "sha256": "54a30bb6b4713d021c39ce863377b467ee7cf3b41d3ce8c32f0bbfde9bc690d0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000208896_000210944.parquet": {
+      "bytes": 225761,
+      "sha256": "0ba9d565a636a68bb7083c9d108bd29864962307f47d1864b8f273dc1be585a0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000210944_000212992.parquet": {
+      "bytes": 225579,
+      "sha256": "ea5384a830969fbe3aa65b832d23e84b246e1121fe5737a8e44d6d5c0a238967"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000212992_000215040.parquet": {
+      "bytes": 225441,
+      "sha256": "a4b1ceedeffe773fb086923ed227f47fffe050c30d1ccce6468f7768bb8d1258"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000215040_000217088.parquet": {
+      "bytes": 225694,
+      "sha256": "fed8334f7d2e56442689f6894428df75aba20cff4f932ff90dc282bd8eebd003"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000217088_000219136.parquet": {
+      "bytes": 225518,
+      "sha256": "f8953bd91cad9d78bb3b8099d29d4d5e43fa8506c68770286eb00a59b82f761e"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000219136_000221184.parquet": {
+      "bytes": 225648,
+      "sha256": "8486432d94b500b1b067cdc2d63bc21ded15deb971760eb036ce1413db4a82ac"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000221184_000223232.parquet": {
+      "bytes": 225588,
+      "sha256": "016ff58f09907fedacad03f807677bbecae0014876b3ff6ca510dc7ac1a67599"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000223232_000225280.parquet": {
+      "bytes": 225582,
+      "sha256": "d5859105740235115949fc085632f2d902fb6b4ccf27d383a010d98140ec0440"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000225280_000227328.parquet": {
+      "bytes": 225398,
+      "sha256": "dcf8f981b055e4a95a28950a77f7c08af8d5702f1d7923afea431bd46a382213"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000227328_000229376.parquet": {
+      "bytes": 225471,
+      "sha256": "1ba7c9561f88d7a26b51a1920391817b45a4227b13f59eb7c55d51d2328e9ae6"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000229376_000231424.parquet": {
+      "bytes": 225616,
+      "sha256": "f463484c3ea816e8fff855176a70d0a9a855ce4a942829d3acce4f32fa462acc"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000231424_000233472.parquet": {
+      "bytes": 225545,
+      "sha256": "8c1cf524a6708a57aa73664c3e3308a00cf12b43c91fc6cab7194f0cefb56876"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000233472_000235520.parquet": {
+      "bytes": 225633,
+      "sha256": "405b0a289d696b8e5044b8a602148496d6cf5f5e5740340a577055d4d8f4f2e0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000235520_000237568.parquet": {
+      "bytes": 225444,
+      "sha256": "c72d7e6817d22e176bd20d633a6f17b88b67d146856aa536266220beefe8d90f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000237568_000239616.parquet": {
+      "bytes": 225422,
+      "sha256": "ab6ded1d2aa2eb7c7cbdf20625110960eef3e63fac70e8227cf5f87156754cd3"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000239616_000241664.parquet": {
+      "bytes": 225363,
+      "sha256": "ef023e89b560c9c268ba9bff0f0c0a7fee059ed637c93516e66949d70d665f43"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000241664_000243712.parquet": {
+      "bytes": 225488,
+      "sha256": "b752d47b9d387655b8b54a64809e4aa7fe05d6517b058b06d9bad6f82d0ae4e7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000243712_000245760.parquet": {
+      "bytes": 225470,
+      "sha256": "d8a7b137dd0f5164723f9a8998f6f1901c1936901fe410fa707213deedff795b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000245760_000247808.parquet": {
+      "bytes": 225423,
+      "sha256": "77192eb1b36fa72e58074be6f689a817e56fa42ded7a9479ae201f31e7dc849b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000247808_000249856.parquet": {
+      "bytes": 225485,
+      "sha256": "74bbd97aa51e8403f75346e9bbad02102afb6cf6cc3be300c4c30482ea6109a0"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000249856_000251904.parquet": {
+      "bytes": 225613,
+      "sha256": "197d3c87d11fabd812ca2e1421a665244520baa75100a8ae182280feb3d9eb32"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000251904_000253952.parquet": {
+      "bytes": 225602,
+      "sha256": "eb6729fd3cab03efd41e1191ec7d080e86c9d3355a00317ff938c5008cd64f56"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000253952_000256000.parquet": {
+      "bytes": 225364,
+      "sha256": "e81421a098bec1b27af2320043639891a0c8da0390f6c95939264113564a5f99"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000256000_000258048.parquet": {
+      "bytes": 225696,
+      "sha256": "64c9b10a9eeae117e98b82d5259e80df0198a3941dbea62475e3289935579cc2"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000258048_000260096.parquet": {
+      "bytes": 225759,
+      "sha256": "49b1365377b86f007e0076ebc8c6772b5e4efd018b949ae0cc7243edbdcbf962"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000260096_000262144.parquet": {
+      "bytes": 225607,
+      "sha256": "aaf3dd5ecb4c7007d8602a6cbad1248acd6ecda7d89d6775fb066a92c9e5fea4"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000262144_000264192.parquet": {
+      "bytes": 225656,
+      "sha256": "c7fdf58eb42c768c514c065d4d9451952c302f21e5f3b24a9297b41dc8afe477"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000264192_000266240.parquet": {
+      "bytes": 225595,
+      "sha256": "aa27249ee3d0decaf5356b09c159b7ad1fcc005f6e46399b62c7019755ea327b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000266240_000268288.parquet": {
+      "bytes": 225568,
+      "sha256": "4eeff1bd9f466511e7cc104de63cfddf11dcef40ccd085eb535d08bb188357dc"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000268288_000270336.parquet": {
+      "bytes": 225390,
+      "sha256": "47e3cc944eb16a116840b8c63173b37005beda48ac9cac39d9314715a4b30269"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000270336_000272384.parquet": {
+      "bytes": 225518,
+      "sha256": "fbcccfb3f965e741a44725784c72a7789b8d4ea66f61338c26bf6c13b578d406"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000272384_000274432.parquet": {
+      "bytes": 225699,
+      "sha256": "88936e6486a9c745b864d257e56b6adea623ee4bad1cd2cd9cf95582b7ee329f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000274432_000276480.parquet": {
+      "bytes": 225669,
+      "sha256": "12ce5798d65b5ade5cff54f4bb363b9b26861b9912e3bf05f80153dbd85dd8c4"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000276480_000278528.parquet": {
+      "bytes": 225428,
+      "sha256": "a61029325d482ef4bcafd839026a4aab2cb3cd7c20b56ad71cdb5516700a6c34"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000278528_000280576.parquet": {
+      "bytes": 225697,
+      "sha256": "265ce92c48c503ce8517d31d72475e2899746482ce4e73c5ff80e313032e29df"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000280576_000282624.parquet": {
+      "bytes": 225573,
+      "sha256": "0b7048aac4f8c4019f24829edf77a111b264367f65162490404c0c104abe8dcd"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000282624_000284672.parquet": {
+      "bytes": 225664,
+      "sha256": "38e79ee214040f3783187db4fb42f30ee786077e2dc52c125da2a566e128eb87"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000284672_000286720.parquet": {
+      "bytes": 225568,
+      "sha256": "1db0749ab5b4e679ae221222a4285cf3c1a71c0370b246ea47c862c58cbb1df4"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000286720_000288768.parquet": {
+      "bytes": 225503,
+      "sha256": "cfd2825432961c24437530739b5b1a15f6a7bcee15089900d00d2b4aeb991bf1"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000288768_000290816.parquet": {
+      "bytes": 225618,
+      "sha256": "2f5e9eb5a87e92cee2adc67ec08fe1b35ad310a751969c18433d2236edb66830"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000290816_000292864.parquet": {
+      "bytes": 225498,
+      "sha256": "a11ac56cd2c3ecceeb0be44ee28c8adef5df3fcbd59bafc9d0d1d26b3be51bf6"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000292864_000294912.parquet": {
+      "bytes": 225653,
+      "sha256": "e9f22be6567b15df96cbcb24ecf4ff285d7df91e74c0b15112c502ff1d8529f7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000294912_000296960.parquet": {
+      "bytes": 225383,
+      "sha256": "bc99aff5ef921381c1c5417f19695e0fe69d381a2327de6ad30df1c2fe2134ee"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000296960_000299008.parquet": {
+      "bytes": 225548,
+      "sha256": "5f099c244557d05f49f8b637b3570a44ee7bed2369a058f470ab10450997d41b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000299008_000301056.parquet": {
+      "bytes": 225535,
+      "sha256": "6bbf210c87bff4601967c2025d63720f5046d5e2cdf4c70fbbddcf7a4a34c5a1"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000301056_000303104.parquet": {
+      "bytes": 225690,
+      "sha256": "1e128aa112487631f1c65f353a9817d74adcf8b74b00e6aa39d51944e11d1b0d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000303104_000305152.parquet": {
+      "bytes": 225672,
+      "sha256": "47e92c25265dc0bdc44c5a71281bb06cc4dc74247de7678b4d850e0ed9ef9a37"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000305152_000307200.parquet": {
+      "bytes": 225714,
+      "sha256": "efadf8956a83d46fc7638c5e60bc4d7df3e2ba38214098cc18bbe13bfb7fd354"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000307200_000309248.parquet": {
+      "bytes": 225586,
+      "sha256": "649c381fa6d450b41481b6fbb25a6cc8215bb68be14f279766fa031a704c2e2d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000309248_000311296.parquet": {
+      "bytes": 225370,
+      "sha256": "21143e465dc00bf271553f7d7f8f2288138785bc00bcaa28507e060500495db9"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000311296_000313344.parquet": {
+      "bytes": 225673,
+      "sha256": "bdc65829f46aa6c842918e553229a0324fafde8433f30cf8f8bd1fff1976eff1"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000313344_000315392.parquet": {
+      "bytes": 225500,
+      "sha256": "2f671c36876497ae14df597f7df4e1d181ef658d5ad778d6ae427fc7b0f9410f"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000315392_000317440.parquet": {
+      "bytes": 225765,
+      "sha256": "dcdc134777d8d92b95f673d4317ac59948390152fa999c283667fa26af785ced"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000317440_000319488.parquet": {
+      "bytes": 225653,
+      "sha256": "9298bcac3a01602fd4afd699d535142be5b1656e3a5ef79089dc91a943f6f3c8"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000319488_000321536.parquet": {
+      "bytes": 225788,
+      "sha256": "4d661073cfcfb04b7928f17857474b760a7501c86de09cc27581d5141f3aec2c"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000321536_000323584.parquet": {
+      "bytes": 225635,
+      "sha256": "6eb878814e053c0a50965752bb77975c5292b818040d2f59128045fd37c9910b"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000323584_000325632.parquet": {
+      "bytes": 225566,
+      "sha256": "da77af92a1d8817e2c07256a1f68f22942fc820d278d96e11818945fdb45d630"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000325632_000327680.parquet": {
+      "bytes": 225643,
+      "sha256": "89a1962163fd834a55fa02794b8058d17265785a6add87e40d57255d55d52d7a"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000327680_000329728.parquet": {
+      "bytes": 225732,
+      "sha256": "09ec12d21c1aabc6f31d5da94893e62986a0b70fa5768a4bcd0e007636e90db7"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000329728_000331776.parquet": {
+      "bytes": 225568,
+      "sha256": "f1610da62cb862289043015b860b37126bd3c1ce56e1d6254094ff7fe6a7301d"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000331776_000333824.parquet": {
+      "bytes": 225529,
+      "sha256": "095dccb0104f095d90f4fa713032bd50b8866f2efae3027e4416da94bdffd795"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000333824_000335872.parquet": {
+      "bytes": 225630,
+      "sha256": "af4073ba3171f72102a009fb5e09a276682dae0a4aacf3afb1a9ba54c78211d2"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/000335872_000336818.parquet": {
+      "bytes": 105382,
+      "sha256": "9768e40292ef2d9fd732d78780501ecdca0f10ccd1133e4cdea60ff0f98347a9"
+    },
+    "data/cache/classification/08_sentiment/43672587a2c36fbdef45ed90650a98c911aeed0d6b8eb43d9ad5bf344cc1118b/manifest.json": {
+      "bytes": 72994,
+      "sha256": "ddaf8a205c8acc83f51e7685d5a52c7387e5b62c5909810a9d85c1aadcced129"
+    },
+    "data/processed/account_anomaly_scores.parquet": {
+      "bytes": 9021850,
+      "sha256": "a55a5ea7789426b9b62b23b421b7b6521196e3ceed73c29e019f35017386acc5"
+    },
+    "data/processed/post_topics.parquet": {
+      "bytes": 126548536,
+      "sha256": "2a18f6ef6b819d2e430110e99f1edc8511981ebd6711af0849203b9fa20ee49a"
+    },
+    "data/processed/coordination_combined_event_posts.parquet": {
+      "bytes": 14630213,
+      "sha256": "728e54adfc412f779786bb8a3bebcdb90501967941e07043b392f59636359bd6"
+    },
+    "data/processed/coordination_combined_events.parquet": {
+      "bytes": 24999017,
+      "sha256": "4347b5ac7875cd72e19ddd02cb000cd77d71504995b4f731210a9e8367f36848"
+    },
+    "data/processed/coordination_combined_edges.parquet": {
+      "bytes": 7627989,
+      "sha256": "f7190de110f4dbaa7633e51c4bb1b6c0249838ef406b33f6ef7fbb4aab2fbc9d"
+    },
+    "data/processed/community_membership.parquet": {
+      "bytes": 8615683,
+      "sha256": "8dd8fc61a327e526ba570ff1ef7e695e6b45c5fce33ac4840e81145fb7a18036"
+    }
+  },
+  "outputs": {
+    "outputs/tables/08/model_agreement.csv": {
+      "bytes": 80,
+      "sha256": "bd1c21b5c6bd0f107439890cfd34d8cd8a1bb6a7f802c17644ce6d4c452b3970"
+    },
+    "outputs/tables/08/language_coverage.csv": {
+      "bytes": 183,
+      "sha256": "d9be302d2b233e215c9343ac54deaf6121f1ba95199866a2f8d48eb7de3b6ca1"
+    },
+    "outputs/figures/08/sentiment_coverage.png": {
+      "bytes": 89878,
+      "sha256": "55b4ab32473870decb6353ba460e671830a8a9b7825458df471c607e52ca5f00"
+    },
+    "outputs/tables/08/post_sentiment_details.csv": {
+      "bytes": 884480571,
+      "sha256": "c2901b6359521f1229e4b9cb5f23a0ad74323850e6f3d338e03a7e9f5cebc642"
+    },
+    "outputs/tables/08/sentiment_summary.csv": {
+      "bytes": 135,
+      "sha256": "d161391b9df481874a873df7548bba31d25183aa9a0fa2be425bebeb4f6cbe54"
+    },
+    "outputs/tables/08/phase_sentiment.csv": {
+      "bytes": 635,
+      "sha256": "b206e1aafa5ae43096a8987d14536d7094c20ed543fe244ff31a3c393ec63dd0"
+    },
+    "outputs/tables/08/phase_sentiment_coverage.csv": {
+      "bytes": 242,
+      "sha256": "0782f23d75305174b4761459dbbf491c7662702434bf930318670c7837861b74"
+    },
+    "outputs/figures/08/sentiment_by_phase.png": {
+      "bytes": 198550,
+      "sha256": "4f3d46ed77eeae58471799172a7de070c8b2292237192e71cbb68dea43b6b2ca"
+    },
+    "outputs/tables/08/sentiment_over_time.csv": {
+      "bytes": 6056,
+      "sha256": "edab908e5b1ac5e5371cfbeb922f831ef88bae0e347a8894ba913529c5d19558"
+    },
+    "outputs/figures/08/sentiment_over_time.png": {
+      "bytes": 375920,
+      "sha256": "e70526b86fc9d5b5a536d98b1c4222da06c443d87ba9edf16867d26331e29879"
+    },
+    "outputs/tables/08/group_sentiment.csv": {
+      "bytes": 632,
+      "sha256": "a2cd5efda4b4c7c80232fbaffe55b7bdb6cb5dc8f03822b3badfdd0afe080c3c"
+    },
+    "outputs/tables/08/topic_sentiment.csv": {
+      "bytes": 11580,
+      "sha256": "eef817143ca7cdc15e07785ab968c0a1e7506394551992ff079ff5e5a3d433ef"
+    },
+    "outputs/figures/08/sentiment_anomaly_group_comparison.png": {
+      "bytes": 98833,
+      "sha256": "54930afe2739bb428cc9187ccb5b57aadef51ffdbe989fd771cd03426f98932d"
+    },
+    "outputs/tables/08/coordination_sentiment.csv": {
+      "bytes": 1017,
+      "sha256": "cf31aa1522df694cc249b1e19fb67fb6e0e518eda09132051a743ec4aaedbce5"
+    },
+    "outputs/tables/08/community_sentiment.csv": {
+      "bytes": 9070,
+      "sha256": "7d5494b11a24490442eb5974e3a351cd218d49b0820b0880f0e61fbe8fd37974"
+    },
+    "outputs/tables/08/equal_author_sentiment.csv": {
+      "bytes": 8930,
+      "sha256": "df7710211580d0414d7616218ef8b56208b04433a57a8f34502942c4ea2a37e0"
+    },
+    "outputs/tables/08/sentiment_group_evidence.csv": {
+      "bytes": 777810988,
+      "sha256": "eea85c72a8eb89e0d2dd20feb4c5eed40f8b53142e05b51ea08feed35b4aa1bc"
+    },
+    "data/processed/post_sentiment.parquet": {
+      "bytes": 171964377,
+      "sha256": "c8e5e2f57047e2b130dc54217a8eeea53b6b9ccdf427794b333a5d8490ecf095"
+    }
+  },
+  "upstream": {
+    "outputs/logs/01_manifest.json": {
+      "bytes": 12512,
+      "sha256": "04b2958e45409fa4478ca1018af3631f9218a908d3771ad0245aea7f93104cfb"
+    },
+    "outputs/logs/03_manifest.json": {
+      "bytes": 13838,
+      "sha256": "f624d12ccf6197bbdbe6bb093e285ad7cff3ce540612c8a398a42f8d617eec04"
+    },
+    "outputs/logs/07_manifest.json": {
+      "bytes": 18629,
+      "sha256": "5e8db727793ecfd7598b6118e58fb2ea0f25160cc23b1a446011da040e751bd0"
+    },
+    "outputs/logs/04_manifest.json": {
+      "bytes": 75782,
+      "sha256": "840338abdc025b3eae6ae86930d1a03935ed2aae533a00bb253b79cf5f01a67f"
+    },
+    "outputs/logs/06_manifest.json": {
+      "bytes": 21810,
+      "sha256": "fece6ac37270bef9c4174f9a47d81c2700b9d3ea1560651f8a757c6ebba986e5"
+    }
+  },
+  "optional_waiting": {},
+  "counts": {
+    "posts": 540892,
+    "predicted": 420414
+  },
+  "notes": {
+    "module": "08",
+    "model_id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "model_revision": "main",
+    "resolved_revisions": [
+      "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7"
+    ],
+    "posts": 540892,
+    "transformer_status": {
+      "predicted": 420414,
+      "unknown_language": 76764,
+      "unsupported_language": 31236,
+      "empty_text": 12478
+    },
+    "vader_enabled": true,
+    "distilbert_enabled": false,
+    "textblob_enabled": false,
+    "benchmark": {
+      "status": "not_configured",
+      "path": null
+    },
+    "weights_downloaded_in_this_build": false,
+    "outputs": [
+      "sentiment_over_time.png",
+      "sentiment_coverage.png",
+      "sentiment_by_phase.png",
+      "sentiment_anomaly_group_comparison.png",
+      "post_sentiment.parquet",
+      "post_sentiment_details.csv",
+      "sentiment_group_evidence.csv",
+      "sentiment_summary.csv",
+      "language_coverage.csv",
+      "model_agreement.csv",
+      "phase_sentiment.csv",
+      "coordination_sentiment.csv",
+      "community_sentiment.csv",
+      "equal_author_sentiment.csv"
+    ]
+  },
+  "optional_missing": []
+}

@@ -1,0 +1,535 @@
+{
+  "notebook": "10",
+  "status": "complete",
+  "run_mode": "full",
+  "started_at": "2026-12-07T02:07:04.835874+00:00",
+  "updated_at": "2026-12-07T02:20:00.560888+00:00",
+  "elapsed_seconds": 775.76,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "bertopic": "0.17.4",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0"
+  },
+  "config_sha256": "def4929a31ecc5b769ab303043428062933eeff227880ada49b2bc7428c887c1",
+  "scope_sha256": "d0a47a7bd733c91caf51eca044939683e46ae940e809bf2679f0f927031d9af2",
+  "settings": {
+    "seed": 42,
+    "sensitivity_seeds": [
+      7,
+      2026
+    ],
+    "run_mode": "full",
+    "debug_max_rows": 5000,
+    "study_timezone": "America/New_York",
+    "study_start_utc": "2026-10-01T04:00:00Z",
+    "study_end_utc": "2026-11-16T05:00:00Z",
+    "phases": {
+      "选前常态期": [
+        "2026-10-01",
+        "2026-10-24"
+      ],
+      "选前冲刺期": [
+        "2026-10-25",
+        "2026-11-02"
+      ],
+      "选举核心期": [
+        "2026-11-03",
+        "2026-11-05"
+      ],
+      "选后讨论期": [
+        "2026-11-06",
+        "2026-11-15"
+      ]
+    },
+    "raw_posts_path": "data/raw/posts.csv",
+    "post_fields": [
+      "post_uri",
+      "post_cid",
+      "post_url",
+      "text",
+      "created_at_raw",
+      "created_at_utc",
+      "created_at_local",
+      "indexed_at",
+      "time_quality",
+      "query_time_quality",
+      "indexed_delta_seconds",
+      "minute_bucket_utc",
+      "author_did",
+      "author_handle",
+      "author_display_name",
+      "author_created_at",
+      "author_labels_json",
+      "like_count",
+      "reply_count",
+      "repost_count",
+      "quote_count",
+      "langs_json",
+      "hashtags_json",
+      "urls_json",
+      "mentions_json",
+      "alt_texts_json",
+      "is_reply",
+      "reply_parent_uri",
+      "reply_root_uri",
+      "reply_parent_cid",
+      "reply_root_cid",
+      "reply_parent_did",
+      "is_quote",
+      "quote_uri",
+      "quote_author_did",
+      "has_media",
+      "embed_type",
+      "valid",
+      "text_valid",
+      "topic_review_status",
+      "keyword_ids_json",
+      "matched_keywords_json",
+      "keyword_count",
+      "source_count"
+    ],
+    "analysis_scope": "all_study_valid",
+    "text_view_version": "bluesky-v1",
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "device": "auto",
+    "allow_model_download": true,
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "inference_batch_size": 32,
+    "inference_shard_size": 2048,
+    "time_windows_seconds": [
+      10,
+      30,
+      60,
+      300,
+      900
+    ],
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "repeat_sensitivity": [
+      2,
+      5
+    ],
+    "lexical_similarity": 0.85,
+    "lexical_sensitivity": [
+      0.8,
+      0.9
+    ],
+    "semantic_similarity": 0.9,
+    "semantic_sensitivity": [
+      0.85,
+      0.95
+    ],
+    "hashtag_jaccard": 0.8,
+    "hashtag_use_jaccard": false,
+    "account_min_posts": 10,
+    "account_min_posts_sensitivity": [
+      5,
+      20
+    ],
+    "anomaly_top_fraction": 0.05,
+    "anomaly_fraction_sensitivity": [
+      0.01,
+      0.1
+    ],
+    "permutation_n": 999,
+    "permutation_run_mode": "full",
+    "permutation_debug_n": 199,
+    "coordination_min_words": 4,
+    "coordination_min_chars": 20,
+    "coordination_block_size": 512,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 5,
+    "topic_min_df": 2,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "stance_model": "facebook/bart-large-mnli",
+    "stance_revision": "main",
+    "stance_languages": [
+      "en"
+    ],
+    "stance_use_nli_relevance": false,
+    "stance_targets": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "stance_aliases": {
+      "Democratic Party": [
+        "Democratic Party",
+        "Democrat",
+        "Democrats"
+      ],
+      "Republican Party": [
+        "Republican Party",
+        "Republican",
+        "Republicans",
+        "GOP"
+      ]
+    },
+    "stance_min_score": 0.7,
+    "stance_min_margin": 0.15,
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "coordination_memory_fraction": 0.25,
+    "stance_relevance_min_score": 0.7,
+    "network_top_n": 20,
+    "network_centrality_cap": 3000,
+    "betweenness_sample": 256,
+    "pagerank_alpha": 0.85,
+    "schema_version": 2,
+    "algorithm_version": {
+      "preprocessing": "2",
+      "coordination": "4",
+      "randomization": "2"
+    },
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "force_recompute_module": null,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "time_scope_sensitivity": true,
+    "permutation_composite_enabled": false,
+    "independent_holdout_enabled": false,
+    "holdout_discovery_start_local": "2026-10-01",
+    "holdout_discovery_end_local": "2026-11-02",
+    "holdout_validation_start_local": "2026-11-03",
+    "holdout_validation_end_local": "2026-11-15",
+    "coordination_partition_size": 50000,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "stance_benchmark_path": null,
+    "stance_benchmark_label_map": {
+      "FAVOR": "support",
+      "AGAINST": "oppose",
+      "NONE": "unclear",
+      "support": "support",
+      "oppose": "oppose",
+      "unclear": "unclear"
+    },
+    "stance_hypotheses": {
+      "support": "The author expresses support for {target}.",
+      "oppose": "The author expresses opposition to {target}.",
+      "unclear": "The text discusses {target} without expressing a clear position."
+    },
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "coordination_pair_buckets": 64,
+    "memory_min_intervals": 20,
+    "account_entropy_min_posts": 5,
+    "feature_missing_limit": 0.95,
+    "feature_correlation_limit": 0.98,
+    "sentiment_benchmark_run": false,
+    "stance_benchmark_run": false
+  },
+  "source": {
+    "notebook": "520384cba99bae512c07a27a6781134526c5b1d88f6c1251c01c8ab11a16e65f",
+    "common": {
+      "experiment_support.py": {
+        "bytes": 41594,
+        "sha256": "8002da700cbffaff421ef1d9be65950251cc1783324af119a86b8fbd59a600e6"
+      },
+      "coordination_rules.py": {
+        "bytes": 36809,
+        "sha256": "7f112752c5ea119de1658bb49f95958373fd957e1b1b6ff7e6977d197262bdea"
+      }
+    }
+  },
+  "module_settings": {
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "algorithm:coordination": "4"
+  },
+  "inputs": {
+    "plot_support.py": {
+      "bytes": 6159,
+      "sha256": "6663b033de45ced994c372a86c2d3c11f7f958c792c6da3fc5930ff7d843bd1c"
+    },
+    "evidence_support.py": {
+      "bytes": 5996,
+      "sha256": "6b37f6e2dcf5846f03d7e7135064b1a056faa2f251e70f345ac1496984420d08"
+    },
+    "data/processed/posts_clean.parquet": {
+      "bytes": 516729354,
+      "sha256": "d059e4a2938b8b78fd968c8fe8e25652f23453b8c4400bff005bc2b8c7eb9634"
+    },
+    "data/processed/account_anomaly_scores.parquet": {
+      "bytes": 9021850,
+      "sha256": "a55a5ea7789426b9b62b23b421b7b6521196e3ceed73c29e019f35017386acc5"
+    },
+    "data/processed/coordination_combined_events.parquet": {
+      "bytes": 24999017,
+      "sha256": "4347b5ac7875cd72e19ddd02cb000cd77d71504995b4f731210a9e8367f36848"
+    },
+    "data/processed/coordination_combined_edges.parquet": {
+      "bytes": 7627989,
+      "sha256": "f7190de110f4dbaa7633e51c4bb1b6c0249838ef406b33f6ef7fbb4aab2fbc9d"
+    },
+    "data/processed/community_membership.parquet": {
+      "bytes": 8615683,
+      "sha256": "8dd8fc61a327e526ba570ff1ef7e695e6b45c5fce33ac4840e81145fb7a18036"
+    },
+    "data/processed/post_topics.parquet": {
+      "bytes": 126548536,
+      "sha256": "2a18f6ef6b819d2e430110e99f1edc8511981ebd6711af0849203b9fa20ee49a"
+    },
+    "data/processed/post_sentiment.parquet": {
+      "bytes": 171964377,
+      "sha256": "c8e5e2f57047e2b130dc54217a8eeea53b6b9ccdf427794b333a5d8490ecf095"
+    },
+    "data/processed/post_stance.parquet": {
+      "bytes": 27966553,
+      "sha256": "80029b532039b3ccfa27287bf15a8832f98639286b0275cda9a9d40afd377342"
+    },
+    "data/processed/coordination_combined_event_posts.parquet": {
+      "bytes": 14630213,
+      "sha256": "728e54adfc412f779786bb8a3bebcdb90501967941e07043b392f59636359bd6"
+    },
+    "data/processed/coordination_combined_evidence.parquet": {
+      "bytes": 38903085,
+      "sha256": "2228ade3296c4375be0f989b2443b6dc1a4a8a84a851b4b9a8e6a2bbe756f55b"
+    },
+    "data/processed/account_profiles.parquet": {
+      "bytes": 16967759,
+      "sha256": "3a9076f8279ed7f74e768e566b49350cf1405756acca855c9781517c7590bca1"
+    },
+    "outputs/tables/05/time_scope_sensitivity.csv": {
+      "bytes": 1533,
+      "sha256": "cbe61558b1335f67c875bbb85cf051b96b198962ad348a74181eb27f58cbcb77"
+    }
+  },
+  "outputs": {
+    "outputs/tables/10/peak_account_details.csv": {
+      "bytes": 955875,
+      "sha256": "35a97db6c638359f445b3ce2d7a0b3e43f31970b06697057df145f6a041d428e"
+    },
+    "outputs/tables/10/peak_event_details.csv": {
+      "bytes": 390081,
+      "sha256": "1b7b09877ac146df29299f14022f66c4b34ab18ed4e6bfd980b019e0404f3af9"
+    },
+    "outputs/tables/10/peak_object_details.csv": {
+      "bytes": 2449927,
+      "sha256": "34a74d4c84d3abdde404fcf6509bd69cf18ddb853cdf73bdfc4aa377a0d39dde"
+    },
+    "outputs/tables/10/peak_post_evidence.csv": {
+      "bytes": 819887,
+      "sha256": "3d96000d2f52d5a50fdd32ac11a2f7cfa02d0086b5f75a812bb0f403f0183ef6"
+    },
+    "outputs/figures/10/time_evolution.png": {
+      "bytes": 493806,
+      "sha256": "495b1bd774feab925ad8ebaed0c742cb7bebe9c1a54355b8226a1e670959fbd2"
+    },
+    "outputs/figures/10/sentiment_time.png": {
+      "bytes": 282986,
+      "sha256": "acabc72bab12935b5bfc21e774cb5405799a0ae03a0b039f6f24cd86425299f1"
+    },
+    "outputs/figures/10/stance_target_1.png": {
+      "bytes": 382118,
+      "sha256": "282120a8793f6c04f76b65e0470755902d5312ba257b17239be4b8d46d530ce5"
+    },
+    "outputs/figures/10/stance_target_2.png": {
+      "bytes": 381254,
+      "sha256": "2385bc6a75a4dc9493ee629b204773c33e9eba0588bc3d14c4c0ccfbc00d4021"
+    },
+    "outputs/figures/10/community_phase_heatmap.png": {
+      "bytes": 210636,
+      "sha256": "91989db657c50f88cd251586ed7b4b896a743de2843119c213575a8959aefa64"
+    },
+    "outputs/figures/10/engagement_shares.png": {
+      "bytes": 174760,
+      "sha256": "24d2c5c78618b4b23a8569986f8fe08513ecec54cf5ad775b7f51c7bb8d70c39"
+    },
+    "outputs/tables/10/daily_anomaly_coordination.csv": {
+      "bytes": 11464,
+      "sha256": "687ad45275c6238745e0ab9c8ad38444f199528fe230004edc2f7e14b8d558c7"
+    },
+    "outputs/tables/10/phase_comparison.csv": {
+      "bytes": 1859,
+      "sha256": "05a9c39d39bf72d1d92af8717b3c4f80ff12098f4e7e7537408d533887f65e01"
+    },
+    "outputs/tables/10/hourly_core.csv": {
+      "bytes": 20023,
+      "sha256": "e18897aac3f6f0a9c47e352e7b581da536fd770c2277299cc0ef342377edc2f2"
+    },
+    "outputs/tables/10/minute_core.csv": {
+      "bytes": 1257694,
+      "sha256": "b81e42ce2f6ef7f6e3f33653e6e1d893cc3c8d9f7d5a92dc0e0815813c3506dc"
+    },
+    "outputs/tables/10/minute5_core.csv": {
+      "bytes": 206792,
+      "sha256": "01c13cbf8e0d3455d3af44f4197d5a04fbe53585d2ce97232ea52d9cb7ed8ea7"
+    },
+    "outputs/tables/10/hourly_full.csv": {
+      "bytes": 284992,
+      "sha256": "645b5432e856ccb4813311e80daf6bfcecfb06479cf31e599935430b80e5e431"
+    },
+    "outputs/tables/10/minute_full.csv": {
+      "bytes": 10294938,
+      "sha256": "9669c8e781e81e16b9764e6a6d926851d8b53a657bc6a02dc58fbd28b4c53f8b"
+    },
+    "outputs/tables/10/coordination_peaks.csv": {
+      "bytes": 77175,
+      "sha256": "44f791c229fc03bf64e11ab80f844e35c01b73f76cb681f215cb6bdd5fb4f8a5"
+    },
+    "outputs/tables/10/absolute_event_peaks.csv": {
+      "bytes": 3963,
+      "sha256": "98d8474535121136c77d4b5c6d805ef9c2af416e7467ac1cca671097291f40ba"
+    },
+    "outputs/tables/10/community_activity.csv": {
+      "bytes": 18447,
+      "sha256": "cdf89016df07e961f40fb0a76d0da259b71cb19d92e497ce50665aa49c16e486"
+    },
+    "outputs/tables/10/community_transitions.csv": {
+      "bytes": 15280,
+      "sha256": "9bce3fdee10010742540ef2b7a610eb4422f77b46e383ae966075fbc003febf2"
+    },
+    "outputs/tables/10/temporal_topic.csv": {
+      "bytes": 402790,
+      "sha256": "d8b36a3465e60d1f2810c394accfe9c57dbde8e5a3746150a98af204adde197e"
+    },
+    "outputs/tables/10/temporal_sentiment.csv": {
+      "bytes": 28203,
+      "sha256": "d5f538b7ba1b7a49a04cf1c1134d8fe68aaa16b562fb68d9ea0f36c8a9979986"
+    },
+    "outputs/tables/10/temporal_stance.csv": {
+      "bytes": 110191,
+      "sha256": "08c31b76d4288f7674ec11360002bcc5a894ac09ae96950a234ad8e558a2ed26"
+    },
+    "outputs/tables/10/engagement_comparison.csv": {
+      "bytes": 2557,
+      "sha256": "93e07c06ea53355dffcee35c6f08feb046ef3c51b0685704889240941e8c9bf7"
+    },
+    "outputs/tables/10/engagement_effect_sizes.csv": {
+      "bytes": 1353,
+      "sha256": "7dbc6ceb183d677866aca850c0471bbcf9708de0bb71dddce75fd10b4e2a45fd"
+    },
+    "outputs/tables/10/time_scope_sensitivity.csv": {
+      "bytes": 1533,
+      "sha256": "cbe61558b1335f67c875bbb85cf051b96b198962ad348a74181eb27f58cbcb77"
+    },
+    "outputs/figures/10/engagement_effect_sizes.png": {
+      "bytes": 224459,
+      "sha256": "49430a6ae9815d903b8150a8f87e12fb8f5d131d66ecc290f4e0a25ba8bcfcf5"
+    }
+  },
+  "upstream": {
+    "outputs/logs/01_manifest.json": {
+      "bytes": 12512,
+      "sha256": "04b2958e45409fa4478ca1018af3631f9218a908d3771ad0245aea7f93104cfb"
+    },
+    "outputs/logs/03_manifest.json": {
+      "bytes": 13838,
+      "sha256": "f624d12ccf6197bbdbe6bb093e285ad7cff3ce540612c8a398a42f8d617eec04"
+    },
+    "outputs/logs/04_manifest.json": {
+      "bytes": 75782,
+      "sha256": "840338abdc025b3eae6ae86930d1a03935ed2aae533a00bb253b79cf5f01a67f"
+    },
+    "outputs/logs/06_manifest.json": {
+      "bytes": 21810,
+      "sha256": "fece6ac37270bef9c4174f9a47d81c2700b9d3ea1560651f8a757c6ebba986e5"
+    },
+    "outputs/logs/07_manifest.json": {
+      "bytes": 18629,
+      "sha256": "5e8db727793ecfd7598b6118e58fb2ea0f25160cc23b1a446011da040e751bd0"
+    },
+    "outputs/logs/08_manifest.json": {
+      "bytes": 57178,
+      "sha256": "d563d9b4bcc5d05d4017fc6f4fc94b81bbbc97ca2a1e2c67aa4ab1ac099d5ff8"
+    },
+    "outputs/logs/09_manifest.json": {
+      "bytes": 288783,
+      "sha256": "57cb1528d083a65a0af453104dbc4d3ecc3c1d90560cf830574ccd0f651d19e3"
+    },
+    "outputs/logs/05_manifest.json": {
+      "bytes": 14891,
+      "sha256": "2bdc308fa5e9bd2da2b3fba3a4004d11d22f16a8f1e032e2c83419f12aa8a1b1"
+    }
+  },
+  "optional_waiting": {},
+  "counts": {
+    "posts": 540892,
+    "candidate_events": 17639,
+    "repeat_events": 6219,
+    "peak_intervals": 95
+  },
+  "notes": {
+    "topic_stratification": true,
+    "sentiment": true,
+    "stance": true
+  },
+  "optional_missing": []
+}

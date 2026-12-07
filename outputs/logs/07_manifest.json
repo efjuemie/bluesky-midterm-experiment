@@ -1,0 +1,566 @@
+{
+  "notebook": "07",
+  "status": "complete",
+  "run_mode": "full",
+  "started_at": "2026-12-06T13:32:40.068403+00:00",
+  "updated_at": "2026-12-06T14:14:15.965124+00:00",
+  "elapsed_seconds": 2495.83,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "bertopic": "0.17.4",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0"
+  },
+  "config_sha256": "def4929a31ecc5b769ab303043428062933eeff227880ada49b2bc7428c887c1",
+  "scope_sha256": "d0a47a7bd733c91caf51eca044939683e46ae940e809bf2679f0f927031d9af2",
+  "settings": {
+    "seed": 42,
+    "sensitivity_seeds": [
+      7,
+      2026
+    ],
+    "run_mode": "full",
+    "debug_max_rows": 5000,
+    "study_timezone": "America/New_York",
+    "study_start_utc": "2026-10-01T04:00:00Z",
+    "study_end_utc": "2026-11-16T05:00:00Z",
+    "phases": {
+      "选前常态期": [
+        "2026-10-01",
+        "2026-10-24"
+      ],
+      "选前冲刺期": [
+        "2026-10-25",
+        "2026-11-02"
+      ],
+      "选举核心期": [
+        "2026-11-03",
+        "2026-11-05"
+      ],
+      "选后讨论期": [
+        "2026-11-06",
+        "2026-11-15"
+      ]
+    },
+    "raw_posts_path": "data/raw/posts.csv",
+    "post_fields": [
+      "post_uri",
+      "post_cid",
+      "post_url",
+      "text",
+      "created_at_raw",
+      "created_at_utc",
+      "created_at_local",
+      "indexed_at",
+      "time_quality",
+      "query_time_quality",
+      "indexed_delta_seconds",
+      "minute_bucket_utc",
+      "author_did",
+      "author_handle",
+      "author_display_name",
+      "author_created_at",
+      "author_labels_json",
+      "like_count",
+      "reply_count",
+      "repost_count",
+      "quote_count",
+      "langs_json",
+      "hashtags_json",
+      "urls_json",
+      "mentions_json",
+      "alt_texts_json",
+      "is_reply",
+      "reply_parent_uri",
+      "reply_root_uri",
+      "reply_parent_cid",
+      "reply_root_cid",
+      "reply_parent_did",
+      "is_quote",
+      "quote_uri",
+      "quote_author_did",
+      "has_media",
+      "embed_type",
+      "valid",
+      "text_valid",
+      "topic_review_status",
+      "keyword_ids_json",
+      "matched_keywords_json",
+      "keyword_count",
+      "source_count"
+    ],
+    "analysis_scope": "all_study_valid",
+    "text_view_version": "bluesky-v1",
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "device": "auto",
+    "allow_model_download": true,
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "inference_batch_size": 32,
+    "inference_shard_size": 2048,
+    "time_windows_seconds": [
+      10,
+      30,
+      60,
+      300,
+      900
+    ],
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "repeat_sensitivity": [
+      2,
+      5
+    ],
+    "lexical_similarity": 0.85,
+    "lexical_sensitivity": [
+      0.8,
+      0.9
+    ],
+    "semantic_similarity": 0.9,
+    "semantic_sensitivity": [
+      0.85,
+      0.95
+    ],
+    "hashtag_jaccard": 0.8,
+    "hashtag_use_jaccard": false,
+    "account_min_posts": 10,
+    "account_min_posts_sensitivity": [
+      5,
+      20
+    ],
+    "anomaly_top_fraction": 0.05,
+    "anomaly_fraction_sensitivity": [
+      0.01,
+      0.1
+    ],
+    "permutation_n": 999,
+    "permutation_run_mode": "full",
+    "permutation_debug_n": 199,
+    "coordination_min_words": 4,
+    "coordination_min_chars": 20,
+    "coordination_block_size": 512,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 5,
+    "topic_min_df": 2,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "stance_model": "facebook/bart-large-mnli",
+    "stance_revision": "main",
+    "stance_languages": [
+      "en"
+    ],
+    "stance_use_nli_relevance": false,
+    "stance_targets": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "stance_aliases": {
+      "Democratic Party": [
+        "Democratic Party",
+        "Democrat",
+        "Democrats"
+      ],
+      "Republican Party": [
+        "Republican Party",
+        "Republican",
+        "Republicans",
+        "GOP"
+      ]
+    },
+    "stance_min_score": 0.7,
+    "stance_min_margin": 0.15,
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "coordination_memory_fraction": 0.25,
+    "stance_relevance_min_score": 0.7,
+    "network_top_n": 20,
+    "network_centrality_cap": 3000,
+    "betweenness_sample": 256,
+    "pagerank_alpha": 0.85,
+    "schema_version": 2,
+    "algorithm_version": {
+      "preprocessing": "2",
+      "coordination": "4",
+      "randomization": "2"
+    },
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "force_recompute_module": null,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "time_scope_sensitivity": true,
+    "permutation_composite_enabled": false,
+    "independent_holdout_enabled": false,
+    "holdout_discovery_start_local": "2026-10-01",
+    "holdout_discovery_end_local": "2026-11-02",
+    "holdout_validation_start_local": "2026-11-03",
+    "holdout_validation_end_local": "2026-11-15",
+    "coordination_partition_size": 50000,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "stance_benchmark_path": null,
+    "stance_benchmark_label_map": {
+      "FAVOR": "support",
+      "AGAINST": "oppose",
+      "NONE": "unclear",
+      "support": "support",
+      "oppose": "oppose",
+      "unclear": "unclear"
+    },
+    "stance_hypotheses": {
+      "support": "The author expresses support for {target}.",
+      "oppose": "The author expresses opposition to {target}.",
+      "unclear": "The text discusses {target} without expressing a clear position."
+    },
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "coordination_pair_buckets": 64,
+    "memory_min_intervals": 20,
+    "account_entropy_min_posts": 5,
+    "feature_missing_limit": 0.95,
+    "feature_correlation_limit": 0.98,
+    "sentiment_benchmark_run": false,
+    "stance_benchmark_run": false
+  },
+  "source": {
+    "notebook": "01a0332fb1c3a78ac928795ca1985ec10b2875ca5fcd64061bb9bc9387fee25c",
+    "common": {
+      "experiment_support.py": {
+        "bytes": 41594,
+        "sha256": "8002da700cbffaff421ef1d9be65950251cc1783324af119a86b8fbd59a600e6"
+      }
+    }
+  },
+  "module_settings": {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "main_window_seconds": 60,
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 5,
+    "topic_min_df": 2,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "cache_version": 2
+  },
+  "inputs": {
+    "plot_support.py": {
+      "bytes": 6159,
+      "sha256": "6663b033de45ced994c372a86c2d3c11f7f958c792c6da3fc5930ff7d843bd1c"
+    },
+    "plotly_support.py": {
+      "bytes": 2663,
+      "sha256": "fc3f16d3f7fc0152af5476b1a9c7001458f0fe57da1e6dace762d76af4a52fe5"
+    },
+    "evidence_support.py": {
+      "bytes": 5996,
+      "sha256": "6b37f6e2dcf5846f03d7e7135064b1a056faa2f251e70f345ac1496984420d08"
+    },
+    "data/processed/posts_clean.parquet": {
+      "bytes": 516729354,
+      "sha256": "d059e4a2938b8b78fd968c8fe8e25652f23453b8c4400bff005bc2b8c7eb9634"
+    },
+    "data/processed/account_profiles.parquet": {
+      "bytes": 16967759,
+      "sha256": "3a9076f8279ed7f74e768e566b49350cf1405756acca855c9781517c7590bca1"
+    },
+    "data/processed/text_index.parquet": {
+      "bytes": 80254449,
+      "sha256": "c74eb84da371534b750910a9dcc255e869b76ca9e1d37433d7d4a5c25e0135e3"
+    },
+    "resources/stopwords/english_nltk.txt": {
+      "bytes": 1433,
+      "sha256": "81875e13184474eca0423b705ed83a6d6b16f77d86cdf2ecceda7f11c9f602f2"
+    },
+    "resources/stopwords/custom_technical.txt": {
+      "bytes": 214,
+      "sha256": "bc1ce1319fd8ba4838e0ba1d16435f32ddd0b0b8929ed61226c86253f757b0ea"
+    },
+    "resources/stopwords/custom_topic.txt": {
+      "bytes": 225,
+      "sha256": "fb69ab8f0b5ad85751b1db4655cbf9c7c14d26ee092815f6aa620e32644a6726"
+    },
+    "resources/stopwords/protected_terms.txt": {
+      "bytes": 444,
+      "sha256": "3ef1073d00ea447c51a28d522e860363875ee8d66dc5416537cfe9bfd9ca7dd8"
+    },
+    "resources/stopwords/source.json": {
+      "bytes": 934,
+      "sha256": "c5f27b18201982c7feb9a20ea7b99fca214473e96b446a9530a38d1239f3bb44"
+    },
+    "data/cache/embeddings/ddaee955ecd91be8049591b03f62846a37b840cc549fc70f21c7bd8f9e353c41/manifest.json": {
+      "bytes": 51868,
+      "sha256": "8d17ea40a23365bef672c6ee3f5ca9b2c8a5a4bd15bf09ed644cd8e4bb5c1d8e"
+    },
+    "data/cache/embeddings/ddaee955ecd91be8049591b03f62846a37b840cc549fc70f21c7bd8f9e353c41/embedding_index.parquet": {
+      "bytes": 28712430,
+      "sha256": "13c75b0340174410906bf6ad1cd8a2bac9451177afd0345aa3983a3479894d6f"
+    },
+    "data/cache/embeddings/ddaee955ecd91be8049591b03f62846a37b840cc549fc70f21c7bd8f9e353c41/vectors.npy": {
+      "bytes": 676237952,
+      "sha256": "73947fdd10d2aa15d5e0ddadd2d0ff5a6e1594b6930f3a4e99e823713709ef7a"
+    },
+    "data/processed/account_anomaly_scores.parquet": {
+      "bytes": 9021850,
+      "sha256": "a55a5ea7789426b9b62b23b421b7b6521196e3ceed73c29e019f35017386acc5"
+    },
+    "data/processed/coordination_combined_event_posts.parquet": {
+      "bytes": 14630213,
+      "sha256": "728e54adfc412f779786bb8a3bebcdb90501967941e07043b392f59636359bd6"
+    },
+    "data/processed/coordination_combined_events.parquet": {
+      "bytes": 24999017,
+      "sha256": "4347b5ac7875cd72e19ddd02cb000cd77d71504995b4f731210a9e8367f36848"
+    },
+    "data/processed/coordination_combined_edges.parquet": {
+      "bytes": 7627989,
+      "sha256": "f7190de110f4dbaa7633e51c4bb1b6c0249838ef406b33f6ef7fbb4aab2fbc9d"
+    },
+    "data/processed/post_urls.parquet": {
+      "bytes": 37087962,
+      "sha256": "e4b94e24cdbad92dbaeb07065ff4c5dadf48822929dacd6eacd029427850c749"
+    },
+    "data/processed/community_membership.parquet": {
+      "bytes": 8615683,
+      "sha256": "8dd8fc61a327e526ba570ff1ef7e695e6b45c5fce33ac4840e81145fb7a18036"
+    }
+  },
+  "outputs": {
+    "outputs/models/07/stopwords_snapshot.json": {
+      "bytes": 11455,
+      "sha256": "9f9b78a8b47a5ceea074d352add9e517da2d6279d7d86770b52e644c8c5d9579"
+    },
+    "data/processed/topic_training_texts.parquet": {
+      "bytes": 6440171,
+      "sha256": "89b1a106ea3f623480a33e83cf440b1de5171131e2e05e2843fc848a9ec22c12"
+    },
+    "outputs/tables/07/training_strata.csv": {
+      "bytes": 3275,
+      "sha256": "567cf22e535d789b870784d1fbd2ee7eade72391e4b9fbd5b809875da47bd1a6"
+    },
+    "outputs/tables/07/original_topic_summary.csv": {
+      "bytes": 14407,
+      "sha256": "e9c16f5102ebc3cb79da3f52a4399c9c09448983f29945963d10841e540d6486"
+    },
+    "outputs/tables/07/topic_mapping.csv": {
+      "bytes": 532,
+      "sha256": "c6a81e4cd547ba5749daf73dfc8926e8a9ecd75f7b0b62d961097fc0cb7cfd68"
+    },
+    "outputs/tables/07/topic_training_preview.csv": {
+      "bytes": 9847,
+      "sha256": "31f24aabe4888b04c4f270dd65f128dfb45895e517d91036f9c2399a98961807"
+    },
+    "outputs/tables/07/topic_round_comparison.csv": {
+      "bytes": 197,
+      "sha256": "def17acb6494eb88694e3f5c5851f1a81ec9d3bdde302e2cdfe8aef579ea055b"
+    },
+    "outputs/tables/07/topic_training_summary.csv": {
+      "bytes": 14407,
+      "sha256": "e9c16f5102ebc3cb79da3f52a4399c9c09448983f29945963d10841e540d6486"
+    },
+    "outputs/tables/07/topic_words.csv": {
+      "bytes": 29688,
+      "sha256": "8a7a6ce2cfc63eb8427b32a5ddd0b7a5e225c7dbc77282bb8c436421cd58ada6"
+    },
+    "outputs/tables/07/topic_representatives.csv": {
+      "bytes": 34714,
+      "sha256": "0a1545e80040554ae8d1da0edc6adfe9565edd4166cd1630c53288ba28c76893"
+    },
+    "data/processed/post_topics.parquet": {
+      "bytes": 126548536,
+      "sha256": "2a18f6ef6b819d2e430110e99f1edc8511981ebd6711af0849203b9fa20ee49a"
+    },
+    "outputs/tables/07/topic_representative_posts.csv": {
+      "bytes": 294074,
+      "sha256": "700328cebbd6f8f920dc30ced37be8f8fa494e13f4c050f35c1cbcf15f57b270"
+    },
+    "outputs/tables/07/topic_summary.csv": {
+      "bytes": 3237,
+      "sha256": "dc45363a3566effa2d2f9cf640c21a7818b80ea94ee14d719c94d09eaedde444"
+    },
+    "outputs/tables/07/topic_quality.csv": {
+      "bytes": 468,
+      "sha256": "d86f078727103f74287d5447f726c0da99173b6097117420fd822c43df8ce6b2"
+    },
+    "outputs/figures/07/topic_counts.png": {
+      "bytes": 72968,
+      "sha256": "ddad01a6e492be1a6993aae540b6d3e9390cc462b5b440b4533c6b910c9bcb9e"
+    },
+    "outputs/figures/07/topic_word_chart.html": {
+      "bytes": 4835788,
+      "sha256": "908ffdcde34a6b207ad41d7ac2f46fc7a73dcdf83ee47e2e7a0c8b2d3e351cbb"
+    },
+    "outputs/figures/07/topic_hierarchy.html": {
+      "bytes": 4829667,
+      "sha256": "e4b47c00f239a350f0e2c0d1fd2237dd66f5f547967b2e1bf10c2703c188e7f6"
+    },
+    "outputs/figures/07/topic_distance.html": {
+      "bytes": 4826862,
+      "sha256": "8f45f5741970df852ad1bd352fbeae769c30fd21a90cf892756beedca9598676"
+    },
+    "outputs/tables/07/topic_evolution.csv": {
+      "bytes": 4264163,
+      "sha256": "94a588fef9cf0e9b80cd896893f2bb6e888bff72038dece2d41c7afa6d744ff7"
+    },
+    "outputs/figures/07/topic_evolution.png": {
+      "bytes": 674738,
+      "sha256": "5ab5134b24f607dba4ef3740cec94c237ae47c985b09c7bc0cac6d40be8a4c5e"
+    },
+    "outputs/tables/07/account_topic_distribution.csv": {
+      "bytes": 20721,
+      "sha256": "49da3cc7b7552c5ba04bfc64b35cb2de4fbe07c6e0ee1edb6128837aec97e374"
+    },
+    "outputs/tables/07/author_topic_distribution.csv": {
+      "bytes": 40098239,
+      "sha256": "36ce575eaecf7646e62575984901721eb7fa40ff272a667b094e635a5fed9371"
+    },
+    "outputs/tables/07/community_topic_distribution.csv": {
+      "bytes": 159878,
+      "sha256": "1d3430f474a15665d6da5d3716f03d9533381e3056330a383ad5de34270a1349"
+    },
+    "outputs/tables/07/community_coordination_topics.csv": {
+      "bytes": 160860,
+      "sha256": "4d17e4a62e583247235fe0e4191548c8b52233f844ac6df578f77cd0579a97af"
+    },
+    "outputs/figures/07/topic_group_comparison.png": {
+      "bytes": 146780,
+      "sha256": "34d30055534727ec0cdbefd9609fa77f262356edafdada5cc1b31b15e1e86768"
+    },
+    "outputs/tables/07/topic_mapping_coverage.csv": {
+      "bytes": 19036,
+      "sha256": "d22f96523c1ccae4c8283fecce92cd40cbe947b3ddcbf481500ccc936373991d"
+    },
+    "data/processed/account_topic_entropy.parquet": {
+      "bytes": 305859,
+      "sha256": "07660b973948c734875fa10d15ce6d4af31e0642564415d1489e835ab257c43c"
+    },
+    "outputs/tables/07/domain_topic_stats.csv": {
+      "bytes": 1417031,
+      "sha256": "a95348b84051581b72e75ea16b964982db879321b0c738cf79950d2e3ba3f460"
+    },
+    "outputs/models/07/bertopic.pkl": {
+      "bytes": 209417676,
+      "sha256": "e0d7574b20df05e98f61ae22d3c3719bb9e24e662d41893e12cb14b1580b4047"
+    }
+  },
+  "upstream": {
+    "outputs/logs/01_manifest.json": {
+      "bytes": 12512,
+      "sha256": "04b2958e45409fa4478ca1018af3631f9218a908d3771ad0245aea7f93104cfb"
+    },
+    "outputs/logs/03_manifest.json": {
+      "bytes": 13838,
+      "sha256": "f624d12ccf6197bbdbe6bb093e285ad7cff3ce540612c8a398a42f8d617eec04"
+    },
+    "outputs/logs/04_manifest.json": {
+      "bytes": 75782,
+      "sha256": "840338abdc025b3eae6ae86930d1a03935ed2aae533a00bb253b79cf5f01a67f"
+    },
+    "outputs/logs/06_manifest.json": {
+      "bytes": 21810,
+      "sha256": "fece6ac37270bef9c4174f9a47d81c2700b9d3ea1560651f8a757c6ebba986e5"
+    }
+  },
+  "optional_waiting": {},
+  "counts": {
+    "training_texts": 50000,
+    "mapping_rows": 540892,
+    "mapped_posts": 321733,
+    "outlier_posts": 206681
+  },
+  "notes": {
+    "module": "07",
+    "status": "fitted",
+    "training_texts": 50000,
+    "mapped_posts": 321733,
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "stopword_hash": "ce2c1f489f10dc4bb8d8ba332e40757366015115c6dbf1af99ee50e987e30c30",
+    "outputs": [
+      "topic_counts.png",
+      "topic_evolution.png",
+      "topic_group_comparison.png",
+      "post_topics.parquet",
+      "topic_representatives.csv",
+      "topic_representative_posts.csv",
+      "author_topic_distribution.csv",
+      "topic_summary.csv",
+      "topic_words.csv",
+      "topic_quality.csv",
+      "topic_evolution.csv",
+      "topic_mapping_coverage.csv"
+    ],
+    "optional_sensitivity": false,
+    "outlier_posts": 206681,
+    "mapping_rows": 540892
+  },
+  "optional_missing": []
+}

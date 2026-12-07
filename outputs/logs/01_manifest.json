@@ -1,0 +1,426 @@
+{
+  "notebook": "01",
+  "status": "complete",
+  "run_mode": "full",
+  "started_at": "2026-12-06T08:35:17.517217+00:00",
+  "updated_at": "2026-12-06T08:36:05.811682+00:00",
+  "elapsed_seconds": 48.29,
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "5.26.0",
+    "bertopic": "0.17.4",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0"
+  },
+  "config_sha256": "e01a0e5657f6ca548e39993477b90ff75f74f9bf6fd7d502e85b3868a4a1a1ab",
+  "scope_sha256": "d0a47a7bd733c91caf51eca044939683e46ae940e809bf2679f0f927031d9af2",
+  "settings": {
+    "seed": 42,
+    "sensitivity_seeds": [
+      7,
+      2026
+    ],
+    "run_mode": "full",
+    "debug_max_rows": 5000,
+    "study_timezone": "America/New_York",
+    "study_start_utc": "2026-10-01T04:00:00Z",
+    "study_end_utc": "2026-11-16T05:00:00Z",
+    "phases": {
+      "选前常态期": [
+        "2026-10-01",
+        "2026-10-24"
+      ],
+      "选前冲刺期": [
+        "2026-10-25",
+        "2026-11-02"
+      ],
+      "选举核心期": [
+        "2026-11-03",
+        "2026-11-05"
+      ],
+      "选后讨论期": [
+        "2026-11-06",
+        "2026-11-15"
+      ]
+    },
+    "raw_posts_path": "data/raw/posts.csv",
+    "post_fields": [
+      "post_uri",
+      "post_cid",
+      "post_url",
+      "text",
+      "created_at_raw",
+      "created_at_utc",
+      "created_at_local",
+      "indexed_at",
+      "time_quality",
+      "query_time_quality",
+      "indexed_delta_seconds",
+      "minute_bucket_utc",
+      "author_did",
+      "author_handle",
+      "author_display_name",
+      "author_created_at",
+      "author_labels_json",
+      "like_count",
+      "reply_count",
+      "repost_count",
+      "quote_count",
+      "langs_json",
+      "hashtags_json",
+      "urls_json",
+      "mentions_json",
+      "alt_texts_json",
+      "is_reply",
+      "reply_parent_uri",
+      "reply_root_uri",
+      "reply_parent_cid",
+      "reply_root_cid",
+      "reply_parent_did",
+      "is_quote",
+      "quote_uri",
+      "quote_author_did",
+      "has_media",
+      "embed_type",
+      "valid",
+      "text_valid",
+      "topic_review_status",
+      "keyword_ids_json",
+      "matched_keywords_json",
+      "keyword_count",
+      "source_count"
+    ],
+    "analysis_scope": "all_study_valid",
+    "text_view_version": "bluesky-v1",
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_revision": "main",
+    "device": "auto",
+    "allow_model_download": true,
+    "embedding_batch_size": 64,
+    "embedding_shard_size": 4096,
+    "inference_batch_size": 32,
+    "inference_shard_size": 2048,
+    "time_windows_seconds": [
+      10,
+      30,
+      60,
+      300,
+      900
+    ],
+    "main_window_seconds": 60,
+    "min_repeat_events": 3,
+    "repeat_sensitivity": [
+      2,
+      5
+    ],
+    "lexical_similarity": 0.85,
+    "lexical_sensitivity": [
+      0.8,
+      0.9
+    ],
+    "semantic_similarity": 0.9,
+    "semantic_sensitivity": [
+      0.85,
+      0.95
+    ],
+    "hashtag_jaccard": 0.8,
+    "hashtag_use_jaccard": false,
+    "account_min_posts": 10,
+    "account_min_posts_sensitivity": [
+      5,
+      20
+    ],
+    "anomaly_top_fraction": 0.05,
+    "anomaly_fraction_sensitivity": [
+      0.01,
+      0.1
+    ],
+    "permutation_n": 999,
+    "permutation_run_mode": "full",
+    "permutation_debug_n": 199,
+    "coordination_min_words": 4,
+    "coordination_min_chars": 20,
+    "coordination_block_size": 512,
+    "community_resolution": 1.0,
+    "community_resolution_sensitivity": [
+      0.5,
+      1.5
+    ],
+    "topic_fit_unique_texts": 50000,
+    "topic_min_cluster_size": 100,
+    "topic_min_samples": 10,
+    "topic_min_df": 5,
+    "topic_use_custom_stopwords": true,
+    "topic_use_technical_stopwords": true,
+    "topic_drop_amp": false,
+    "topic_parameter_sensitivity": false,
+    "topic_coherence": false,
+    "topic_target_nr_topics": null,
+    "sentiment_model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+    "sentiment_revision": "main",
+    "sentiment_languages": [
+      "en"
+    ],
+    "sentiment_use_vader": true,
+    "sentiment_use_distilbert": false,
+    "sentiment_use_textblob": false,
+    "sentiment_min_confidence": 0.0,
+    "stance_model": "facebook/bart-large-mnli",
+    "stance_revision": "main",
+    "stance_languages": [
+      "en"
+    ],
+    "stance_use_nli_relevance": false,
+    "stance_targets": [
+      "Democratic Party",
+      "Republican Party"
+    ],
+    "stance_aliases": {
+      "Democratic Party": [
+        "Democratic Party",
+        "Democrat",
+        "Democrats"
+      ],
+      "Republican Party": [
+        "Republican Party",
+        "Republican",
+        "Republicans",
+        "GOP"
+      ]
+    },
+    "stance_min_score": 0.7,
+    "stance_min_margin": 0.15,
+    "peak_rolling_minutes": 60,
+    "peak_sensitivity_minutes": 120,
+    "peak_threshold": 3.5,
+    "peak_min_posts": 20,
+    "peak_min_events": 3,
+    "transition_jaccard": 0.3,
+    "transition_sensitivity": [
+      0.2,
+      0.5
+    ],
+    "engagement_bootstrap_n": 499,
+    "stopwords": {
+      "english": "resources/stopwords/english_nltk.txt",
+      "technical": "resources/stopwords/custom_technical.txt",
+      "topic": "resources/stopwords/custom_topic.txt",
+      "protected": "resources/stopwords/protected_terms.txt",
+      "source": "resources/stopwords/source.json"
+    },
+    "coordination_memory_fraction": 0.25,
+    "stance_relevance_min_score": 0.7,
+    "network_top_n": 20,
+    "network_centrality_cap": 3000,
+    "betweenness_sample": 256,
+    "pagerank_alpha": 0.85,
+    "schema_version": 2,
+    "algorithm_version": {
+      "preprocessing": "2",
+      "coordination": "4",
+      "randomization": "2"
+    },
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "force_recompute_module": null,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "time_scope_sensitivity": true,
+    "permutation_composite_enabled": false,
+    "independent_holdout_enabled": false,
+    "holdout_discovery_start_local": "2026-10-01",
+    "holdout_discovery_end_local": "2026-11-02",
+    "holdout_validation_start_local": "2026-11-03",
+    "holdout_validation_end_local": "2026-11-15",
+    "coordination_partition_size": 50000,
+    "sentiment_benchmark_path": null,
+    "sentiment_benchmark_label_map": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive",
+      "negative": "negative",
+      "neutral": "neutral",
+      "positive": "positive"
+    },
+    "stance_benchmark_path": null,
+    "stance_benchmark_label_map": {
+      "FAVOR": "support",
+      "AGAINST": "oppose",
+      "NONE": "unclear",
+      "support": "support",
+      "oppose": "oppose",
+      "unclear": "unclear"
+    },
+    "stance_hypotheses": {
+      "support": "The author expresses support for {target}.",
+      "oppose": "The author expresses opposition to {target}.",
+      "unclear": "The text discusses {target} without expressing a clear position."
+    },
+    "peak_zero_mad_min_increase": 10.0,
+    "community_transition_min_overlap": 2,
+    "coordination_pair_buckets": 64,
+    "memory_min_intervals": 20,
+    "account_entropy_min_posts": 5,
+    "feature_missing_limit": 0.95,
+    "feature_correlation_limit": 0.98,
+    "sentiment_benchmark_run": false,
+    "stance_benchmark_run": false
+  },
+  "source": {
+    "notebook": "f664f0d606e72cbbf01dacb9eff2677f68935ce5625b67caf2e4c13f4cbdd43d",
+    "common": {
+      "experiment_support.py": {
+        "bytes": 41594,
+        "sha256": "8002da700cbffaff421ef1d9be65950251cc1783324af119a86b8fbd59a600e6"
+      }
+    }
+  },
+  "module_settings": {
+    "relevance_method": "rules",
+    "relevance_model": "facebook/bart-large-mnli",
+    "relevance_revision": "main",
+    "relevance_min_score": 0.7,
+    "relevance_min_margin": 0.15,
+    "cache_version": 2,
+    "inference_max_tokens": 512,
+    "language_detection_enabled": false,
+    "language_model_path": null,
+    "language_min_chars": 24,
+    "language_min_confidence": 0.7,
+    "algorithm:preprocessing": "2"
+  },
+  "inputs": {
+    "plot_support.py": {
+      "bytes": 6159,
+      "sha256": "6663b033de45ced994c372a86c2d3c11f7f958c792c6da3fc5930ff7d843bd1c"
+    },
+    "data/raw/posts.csv": {
+      "bytes": 571419215,
+      "sha256": "5a5dd42fc1ffbaea2c7761bb6a9566fe6c107abdf410f6b080e63b80e9ffa1be"
+    },
+    "evidence_support.py": {
+      "bytes": 5996,
+      "sha256": "6b37f6e2dcf5846f03d7e7135064b1a056faa2f251e70f345ac1496984420d08"
+    }
+  },
+  "outputs": {
+    "outputs/figures/01/cleaning_overview.png": {
+      "bytes": 208148,
+      "sha256": "00ed79ceb0e270371bc3a00c64668fc4a3cf57d03f119d27964f4c03a03e2c19"
+    },
+    "data/processed/posts_clean.parquet": {
+      "bytes": 516729354,
+      "sha256": "d059e4a2938b8b78fd968c8fe8e25652f23453b8c4400bff005bc2b8c7eb9634"
+    },
+    "data/processed/post_langs.parquet": {
+      "bytes": 8845301,
+      "sha256": "8aef13d7d54abc71a3b23f5c659ff7460071c50f1b44bf500ebce73c50077588"
+    },
+    "data/processed/post_hashtags.parquet": {
+      "bytes": 3775964,
+      "sha256": "47b5235b1f70b40e0317a109546f2c3325eef4b1f309e59c2264f5310c69af18"
+    },
+    "data/processed/post_urls.parquet": {
+      "bytes": 37087962,
+      "sha256": "e4b94e24cdbad92dbaeb07065ff4c5dadf48822929dacd6eacd029427850c749"
+    },
+    "data/processed/post_mentions.parquet": {
+      "bytes": 1104683,
+      "sha256": "206f176773ca1227b19e121ac22ec53436e3c7e5a93712ecf55390353a52b649"
+    },
+    "data/processed/post_alt_texts.parquet": {
+      "bytes": 8924016,
+      "sha256": "58a847d0a5c994077414e261a14cfc400c106769306c2a7b965a88a0566878df"
+    },
+    "data/processed/post_labels.parquet": {
+      "bytes": 2004357,
+      "sha256": "3125ea1036e25e350b0c9356a829c199201d6e88d8dec34ab55e0773bfeb8b09"
+    },
+    "data/processed/text_index.parquet": {
+      "bytes": 80254449,
+      "sha256": "c74eb84da371534b750910a9dcc255e869b76ca9e1d37433d7d4a5c25e0135e3"
+    },
+    "data/processed/post_text_map.parquet": {
+      "bytes": 43656125,
+      "sha256": "77e83c637651e674fbcafed5e0ccabf57dd7c6460b035d90f911009802e8a65e"
+    },
+    "data/processed/account_profiles.parquet": {
+      "bytes": 16967759,
+      "sha256": "3a9076f8279ed7f74e768e566b49350cf1405756acca855c9781517c7590bca1"
+    },
+    "outputs/tables/01/account_profiles.csv": {
+      "bytes": 37096712,
+      "sha256": "45ab7a9450e0361c6c4f1b38f048fb811757db8b5fb3b13dcf604c9c206d6368"
+    },
+    "outputs/tables/01/dedup_summary.csv": {
+      "bytes": 138,
+      "sha256": "76f019d208ff3c8e68a9aaf84253d0e6ccad1a6b42fcf92d2926acadbbf8e029"
+    },
+    "data/processed/uri_conflicts.parquet": {
+      "bytes": 1530,
+      "sha256": "5a03094c033fdc7ab95ef0c4f309e344ad9a1ee2d49098afb4af8729c51c6e99"
+    },
+    "outputs/tables/01/cleaning_summary.csv": {
+      "bytes": 160,
+      "sha256": "d464eeceaef6cb069f6a1786af2abdf847ab00f787dab09651656f4d0797ae7d"
+    },
+    "outputs/tables/01/field_quality.csv": {
+      "bytes": 2120,
+      "sha256": "fa9cc6cbac50c9a2c5f907d0d9065328269ad8e87da003ff81383ace69df2ac3"
+    },
+    "outputs/tables/01/relevance_summary.csv": {
+      "bytes": 76,
+      "sha256": "0627d307d1e34bed8bce554aec7f76ab207f3efabdd2be6463e96b663f55136c"
+    },
+    "outputs/tables/01/time_quality.csv": {
+      "bytes": 97,
+      "sha256": "f129c3e0234fe887b84a2aee95877d7ba895cafb495f53c228145be1fed6bc2d"
+    },
+    "outputs/tables/01/json_parse_errors.csv": {
+      "bytes": 31,
+      "sha256": "f051d619cddc88cea6b2bad9a37c7c42b21c1447574914466b05d6377e7170ab"
+    }
+  },
+  "upstream": {},
+  "optional_waiting": {},
+  "counts": {
+    "raw_rows": 540896,
+    "clean_rows": 540896,
+    "eligible_analysis": 540892
+  },
+  "notes": {
+    "missing_fields": [],
+    "extra_fields": [],
+    "language_detection": "disabled",
+    "boolean_invalid_counts": {
+      "valid": 0,
+      "text_valid": 0,
+      "is_reply": 0,
+      "is_quote": 0,
+      "has_media": 0
+    },
+    "count_invalid_counts": {
+      "like_count": 0,
+      "reply_count": 0,
+      "repost_count": 0,
+      "quote_count": 0,
+      "keyword_count": 0,
+      "source_count": 0
+    },
+    "reference_cleaning": "basic_data_cleaning.ipynb",
+    "run_mode": "full",
+    "debug_max_rows": null
+  },
+  "optional_missing": []
+}

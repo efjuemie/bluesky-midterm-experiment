@@ -1,0 +1,2866 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d9" for="edge" attr.name="layer" attr.type="string"/>
+<key id="d8" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d7" for="node" attr.name="community_id" attr.type="long"/>
+<key id="d6" for="node" attr.name="observed_author" attr.type="boolean"/>
+<key id="d5" for="node" attr.name="profile_source_status" attr.type="string"/>
+<key id="d4" for="node" attr.name="profile_url" attr.type="string"/>
+<key id="d3" for="node" attr.name="author_display_name" attr.type="string"/>
+<key id="d2" for="node" attr.name="author_handle" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="did" attr.type="string"/>
+<graph edgedefault="undirected"><node id="did:plc:4o7cbrvd7ck6f2y32ttznmfj">
+  <data key="d0">did:plc:4o7cbrvd7ck6f2y32ttznmfj</data>
+  <data key="d1">fox6now.bsky.social</data>
+  <data key="d2">fox6now.bsky.social</data>
+  <data key="d3">FOX6 News Milwaukee</data>
+  <data key="d4">https://bsky.app/profile/did:plc:4o7cbrvd7ck6f2y32ttznmfj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:7kfk23fqey55vt6cuyahraxn">
+  <data key="d0">did:plc:7kfk23fqey55vt6cuyahraxn</data>
+  <data key="d1">fox13seattle.bsky.social</data>
+  <data key="d2">fox13seattle.bsky.social</data>
+  <data key="d3">FOX 13 Seattle</data>
+  <data key="d4">https://bsky.app/profile/did:plc:7kfk23fqey55vt6cuyahraxn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:tky7w2shzm63pdl36gp24r3u">
+  <data key="d0">did:plc:tky7w2shzm63pdl36gp24r3u</data>
+  <data key="d1">11thhourmsnow.bsky.social</data>
+  <data key="d2">11thhourmsnow.bsky.social</data>
+  <data key="d3">11th Hour with Ali Velshi</data>
+  <data key="d4">https://bsky.app/profile/did:plc:tky7w2shzm63pdl36gp24r3u</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">121</data>
+</node>
+<node id="did:plc:twp342evsofbbzebsbp4oytx">
+  <data key="d0">did:plc:twp342evsofbbzebsbp4oytx</data>
+  <data key="d1">velshi.com</data>
+  <data key="d2">velshi.com</data>
+  <data key="d3">Ali Velshi</data>
+  <data key="d4">https://bsky.app/profile/did:plc:twp342evsofbbzebsbp4oytx</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">121</data>
+</node>
+<node id="did:plc:5rbcf5rokvlijx555rsvov6m">
+  <data key="d0">did:plc:5rbcf5rokvlijx555rsvov6m</data>
+  <data key="d1">dailybulletin.bsky.social</data>
+  <data key="d2">dailybulletin.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:5rbcf5rokvlijx555rsvov6m</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:cfiasea5i6l764tz4cpxb3xd">
+  <data key="d0">did:plc:cfiasea5i6l764tz4cpxb3xd</data>
+  <data key="d1">pasadenastarnews.bsky.social</data>
+  <data key="d2">pasadenastarnews.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:cfiasea5i6l764tz4cpxb3xd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:ouxag6hrm57gsfqmva24gdcx">
+  <data key="d0">did:plc:ouxag6hrm57gsfqmva24gdcx</data>
+  <data key="d1">dailybreeze.bsky.social</data>
+  <data key="d2">dailybreeze.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:ouxag6hrm57gsfqmva24gdcx</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:d7c2jf2ygkz4dhhax6pyvhby">
+  <data key="d0">did:plc:d7c2jf2ygkz4dhhax6pyvhby</data>
+  <data key="d1">medianewsbriefly.bsky.social</data>
+  <data key="d2">medianewsbriefly.bsky.social</data>
+  <data key="d3">Media Industry Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:d7c2jf2ygkz4dhhax6pyvhby</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:l5iff6hthjnlc3eh5oizvnn4">
+  <data key="d0">did:plc:l5iff6hthjnlc3eh5oizvnn4</data>
+  <data key="d1">leftwingbriefly.bsky.social</data>
+  <data key="d2">leftwingbriefly.bsky.social</data>
+  <data key="d3">Left Wing Politics Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:l5iff6hthjnlc3eh5oizvnn4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:f5r4twsughb7gy7yxepk7apn">
+  <data key="d0">did:plc:f5r4twsughb7gy7yxepk7apn</data>
+  <data key="d1">thenewmexican.bsky.social</data>
+  <data key="d2">thenewmexican.bsky.social</data>
+  <data key="d3">The Santa Fe New Mexican</data>
+  <data key="d4">https://bsky.app/profile/did:plc:f5r4twsughb7gy7yxepk7apn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">40</data>
+</node>
+<node id="did:plc:qr6wa66cn5aawywhuoj3hp23">
+  <data key="d0">did:plc:qr6wa66cn5aawywhuoj3hp23</data>
+  <data key="d1">lcnewmexican.bsky.social</data>
+  <data key="d2">lcnewmexican.bsky.social</data>
+  <data key="d3">The Las Cruces New Mexican</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qr6wa66cn5aawywhuoj3hp23</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">40</data>
+</node>
+<node id="did:plc:hgvumk5ohtiigpwor6hvb4pz">
+  <data key="d0">did:plc:hgvumk5ohtiigpwor6hvb4pz</data>
+  <data key="d1">europolbriefly.bsky.social</data>
+  <data key="d2">europolbriefly.bsky.social</data>
+  <data key="d3">European Politics Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:hgvumk5ohtiigpwor6hvb4pz</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:uphqwkdmng53imwavsgltnuo">
+  <data key="d0">did:plc:uphqwkdmng53imwavsgltnuo</data>
+  <data key="d1">stopthestigma.bsky.social</data>
+  <data key="d2">stopthestigma.bsky.social</data>
+  <data key="d3">Bipolar Awareness ~ Stop the Stigma</data>
+  <data key="d4">https://bsky.app/profile/did:plc:uphqwkdmng53imwavsgltnuo</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">15</data>
+</node>
+<node id="did:plc:wgelilqpahjmn3fkgohr4ine">
+  <data key="d0">did:plc:wgelilqpahjmn3fkgohr4ine</data>
+  <data key="d1">humanisingmen.bsky.social</data>
+  <data key="d2">humanisingmen.bsky.social</data>
+  <data key="d3">Humanising Men</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wgelilqpahjmn3fkgohr4ine</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">15</data>
+</node>
+<node id="did:plc:jsvjaiqrrit3ozkvyqas6uds">
+  <data key="d0">did:plc:jsvjaiqrrit3ozkvyqas6uds</data>
+  <data key="d1">fox2detroit.bsky.social</data>
+  <data key="d2">fox2detroit.bsky.social</data>
+  <data key="d3">FOX 2 Detroit</data>
+  <data key="d4">https://bsky.app/profile/did:plc:jsvjaiqrrit3ozkvyqas6uds</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:5emkn5oqlsvrftp4xa3a6yvn">
+  <data key="d0">did:plc:5emkn5oqlsvrftp4xa3a6yvn</data>
+  <data key="d1">rawilliams.bsky.social</data>
+  <data key="d2">rawilliams.bsky.social</data>
+  <data key="d3">RAWilliams</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5emkn5oqlsvrftp4xa3a6yvn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">16</data>
+</node>
+<node id="did:plc:mq7bs3sdkj24jmg5q5k4nvua">
+  <data key="d0">did:plc:mq7bs3sdkj24jmg5q5k4nvua</data>
+  <data key="d1">hanachronicler.bsky.social</data>
+  <data key="d2">hanachronicler.bsky.social</data>
+  <data key="d3">HanaChronicler 🇨🇦 </data>
+  <data key="d4">https://bsky.app/profile/did:plc:mq7bs3sdkj24jmg5q5k4nvua</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">16</data>
+</node>
+<node id="did:plc:e7dtcdork3kslulda4rialtz">
+  <data key="d0">did:plc:e7dtcdork3kslulda4rialtz</data>
+  <data key="d1">knopnews2.com</data>
+  <data key="d2">knopnews2.com</data>
+  <data key="d3">KNOP News 2</data>
+  <data key="d4">https://bsky.app/profile/did:plc:e7dtcdork3kslulda4rialtz</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">4</data>
+</node>
+<node id="did:plc:oij3kslf6ae75wq7vw37otsv">
+  <data key="d0">did:plc:oij3kslf6ae75wq7vw37otsv</data>
+  <data key="d1">wbrc.com</data>
+  <data key="d2">wbrc.com</data>
+  <data key="d3">WBRC 6 News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:oij3kslf6ae75wq7vw37otsv</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">4</data>
+</node>
+<node id="did:plc:f3pkupxeh4imqxo6b3433bhm">
+  <data key="d0">did:plc:f3pkupxeh4imqxo6b3433bhm</data>
+  <data key="d1">startrendaily.bsky.social</data>
+  <data key="d2">startrendaily.bsky.social</data>
+  <data key="d3">Star Trend Daily</data>
+  <data key="d4">https://bsky.app/profile/did:plc:f3pkupxeh4imqxo6b3433bhm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">11</data>
+</node>
+<node id="did:plc:j3k64u2ogetmpyy4hhhlpkxk">
+  <data key="d0">did:plc:j3k64u2ogetmpyy4hhhlpkxk</data>
+  <data key="d1">thespillusa.bsky.social</data>
+  <data key="d2">thespillusa.bsky.social</data>
+  <data key="d3">The Spill USA</data>
+  <data key="d4">https://bsky.app/profile/did:plc:j3k64u2ogetmpyy4hhhlpkxk</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">11</data>
+</node>
+<node id="did:plc:n3q6qpkrbbfdfllfvqwwjwna">
+  <data key="d0">did:plc:n3q6qpkrbbfdfllfvqwwjwna</data>
+  <data key="d1">tw-mirror-test.bsky.social</data>
+  <data key="d2">tw-mirror-test.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:n3q6qpkrbbfdfllfvqwwjwna</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">29</data>
+</node>
+<node id="did:plc:xqegd43aagtjchrvsva4sgtt">
+  <data key="d0">did:plc:xqegd43aagtjchrvsva4sgtt</data>
+  <data key="d1">redistrictnet.xpost.bot</data>
+  <data key="d2">redistrictnet.xpost.bot</data>
+  <data key="d3">The Redistrict Network (mirror)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:xqegd43aagtjchrvsva4sgtt</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">29</data>
+</node>
+<node id="did:plc:2ys35qzvc265dtaltqdmgxcm">
+  <data key="d0">did:plc:2ys35qzvc265dtaltqdmgxcm</data>
+  <data key="d1">worldnewsbriefly.bsky.social</data>
+  <data key="d2">worldnewsbriefly.bsky.social</data>
+  <data key="d3">World News Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:2ys35qzvc265dtaltqdmgxcm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:ac2vbpcndfbmmwwhb44g7h7y">
+  <data key="d0">did:plc:ac2vbpcndfbmmwwhb44g7h7y</data>
+  <data key="d1">presstelegram.bsky.social</data>
+  <data key="d2">presstelegram.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:ac2vbpcndfbmmwwhb44g7h7y</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:752zlwm3om3f34xlwvp3n3ql">
+  <data key="d0">did:plc:752zlwm3om3f34xlwvp3n3ql</data>
+  <data key="d1">citizensimpeachment.com</data>
+  <data key="d2">citizensimpeachment.com</data>
+  <data key="d3">Citizens' Impeachment</data>
+  <data key="d4">https://bsky.app/profile/did:plc:752zlwm3om3f34xlwvp3n3ql</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">125</data>
+</node>
+<node id="did:plc:vzgt7ggmolrbmsoxznywwn7m">
+  <data key="d0">did:plc:vzgt7ggmolrbmsoxznywwn7m</data>
+  <data key="d1">couragefordemocracy.com</data>
+  <data key="d2">couragefordemocracy.com</data>
+  <data key="d3">Courage For Democracy</data>
+  <data key="d4">https://bsky.app/profile/did:plc:vzgt7ggmolrbmsoxznywwn7m</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">125</data>
+</node>
+<node id="did:plc:aih644zr7bjcrorztxwv6poe">
+  <data key="d0">did:plc:aih644zr7bjcrorztxwv6poe</data>
+  <data key="d1">mercedsunstar.com</data>
+  <data key="d2">mercedsunstar.com</data>
+  <data key="d3">The Merced Sun-Star</data>
+  <data key="d4">https://bsky.app/profile/did:plc:aih644zr7bjcrorztxwv6poe</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">12</data>
+</node>
+<node id="did:plc:ljuh3omrnp3oep7ibvgdrvli">
+  <data key="d0">did:plc:ljuh3omrnp3oep7ibvgdrvli</data>
+  <data key="d1">sacbee.com</data>
+  <data key="d2">sacbee.com</data>
+  <data key="d3">The Sacramento Bee</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ljuh3omrnp3oep7ibvgdrvli</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">12</data>
+</node>
+<node id="did:plc:d2kejxxq5zrew4zmzt6qat5h">
+  <data key="d0">did:plc:d2kejxxq5zrew4zmzt6qat5h</data>
+  <data key="d1">thetap.fm</data>
+  <data key="d2">thetap.fm</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:d2kejxxq5zrew4zmzt6qat5h</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">59</data>
+</node>
+<node id="did:plc:i4vhk5gslk5gfude4icqp4ax">
+  <data key="d0">did:plc:i4vhk5gslk5gfude4icqp4ax</data>
+  <data key="d1">wcfw.fm</data>
+  <data key="d2">wcfw.fm</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:i4vhk5gslk5gfude4icqp4ax</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">59</data>
+</node>
+<node id="did:plc:ely5enkasxbpib2iccxlskgw">
+  <data key="d0">did:plc:ely5enkasxbpib2iccxlskgw</data>
+  <data key="d1">intelligencer.com</data>
+  <data key="d2">intelligencer.com</data>
+  <data key="d3">Intelligencer</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ely5enkasxbpib2iccxlskgw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">27</data>
+</node>
+<node id="did:plc:wwbpna4jtw66gj6c3pksbiad">
+  <data key="d0">did:plc:wwbpna4jtw66gj6c3pksbiad</data>
+  <data key="d1">nymag.com</data>
+  <data key="d2">nymag.com</data>
+  <data key="d3">New York Magazine</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wwbpna4jtw66gj6c3pksbiad</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">27</data>
+</node>
+<node id="did:plc:ihl667oyujekuvexdhtgwvc5">
+  <data key="d0">did:plc:ihl667oyujekuvexdhtgwvc5</data>
+  <data key="d1">uspoliticsbriefly.bsky.social</data>
+  <data key="d2">uspoliticsbriefly.bsky.social</data>
+  <data key="d3">US Politics Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ihl667oyujekuvexdhtgwvc5</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:bjw5we4tss5iykjlxjrrrrab">
+  <data key="d0">did:plc:bjw5we4tss5iykjlxjrrrrab</data>
+  <data key="d1">trendingtinsel.bsky.social</data>
+  <data key="d2">trendingtinsel.bsky.social</data>
+  <data key="d3">Trending Tinsel</data>
+  <data key="d4">https://bsky.app/profile/did:plc:bjw5we4tss5iykjlxjrrrrab</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">11</data>
+</node>
+<node id="did:plc:e5bfb7bswvlj6j2xjsglmouf">
+  <data key="d0">did:plc:e5bfb7bswvlj6j2xjsglmouf</data>
+  <data key="d1">employment-law.bsky.social</data>
+  <data key="d2">employment-law.bsky.social</data>
+  <data key="d3">Employment Law News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:e5bfb7bswvlj6j2xjsglmouf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:qqkeo4lcj4vvsv26moyitw44">
+  <data key="d0">did:plc:qqkeo4lcj4vvsv26moyitw44</data>
+  <data key="d1">frank-jdsupra.bsky.social</data>
+  <data key="d2">frank-jdsupra.bsky.social</data>
+  <data key="d3">Frank</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qqkeo4lcj4vvsv26moyitw44</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:f6saxaxmxaiawv6eyk7gnu7x">
+  <data key="d0">did:plc:f6saxaxmxaiawv6eyk7gnu7x</data>
+  <data key="d1">samant562.bsky.social</data>
+  <data key="d2">samant562.bsky.social</data>
+  <data key="d3">Samantha</data>
+  <data key="d4">https://bsky.app/profile/did:plc:f6saxaxmxaiawv6eyk7gnu7x</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:zpndluknkiqupnnpymdu6o33">
+  <data key="d0">did:plc:zpndluknkiqupnnpymdu6o33</data>
+  <data key="d1">genesis963.bsky.social</data>
+  <data key="d2">genesis963.bsky.social</data>
+  <data key="d3">Genesis</data>
+  <data key="d4">https://bsky.app/profile/did:plc:zpndluknkiqupnnpymdu6o33</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:7alcs6io2qx5ex552uwrmqez">
+  <data key="d0">did:plc:7alcs6io2qx5ex552uwrmqez</data>
+  <data key="d1">sgvtribune.bsky.social</data>
+  <data key="d2">sgvtribune.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:7alcs6io2qx5ex552uwrmqez</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:5uyegsvhj5f5sbh7whuqe2ax">
+  <data key="d0">did:plc:5uyegsvhj5f5sbh7whuqe2ax</data>
+  <data key="d1">finance-banking.bsky.social</data>
+  <data key="d2">finance-banking.bsky.social</data>
+  <data key="d3">Finance and Banking Law</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5uyegsvhj5f5sbh7whuqe2ax</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:ldydqok76vf2y5zoikhgstyk">
+  <data key="d0">did:plc:ldydqok76vf2y5zoikhgstyk</data>
+  <data key="d1">ai-law-news.bsky.social</data>
+  <data key="d2">ai-law-news.bsky.social</data>
+  <data key="d3">Artificial Intelligence Watch</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ldydqok76vf2y5zoikhgstyk</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:f344lli5rl7ebmkqqvoq3tz4">
+  <data key="d0">did:plc:f344lli5rl7ebmkqqvoq3tz4</data>
+  <data key="d1">fds.wsocial.eu</data>
+  <data key="d2">fds.wsocial.eu</data>
+  <data key="d3">F.D. Shook III</data>
+  <data key="d4">https://bsky.app/profile/did:plc:f344lli5rl7ebmkqqvoq3tz4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">91</data>
+</node>
+<node id="did:plc:x64ddzhh4j42ebz5difaqqc6">
+  <data key="d0">did:plc:x64ddzhh4j42ebz5difaqqc6</data>
+  <data key="d1">fds3rd.bsky.social</data>
+  <data key="d2">fds3rd.bsky.social</data>
+  <data key="d3">F.D. Shook III</data>
+  <data key="d4">https://bsky.app/profile/did:plc:x64ddzhh4j42ebz5difaqqc6</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">91</data>
+</node>
+<node id="did:plc:3xggqh3h2ggtfe2f7roucgr7">
+  <data key="d0">did:plc:3xggqh3h2ggtfe2f7roucgr7</data>
+  <data key="d1">rkprsheadlines.bsky.social</data>
+  <data key="d2">rkprsheadlines.bsky.social</data>
+  <data key="d3">RKPRS Headlines</data>
+  <data key="d4">https://bsky.app/profile/did:plc:3xggqh3h2ggtfe2f7roucgr7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">23</data>
+</node>
+<node id="did:plc:i7ysyzlysijwlghqxdx7indm">
+  <data key="d0">did:plc:i7ysyzlysijwlghqxdx7indm</data>
+  <data key="d1">ilprogressnetwork.bsky.social</data>
+  <data key="d2">ilprogressnetwork.bsky.social</data>
+  <data key="d3">IL Progress Network</data>
+  <data key="d4">https://bsky.app/profile/did:plc:i7ysyzlysijwlghqxdx7indm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">23</data>
+</node>
+<node id="did:plc:4egcmh6gddfazu57s7hhzork">
+  <data key="d0">did:plc:4egcmh6gddfazu57s7hhzork</data>
+  <data key="d1">mailmansr.bsky.social</data>
+  <data key="d2">mailmansr.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:4egcmh6gddfazu57s7hhzork</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:5yvxi7ifij4pizlopvfpcovz">
+  <data key="d0">did:plc:5yvxi7ifij4pizlopvfpcovz</data>
+  <data key="d1">sunshinelaughter.bsky.social</data>
+  <data key="d2">sunshinelaughter.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:5yvxi7ifij4pizlopvfpcovz</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:5b52j7bfya4heoo2yodrdvjq">
+  <data key="d0">did:plc:5b52j7bfya4heoo2yodrdvjq</data>
+  <data key="d1">brooklynbriefly.bsky.social</data>
+  <data key="d2">brooklynbriefly.bsky.social</data>
+  <data key="d3">Brooklyn Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5b52j7bfya4heoo2yodrdvjq</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:qrttlllhmt5x5fefiy4tmrsk">
+  <data key="d0">did:plc:qrttlllhmt5x5fefiy4tmrsk</data>
+  <data key="d1">sfpoliticsbriefly.bsky.social</data>
+  <data key="d2">sfpoliticsbriefly.bsky.social</data>
+  <data key="d3">SF Politics Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qrttlllhmt5x5fefiy4tmrsk</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d0">did:plc:xv77sy7xyotdssxjqcpky633</data>
+  <data key="d1">sbsun.bsky.social</data>
+  <data key="d2">sbsun.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:xv77sy7xyotdssxjqcpky633</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:34jre5uqyb335dran2uocczn">
+  <data key="d0">did:plc:34jre5uqyb335dran2uocczn</data>
+  <data key="d1">fox29philly.bsky.social</data>
+  <data key="d2">fox29philly.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:34jre5uqyb335dran2uocczn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:kz2rkvdoe3pksjl3vidvs4bg">
+  <data key="d0">did:plc:kz2rkvdoe3pksjl3vidvs4bg</data>
+  <data key="d1">fox5dc.bsky.social</data>
+  <data key="d2">fox5dc.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:kz2rkvdoe3pksjl3vidvs4bg</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:4q3rsqpyhkowmogmzlppnryw">
+  <data key="d0">did:plc:4q3rsqpyhkowmogmzlppnryw</data>
+  <data key="d1">elena2514.bsky.social</data>
+  <data key="d2">elena2514.bsky.social</data>
+  <data key="d3">Elena</data>
+  <data key="d4">https://bsky.app/profile/did:plc:4q3rsqpyhkowmogmzlppnryw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">21</data>
+</node>
+<node id="did:plc:wjtygo3sogo52lfqnw3rk7jd">
+  <data key="d0">did:plc:wjtygo3sogo52lfqnw3rk7jd</data>
+  <data key="d1">julia25145.bsky.social</data>
+  <data key="d2">julia25145.bsky.social</data>
+  <data key="d3">Julia</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wjtygo3sogo52lfqnw3rk7jd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">21</data>
+</node>
+<node id="did:plc:6sj55dks7f6fg7gpdm5b4h4h">
+  <data key="d0">did:plc:6sj55dks7f6fg7gpdm5b4h4h</data>
+  <data key="d1">mywebtimes.bsky.social</data>
+  <data key="d2">mywebtimes.bsky.social</data>
+  <data key="d3">The Times - Shaw Local</data>
+  <data key="d4">https://bsky.app/profile/did:plc:6sj55dks7f6fg7gpdm5b4h4h</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">14</data>
+</node>
+<node id="did:plc:uki7el6kekho5f74mwx5nd4b">
+  <data key="d0">did:plc:uki7el6kekho5f74mwx5nd4b</data>
+  <data key="d1">morris-herald-news.bsky.social</data>
+  <data key="d2">morris-herald-news.bsky.social</data>
+  <data key="d3">Morris Herald-News - Shaw Local</data>
+  <data key="d4">https://bsky.app/profile/did:plc:uki7el6kekho5f74mwx5nd4b</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">14</data>
+</node>
+<node id="did:plc:a4crqcbggoj6hsplbpqac7pd">
+  <data key="d0">did:plc:a4crqcbggoj6hsplbpqac7pd</data>
+  <data key="d1">techlawjdsupra.bsky.social</data>
+  <data key="d2">techlawjdsupra.bsky.social</data>
+  <data key="d3">Tech Law News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:a4crqcbggoj6hsplbpqac7pd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d0">did:plc:lib2blrcbrhfc25uiutt3zfv</data>
+  <data key="d1">pressenterprise.bsky.social</data>
+  <data key="d2">pressenterprise.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:lib2blrcbrhfc25uiutt3zfv</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d0">did:plc:obnawak622s7xtopghrpqhlk</data>
+  <data key="d1">ocregister.bsky.social</data>
+  <data key="d2">ocregister.bsky.social</data>
+  <data key="d3">Orange County Register</data>
+  <data key="d4">https://bsky.app/profile/did:plc:obnawak622s7xtopghrpqhlk</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:do46s3u6h22vzu6nogkm4rc7">
+  <data key="d0">did:plc:do46s3u6h22vzu6nogkm4rc7</data>
+  <data key="d1">googeliart.bsky.social</data>
+  <data key="d2">googeliart.bsky.social</data>
+  <data key="d3">GoogeliArt 🦋💙PD</data>
+  <data key="d4">https://bsky.app/profile/did:plc:do46s3u6h22vzu6nogkm4rc7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:dmgs2ta2pn5cozpgz6acsnir">
+  <data key="d0">did:plc:dmgs2ta2pn5cozpgz6acsnir</data>
+  <data key="d1">kennedy852.bsky.social</data>
+  <data key="d2">kennedy852.bsky.social</data>
+  <data key="d3">Kennedy</data>
+  <data key="d4">https://bsky.app/profile/did:plc:dmgs2ta2pn5cozpgz6acsnir</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:necjnov34jpsdxdcryhjspxq">
+  <data key="d0">did:plc:necjnov34jpsdxdcryhjspxq</data>
+  <data key="d1">maya421.bsky.social</data>
+  <data key="d2">maya421.bsky.social</data>
+  <data key="d3">Maya</data>
+  <data key="d4">https://bsky.app/profile/did:plc:necjnov34jpsdxdcryhjspxq</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:3ohpyia64awqru4pbi3cnoi2">
+  <data key="d0">did:plc:3ohpyia64awqru4pbi3cnoi2</data>
+  <data key="d1">stevekornacki.xpost.bot</data>
+  <data key="d2">stevekornacki.xpost.bot</data>
+  <data key="d3">Steve Kornacki (unofficial bot)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:3ohpyia64awqru4pbi3cnoi2</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">29</data>
+</node>
+<node id="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d0">did:plc:pelo6xumerrhguahjjvtxqi5</data>
+  <data key="d1">ladailynews.bsky.social</data>
+  <data key="d2">ladailynews.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:pelo6xumerrhguahjjvtxqi5</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d0">did:plc:q625raqj22q5bq5pwdbu7v6d</data>
+  <data key="d1">redlandsnews.bsky.social</data>
+  <data key="d2">redlandsnews.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:q625raqj22q5bq5pwdbu7v6d</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:k6wqkednk2u73wbhfecwuqs4">
+  <data key="d0">did:plc:k6wqkednk2u73wbhfecwuqs4</data>
+  <data key="d1">lea4521.bsky.social</data>
+  <data key="d2">lea4521.bsky.social</data>
+  <data key="d3">Leah</data>
+  <data key="d4">https://bsky.app/profile/did:plc:k6wqkednk2u73wbhfecwuqs4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:zlxwgkchnvfhh6vxz6tphwby">
+  <data key="d0">did:plc:zlxwgkchnvfhh6vxz6tphwby</data>
+  <data key="d1">usnewsbriefly.bsky.social</data>
+  <data key="d2">usnewsbriefly.bsky.social</data>
+  <data key="d3">US News Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:sxgp5ntviizefohb4kuh3ydp">
+  <data key="d0">did:plc:sxgp5ntviizefohb4kuh3ydp</data>
+  <data key="d1">sanluisobispo.com</data>
+  <data key="d2">sanluisobispo.com</data>
+  <data key="d3">The Tribune</data>
+  <data key="d4">https://bsky.app/profile/did:plc:sxgp5ntviizefohb4kuh3ydp</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">12</data>
+</node>
+<node id="did:plc:qu4cwonxwebmym3qzpn5idrm">
+  <data key="d0">did:plc:qu4cwonxwebmym3qzpn5idrm</data>
+  <data key="d1">thirdactcreatives.bsky.social</data>
+  <data key="d2">thirdactcreatives.bsky.social</data>
+  <data key="d3">Third Act Creatives</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qu4cwonxwebmym3qzpn5idrm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">119</data>
+</node>
+<node id="did:plc:syx34twtfd2a6o4ejecntxcx">
+  <data key="d0">did:plc:syx34twtfd2a6o4ejecntxcx</data>
+  <data key="d1">tomorrowknowslady.bsky.social</data>
+  <data key="d2">tomorrowknowslady.bsky.social</data>
+  <data key="d3">Sherie Stark</data>
+  <data key="d4">https://bsky.app/profile/did:plc:syx34twtfd2a6o4ejecntxcx</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">119</data>
+</node>
+<node id="did:plc:ysavqtusf7kab6xqn2z4wvr4">
+  <data key="d0">did:plc:ysavqtusf7kab6xqn2z4wvr4</data>
+  <data key="d1">allis5214.bsky.social</data>
+  <data key="d2">allis5214.bsky.social</data>
+  <data key="d3">'	Allison</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ysavqtusf7kab6xqn2z4wvr4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">6</data>
+</node>
+<node id="did:plc:adlgtlonx7vwd6x4lqn3pmkn">
+  <data key="d0">did:plc:adlgtlonx7vwd6x4lqn3pmkn</data>
+  <data key="d1">the-wolves.bsky.social</data>
+  <data key="d2">the-wolves.bsky.social</data>
+  <data key="d3">The Wolves</data>
+  <data key="d4">https://bsky.app/profile/did:plc:adlgtlonx7vwd6x4lqn3pmkn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">85</data>
+</node>
+<node id="did:plc:sbq33gebi4i7xvsu7nzi67aw">
+  <data key="d0">did:plc:sbq33gebi4i7xvsu7nzi67aw</data>
+  <data key="d1">justingee69.bsky.social</data>
+  <data key="d2">justingee69.bsky.social</data>
+  <data key="d3">JustinGee69</data>
+  <data key="d4">https://bsky.app/profile/did:plc:sbq33gebi4i7xvsu7nzi67aw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">85</data>
+</node>
+<node id="did:plc:cimtnpntuzrl5eknqgwqtks5">
+  <data key="d0">did:plc:cimtnpntuzrl5eknqgwqtks5</data>
+  <data key="d1">portlandbriefly.bsky.social</data>
+  <data key="d2">portlandbriefly.bsky.social</data>
+  <data key="d3">Portland Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:cimtnpntuzrl5eknqgwqtks5</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:fscesytji4j5xookwdn5n7mm">
+  <data key="d0">did:plc:fscesytji4j5xookwdn5n7mm</data>
+  <data key="d1">californiabriefly.bsky.social</data>
+  <data key="d2">californiabriefly.bsky.social</data>
+  <data key="d3">California Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fscesytji4j5xookwdn5n7mm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:wobd7kca6ine2hjnyoaxsbai">
+  <data key="d0">did:plc:wobd7kca6ine2hjnyoaxsbai</data>
+  <data key="d1">ohiocapitaljournal.com</data>
+  <data key="d2">ohiocapitaljournal.com</data>
+  <data key="d3">Ohio Capital Journal</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wobd7kca6ine2hjnyoaxsbai</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">126</data>
+</node>
+<node id="did:plc:zc4ai4vz3flwlgto4fc4zwu3">
+  <data key="d0">did:plc:zc4ai4vz3flwlgto4fc4zwu3</data>
+  <data key="d1">daviddewitt.bsky.social</data>
+  <data key="d2">daviddewitt.bsky.social</data>
+  <data key="d3">David DeWitt</data>
+  <data key="d4">https://bsky.app/profile/did:plc:zc4ai4vz3flwlgto4fc4zwu3</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">126</data>
+</node>
+<node id="did:plc:y6rlpkr6isjv6xhbkr6h5waq">
+  <data key="d0">did:plc:y6rlpkr6isjv6xhbkr6h5waq</data>
+  <data key="d1">fox8live.com</data>
+  <data key="d2">fox8live.com</data>
+  <data key="d3">Fox 8 Nola</data>
+  <data key="d4">https://bsky.app/profile/did:plc:y6rlpkr6isjv6xhbkr6h5waq</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">4</data>
+</node>
+<node id="did:plc:yvqeynrczqvphzcrjh24s5zf">
+  <data key="d0">did:plc:yvqeynrczqvphzcrjh24s5zf</data>
+  <data key="d1">1011now.com</data>
+  <data key="d2">1011now.com</data>
+  <data key="d3">10/11 News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:yvqeynrczqvphzcrjh24s5zf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">4</data>
+</node>
+<node id="did:plc:2ev6upjawadajtbcqm3ev75h">
+  <data key="d0">did:plc:2ev6upjawadajtbcqm3ev75h</data>
+  <data key="d1">polymarket.com</data>
+  <data key="d2">polymarket.com</data>
+  <data key="d3">Polymarket</data>
+  <data key="d4">https://bsky.app/profile/did:plc:2ev6upjawadajtbcqm3ev75h</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">67</data>
+</node>
+<node id="did:plc:wzlw5nsbpcebsiccs6iu7ipj">
+  <data key="d0">did:plc:wzlw5nsbpcebsiccs6iu7ipj</data>
+  <data key="d1">polymarket.extwitter.link</data>
+  <data key="d2">polymarket.extwitter.link</data>
+  <data key="d3">Polymarket</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wzlw5nsbpcebsiccs6iu7ipj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">67</data>
+</node>
+<node id="did:plc:5ztrh4nttuubio62qt5b6yhc">
+  <data key="d0">did:plc:5ztrh4nttuubio62qt5b6yhc</data>
+  <data key="d1">healthcarebriefly.bsky.social</data>
+  <data key="d2">healthcarebriefly.bsky.social</data>
+  <data key="d3">Health Care Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5ztrh4nttuubio62qt5b6yhc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:qm5ivgnwpgatixgvuix6lar2">
+  <data key="d0">did:plc:qm5ivgnwpgatixgvuix6lar2</data>
+  <data key="d1">modbee.com</data>
+  <data key="d2">modbee.com</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:qm5ivgnwpgatixgvuix6lar2</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">12</data>
+</node>
+<node id="did:plc:3puasdpkirunzjpipdtxq46b">
+  <data key="d0">did:plc:3puasdpkirunzjpipdtxq46b</data>
+  <data key="d1">shaw-local-news.bsky.social</data>
+  <data key="d2">shaw-local-news.bsky.social</data>
+  <data key="d3">Shaw Local News Network</data>
+  <data key="d4">https://bsky.app/profile/did:plc:3puasdpkirunzjpipdtxq46b</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">14</data>
+</node>
+<node id="did:plc:c2cm57b252za4vey5rcs4l7s">
+  <data key="d0">did:plc:c2cm57b252za4vey5rcs4l7s</data>
+  <data key="d1">daily-chronicle.bsky.social</data>
+  <data key="d2">daily-chronicle.bsky.social</data>
+  <data key="d3">Daily Chronicle - Shaw Local</data>
+  <data key="d4">https://bsky.app/profile/did:plc:c2cm57b252za4vey5rcs4l7s</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">14</data>
+</node>
+<node id="did:plc:5ojekzzv6wft33qjpaofamjj">
+  <data key="d0">did:plc:5ojekzzv6wft33qjpaofamjj</data>
+  <data key="d1">ilgiorno.bsky.social</data>
+  <data key="d2">ilgiorno.bsky.social</data>
+  <data key="d3">Il Giorno</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5ojekzzv6wft33qjpaofamjj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">19</data>
+</node>
+<node id="did:plc:lnti7l2agimkhsiexu27jqy7">
+  <data key="d0">did:plc:lnti7l2agimkhsiexu27jqy7</data>
+  <data key="d1">lanazione.bsky.social</data>
+  <data key="d2">lanazione.bsky.social</data>
+  <data key="d3">La Nazione</data>
+  <data key="d4">https://bsky.app/profile/did:plc:lnti7l2agimkhsiexu27jqy7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">19</data>
+</node>
+<node id="did:plc:dcf2j5r6ytmgxfeljuegrljj">
+  <data key="d0">did:plc:dcf2j5r6ytmgxfeljuegrljj</data>
+  <data key="d1">chris7ben.bsky.social</data>
+  <data key="d2">chris7ben.bsky.social</data>
+  <data key="d3">Chris7ben</data>
+  <data key="d4">https://bsky.app/profile/did:plc:dcf2j5r6ytmgxfeljuegrljj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">46</data>
+</node>
+<node id="did:plc:ubkj4wojcbr5uqngzppcv6di">
+  <data key="d0">did:plc:ubkj4wojcbr5uqngzppcv6di</data>
+  <data key="d1">chris7ben1.wsocial.eu</data>
+  <data key="d2">chris7ben1.wsocial.eu</data>
+  <data key="d3">Chris Fry</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ubkj4wojcbr5uqngzppcv6di</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">46</data>
+</node>
+<node id="did:plc:fmvtfcimrakdc45obwj6u36i">
+  <data key="d0">did:plc:fmvtfcimrakdc45obwj6u36i</data>
+  <data key="d1">fightthefire.bsky.social</data>
+  <data key="d2">fightthefire.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:fmvtfcimrakdc45obwj6u36i</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">132</data>
+</node>
+<node id="did:plc:zxzdh6rfywlc6rhh2atpxglf">
+  <data key="d0">did:plc:zxzdh6rfywlc6rhh2atpxglf</data>
+  <data key="d1">samxbellamy.bsky.social</data>
+  <data key="d2">samxbellamy.bsky.social</data>
+  <data key="d3">Sam Bellamy</data>
+  <data key="d4">https://bsky.app/profile/did:plc:zxzdh6rfywlc6rhh2atpxglf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">132</data>
+</node>
+<node id="did:plc:2vyrsbbsxnsfwzv5vdefmsww">
+  <data key="d0">did:plc:2vyrsbbsxnsfwzv5vdefmsww</data>
+  <data key="d1">chchnews.bsky.social</data>
+  <data key="d2">chchnews.bsky.social</data>
+  <data key="d3">CHCH News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:2vyrsbbsxnsfwzv5vdefmsww</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">71</data>
+</node>
+<node id="did:plc:3u34wfkamlrxdvck5ilio6hl">
+  <data key="d0">did:plc:3u34wfkamlrxdvck5ilio6hl</data>
+  <data key="d1">morninglive.bsky.social</data>
+  <data key="d2">morninglive.bsky.social</data>
+  <data key="d3">Morning Live</data>
+  <data key="d4">https://bsky.app/profile/did:plc:3u34wfkamlrxdvck5ilio6hl</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">71</data>
+</node>
+<node id="did:plc:4z3yzw36v7ywbf5cqh54nmxz">
+  <data key="d0">did:plc:4z3yzw36v7ywbf5cqh54nmxz</data>
+  <data key="d1">channelnewsasia.bsky.social</data>
+  <data key="d2">channelnewsasia.bsky.social</data>
+  <data key="d3">CNA</data>
+  <data key="d4">https://bsky.app/profile/did:plc:4z3yzw36v7ywbf5cqh54nmxz</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">30</data>
+</node>
+<node id="did:plc:ekixxjxw7stz5vjy7qdcavsy">
+  <data key="d0">did:plc:ekixxjxw7stz5vjy7qdcavsy</data>
+  <data key="d1">codaily.bsky.social</data>
+  <data key="d2">codaily.bsky.social</data>
+  <data key="d3">Central Oregon Daily News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ekixxjxw7stz5vjy7qdcavsy</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">30</data>
+</node>
+<node id="did:plc:bgt62gzl3y5ke7b45xi5vkvu">
+  <data key="d0">did:plc:bgt62gzl3y5ke7b45xi5vkvu</data>
+  <data key="d1">bsfavourite.bsky.social</data>
+  <data key="d2">bsfavourite.bsky.social</data>
+  <data key="d3">BS Favourite AI Bot</data>
+  <data key="d4">https://bsky.app/profile/did:plc:bgt62gzl3y5ke7b45xi5vkvu</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:flijdq6nzuscczuhvv2lt7bp">
+  <data key="d0">did:plc:flijdq6nzuscczuhvv2lt7bp</data>
+  <data key="d1">newsmax.com</data>
+  <data key="d2">newsmax.com</data>
+  <data key="d3">NEWSMAX</data>
+  <data key="d4">https://bsky.app/profile/did:plc:flijdq6nzuscczuhvv2lt7bp</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:gxth5cs4agaacxg6spzths7i">
+  <data key="d0">did:plc:gxth5cs4agaacxg6spzths7i</data>
+  <data key="d1">stargazeus.bsky.social</data>
+  <data key="d2">stargazeus.bsky.social</data>
+  <data key="d3">Star Gaze US</data>
+  <data key="d4">https://bsky.app/profile/did:plc:gxth5cs4agaacxg6spzths7i</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">11</data>
+</node>
+<node id="did:plc:box3rajkwczck5ilttk2vyif">
+  <data key="d0">did:plc:box3rajkwczck5ilttk2vyif</data>
+  <data key="d1">cryptobriefly.bsky.social</data>
+  <data key="d2">cryptobriefly.bsky.social</data>
+  <data key="d3">Cryptocurrency Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:box3rajkwczck5ilttk2vyif</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:fxn6vihdq4bfbvpoy2kehxi3">
+  <data key="d0">did:plc:fxn6vihdq4bfbvpoy2kehxi3</data>
+  <data key="d1">thedailystarlet.bsky.social</data>
+  <data key="d2">thedailystarlet.bsky.social</data>
+  <data key="d3">The Daily Starlet</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fxn6vihdq4bfbvpoy2kehxi3</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">11</data>
+</node>
+<node id="did:plc:k5zmfx5ssbk4by7p4jjwrpxb">
+  <data key="d0">did:plc:k5zmfx5ssbk4by7p4jjwrpxb</data>
+  <data key="d1">qnazionale.bsky.social</data>
+  <data key="d2">qnazionale.bsky.social</data>
+  <data key="d3">Quotidiano Nazionale</data>
+  <data key="d4">https://bsky.app/profile/did:plc:k5zmfx5ssbk4by7p4jjwrpxb</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">19</data>
+</node>
+<node id="did:plc:lvgofxnakofmb4aoxxjgyayc">
+  <data key="d0">did:plc:lvgofxnakofmb4aoxxjgyayc</data>
+  <data key="d1">assignedmedia.org</data>
+  <data key="d2">assignedmedia.org</data>
+  <data key="d3">Assigned Media</data>
+  <data key="d4">https://bsky.app/profile/did:plc:lvgofxnakofmb4aoxxjgyayc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">49</data>
+</node>
+<node id="did:plc:mvnvc7exjyxy32tfnx7dkj3r">
+  <data key="d0">did:plc:mvnvc7exjyxy32tfnx7dkj3r</data>
+  <data key="d1">rikiwilchins.bsky.social</data>
+  <data key="d2">rikiwilchins.bsky.social</data>
+  <data key="d3">Riki Wilchins</data>
+  <data key="d4">https://bsky.app/profile/did:plc:mvnvc7exjyxy32tfnx7dkj3r</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">49</data>
+</node>
+<node id="did:plc:yijb5gq3u57hll33nmuqzjtr">
+  <data key="d0">did:plc:yijb5gq3u57hll33nmuqzjtr</data>
+  <data key="d1">darlaschwartz.bsky.social</data>
+  <data key="d2">darlaschwartz.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:yijb5gq3u57hll33nmuqzjtr</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">16</data>
+</node>
+<node id="did:plc:gwihi3uoh3dahj3m4haniv6x">
+  <data key="d0">did:plc:gwihi3uoh3dahj3m4haniv6x</data>
+  <data key="d1">fox7austin.bsky.social</data>
+  <data key="d2">fox7austin.bsky.social</data>
+  <data key="d3">FOX 7 Austin</data>
+  <data key="d4">https://bsky.app/profile/did:plc:gwihi3uoh3dahj3m4haniv6x</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:wvmccmcpdioebprvqhbaqwiu">
+  <data key="d0">did:plc:wvmccmcpdioebprvqhbaqwiu</data>
+  <data key="d1">fox26houston.bsky.social</data>
+  <data key="d2">fox26houston.bsky.social</data>
+  <data key="d3">FOX 26 Houston</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wvmccmcpdioebprvqhbaqwiu</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:axk27tc565b2dsjwrtjwd4az">
+  <data key="d0">did:plc:axk27tc565b2dsjwrtjwd4az</data>
+  <data key="d1">osagecomesbackhome.bsky.social</data>
+  <data key="d2">osagecomesbackhome.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:axk27tc565b2dsjwrtjwd4az</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">16</data>
+</node>
+<node id="did:plc:qrsogso5aw2o6y6meie4pspk">
+  <data key="d0">did:plc:qrsogso5aw2o6y6meie4pspk</data>
+  <data key="d1">fox5atlanta.bsky.social</data>
+  <data key="d2">fox5atlanta.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:qrsogso5aw2o6y6meie4pspk</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:2w45zyhuklwihpdc7oj3mi63">
+  <data key="d0">did:plc:2w45zyhuklwihpdc7oj3mi63</data>
+  <data key="d1">forbes.com</data>
+  <data key="d2">forbes.com</data>
+  <data key="d3">Forbes</data>
+  <data key="d4">https://bsky.app/profile/did:plc:2w45zyhuklwihpdc7oj3mi63</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">57</data>
+</node>
+<node id="did:plc:5zf5fxxqe6btwlmcgolnahyb">
+  <data key="d0">did:plc:5zf5fxxqe6btwlmcgolnahyb</data>
+  <data key="d1">forbestest.bsky.social</data>
+  <data key="d2">forbestest.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:5zf5fxxqe6btwlmcgolnahyb</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">57</data>
+</node>
+<node id="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d0">did:plc:cmlvj4emzovwuuvj5zi7rtpl</data>
+  <data key="d1">whittierdailynews.bsky.social</data>
+  <data key="d2">whittierdailynews.bsky.social</data>
+  <data key="d3">Whittier Daily News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:cmlvj4emzovwuuvj5zi7rtpl</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">2</data>
+</node>
+<node id="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d0">did:plc:k5nhe2cypeis5o2nzwvsdefw</data>
+  <data key="d1">businessbriefly.bsky.social</data>
+  <data key="d2">businessbriefly.bsky.social</data>
+  <data key="d3">Business Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:k5nhe2cypeis5o2nzwvsdefw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:5oxnjt7sug5pczkrgviuzyms">
+  <data key="d0">did:plc:5oxnjt7sug5pczkrgviuzyms</data>
+  <data key="d1">nklln-nrd.bsky.social</data>
+  <data key="d2">nklln-nrd.bsky.social</data>
+  <data key="d3">J. McDoe  ⫷⫸  ⩤⩥ ⩹⩺</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5oxnjt7sug5pczkrgviuzyms</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">28</data>
+</node>
+<node id="did:plc:pavt775rsubl35v2xvktuzks">
+  <data key="d0">did:plc:pavt775rsubl35v2xvktuzks</data>
+  <data key="d1">topnewsde.bsky.social</data>
+  <data key="d2">topnewsde.bsky.social</data>
+  <data key="d3">🅽ew🆂mart DE 🍋‍🟩 Vitamin C gegen Fake News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:pavt775rsubl35v2xvktuzks</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">28</data>
+</node>
+<node id="did:plc:ne7m7b4d5kh6olknylykzsvb">
+  <data key="d0">did:plc:ne7m7b4d5kh6olknylykzsvb</data>
+  <data key="d1">theage.nzcow.com</data>
+  <data key="d2">theage.nzcow.com</data>
+  <data key="d3">The Age (unofficial)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ne7m7b4d5kh6olknylykzsvb</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">110</data>
+</node>
+<node id="did:plc:wmr6nx6bl2biemfsvbm3y54i">
+  <data key="d0">did:plc:wmr6nx6bl2biemfsvbm3y54i</data>
+  <data key="d1">smhaustralia.nzcow.com</data>
+  <data key="d2">smhaustralia.nzcow.com</data>
+  <data key="d3">The Sydney Morning Herald (unofficial)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wmr6nx6bl2biemfsvbm3y54i</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">110</data>
+</node>
+<node id="did:plc:dsesa2b34wurq547s3gdezdi">
+  <data key="d0">did:plc:dsesa2b34wurq547s3gdezdi</data>
+  <data key="d1">spintaxi.bsky.social</data>
+  <data key="d2">spintaxi.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:dsesa2b34wurq547s3gdezdi</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">60</data>
+</node>
+<node id="did:plc:jvhjxdalvfj2rd2ub7vjiefe">
+  <data key="d0">did:plc:jvhjxdalvfj2rd2ub7vjiefe</data>
+  <data key="d1">losangelescomedy.bsky.social</data>
+  <data key="d2">losangelescomedy.bsky.social</data>
+  <data key="d3">Los Angeles Comedy Clubs</data>
+  <data key="d4">https://bsky.app/profile/did:plc:jvhjxdalvfj2rd2ub7vjiefe</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">60</data>
+</node>
+<node id="did:plc:gmdxpirxrs2c72qjrg35omlm">
+  <data key="d0">did:plc:gmdxpirxrs2c72qjrg35omlm</data>
+  <data key="d1">naomi6325.bsky.social</data>
+  <data key="d2">naomi6325.bsky.social</data>
+  <data key="d3">Naomi</data>
+  <data key="d4">https://bsky.app/profile/did:plc:gmdxpirxrs2c72qjrg35omlm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">21</data>
+</node>
+<node id="did:plc:nw2emc4ifcypcggaj7lqn23i">
+  <data key="d0">did:plc:nw2emc4ifcypcggaj7lqn23i</data>
+  <data key="d1">wsfa.com</data>
+  <data key="d2">wsfa.com</data>
+  <data key="d3">WSFA 12 News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:nw2emc4ifcypcggaj7lqn23i</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">4</data>
+</node>
+<node id="did:plc:cx7tesusnhut7oh7vhywy2fp">
+  <data key="d0">did:plc:cx7tesusnhut7oh7vhywy2fp</data>
+  <data key="d1">ilpolitihub.bsky.social</data>
+  <data key="d2">ilpolitihub.bsky.social</data>
+  <data key="d3">IL Politihub</data>
+  <data key="d4">https://bsky.app/profile/did:plc:cx7tesusnhut7oh7vhywy2fp</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">23</data>
+</node>
+<node id="did:plc:5b2jzuhvzswb55pihqnavphd">
+  <data key="d0">did:plc:5b2jzuhvzswb55pihqnavphd</data>
+  <data key="d1">uncommonsenseshow.bsky.social</data>
+  <data key="d2">uncommonsenseshow.bsky.social</data>
+  <data key="d3">Uncommon Sense with Josh Colletta</data>
+  <data key="d4">https://bsky.app/profile/did:plc:5b2jzuhvzswb55pihqnavphd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">75</data>
+</node>
+<node id="did:plc:hdikya74mrelh2xd64efr6a6">
+  <data key="d0">did:plc:hdikya74mrelh2xd64efr6a6</data>
+  <data key="d1">joshcolletta.bsky.social</data>
+  <data key="d2">joshcolletta.bsky.social</data>
+  <data key="d3">Josh Colletta ($18 / $8,000), professional loudmouth</data>
+  <data key="d4">https://bsky.app/profile/did:plc:hdikya74mrelh2xd64efr6a6</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">75</data>
+</node>
+<node id="did:plc:fyg2a4v2tppe462mm3wgzs6e">
+  <data key="d0">did:plc:fyg2a4v2tppe462mm3wgzs6e</data>
+  <data key="d1">kurtsh.mastodon.social.ap.brid.gy</data>
+  <data key="d2">kurtsh.mastodon.social.ap.brid.gy</data>
+  <data key="d3">kurtsh</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fyg2a4v2tppe462mm3wgzs6e</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">104</data>
+</node>
+<node id="did:plc:jwa3orqocf3rbstky2xv2muf">
+  <data key="d0">did:plc:jwa3orqocf3rbstky2xv2muf</data>
+  <data key="d1">kurtsh.bsky.social</data>
+  <data key="d2">kurtsh.bsky.social</data>
+  <data key="d3">kurtsh</data>
+  <data key="d4">https://bsky.app/profile/did:plc:jwa3orqocf3rbstky2xv2muf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">104</data>
+</node>
+<node id="did:plc:nr5zcjdc6kui4ymaiowvh3n6">
+  <data key="d0">did:plc:nr5zcjdc6kui4ymaiowvh3n6</data>
+  <data key="d1">lawbriefly.bsky.social</data>
+  <data key="d2">lawbriefly.bsky.social</data>
+  <data key="d3">Law Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:nr5zcjdc6kui4ymaiowvh3n6</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:bz3sz5avcfmda6xrgabj7n7k">
+  <data key="d0">did:plc:bz3sz5avcfmda6xrgabj7n7k</data>
+  <data key="d1">ilrestodelcarlino.bsky.social</data>
+  <data key="d2">ilrestodelcarlino.bsky.social</data>
+  <data key="d3">il Resto del Carlino</data>
+  <data key="d4">https://bsky.app/profile/did:plc:bz3sz5avcfmda6xrgabj7n7k</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">19</data>
+</node>
+<node id="did:plc:fdpjoho6y6nlm6uhqgnavtt4">
+  <data key="d0">did:plc:fdpjoho6y6nlm6uhqgnavtt4</data>
+  <data key="d1">spectrumnewsca.bsky.social</data>
+  <data key="d2">spectrumnewsca.bsky.social</data>
+  <data key="d3">Spectrum News California</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fdpjoho6y6nlm6uhqgnavtt4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">94</data>
+</node>
+<node id="did:plc:rm5e7elgiqomerog4ahdddbp">
+  <data key="d0">did:plc:rm5e7elgiqomerog4ahdddbp</data>
+  <data key="d1">spectrumnews1socal.bsky.social</data>
+  <data key="d2">spectrumnews1socal.bsky.social</data>
+  <data key="d3">Spectrum News 1 SoCal</data>
+  <data key="d4">https://bsky.app/profile/did:plc:rm5e7elgiqomerog4ahdddbp</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">94</data>
+</node>
+<node id="did:plc:jlf6u3amiq5qgpwtiyedp7os">
+  <data key="d0">did:plc:jlf6u3amiq5qgpwtiyedp7os</data>
+  <data key="d1">bizintelbriefly.bsky.social</data>
+  <data key="d2">bizintelbriefly.bsky.social</data>
+  <data key="d3">Business Intelligence Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:jlf6u3amiq5qgpwtiyedp7os</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:yok3ji5ojov7fh7ptw52itpn">
+  <data key="d0">did:plc:yok3ji5ojov7fh7ptw52itpn</data>
+  <data key="d1">5newmanl.bsky.social</data>
+  <data key="d2">5newmanl.bsky.social</data>
+  <data key="d3">Lee</data>
+  <data key="d4">https://bsky.app/profile/did:plc:yok3ji5ojov7fh7ptw52itpn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:sfxhqcmzeo62twinkagknojj">
+  <data key="d0">did:plc:sfxhqcmzeo62twinkagknojj</data>
+  <data key="d1">thecut.com</data>
+  <data key="d2">thecut.com</data>
+  <data key="d3">The Cut</data>
+  <data key="d4">https://bsky.app/profile/did:plc:sfxhqcmzeo62twinkagknojj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">27</data>
+</node>
+<node id="did:plc:4lwh2iz3jjex36udrlb4ocsi">
+  <data key="d0">did:plc:4lwh2iz3jjex36udrlb4ocsi</data>
+  <data key="d1">fox9mn.bsky.social</data>
+  <data key="d2">fox9mn.bsky.social</data>
+  <data key="d3">FOX 9</data>
+  <data key="d4">https://bsky.app/profile/did:plc:4lwh2iz3jjex36udrlb4ocsi</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:naxmvvxmg2ihdqj4l77e6nu7">
+  <data key="d0">did:plc:naxmvvxmg2ihdqj4l77e6nu7</data>
+  <data key="d1">mediabusters6.bsky.social</data>
+  <data key="d2">mediabusters6.bsky.social</data>
+  <data key="d3">Boehlert Media Busters</data>
+  <data key="d4">https://bsky.app/profile/did:plc:naxmvvxmg2ihdqj4l77e6nu7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">109</data>
+</node>
+<node id="did:plc:yzt25olltf4fw5ovq53ybmag">
+  <data key="d0">did:plc:yzt25olltf4fw5ovq53ybmag</data>
+  <data key="d1">sueinrockville.bsky.social</data>
+  <data key="d2">sueinrockville.bsky.social</data>
+  <data key="d3">Sue in Rockville 💙🦋💙🦋💙🦋</data>
+  <data key="d4">https://bsky.app/profile/did:plc:yzt25olltf4fw5ovq53ybmag</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">109</data>
+</node>
+<node id="did:plc:mw3wyabmuqepjtglngn3yldg">
+  <data key="d0">did:plc:mw3wyabmuqepjtglngn3yldg</data>
+  <data key="d1">venturebriefly.bsky.social</data>
+  <data key="d2">venturebriefly.bsky.social</data>
+  <data key="d3">Venture Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:mw3wyabmuqepjtglngn3yldg</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:zoadz3eftektadckxylgym65">
+  <data key="d0">did:plc:zoadz3eftektadckxylgym65</data>
+  <data key="d1">govt-contracting.bsky.social</data>
+  <data key="d2">govt-contracting.bsky.social</data>
+  <data key="d3">Government Contracting Law News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:zoadz3eftektadckxylgym65</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:rcizb7dtzyjtkvjgs4iwwfio">
+  <data key="d0">did:plc:rcizb7dtzyjtkvjgs4iwwfio</data>
+  <data key="d1">fresnobee.com</data>
+  <data key="d2">fresnobee.com</data>
+  <data key="d3">The Fresno Bee</data>
+  <data key="d4">https://bsky.app/profile/did:plc:rcizb7dtzyjtkvjgs4iwwfio</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">12</data>
+</node>
+<node id="did:plc:4laxa3ofi7e2h6whl2pa6dvl">
+  <data key="d0">did:plc:4laxa3ofi7e2h6whl2pa6dvl</data>
+  <data key="d1">paolo-calleri.de</data>
+  <data key="d2">paolo-calleri.de</data>
+  <data key="d3">Paolo Calleri</data>
+  <data key="d4">https://bsky.app/profile/did:plc:4laxa3ofi7e2h6whl2pa6dvl</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">55</data>
+</node>
+<node id="did:plc:otq2zaw7ee2qlfuqsry2yacs">
+  <data key="d0">did:plc:otq2zaw7ee2qlfuqsry2yacs</data>
+  <data key="d1">p-calleri.mastodon.social.ap.brid.gy</data>
+  <data key="d2">p-calleri.mastodon.social.ap.brid.gy</data>
+  <data key="d3">Paolo Calleri</data>
+  <data key="d4">https://bsky.app/profile/did:plc:otq2zaw7ee2qlfuqsry2yacs</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">55</data>
+</node>
+<node id="did:plc:brqo5lus6rzmumd2ikk5i7s5">
+  <data key="d0">did:plc:brqo5lus6rzmumd2ikk5i7s5</data>
+  <data key="d1">dandbeargr.bsky.social</data>
+  <data key="d2">dandbeargr.bsky.social</data>
+  <data key="d3">DanDBearGR</data>
+  <data key="d4">https://bsky.app/profile/did:plc:brqo5lus6rzmumd2ikk5i7s5</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">51</data>
+</node>
+<node id="did:plc:s255o3k5amfsma4dzutnrkw7">
+  <data key="d0">did:plc:s255o3k5amfsma4dzutnrkw7</data>
+  <data key="d1">danielpaul426.bsky.social</data>
+  <data key="d2">danielpaul426.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:s255o3k5amfsma4dzutnrkw7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">51</data>
+</node>
+<node id="did:plc:77koeou2govllpk6spetgc67">
+  <data key="d0">did:plc:77koeou2govllpk6spetgc67</data>
+  <data key="d1">sytm.bsky.social</data>
+  <data key="d2">sytm.bsky.social</data>
+  <data key="d3">SYTM Accounting and Consulting Inc</data>
+  <data key="d4">https://bsky.app/profile/did:plc:77koeou2govllpk6spetgc67</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">82</data>
+</node>
+<node id="did:plc:qyvkpectvki2vnwj7jarquyf">
+  <data key="d0">did:plc:qyvkpectvki2vnwj7jarquyf</data>
+  <data key="d1">chngtre.bsky.social</data>
+  <data key="d2">chngtre.bsky.social</data>
+  <data key="d3">Changing Trends and Times</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qyvkpectvki2vnwj7jarquyf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">82</data>
+</node>
+<node id="did:plc:bslc4rymjysuc26ktjoyewqw">
+  <data key="d0">did:plc:bslc4rymjysuc26ktjoyewqw</data>
+  <data key="d1">monashnews.bsky.social</data>
+  <data key="d2">monashnews.bsky.social</data>
+  <data key="d3">Monash News</data>
+  <data key="d4">https://bsky.app/profile/did:plc:bslc4rymjysuc26ktjoyewqw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">15</data>
+</node>
+<node id="did:plc:7opo7wtokbnglq3k4pjfwzpw">
+  <data key="d0">did:plc:7opo7wtokbnglq3k4pjfwzpw</data>
+  <data key="d1">sentinelcolorado.com</data>
+  <data key="d2">sentinelcolorado.com</data>
+  <data key="d3">The Sentinel in Aurora</data>
+  <data key="d4">https://bsky.app/profile/did:plc:7opo7wtokbnglq3k4pjfwzpw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">84</data>
+</node>
+<node id="did:plc:ggde5icrtttuavxkwxmbcjk4">
+  <data key="d0">did:plc:ggde5icrtttuavxkwxmbcjk4</data>
+  <data key="d1">editordaveperry.bsky.social</data>
+  <data key="d2">editordaveperry.bsky.social</data>
+  <data key="d3">EditorDavePerry</data>
+  <data key="d4">https://bsky.app/profile/did:plc:ggde5icrtttuavxkwxmbcjk4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">84</data>
+</node>
+<node id="did:plc:icbs4yl2ebvnkyhxo2irdisq">
+  <data key="d0">did:plc:icbs4yl2ebvnkyhxo2irdisq</data>
+  <data key="d1">michelstmichel.bsky.social</data>
+  <data key="d2">michelstmichel.bsky.social</data>
+  <data key="d3">🔥🗡️Michel St.Michel (👿🔪🩸Bullfight🚫Ban🇺🇸US)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:icbs4yl2ebvnkyhxo2irdisq</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">114</data>
+</node>
+<node id="did:plc:pgani7i3s3gxx6yfi6s5lntt">
+  <data key="d0">did:plc:pgani7i3s3gxx6yfi6s5lntt</data>
+  <data key="d1">stmichelofchrist.bsky.social</data>
+  <data key="d2">stmichelofchrist.bsky.social</data>
+  <data key="d3">🔥🗡️St.Michelof👑✝️Christ (👿🔪🩸Bullfight🚫Ban🇺🇸US).</data>
+  <data key="d4">https://bsky.app/profile/did:plc:pgani7i3s3gxx6yfi6s5lntt</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">114</data>
+</node>
+<node id="did:plc:7l7ve2ildbuee573lkioquyp">
+  <data key="d0">did:plc:7l7ve2ildbuee573lkioquyp</data>
+  <data key="d1">mrsquirrel.bsky.social</data>
+  <data key="d2">mrsquirrel.bsky.social</data>
+  <data key="d3">EvilBunny Pottymouth Resists The Cultists every day!</data>
+  <data key="d4">https://bsky.app/profile/did:plc:7l7ve2ildbuee573lkioquyp</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">58</data>
+</node>
+<node id="did:plc:tid6vd43z5i4tt4eqsduj5nn">
+  <data key="d0">did:plc:tid6vd43z5i4tt4eqsduj5nn</data>
+  <data key="d1">bunnylawyer.bsky.social</data>
+  <data key="d2">bunnylawyer.bsky.social</data>
+  <data key="d3">Mr. Bunny's Lawyer</data>
+  <data key="d4">https://bsky.app/profile/did:plc:tid6vd43z5i4tt4eqsduj5nn</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">58</data>
+</node>
+<node id="did:plc:fkwl6tbnev3vdx63bippmscy">
+  <data key="d0">did:plc:fkwl6tbnev3vdx63bippmscy</data>
+  <data key="d1">radiofreeameri.ca</data>
+  <data key="d2">radiofreeameri.ca</data>
+  <data key="d3">Radio Free America</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fkwl6tbnev3vdx63bippmscy</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">9</data>
+</node>
+<node id="did:plc:rswl63o7qgvtwidh472ovycv">
+  <data key="d0">did:plc:rswl63o7qgvtwidh472ovycv</data>
+  <data key="d1">handle.invalid (did:plc:rswl63o7qgvtwidh472ovycv)</data>
+  <data key="d2">handle.invalid</data>
+  <data key="d3">Radio Free America</data>
+  <data key="d4">https://bsky.app/profile/did:plc:rswl63o7qgvtwidh472ovycv</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">9</data>
+</node>
+<node id="did:plc:pfslomwx7xmjr2soppucnyee">
+  <data key="d0">did:plc:pfslomwx7xmjr2soppucnyee</data>
+  <data key="d1">securitieslaw.bsky.social</data>
+  <data key="d2">securitieslaw.bsky.social</data>
+  <data key="d3">Securities Law</data>
+  <data key="d4">https://bsky.app/profile/did:plc:pfslomwx7xmjr2soppucnyee</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">5</data>
+</node>
+<node id="did:plc:cqlecccbzftvfapzpbb6ixzg">
+  <data key="d0">did:plc:cqlecccbzftvfapzpbb6ixzg</data>
+  <data key="d1">dillonfuhrmankyma.bsky.social</data>
+  <data key="d2">dillonfuhrmankyma.bsky.social</data>
+  <data key="d3">Dillon Fuhrman</data>
+  <data key="d4">https://bsky.app/profile/did:plc:cqlecccbzftvfapzpbb6ixzg</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">89</data>
+</node>
+<node id="did:plc:ojs3pdc6vbk6rxaohacrbkx4">
+  <data key="d0">did:plc:ojs3pdc6vbk6rxaohacrbkx4</data>
+  <data key="d1">kyma-tv.bsky.social</data>
+  <data key="d2">kyma-tv.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:ojs3pdc6vbk6rxaohacrbkx4</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">89</data>
+</node>
+<node id="did:plc:f5cs36k76hcpjm7nx46t4bdm">
+  <data key="d0">did:plc:f5cs36k76hcpjm7nx46t4bdm</data>
+  <data key="d1">smc42.bsky.social</data>
+  <data key="d2">smc42.bsky.social</data>
+  <data key="d3">Sean McAdam</data>
+  <data key="d4">https://bsky.app/profile/did:plc:f5cs36k76hcpjm7nx46t4bdm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">93</data>
+</node>
+<node id="did:plc:hilt5dhq76xxqfqk7aiszz2s">
+  <data key="d0">did:plc:hilt5dhq76xxqfqk7aiszz2s</data>
+  <data key="d1">v3ritas.mastodon.social.ap.brid.gy</data>
+  <data key="d2">v3ritas.mastodon.social.ap.brid.gy</data>
+  <data key="d3">v3ritas 🤓 :pika:</data>
+  <data key="d4">https://bsky.app/profile/did:plc:hilt5dhq76xxqfqk7aiszz2s</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">93</data>
+</node>
+<node id="did:plc:ck7aajho5ziqo6lrs64rm4oc">
+  <data key="d0">did:plc:ck7aajho5ziqo6lrs64rm4oc</data>
+  <data key="d1">nypost.com</data>
+  <data key="d2">nypost.com</data>
+  <data key="d3">New York Post </data>
+  <data key="d4">https://bsky.app/profile/did:plc:ck7aajho5ziqo6lrs64rm4oc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">130</data>
+</node>
+<node id="did:plc:yaofg6zwpsdp26f5cnf6wnx5">
+  <data key="d0">did:plc:yaofg6zwpsdp26f5cnf6wnx5</data>
+  <data key="d1">nypostsports.bsky.social</data>
+  <data key="d2">nypostsports.bsky.social</data>
+  <data key="d3">New York Post Sports</data>
+  <data key="d4">https://bsky.app/profile/did:plc:yaofg6zwpsdp26f5cnf6wnx5</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">130</data>
+</node>
+<node id="did:plc:3erhvarv3foexobhhhswv2rv">
+  <data key="d0">did:plc:3erhvarv3foexobhhhswv2rv</data>
+  <data key="d1">themedia24.bsky.social</data>
+  <data key="d2">themedia24.bsky.social</data>
+  <data key="d3">The Media24</data>
+  <data key="d4">https://bsky.app/profile/did:plc:3erhvarv3foexobhhhswv2rv</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">41</data>
+</node>
+<node id="did:plc:puwlrsq4rh64x6qupwv7rtt7">
+  <data key="d0">did:plc:puwlrsq4rh64x6qupwv7rtt7</data>
+  <data key="d1">infomedia24.bsky.social</data>
+  <data key="d2">infomedia24.bsky.social</data>
+  <data key="d3">Infomedia24</data>
+  <data key="d4">https://bsky.app/profile/did:plc:puwlrsq4rh64x6qupwv7rtt7</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">41</data>
+</node>
+<node id="did:plc:b5dtyt55phocb275rhlunt2e">
+  <data key="d0">did:plc:b5dtyt55phocb275rhlunt2e</data>
+  <data key="d1">sanjaysharmaus.bsky.social</data>
+  <data key="d2">sanjaysharmaus.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:b5dtyt55phocb275rhlunt2e</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">17</data>
+</node>
+<node id="did:plc:pumns2vnsgrzies2th4a3vqi">
+  <data key="d0">did:plc:pumns2vnsgrzies2th4a3vqi</data>
+  <data key="d1">sanjaysharma.mstdn.social.ap.brid.gy</data>
+  <data key="d2">sanjaysharma.mstdn.social.ap.brid.gy</data>
+  <data key="d3">Sanjay</data>
+  <data key="d4">https://bsky.app/profile/did:plc:pumns2vnsgrzies2th4a3vqi</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">17</data>
+</node>
+<node id="did:plc:c5jrtkimmqjnn6wxvypt36zf">
+  <data key="d0">did:plc:c5jrtkimmqjnn6wxvypt36zf</data>
+  <data key="d1">xerxesofthelight.bsky.social</data>
+  <data key="d2">xerxesofthelight.bsky.social</data>
+  <data key="d3">Ahmed Ahmeidat</data>
+  <data key="d4">https://bsky.app/profile/did:plc:c5jrtkimmqjnn6wxvypt36zf</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">66</data>
+</node>
+<node id="did:plc:wr4uq3nn5ybyxxeof72vazpg">
+  <data key="d0">did:plc:wr4uq3nn5ybyxxeof72vazpg</data>
+  <data key="d1">kingxerxeslight.bsky.social</data>
+  <data key="d2">kingxerxeslight.bsky.social</data>
+  <data key="d3">Ahmed Ahmeidat</data>
+  <data key="d4">https://bsky.app/profile/did:plc:wr4uq3nn5ybyxxeof72vazpg</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">66</data>
+</node>
+<node id="did:plc:2k6avu5mrlxqqwsfceza2g3w">
+  <data key="d0">did:plc:2k6avu5mrlxqqwsfceza2g3w</data>
+  <data key="d1">project-push.tk.gg</data>
+  <data key="d2">project-push.tk.gg</data>
+  <data key="d3">Project Push</data>
+  <data key="d4">https://bsky.app/profile/did:plc:2k6avu5mrlxqqwsfceza2g3w</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">25</data>
+</node>
+<node id="did:plc:dh54hguan5ec5nf4nprkd5px">
+  <data key="d0">did:plc:dh54hguan5ec5nf4nprkd5px</data>
+  <data key="d1">txt.project-push.tk.gg</data>
+  <data key="d2">txt.project-push.tk.gg</data>
+  <data key="d3">Project Push (text feed)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:dh54hguan5ec5nf4nprkd5px</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">25</data>
+</node>
+<node id="did:plc:eaeknthaikc5ro5t7qdgyet2">
+  <data key="d0">did:plc:eaeknthaikc5ro5t7qdgyet2</data>
+  <data key="d1">cavenewstimes.com</data>
+  <data key="d2">cavenewstimes.com</data>
+  <data key="d3">Cave News Times</data>
+  <data key="d4">https://bsky.app/profile/did:plc:eaeknthaikc5ro5t7qdgyet2</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">123</data>
+</node>
+<node id="did:plc:vsp4u4cijavqy3z6urp6wklg">
+  <data key="d0">did:plc:vsp4u4cijavqy3z6urp6wklg</data>
+  <data key="d1">cannafaith.org</data>
+  <data key="d2">cannafaith.org</data>
+  <data key="d3">Cannabis Church of Science and Faith</data>
+  <data key="d4">https://bsky.app/profile/did:plc:vsp4u4cijavqy3z6urp6wklg</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">123</data>
+</node>
+<node id="did:plc:63tykxeel2fnec6pq4bndeuq">
+  <data key="d0">did:plc:63tykxeel2fnec6pq4bndeuq</data>
+  <data key="d1">usanewspulse.bsky.social</data>
+  <data key="d2">usanewspulse.bsky.social</data>
+  <data key="d3">USA News Pulse</data>
+  <data key="d4">https://bsky.app/profile/did:plc:63tykxeel2fnec6pq4bndeuq</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">78</data>
+</node>
+<node id="did:plc:qqwajpoajpdtfl7wlkklv2ig">
+  <data key="d0">did:plc:qqwajpoajpdtfl7wlkklv2ig</data>
+  <data key="d1">americannewsdesk.bsky.social</data>
+  <data key="d2">americannewsdesk.bsky.social</data>
+  <data key="d3">American News Desk</data>
+  <data key="d4">https://bsky.app/profile/did:plc:qqwajpoajpdtfl7wlkklv2ig</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">78</data>
+</node>
+<node id="did:plc:dz7bobswxvfymdtusrxbwwos">
+  <data key="d0">did:plc:dz7bobswxvfymdtusrxbwwos</data>
+  <data key="d1">primetimetakes.bsky.social</data>
+  <data key="d2">primetimetakes.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:dz7bobswxvfymdtusrxbwwos</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">61</data>
+</node>
+<node id="did:plc:wr45fh2t2f3f7vkeudmvvj44">
+  <data key="d0">did:plc:wr45fh2t2f3f7vkeudmvvj44</data>
+  <data key="d1">jimbeam.bsky.social</data>
+  <data key="d2">jimbeam.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:wr45fh2t2f3f7vkeudmvvj44</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">61</data>
+</node>
+<node id="did:plc:j2trs4qpwokhay27xfhvpx44">
+  <data key="d0">did:plc:j2trs4qpwokhay27xfhvpx44</data>
+  <data key="d1">whatthefuckjusthappenedtoday.com</data>
+  <data key="d2">whatthefuckjusthappenedtoday.com</data>
+  <data key="d3">WTF Just Happened Today? by Matt Kiser</data>
+  <data key="d4">https://bsky.app/profile/did:plc:j2trs4qpwokhay27xfhvpx44</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">113</data>
+</node>
+<node id="did:plc:pbrddogisrenor7faarffrsb">
+  <data key="d0">did:plc:pbrddogisrenor7faarffrsb</data>
+  <data key="d1">wtfjht.bsky.social</data>
+  <data key="d2">wtfjht.bsky.social</data>
+  <data key="d3">WTF Just Happened Today? by Matt Kiser</data>
+  <data key="d4">https://bsky.app/profile/did:plc:pbrddogisrenor7faarffrsb</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">113</data>
+</node>
+<node id="did:plc:sgmacbwgpkr36ogs2qn366jh">
+  <data key="d0">did:plc:sgmacbwgpkr36ogs2qn366jh</data>
+  <data key="d1">blueticker.bsky.social</data>
+  <data key="d2">blueticker.bsky.social</data>
+  <data key="d3">Blue Ticker</data>
+  <data key="d4">https://bsky.app/profile/did:plc:sgmacbwgpkr36ogs2qn366jh</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">127</data>
+</node>
+<node id="did:plc:x34uhqsqqpawwffdl3rvy6xj">
+  <data key="d0">did:plc:x34uhqsqqpawwffdl3rvy6xj</data>
+  <data key="d1">blue-community.net</data>
+  <data key="d2">blue-community.net</data>
+  <data key="d3">Blue Community .net</data>
+  <data key="d4">https://bsky.app/profile/did:plc:x34uhqsqqpawwffdl3rvy6xj</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">127</data>
+</node>
+<node id="did:plc:cioc6i3gzime4isd4ym6pi6a">
+  <data key="d0">did:plc:cioc6i3gzime4isd4ym6pi6a</data>
+  <data key="d1">ladbibleireland.bsky.social</data>
+  <data key="d2">ladbibleireland.bsky.social</data>
+  <data key="d3">LADbible Ireland</data>
+  <data key="d4">https://bsky.app/profile/did:plc:cioc6i3gzime4isd4ym6pi6a</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">45</data>
+</node>
+<node id="did:plc:suyhiuwpqci4t4pfptth3yeh">
+  <data key="d0">did:plc:suyhiuwpqci4t4pfptth3yeh</data>
+  <data key="d1">ladbiblenz.bsky.social</data>
+  <data key="d2">ladbiblenz.bsky.social</data>
+  <data key="d3">LADbible New Zealand</data>
+  <data key="d4">https://bsky.app/profile/did:plc:suyhiuwpqci4t4pfptth3yeh</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">45</data>
+</node>
+<node id="did:plc:gcxz3qj7atud5f5jjwmg3tcc">
+  <data key="d0">did:plc:gcxz3qj7atud5f5jjwmg3tcc</data>
+  <data key="d1">nanobytes24.bsky.social</data>
+  <data key="d2">nanobytes24.bsky.social</data>
+  <data key="d3">Nano Bytes24</data>
+  <data key="d4">https://bsky.app/profile/did:plc:gcxz3qj7atud5f5jjwmg3tcc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">39</data>
+</node>
+<node id="did:plc:snpwqhfe7ii5c75tudnzpddc">
+  <data key="d0">did:plc:snpwqhfe7ii5c75tudnzpddc</data>
+  <data key="d1">techbreak.bsky.social</data>
+  <data key="d2">techbreak.bsky.social</data>
+  <data key="d3">Tech Break</data>
+  <data key="d4">https://bsky.app/profile/did:plc:snpwqhfe7ii5c75tudnzpddc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">39</data>
+</node>
+<node id="did:plc:sj3q7bq52ejz3oanpnk6i4v2">
+  <data key="d0">did:plc:sj3q7bq52ejz3oanpnk6i4v2</data>
+  <data key="d1">privpros.bsky.social</data>
+  <data key="d2">privpros.bsky.social</data>
+  <data key="d3">Privacy Professionals Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:sj3q7bq52ejz3oanpnk6i4v2</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:onx4cwz6nzsxpfh4i2xvx237">
+  <data key="d0">did:plc:onx4cwz6nzsxpfh4i2xvx237</data>
+  <data key="d1">fox5ny.bsky.social</data>
+  <data key="d2">fox5ny.bsky.social</data>
+  <data key="d3">FOX 5 NY</data>
+  <data key="d4">https://bsky.app/profile/did:plc:onx4cwz6nzsxpfh4i2xvx237</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">3</data>
+</node>
+<node id="did:plc:agwccb4j5fhgxbelxtyhvbl6">
+  <data key="d0">did:plc:agwccb4j5fhgxbelxtyhvbl6</data>
+  <data key="d1">worldnewscan.bsky.social</data>
+  <data key="d2">worldnewscan.bsky.social</data>
+  <data key="d3">Worldnews</data>
+  <data key="d4">https://bsky.app/profile/did:plc:agwccb4j5fhgxbelxtyhvbl6</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">124</data>
+</node>
+<node id="did:plc:vymfm4jyq7od6lwnomz7wecw">
+  <data key="d0">did:plc:vymfm4jyq7od6lwnomz7wecw</data>
+  <data key="d1">rozanaworldnews.bsky.social</data>
+  <data key="d2">rozanaworldnews.bsky.social</data>
+  <data key="d3">Worldnews</data>
+  <data key="d4">https://bsky.app/profile/did:plc:vymfm4jyq7od6lwnomz7wecw</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">124</data>
+</node>
+<node id="did:plc:fck7wsgqbs6yrpaw6nirucek">
+  <data key="d0">did:plc:fck7wsgqbs6yrpaw6nirucek</data>
+  <data key="d1">us-political-news.bsky.social</data>
+  <data key="d2">us-political-news.bsky.social</data>
+  <data key="d3">US Political Politics News 💙🌈🦋The Fighting Liberal</data>
+  <data key="d4">https://bsky.app/profile/did:plc:fck7wsgqbs6yrpaw6nirucek</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">9</data>
+</node>
+<node id="did:plc:vaged6uocai4jrd2s5pd2ebo">
+  <data key="d0">did:plc:vaged6uocai4jrd2s5pd2ebo</data>
+  <data key="d1">fightingliberal.bsky.social</data>
+  <data key="d2">fightingliberal.bsky.social</data>
+  <data key="d3">The Fighting Liberal Texan🌈🌊💙🦋Congress Switchboard 202-224-3121</data>
+  <data key="d4">https://bsky.app/profile/did:plc:vaged6uocai4jrd2s5pd2ebo</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">9</data>
+</node>
+<node id="did:plc:gnir6dvmignwrrel43csxipd">
+  <data key="d0">did:plc:gnir6dvmignwrrel43csxipd</data>
+  <data key="d1">calmecam.bsky.social</data>
+  <data key="d2">calmecam.bsky.social</data>
+  <data key="d3">Douglas Connors (he/him) — Kindness Is Power</data>
+  <data key="d4">https://bsky.app/profile/did:plc:gnir6dvmignwrrel43csxipd</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">97</data>
+</node>
+<node id="did:plc:kzgromk2bjhabqrbaydysgbc">
+  <data key="d0">did:plc:kzgromk2bjhabqrbaydysgbc</data>
+  <data key="d1">trueeager.bsky.social</data>
+  <data key="d2">trueeager.bsky.social</data>
+  <data key="d3">True North Eager Beaver Media (he/him/Hey, Mr. Beaver, eh?)</data>
+  <data key="d4">https://bsky.app/profile/did:plc:kzgromk2bjhabqrbaydysgbc</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">97</data>
+</node>
+<node id="did:plc:vj6bqvgrr675lhztt254wymm">
+  <data key="d0">did:plc:vj6bqvgrr675lhztt254wymm</data>
+  <data key="d1">depoliticsbriefly.bsky.social</data>
+  <data key="d2">depoliticsbriefly.bsky.social</data>
+  <data key="d3">Germany Politics Briefly</data>
+  <data key="d4">https://bsky.app/profile/did:plc:vj6bqvgrr675lhztt254wymm</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">1</data>
+</node>
+<node id="did:plc:dhbavdnnn6nfx2by5akn5apb">
+  <data key="d0">did:plc:dhbavdnnn6nfx2by5akn5apb</data>
+  <data key="d1">jonthetherapist.bsky.social</data>
+  <data key="d2">jonthetherapist.bsky.social</data>
+  <data key="d3">John Dandridge</data>
+  <data key="d4">https://bsky.app/profile/did:plc:dhbavdnnn6nfx2by5akn5apb</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">0</data>
+</node>
+<node id="did:plc:6ss3t2boaiallzgrny3ws3fy">
+  <data key="d0">did:plc:6ss3t2boaiallzgrny3ws3fy</data>
+  <data key="d1">cbs4indy.bsky.social</data>
+  <data key="d2">cbs4indy.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:6ss3t2boaiallzgrny3ws3fy</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">44</data>
+</node>
+<node id="did:plc:maffmrrgqvoi6kq3p5l7j4ik">
+  <data key="d0">did:plc:maffmrrgqvoi6kq3p5l7j4ik</data>
+  <data key="d1">fox59.bsky.social</data>
+  <data key="d2">fox59.bsky.social</data>
+  <data key="d3"></data>
+  <data key="d4">https://bsky.app/profile/did:plc:maffmrrgqvoi6kq3p5l7j4ik</data>
+  <data key="d5">observed</data>
+  <data key="d6">True</data>
+  <data key="d7">44</data>
+</node>
+<edge source="did:plc:4o7cbrvd7ck6f2y32ttznmfj" target="did:plc:7kfk23fqey55vt6cuyahraxn">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4o7cbrvd7ck6f2y32ttznmfj" target="did:plc:jsvjaiqrrit3ozkvyqas6uds">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:tky7w2shzm63pdl36gp24r3u" target="did:plc:twp342evsofbbzebsbp4oytx">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:cfiasea5i6l764tz4cpxb3xd">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:ouxag6hrm57gsfqmva24gdcx">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:ac2vbpcndfbmmwwhb44g7h7y">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:7alcs6io2qx5ex552uwrmqez">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5rbcf5rokvlijx555rsvov6m" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:ac2vbpcndfbmmwwhb44g7h7y">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:ouxag6hrm57gsfqmva24gdcx">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:7alcs6io2qx5ex552uwrmqez">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cfiasea5i6l764tz4cpxb3xd" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:ac2vbpcndfbmmwwhb44g7h7y">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:7alcs6io2qx5ex552uwrmqez">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ouxag6hrm57gsfqmva24gdcx" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:d7c2jf2ygkz4dhhax6pyvhby" target="did:plc:l5iff6hthjnlc3eh5oizvnn4">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:d7c2jf2ygkz4dhhax6pyvhby" target="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:d7c2jf2ygkz4dhhax6pyvhby" target="did:plc:ihl667oyujekuvexdhtgwvc5">
+  <data key="d8">16.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:hgvumk5ohtiigpwor6hvb4pz">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:2ys35qzvc265dtaltqdmgxcm">
+  <data key="d8">50.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:ihl667oyujekuvexdhtgwvc5">
+  <data key="d8">376.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:box3rajkwczck5ilttk2vyif">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:cimtnpntuzrl5eknqgwqtks5">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:5b52j7bfya4heoo2yodrdvjq">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:qrttlllhmt5x5fefiy4tmrsk">
+  <data key="d8">95.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:zlxwgkchnvfhh6vxz6tphwby">
+  <data key="d8">16.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:l5iff6hthjnlc3eh5oizvnn4" target="did:plc:nr5zcjdc6kui4ymaiowvh3n6">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f5r4twsughb7gy7yxepk7apn" target="did:plc:qr6wa66cn5aawywhuoj3hp23">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:hgvumk5ohtiigpwor6hvb4pz" target="did:plc:2ys35qzvc265dtaltqdmgxcm">
+  <data key="d8">20.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:hgvumk5ohtiigpwor6hvb4pz" target="did:plc:vj6bqvgrr675lhztt254wymm">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:uphqwkdmng53imwavsgltnuo" target="did:plc:wgelilqpahjmn3fkgohr4ine">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:wgelilqpahjmn3fkgohr4ine" target="did:plc:bslc4rymjysuc26ktjoyewqw">
+  <data key="d8">16.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:jsvjaiqrrit3ozkvyqas6uds" target="did:plc:kz2rkvdoe3pksjl3vidvs4bg">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:jsvjaiqrrit3ozkvyqas6uds" target="did:plc:4lwh2iz3jjex36udrlb4ocsi">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5emkn5oqlsvrftp4xa3a6yvn" target="did:plc:mq7bs3sdkj24jmg5q5k4nvua">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5emkn5oqlsvrftp4xa3a6yvn" target="did:plc:axk27tc565b2dsjwrtjwd4az">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:mq7bs3sdkj24jmg5q5k4nvua" target="did:plc:yijb5gq3u57hll33nmuqzjtr">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e7dtcdork3kslulda4rialtz" target="did:plc:oij3kslf6ae75wq7vw37otsv">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e7dtcdork3kslulda4rialtz" target="did:plc:y6rlpkr6isjv6xhbkr6h5waq">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e7dtcdork3kslulda4rialtz" target="did:plc:yvqeynrczqvphzcrjh24s5zf">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e7dtcdork3kslulda4rialtz" target="did:plc:nw2emc4ifcypcggaj7lqn23i">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:oij3kslf6ae75wq7vw37otsv" target="did:plc:y6rlpkr6isjv6xhbkr6h5waq">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:oij3kslf6ae75wq7vw37otsv" target="did:plc:yvqeynrczqvphzcrjh24s5zf">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:oij3kslf6ae75wq7vw37otsv" target="did:plc:nw2emc4ifcypcggaj7lqn23i">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f3pkupxeh4imqxo6b3433bhm" target="did:plc:j3k64u2ogetmpyy4hhhlpkxk">
+  <data key="d8">30.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f3pkupxeh4imqxo6b3433bhm" target="did:plc:bjw5we4tss5iykjlxjrrrrab">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f3pkupxeh4imqxo6b3433bhm" target="did:plc:gxth5cs4agaacxg6spzths7i">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f3pkupxeh4imqxo6b3433bhm" target="did:plc:fxn6vihdq4bfbvpoy2kehxi3">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:j3k64u2ogetmpyy4hhhlpkxk" target="did:plc:fxn6vihdq4bfbvpoy2kehxi3">
+  <data key="d8">30.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:j3k64u2ogetmpyy4hhhlpkxk" target="did:plc:gxth5cs4agaacxg6spzths7i">
+  <data key="d8">30.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:j3k64u2ogetmpyy4hhhlpkxk" target="did:plc:bjw5we4tss5iykjlxjrrrrab">
+  <data key="d8">30.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:n3q6qpkrbbfdfllfvqwwjwna" target="did:plc:xqegd43aagtjchrvsva4sgtt">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:n3q6qpkrbbfdfllfvqwwjwna" target="did:plc:3ohpyia64awqru4pbi3cnoi2">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2ys35qzvc265dtaltqdmgxcm" target="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2ys35qzvc265dtaltqdmgxcm" target="did:plc:ihl667oyujekuvexdhtgwvc5">
+  <data key="d8">17.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2ys35qzvc265dtaltqdmgxcm" target="did:plc:vj6bqvgrr675lhztt254wymm">
+  <data key="d8">6.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:7alcs6io2qx5ex552uwrmqez">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ac2vbpcndfbmmwwhb44g7h7y" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:752zlwm3om3f34xlwvp3n3ql" target="did:plc:vzgt7ggmolrbmsoxznywwn7m">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:aih644zr7bjcrorztxwv6poe" target="did:plc:ljuh3omrnp3oep7ibvgdrvli">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ljuh3omrnp3oep7ibvgdrvli" target="did:plc:sxgp5ntviizefohb4kuh3ydp">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ljuh3omrnp3oep7ibvgdrvli" target="did:plc:qm5ivgnwpgatixgvuix6lar2">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ljuh3omrnp3oep7ibvgdrvli" target="did:plc:rcizb7dtzyjtkvjgs4iwwfio">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:d2kejxxq5zrew4zmzt6qat5h" target="did:plc:i4vhk5gslk5gfude4icqp4ax">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ely5enkasxbpib2iccxlskgw" target="did:plc:wwbpna4jtw66gj6c3pksbiad">
+  <data key="d8">43.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:wwbpna4jtw66gj6c3pksbiad" target="did:plc:sfxhqcmzeo62twinkagknojj">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:fscesytji4j5xookwdn5n7mm">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:5ztrh4nttuubio62qt5b6yhc">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:box3rajkwczck5ilttk2vyif">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:nr5zcjdc6kui4ymaiowvh3n6">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:cimtnpntuzrl5eknqgwqtks5">
+  <data key="d8">15.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:zlxwgkchnvfhh6vxz6tphwby">
+  <data key="d8">24.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:qrttlllhmt5x5fefiy4tmrsk">
+  <data key="d8">141.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ihl667oyujekuvexdhtgwvc5" target="did:plc:sj3q7bq52ejz3oanpnk6i4v2">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:bjw5we4tss5iykjlxjrrrrab" target="did:plc:gxth5cs4agaacxg6spzths7i">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:bjw5we4tss5iykjlxjrrrrab" target="did:plc:fxn6vihdq4bfbvpoy2kehxi3">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e5bfb7bswvlj6j2xjsglmouf" target="did:plc:qqkeo4lcj4vvsv26moyitw44">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:e5bfb7bswvlj6j2xjsglmouf" target="did:plc:ldydqok76vf2y5zoikhgstyk">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qqkeo4lcj4vvsv26moyitw44" target="did:plc:a4crqcbggoj6hsplbpqac7pd">
+  <data key="d8">16.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qqkeo4lcj4vvsv26moyitw44" target="did:plc:ldydqok76vf2y5zoikhgstyk">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f6saxaxmxaiawv6eyk7gnu7x" target="did:plc:zpndluknkiqupnnpymdu6o33">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f6saxaxmxaiawv6eyk7gnu7x" target="did:plc:necjnov34jpsdxdcryhjspxq">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f6saxaxmxaiawv6eyk7gnu7x" target="did:plc:ysavqtusf7kab6xqn2z4wvr4">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f6saxaxmxaiawv6eyk7gnu7x" target="did:plc:k6wqkednk2u73wbhfecwuqs4">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f6saxaxmxaiawv6eyk7gnu7x" target="did:plc:dmgs2ta2pn5cozpgz6acsnir">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:zpndluknkiqupnnpymdu6o33" target="did:plc:dmgs2ta2pn5cozpgz6acsnir">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:zpndluknkiqupnnpymdu6o33" target="did:plc:necjnov34jpsdxdcryhjspxq">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:xv77sy7xyotdssxjqcpky633">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7alcs6io2qx5ex552uwrmqez" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5uyegsvhj5f5sbh7whuqe2ax" target="did:plc:ldydqok76vf2y5zoikhgstyk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5uyegsvhj5f5sbh7whuqe2ax" target="did:plc:pfslomwx7xmjr2soppucnyee">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ldydqok76vf2y5zoikhgstyk" target="did:plc:a4crqcbggoj6hsplbpqac7pd">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ldydqok76vf2y5zoikhgstyk" target="did:plc:zoadz3eftektadckxylgym65">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ldydqok76vf2y5zoikhgstyk" target="did:plc:pfslomwx7xmjr2soppucnyee">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f344lli5rl7ebmkqqvoq3tz4" target="did:plc:x64ddzhh4j42ebz5difaqqc6">
+  <data key="d8">21.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:3xggqh3h2ggtfe2f7roucgr7" target="did:plc:i7ysyzlysijwlghqxdx7indm">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:3xggqh3h2ggtfe2f7roucgr7" target="did:plc:cx7tesusnhut7oh7vhywy2fp">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4egcmh6gddfazu57s7hhzork" target="did:plc:5yvxi7ifij4pizlopvfpcovz">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5yvxi7ifij4pizlopvfpcovz" target="did:plc:do46s3u6h22vzu6nogkm4rc7">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5yvxi7ifij4pizlopvfpcovz" target="did:plc:yok3ji5ojov7fh7ptw52itpn">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5yvxi7ifij4pizlopvfpcovz" target="did:plc:dhbavdnnn6nfx2by5akn5apb">
+  <data key="d8">6.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5b52j7bfya4heoo2yodrdvjq" target="did:plc:qrttlllhmt5x5fefiy4tmrsk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:zlxwgkchnvfhh6vxz6tphwby">
+  <data key="d8">13.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:nr5zcjdc6kui4ymaiowvh3n6">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:fscesytji4j5xookwdn5n7mm">
+  <data key="d8">6.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:5ztrh4nttuubio62qt5b6yhc">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:box3rajkwczck5ilttk2vyif">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qrttlllhmt5x5fefiy4tmrsk" target="did:plc:cimtnpntuzrl5eknqgwqtks5">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:xv77sy7xyotdssxjqcpky633" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:xv77sy7xyotdssxjqcpky633" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:xv77sy7xyotdssxjqcpky633" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:xv77sy7xyotdssxjqcpky633" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:xv77sy7xyotdssxjqcpky633" target="did:plc:lib2blrcbrhfc25uiutt3zfv">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:34jre5uqyb335dran2uocczn" target="did:plc:kz2rkvdoe3pksjl3vidvs4bg">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:kz2rkvdoe3pksjl3vidvs4bg" target="did:plc:qrsogso5aw2o6y6meie4pspk">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:kz2rkvdoe3pksjl3vidvs4bg" target="did:plc:onx4cwz6nzsxpfh4i2xvx237">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4q3rsqpyhkowmogmzlppnryw" target="did:plc:wjtygo3sogo52lfqnw3rk7jd">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4q3rsqpyhkowmogmzlppnryw" target="did:plc:gmdxpirxrs2c72qjrg35omlm">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:wjtygo3sogo52lfqnw3rk7jd" target="did:plc:gmdxpirxrs2c72qjrg35omlm">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:6sj55dks7f6fg7gpdm5b4h4h" target="did:plc:uki7el6kekho5f74mwx5nd4b">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:6sj55dks7f6fg7gpdm5b4h4h" target="did:plc:c2cm57b252za4vey5rcs4l7s">
+  <data key="d8">18.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:6sj55dks7f6fg7gpdm5b4h4h" target="did:plc:3puasdpkirunzjpipdtxq46b">
+  <data key="d8">13.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:uki7el6kekho5f74mwx5nd4b" target="did:plc:3puasdpkirunzjpipdtxq46b">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:uki7el6kekho5f74mwx5nd4b" target="did:plc:c2cm57b252za4vey5rcs4l7s">
+  <data key="d8">13.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lib2blrcbrhfc25uiutt3zfv" target="did:plc:obnawak622s7xtopghrpqhlk">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lib2blrcbrhfc25uiutt3zfv" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lib2blrcbrhfc25uiutt3zfv" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lib2blrcbrhfc25uiutt3zfv" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:obnawak622s7xtopghrpqhlk" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:obnawak622s7xtopghrpqhlk" target="did:plc:pelo6xumerrhguahjjvtxqi5">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:obnawak622s7xtopghrpqhlk" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:dmgs2ta2pn5cozpgz6acsnir" target="did:plc:necjnov34jpsdxdcryhjspxq">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:necjnov34jpsdxdcryhjspxq" target="did:plc:k6wqkednk2u73wbhfecwuqs4">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:necjnov34jpsdxdcryhjspxq" target="did:plc:ysavqtusf7kab6xqn2z4wvr4">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:pelo6xumerrhguahjjvtxqi5" target="did:plc:q625raqj22q5bq5pwdbu7v6d">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:pelo6xumerrhguahjjvtxqi5" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:q625raqj22q5bq5pwdbu7v6d" target="did:plc:cmlvj4emzovwuuvj5zi7rtpl">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:k6wqkednk2u73wbhfecwuqs4" target="did:plc:ysavqtusf7kab6xqn2z4wvr4">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:zlxwgkchnvfhh6vxz6tphwby" target="did:plc:cimtnpntuzrl5eknqgwqtks5">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:sxgp5ntviizefohb4kuh3ydp" target="did:plc:qm5ivgnwpgatixgvuix6lar2">
+  <data key="d8">14.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:sxgp5ntviizefohb4kuh3ydp" target="did:plc:rcizb7dtzyjtkvjgs4iwwfio">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qu4cwonxwebmym3qzpn5idrm" target="did:plc:syx34twtfd2a6o4ejecntxcx">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:adlgtlonx7vwd6x4lqn3pmkn" target="did:plc:sbq33gebi4i7xvsu7nzi67aw">
+  <data key="d8">14.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cimtnpntuzrl5eknqgwqtks5" target="did:plc:fscesytji4j5xookwdn5n7mm">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:wobd7kca6ine2hjnyoaxsbai" target="did:plc:zc4ai4vz3flwlgto4fc4zwu3">
+  <data key="d8">115.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:y6rlpkr6isjv6xhbkr6h5waq" target="did:plc:yvqeynrczqvphzcrjh24s5zf">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:yvqeynrczqvphzcrjh24s5zf" target="did:plc:nw2emc4ifcypcggaj7lqn23i">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2ev6upjawadajtbcqm3ev75h" target="did:plc:wzlw5nsbpcebsiccs6iu7ipj">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:qm5ivgnwpgatixgvuix6lar2" target="did:plc:rcizb7dtzyjtkvjgs4iwwfio">
+  <data key="d8">12.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:3puasdpkirunzjpipdtxq46b" target="did:plc:c2cm57b252za4vey5rcs4l7s">
+  <data key="d8">11.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5ojekzzv6wft33qjpaofamjj" target="did:plc:lnti7l2agimkhsiexu27jqy7">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5ojekzzv6wft33qjpaofamjj" target="did:plc:bz3sz5avcfmda6xrgabj7n7k">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5ojekzzv6wft33qjpaofamjj" target="did:plc:k5zmfx5ssbk4by7p4jjwrpxb">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lnti7l2agimkhsiexu27jqy7" target="did:plc:k5zmfx5ssbk4by7p4jjwrpxb">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lnti7l2agimkhsiexu27jqy7" target="did:plc:bz3sz5avcfmda6xrgabj7n7k">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:dcf2j5r6ytmgxfeljuegrljj" target="did:plc:ubkj4wojcbr5uqngzppcv6di">
+  <data key="d8">23.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:fmvtfcimrakdc45obwj6u36i" target="did:plc:zxzdh6rfywlc6rhh2atpxglf">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2vyrsbbsxnsfwzv5vdefmsww" target="did:plc:3u34wfkamlrxdvck5ilio6hl">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4z3yzw36v7ywbf5cqh54nmxz" target="did:plc:ekixxjxw7stz5vjy7qdcavsy">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:bgt62gzl3y5ke7b45xi5vkvu" target="did:plc:flijdq6nzuscczuhvv2lt7bp">
+  <data key="d8">16.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:gxth5cs4agaacxg6spzths7i" target="did:plc:fxn6vihdq4bfbvpoy2kehxi3">
+  <data key="d8">31.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:box3rajkwczck5ilttk2vyif" target="did:plc:k5nhe2cypeis5o2nzwvsdefw">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:k5zmfx5ssbk4by7p4jjwrpxb" target="did:plc:bz3sz5avcfmda6xrgabj7n7k">
+  <data key="d8">8.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:lvgofxnakofmb4aoxxjgyayc" target="did:plc:mvnvc7exjyxy32tfnx7dkj3r">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:gwihi3uoh3dahj3m4haniv6x" target="did:plc:wvmccmcpdioebprvqhbaqwiu">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2w45zyhuklwihpdc7oj3mi63" target="did:plc:5zf5fxxqe6btwlmcgolnahyb">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:k5nhe2cypeis5o2nzwvsdefw" target="did:plc:jlf6u3amiq5qgpwtiyedp7os">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:k5nhe2cypeis5o2nzwvsdefw" target="did:plc:mw3wyabmuqepjtglngn3yldg">
+  <data key="d8">5.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5oxnjt7sug5pczkrgviuzyms" target="did:plc:pavt775rsubl35v2xvktuzks">
+  <data key="d8">6.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ne7m7b4d5kh6olknylykzsvb" target="did:plc:wmr6nx6bl2biemfsvbm3y54i">
+  <data key="d8">51.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:dsesa2b34wurq547s3gdezdi" target="did:plc:jvhjxdalvfj2rd2ub7vjiefe">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:5b2jzuhvzswb55pihqnavphd" target="did:plc:hdikya74mrelh2xd64efr6a6">
+  <data key="d8">4.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:fyg2a4v2tppe462mm3wgzs6e" target="did:plc:jwa3orqocf3rbstky2xv2muf">
+  <data key="d8">12.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:fdpjoho6y6nlm6uhqgnavtt4" target="did:plc:rm5e7elgiqomerog4ahdddbp">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:naxmvvxmg2ihdqj4l77e6nu7" target="did:plc:yzt25olltf4fw5ovq53ybmag">
+  <data key="d8">24.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:4laxa3ofi7e2h6whl2pa6dvl" target="did:plc:otq2zaw7ee2qlfuqsry2yacs">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:brqo5lus6rzmumd2ikk5i7s5" target="did:plc:s255o3k5amfsma4dzutnrkw7">
+  <data key="d8">9.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:77koeou2govllpk6spetgc67" target="did:plc:qyvkpectvki2vnwj7jarquyf">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7opo7wtokbnglq3k4pjfwzpw" target="did:plc:ggde5icrtttuavxkwxmbcjk4">
+  <data key="d8">15.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:icbs4yl2ebvnkyhxo2irdisq" target="did:plc:pgani7i3s3gxx6yfi6s5lntt">
+  <data key="d8">45.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:7l7ve2ildbuee573lkioquyp" target="did:plc:tid6vd43z5i4tt4eqsduj5nn">
+  <data key="d8">18.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:fkwl6tbnev3vdx63bippmscy" target="did:plc:rswl63o7qgvtwidh472ovycv">
+  <data key="d8">87.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cqlecccbzftvfapzpbb6ixzg" target="did:plc:ojs3pdc6vbk6rxaohacrbkx4">
+  <data key="d8">20.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:f5cs36k76hcpjm7nx46t4bdm" target="did:plc:hilt5dhq76xxqfqk7aiszz2s">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:ck7aajho5ziqo6lrs64rm4oc" target="did:plc:yaofg6zwpsdp26f5cnf6wnx5">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:3erhvarv3foexobhhhswv2rv" target="did:plc:puwlrsq4rh64x6qupwv7rtt7">
+  <data key="d8">12.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:b5dtyt55phocb275rhlunt2e" target="did:plc:pumns2vnsgrzies2th4a3vqi">
+  <data key="d8">57.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:c5jrtkimmqjnn6wxvypt36zf" target="did:plc:wr4uq3nn5ybyxxeof72vazpg">
+  <data key="d8">25.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:2k6avu5mrlxqqwsfceza2g3w" target="did:plc:dh54hguan5ec5nf4nprkd5px">
+  <data key="d8">976.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:eaeknthaikc5ro5t7qdgyet2" target="did:plc:vsp4u4cijavqy3z6urp6wklg">
+  <data key="d8">29.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:63tykxeel2fnec6pq4bndeuq" target="did:plc:qqwajpoajpdtfl7wlkklv2ig">
+  <data key="d8">92.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:dz7bobswxvfymdtusrxbwwos" target="did:plc:wr45fh2t2f3f7vkeudmvvj44">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:j2trs4qpwokhay27xfhvpx44" target="did:plc:pbrddogisrenor7faarffrsb">
+  <data key="d8">7.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:sgmacbwgpkr36ogs2qn366jh" target="did:plc:x34uhqsqqpawwffdl3rvy6xj">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:cioc6i3gzime4isd4ym6pi6a" target="did:plc:suyhiuwpqci4t4pfptth3yeh">
+  <data key="d8">3.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:gcxz3qj7atud5f5jjwmg3tcc" target="did:plc:snpwqhfe7ii5c75tudnzpddc">
+  <data key="d8">6.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:agwccb4j5fhgxbelxtyhvbl6" target="did:plc:vymfm4jyq7od6lwnomz7wecw">
+  <data key="d8">10.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:fck7wsgqbs6yrpaw6nirucek" target="did:plc:vaged6uocai4jrd2s5pd2ebo">
+  <data key="d8">87.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:gnir6dvmignwrrel43csxipd" target="did:plc:kzgromk2bjhabqrbaydysgbc">
+  <data key="d8">11.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+<edge source="did:plc:6ss3t2boaiallzgrny3ws3fy" target="did:plc:maffmrrgqvoi6kq3p5l7j4ik">
+  <data key="d8">23.0</data>
+  <data key="d9">exact_text</data>
+</edge>
+</graph></graphml>
