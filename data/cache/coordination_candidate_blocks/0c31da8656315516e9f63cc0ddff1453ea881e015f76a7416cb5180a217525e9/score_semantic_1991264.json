@@ -1,0 +1,40 @@
+{
+  "parts": [
+    {
+      "path": "score_semantic_1991264_000000_015.parquet",
+      "bucket": 15,
+      "rows": 3,
+      "fingerprint": {
+        "bytes": 11819,
+        "sha256": "83df76229187237c268e7e38e7f9adf62006f1c84f93a3faaa2a769ee906cfed"
+      }
+    },
+    {
+      "path": "score_semantic_1991264_000000_018.parquet",
+      "bucket": 18,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11569,
+        "sha256": "2b87631d8431c67bb3ac6cd9ee2025ff1536de28bb6f001ed1978048a2f50ed3"
+      }
+    },
+    {
+      "path": "score_semantic_1991264_000000_034.parquet",
+      "bucket": 34,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11569,
+        "sha256": "0e946802bda051cb5f8bf4d1522687213f4748b2713be31dac3c431b3f3318c0"
+      }
+    },
+    {
+      "path": "score_semantic_1991264_000000_035.parquet",
+      "bucket": 35,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11569,
+        "sha256": "f4e88d3f48c8427dfc5f37ac23b54eae57d92a12d7d96b864f3accc6e370c4be"
+      }
+    }
+  ]
+}

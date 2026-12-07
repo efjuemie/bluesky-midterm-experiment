@@ -1,0 +1,22 @@
+{
+  "parts": [
+    {
+      "path": "score_semantic_1990402_000000_030.parquet",
+      "bucket": 30,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11569,
+        "sha256": "d682f69d6267dcead30db76b2f1dca1db28133849ac4bb3f3bec695a2c81049a"
+      }
+    },
+    {
+      "path": "score_semantic_1990402_000000_041.parquet",
+      "bucket": 41,
+      "rows": 1,
+      "fingerprint": {
+        "bytes": 11569,
+        "sha256": "dac802cd76e9fe702fa97cb9502cc7f6f0dce844a327ffac7df671a7139a1d6d"
+      }
+    }
+  ]
+}
