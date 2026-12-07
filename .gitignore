@@ -16,8 +16,3 @@ outputs/**/*raw*
 # 可追溯案例证据仅留本地
 outputs/**/case_evidence.csv
 outputs/debug/
-
-# 本地实验结果与系统文件
-.DS_Store
-outputs/
-report/results_index.md

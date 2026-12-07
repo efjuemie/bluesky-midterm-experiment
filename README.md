@@ -5,7 +5,7 @@
 在新的 zsh 终端中运行：
 
 ```zsh
-cd bluesky-midterm-experiment
+cd "/Users/efjuemie/Documents/mid-term experiment"
 source "$HOME/.cache/bluesky-opinionlab-conda/etc/profile.d/conda.sh"
 conda activate "$PWD/.conda-env"
 python -m jupyterlab
@@ -31,7 +31,7 @@ python -m pip install -r requirements-pip.txt
 
 ## 数据
 
-实验以 `data/raw/posts.csv` 为唯一原始输入。请在本地准备该文件。运行后的结果默认保存在本地 `outputs/` 目录。
+实验以 `data/raw/posts.csv` 为唯一原始输入。
 
 ## 实验 Notebook
 

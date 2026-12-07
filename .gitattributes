@@ -1,0 +1,17 @@
+.conda-env/bin/pandoc filter=lfs diff=lfs merge=lfs -text
+.conda-env/lib/libtorch_cpu.dylib filter=lfs diff=lfs merge=lfs -text
+.conda-env/lib/python3.11/site-packages/_polars_runtime_32/_polars_runtime.abi3.so filter=lfs diff=lfs merge=lfs -text
+.conda-env/lib/python3.11/site-packages/llvmlite/binding/libllvmlite.dylib filter=lfs diff=lfs merge=lfs -text
+.conda-env/lib/python3.11/site-packages/playwright/driver/node filter=lfs diff=lfs merge=lfs -text
+data/cache/embeddings/ddaee955ecd91be8049591b03f62846a37b840cc549fc70f21c7bd8f9e353c41/vectors.npy filter=lfs diff=lfs merge=lfs -text
+data/processed/coordination_objects.parquet filter=lfs diff=lfs merge=lfs -text
+data/processed/post_sentiment.parquet filter=lfs diff=lfs merge=lfs -text
+data/processed/post_topics.parquet filter=lfs diff=lfs merge=lfs -text
+data/processed/posts_clean.parquet filter=lfs diff=lfs merge=lfs -text
+data/raw/posts.csv filter=lfs diff=lfs merge=lfs -text
+outputs/models/07/bertopic.pkl filter=lfs diff=lfs merge=lfs -text
+outputs/tables/06/centrality_ranks.csv filter=lfs diff=lfs merge=lfs -text
+outputs/tables/06/pagerank_sensitivity.csv filter=lfs diff=lfs merge=lfs -text
+outputs/tables/08/post_sentiment_details.csv filter=lfs diff=lfs merge=lfs -text
+outputs/tables/08/sentiment_group_evidence.csv filter=lfs diff=lfs merge=lfs -text
+outputs/tables/09/stance_post_evidence.csv filter=lfs diff=lfs merge=lfs -text
